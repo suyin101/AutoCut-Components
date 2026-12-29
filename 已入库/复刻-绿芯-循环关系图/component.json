@@ -1,0 +1,678 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#8dbf4e",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:05.264Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "白色关系板以中心节点为锚，各线分段画出，最后保留中心绿框。 原片 03:27–03:59。白底节点图在实际解释中多次返回，新增箭头与角色，最后把中心关系以绿色框强调。",
+ "id": "复刻-绿芯-循环关系图",
+ "name": "循环关系图（白板节点 + 逐根画箭头） · 原片复刻",
+ "category": "关系流程",
+ "duration": 9,
+ "when": "讲几方之间钱怎么转一圈、谁给谁担保（「英伟达投资模型公司 → 模型公司买英伟达的卡 → 租数据中心，英伟达再给租金做担保」）：白板上节点按口播出现，箭头一根根画出来，实线是钱 / 订单，虚线是担保；最后用高亮框点出风险集中在谁身上",
+ "avoid": "节点名最多 6 个字，举例最多 12 个字，箭头字最多 4 个字。每根箭头的出现时间按口播拖。不用的节点和它的箭头一起删。面板是自带外观（白底），换风格只换实线颜色",
+ "slots": [
+  {
+   "key": "top",
+   "label": "顶部节点",
+   "value": "英伟达",
+   "max": 6
+  },
+  {
+   "key": "mid",
+   "label": "中间节点",
+   "value": "模型公司",
+   "max": 6
+  },
+  {
+   "key": "mids",
+   "label": "中间举例",
+   "value": "OpenAI 等",
+   "max": 12
+  },
+  {
+   "key": "rgt",
+   "label": "右边节点",
+   "value": "数据中心园区",
+   "max": 6
+  },
+  {
+   "key": "rgts",
+   "label": "右边举例",
+   "value": "SB Energy 等",
+   "max": 12
+  },
+  {
+   "key": "lft",
+   "label": "左边节点",
+   "value": "新云厂商",
+   "max": 6
+  },
+  {
+   "key": "lfts",
+   "label": "左边举例",
+   "value": "CoreWeave 等",
+   "max": 12
+  },
+  {
+   "key": "btm",
+   "label": "底部节点",
+   "value": "贷款方",
+   "max": 6
+  },
+  {
+   "key": "a1",
+   "label": "中→顶",
+   "value": "订单",
+   "max": 4
+  },
+  {
+   "key": "a2",
+   "label": "顶→中（虚线）",
+   "value": "租金担保",
+   "max": 4
+  },
+  {
+   "key": "a3",
+   "label": "中→右",
+   "value": "租金",
+   "max": 4
+  },
+  {
+   "key": "a4",
+   "label": "中→左",
+   "value": "租金",
+   "max": 4
+  },
+  {
+   "key": "a5",
+   "label": "底→中",
+   "value": "融资",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 9,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 54% 32%,#23272d,#07090d 72%);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0,
+   "t1": 9,
+   "props": {
+    "x": 0,
+    "y": 300,
+    "w": 1080,
+    "h": 720,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:linear-gradient(180deg,#ffffff,#f6f7f9);box-shadow:0 30px 70px rgba(0,0,0,.35);border-radius:0\"></div>",
+    "fx": "fade",
+    "label": "白面板"
+   }
+  },
+  {
+   "id": "top",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 9,
+   "props": {
+    "x": 420,
+    "y": 350,
+    "w": 240,
+    "h": 100,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e8f1fc;border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "pop",
+    "label": "节点：顶部"
+   }
+  },
+  {
+   "id": "topn",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 9,
+   "props": {
+    "x": 420,
+    "y": 350,
+    "w": 240,
+    "h": 100,
+    "text": "{{top}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 34,
+    "attach": "top",
+    "fx": "fade",
+    "label": "顶部（名字）"
+   }
+  },
+  {
+   "id": "mid",
+   "type": "el",
+   "t0": 0.4,
+   "t1": 9,
+   "props": {
+    "x": 420,
+    "y": 640,
+    "w": 240,
+    "h": 120,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#edf6e1;border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "pop",
+    "label": "节点：中间"
+   }
+  },
+  {
+   "id": "midn",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 9,
+   "props": {
+    "x": 420,
+    "y": 658,
+    "w": 240,
+    "h": 50,
+    "text": "{{mid}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 34,
+    "attach": "mid",
+    "fx": "fade",
+    "label": "中间（名字）"
+   }
+  },
+  {
+   "id": "mids",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 9,
+   "props": {
+    "x": 420,
+    "y": 710,
+    "w": 240,
+    "h": 30,
+    "text": "{{mids}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 18,
+    "attach": "mid",
+    "fx": "fade",
+    "label": "中间（举例）"
+   }
+  },
+  {
+   "id": "ar1",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 9,
+   "props": {
+    "x": 480,
+    "y": 438,
+    "w": 40,
+    "h": 222,
+    "html": "<svg width=\"40\" height=\"222\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 202 L20 20\" fill=\"none\" stroke=\"{{c.accent}}\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"0.6\"/></svg>",
+    "fx": "none",
+    "label": "中→顶"
+   }
+  },
+  {
+   "id": "ar1尖",
+   "type": "el",
+   "t0": 1.45,
+   "t1": 9,
+   "props": {
+    "x": 484,
+    "y": 442,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(-90.0deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"{{c.accent}}\"/></svg>",
+    "fx": "pop",
+    "label": "中→顶箭头"
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 9,
+   "props": {
+    "x": 380,
+    "y": 530,
+    "w": 140,
+    "h": 34,
+    "text": "{{a1}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 500,
+    "size": 22,
+    "fx": "fade",
+    "label": "箭头字：a1"
+   }
+  },
+  {
+   "id": "ar2",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 9,
+   "props": {
+    "x": 560,
+    "y": 438,
+    "w": 40,
+    "h": 212,
+    "html": "<svg width=\"40\" height=\"212\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 20 L20 192\" fill=\"none\" stroke=\"#b07a2a\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/></svg>",
+    "fx": "fade",
+    "label": "顶→中（虚线）"
+   }
+  },
+  {
+   "id": "ar2尖",
+   "type": "el",
+   "t0": 2,
+   "t1": 9,
+   "props": {
+    "x": 564,
+    "y": 614,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(90.0deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"#b07a2a\"/></svg>",
+    "fx": "pop",
+    "label": "顶→中（虚线）箭头"
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 2,
+   "t1": 9,
+   "props": {
+    "x": 590,
+    "y": 530,
+    "w": 140,
+    "h": 34,
+    "text": "{{a2}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 500,
+    "size": 22,
+    "fx": "fade",
+    "label": "箭头字：a2"
+   }
+  },
+  {
+   "id": "rgt",
+   "type": "el",
+   "t0": 2.8,
+   "t1": 9,
+   "props": {
+    "x": 790,
+    "y": 640,
+    "w": 260,
+    "h": 120,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f1f3fa;border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "pop",
+    "label": "节点：右边"
+   }
+  },
+  {
+   "id": "rgtn",
+   "type": "tx",
+   "t0": 2.8499999999999996,
+   "t1": 9,
+   "props": {
+    "x": 790,
+    "y": 658,
+    "w": 260,
+    "h": 50,
+    "text": "{{rgt}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 34,
+    "attach": "rgt",
+    "fx": "fade",
+    "label": "右边（名字）"
+   }
+  },
+  {
+   "id": "rgts",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 9,
+   "props": {
+    "x": 790,
+    "y": 710,
+    "w": 260,
+    "h": 30,
+    "text": "{{rgts}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 18,
+    "attach": "rgt",
+    "fx": "fade",
+    "label": "右边（举例）"
+   }
+  },
+  {
+   "id": "ar3",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 9,
+   "props": {
+    "x": 642,
+    "y": 680,
+    "w": 158,
+    "h": 40,
+    "html": "<svg width=\"158\" height=\"40\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 20 L138 20\" fill=\"none\" stroke=\"{{c.accent}}\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"0.6\"/></svg>",
+    "fx": "none",
+    "label": "中→右"
+   }
+  },
+  {
+   "id": "ar3尖",
+   "type": "el",
+   "t0": 3.75,
+   "t1": 9,
+   "props": {
+    "x": 764,
+    "y": 684,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(0.0deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"{{c.accent}}\"/></svg>",
+    "fx": "pop",
+    "label": "中→右箭头"
+   }
+  },
+  {
+   "id": "a3",
+   "type": "tx",
+   "t0": 3.5,
+   "t1": 9,
+   "props": {
+    "x": 652,
+    "y": 712,
+    "w": 140,
+    "h": 34,
+    "text": "{{a3}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 500,
+    "size": 22,
+    "fx": "fade",
+    "label": "箭头字：a3"
+   }
+  },
+  {
+   "id": "lft",
+   "type": "el",
+   "t0": 4.4,
+   "t1": 9,
+   "props": {
+    "x": 30,
+    "y": 640,
+    "w": 260,
+    "h": 120,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f4f5eb;border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "pop",
+    "label": "节点：左边"
+   }
+  },
+  {
+   "id": "lftn",
+   "type": "tx",
+   "t0": 4.45,
+   "t1": 9,
+   "props": {
+    "x": 30,
+    "y": 658,
+    "w": 260,
+    "h": 50,
+    "text": "{{lft}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 34,
+    "attach": "lft",
+    "fx": "fade",
+    "label": "左边（名字）"
+   }
+  },
+  {
+   "id": "lfts",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 9,
+   "props": {
+    "x": 30,
+    "y": 710,
+    "w": 260,
+    "h": 30,
+    "text": "{{lfts}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 18,
+    "attach": "lft",
+    "fx": "fade",
+    "label": "左边（举例）"
+   }
+  },
+  {
+   "id": "ar4",
+   "type": "el",
+   "t0": 4.8,
+   "t1": 9,
+   "props": {
+    "x": 280,
+    "y": 680,
+    "w": 158,
+    "h": 40,
+    "html": "<svg width=\"158\" height=\"40\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M138 20 L20 20\" fill=\"none\" stroke=\"{{c.accent}}\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"0.6\"/></svg>",
+    "fx": "none",
+    "label": "中→左"
+   }
+  },
+  {
+   "id": "ar4尖",
+   "type": "el",
+   "t0": 5.35,
+   "t1": 9,
+   "props": {
+    "x": 284,
+    "y": 684,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(180.0deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"{{c.accent}}\"/></svg>",
+    "fx": "pop",
+    "label": "中→左箭头"
+   }
+  },
+  {
+   "id": "a4",
+   "type": "tx",
+   "t0": 5.1,
+   "t1": 9,
+   "props": {
+    "x": 290,
+    "y": 712,
+    "w": 140,
+    "h": 34,
+    "text": "{{a4}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 500,
+    "size": 22,
+    "fx": "fade",
+    "label": "箭头字：a4"
+   }
+  },
+  {
+   "id": "btm",
+   "type": "el",
+   "t0": 6,
+   "t1": 9,
+   "props": {
+    "x": 30,
+    "y": 880,
+    "w": 1020,
+    "h": 90,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f0ecf5;border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "pop",
+    "label": "节点：底部"
+   }
+  },
+  {
+   "id": "btmn",
+   "type": "tx",
+   "t0": 6.05,
+   "t1": 9,
+   "props": {
+    "x": 30,
+    "y": 880,
+    "w": 1020,
+    "h": 90,
+    "text": "{{btm}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 34,
+    "attach": "btm",
+    "fx": "fade",
+    "label": "底部（名字）"
+   }
+  },
+  {
+   "id": "ar5",
+   "type": "el",
+   "t0": 6.4,
+   "t1": 9,
+   "props": {
+    "x": 520,
+    "y": 750,
+    "w": 40,
+    "h": 148,
+    "html": "<svg width=\"40\" height=\"148\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 128 L20 20\" fill=\"none\" stroke=\"{{c.accent}}\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"0.6\"/></svg>",
+    "fx": "none",
+    "label": "底→中"
+   }
+  },
+  {
+   "id": "ar5尖",
+   "type": "el",
+   "t0": 6.95,
+   "t1": 9,
+   "props": {
+    "x": 524,
+    "y": 754,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(-90.0deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"{{c.accent}}\"/></svg>",
+    "fx": "pop",
+    "label": "底→中箭头"
+   }
+  },
+  {
+   "id": "a5",
+   "type": "tx",
+   "t0": 6.7,
+   "t1": 9,
+   "props": {
+    "x": 552,
+    "y": 806,
+    "w": 140,
+    "h": 34,
+    "text": "{{a5}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 500,
+    "size": 22,
+    "fx": "fade",
+    "label": "箭头字：a5"
+   }
+  },
+  {
+   "id": "hl",
+   "type": "el",
+   "t0": 7.4,
+   "t1": 9,
+   "props": {
+    "x": 412,
+    "y": 342,
+    "w": 256,
+    "h": 116,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;border:4px solid {{c.accent}};background:color-mix(in srgb,{{c.accent}} 14%,transparent);box-shadow:0 0 24px color-mix(in srgb,{{c.accent}} 55%,transparent)\"></div>",
+    "fx": "pop",
+    "label": "高亮框（拖到要强调的节点上）",
+    "fxd": 0.28
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:06.986Z",
+ "originComponent": {
+  "id": "绿芯-循环关系图",
+  "no": 79
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 138
+}

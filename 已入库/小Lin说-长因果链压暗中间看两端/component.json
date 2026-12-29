@@ -1,0 +1,373 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-长因果链压暗中间看两端",
+ "name": "长因果链压暗中间看两端",
+ "duration": 10.2,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "一段解释包含跨好几步的中间机制，最后只需要权衡起点和终点。",
+ "avoid": "只在因果证据支持每一环时用；中间层保持能回看。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "note": "调用时按成片实际口播标锚点。cause（念到起因时先上第一张焦点卡）；path（说到机制时从起点向右补中间两段）；consequence（念终点变化时末卡变红并高亮）；reduce（口播同时比较两端时让中间牌退暗，留下前因和后果）。解释完取舍，再回总图或真人。",
+ "call": {
+  "materials": [
+   "起点、中间两步、结果及它们之间的关系；最后保留两端各一个可读短词"
+  ],
+  "cues": [
+   {
+    "key": "cause",
+    "at": 0.58,
+    "trigger": "念到起因时先上第一张焦点卡"
+   },
+   {
+    "key": "path",
+    "at": 2.33,
+    "trigger": "说到机制时从起点向右补中间两段"
+   },
+   {
+    "key": "consequence",
+    "at": 5.41,
+    "trigger": "念终点变化时末卡变红并高亮"
+   },
+   {
+    "key": "reduce",
+    "at": 7.58,
+    "trigger": "口播同时比较两端时让中间牌退暗，留下前因和后果"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "解释完取舍，再回总图或真人。",
+  "requiredSlots": [
+   "node0",
+   "node1",
+   "node2",
+   "node3",
+   "summary"
+  ]
+ },
+ "slots": [
+  {
+   "key": "node0",
+   "label": "初始变化",
+   "value": "初始变化",
+   "max": 4
+  },
+  {
+   "key": "node1",
+   "label": "传导机制",
+   "value": "传导机制",
+   "max": 4
+  },
+  {
+   "key": "node2",
+   "label": "二次反馈",
+   "value": "二次反馈",
+   "max": 4
+  },
+  {
+   "key": "node3",
+   "label": "末端后果",
+   "value": "末端后果",
+   "max": 4
+  },
+  {
+   "key": "summary",
+   "label": "现在看两端",
+   "value": "现在看两端",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "background",
+   "type": "el",
+   "t0": 0,
+   "t1": 10.2,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "background",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#1b1d23,#0c0d11);\"></div>"
+   }
+  },
+  {
+   "id": "link0",
+   "type": "el",
+   "t0": 2.33,
+   "t1": 10.2,
+   "props": {
+    "x": 291,
+    "y": 906,
+    "w": 72,
+    "h": 22,
+    "label": "link0",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 72 22\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M3 11H69\" fill=\"none\" stroke=\"#d2ac72\" stroke-width=\"6\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "node0base",
+   "type": "el",
+   "t0": 0.58,
+   "t1": 10.2,
+   "props": {
+    "x": 106,
+    "y": 777,
+    "w": 183,
+    "h": 235,
+    "label": "node0base",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#596444;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "node0",
+   "type": "tx",
+   "t0": 0.58,
+   "t1": 10.2,
+   "props": {
+    "x": 118,
+    "y": 777,
+    "w": 159,
+    "h": 235,
+    "label": "node0",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{node0}}",
+    "size": 35,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "link1",
+   "type": "el",
+   "t0": 3.24,
+   "t1": 10.2,
+   "props": {
+    "x": 518,
+    "y": 906,
+    "w": 72,
+    "h": 22,
+    "label": "link1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 72 22\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M3 11H69\" fill=\"none\" stroke=\"#d2ac72\" stroke-width=\"6\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "node1base",
+   "type": "el",
+   "t0": 2.33,
+   "t1": 10.2,
+   "props": {
+    "x": 333,
+    "y": 807,
+    "w": 183,
+    "h": 235,
+    "label": "node1base",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#59487c;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "node1",
+   "type": "tx",
+   "t0": 2.33,
+   "t1": 10.2,
+   "props": {
+    "x": 345,
+    "y": 807,
+    "w": 159,
+    "h": 235,
+    "label": "node1",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{node1}}",
+    "size": 35,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "link2",
+   "type": "el",
+   "t0": 5.41,
+   "t1": 10.2,
+   "props": {
+    "x": 745,
+    "y": 906,
+    "w": 72,
+    "h": 22,
+    "label": "link2",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 72 22\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M3 11H69\" fill=\"none\" stroke=\"#d2ac72\" stroke-width=\"6\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "node2base",
+   "type": "el",
+   "t0": 3.24,
+   "t1": 10.2,
+   "props": {
+    "x": 560,
+    "y": 837,
+    "w": 183,
+    "h": 235,
+    "label": "node2base",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#665380;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "node2",
+   "type": "tx",
+   "t0": 3.24,
+   "t1": 10.2,
+   "props": {
+    "x": 572,
+    "y": 837,
+    "w": 159,
+    "h": 235,
+    "label": "node2",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{node2}}",
+    "size": 35,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "node3base",
+   "type": "el",
+   "t0": 5.41,
+   "t1": 10.2,
+   "props": {
+    "x": 787,
+    "y": 867,
+    "w": 183,
+    "h": 235,
+    "label": "node3base",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#743e45;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "node3",
+   "type": "tx",
+   "t0": 5.41,
+   "t1": 10.2,
+   "props": {
+    "x": 799,
+    "y": 867,
+    "w": 159,
+    "h": 235,
+    "label": "node3",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{node3}}",
+    "size": 35,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "fadeMiddle",
+   "type": "el",
+   "t0": 7.58,
+   "t1": 10.2,
+   "props": {
+    "x": 320,
+    "y": 760,
+    "w": 458,
+    "h": 360,
+    "label": "fadeMiddle",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#0e0f16c0;border-radius:23px;\"></div>"
+   }
+  },
+  {
+   "id": "summary",
+   "type": "tx",
+   "t0": 7.58,
+   "t1": 10.2,
+   "props": {
+    "x": 153,
+    "y": 1216,
+    "w": 774,
+    "h": 140,
+    "label": "summary",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{summary}}",
+    "size": 73,
+    "color": "#f9de86",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.915Z",
+ "no": 207,
+ "updatedAt": "2026-12-28T07:22:00.928Z"
+}

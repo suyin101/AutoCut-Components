@@ -1,0 +1,324 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-并列短词卡",
+ "name": "并列短词卡",
+ "styled": false,
+ "duration": 4,
+ "when": "一口气报出三个并列的短词，每个词只占一拍",
+ "avoid": "要解释的内容不用这个，用逐条闪亮清单",
+ "note": "原片是人偏左、卡片在右侧竖排；人在正中的口播改成胸前横排。念到哪个出哪个，前面的不消失",
+ "palette": {
+  "main": "#fbf9b8"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "算力县城"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念到第1个词"
+   },
+   {
+    "key": "w2",
+    "at": 0.95,
+    "trigger": "念到第2个词"
+   },
+   {
+    "key": "w3",
+    "at": 1.75,
+    "trigger": "念到第3个词"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 0.8,
+  "handoff": "总结这几项的那句说完一起淡出"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "手机",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Phone",
+   "max": 16
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "充电",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Charging",
+   "max": 16
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "写完",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "第3个英文",
+   "value": "Finished",
+   "max": 16
+  }
+ ],
+ "parts": [
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "第1张底板",
+    "x": 140,
+    "y": 1290,
+    "w": 256,
+    "h": 158,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:rgba(14,16,14,.9);box-shadow:inset 0 0 0 1.8px rgba(214,222,120,.6),0 10px 24px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;inset:0;border-radius:8px;background:radial-gradient(circle at 50% 45%,rgba(225,235,110,.13),transparent 65%)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "第1个词",
+    "x": 140,
+    "y": 1310,
+    "w": 256,
+    "h": 84,
+    "text": "{{w1}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "deyi",
+    "weight": 400,
+    "ls": 8,
+    "lh": 1.1,
+    "color": "#fbf9b8",
+    "grad": [
+     "#fffef0",
+     "#fbf9b8",
+     "#eef08c"
+    ],
+    "gradAngle": 100,
+    "attach": "c1",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "第1个英文",
+    "x": 140,
+    "y": 1398,
+    "w": 256,
+    "h": 30,
+    "text": "{{e1}}",
+    "size": 20,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "sans",
+    "weight": 600,
+    "ls": 2,
+    "color": "#d9dcd4",
+    "attach": "c1",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 0.95,
+   "t1": 4,
+   "props": {
+    "label": "第2张底板",
+    "x": 412,
+    "y": 1290,
+    "w": 256,
+    "h": 158,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:rgba(14,16,14,.9);box-shadow:inset 0 0 0 1.8px rgba(214,222,120,.6),0 10px 24px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;inset:0;border-radius:8px;background:radial-gradient(circle at 50% 45%,rgba(225,235,110,.13),transparent 65%)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 0.95,
+   "t1": 4,
+   "props": {
+    "label": "第2个词",
+    "x": 412,
+    "y": 1310,
+    "w": 256,
+    "h": 84,
+    "text": "{{w2}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "deyi",
+    "weight": 400,
+    "ls": 8,
+    "lh": 1.1,
+    "color": "#fbf9b8",
+    "grad": [
+     "#fffef0",
+     "#fbf9b8",
+     "#eef08c"
+    ],
+    "gradAngle": 100,
+    "attach": "c2",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 0.95,
+   "t1": 4,
+   "props": {
+    "label": "第2个英文",
+    "x": 412,
+    "y": 1398,
+    "w": 256,
+    "h": 30,
+    "text": "{{e2}}",
+    "size": 20,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "sans",
+    "weight": 600,
+    "ls": 2,
+    "color": "#d9dcd4",
+    "attach": "c2",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "c3",
+   "type": "el",
+   "t0": 1.75,
+   "t1": 4,
+   "props": {
+    "label": "第3张底板",
+    "x": 684,
+    "y": 1290,
+    "w": 256,
+    "h": 158,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:rgba(14,16,14,.9);box-shadow:inset 0 0 0 1.8px rgba(214,222,120,.6),0 10px 24px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;inset:0;border-radius:8px;background:radial-gradient(circle at 50% 45%,rgba(225,235,110,.13),transparent 65%)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 1.75,
+   "t1": 4,
+   "props": {
+    "label": "第3个词",
+    "x": 684,
+    "y": 1310,
+    "w": 256,
+    "h": 84,
+    "text": "{{w3}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "deyi",
+    "weight": 400,
+    "ls": 8,
+    "lh": 1.1,
+    "color": "#fbf9b8",
+    "grad": [
+     "#fffef0",
+     "#fbf9b8",
+     "#eef08c"
+    ],
+    "gradAngle": 100,
+    "attach": "c3",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 1.75,
+   "t1": 4,
+   "props": {
+    "label": "第3个英文",
+    "x": 684,
+    "y": 1398,
+    "w": 256,
+    "h": 30,
+    "text": "{{e3}}",
+    "size": 20,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "sans",
+    "weight": 600,
+    "ls": 2,
+    "color": "#d9dcd4",
+    "attach": "c3",
+    "fx": "soft",
+    "fxd": 0.25
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:18.399Z",
+ "no": 263,
+ "updatedAt": "2026-12-29T02:28:18.411Z"
+}

@@ -1,0 +1,872 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:01.697Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "浅灰光斑与宽白图板分层，沿用事件红点、弯箭头、浅红区间。曲线使用示意数据。 原片 00:05.5–00:13.5。倾斜白色图板在浅灰光斑上出现，既有走势保留，只在红色事件点旁加入指向和标注。",
+ "id": "复刻-绿芯-事件股价图",
+ "name": "事件股价图（白面板 + 事件标注） · 原片复刻",
+ "category": "数据数字",
+ "duration": 7,
+ "when": "讲一只股票这段时间怎么跌 / 怎么涨、某件事发生那天跌了多少（「黄仁勋被爆出轨那天跌了 4.27%」）：白底网页面板，折线画出来，事件那天红点 + 弯箭头写事件名，再弹出浮窗卡写当天涨跌",
+ "avoid": "标题最多 6 个字，事件名最多 8 个字（自动折两行），浮窗标题最多 10 个字。折线形状是示意，真实走势用截图放覆盖素材更准。想要原片那种「整块斜着转过去推近」，给这一组每层加 cam（同一个 cx/cy）。面板是自带外观（白底），换风格只换折线和高亮颜色",
+ "slots": [
+  {
+   "key": "title",
+   "label": "面板标题",
+   "value": "股价表现",
+   "max": 6
+  },
+  {
+   "key": "en",
+   "label": "标题英文",
+   "value": "Stock Prices",
+   "max": 20
+  },
+  {
+   "key": "name",
+   "label": "股票名",
+   "value": "英伟达",
+   "max": 5
+  },
+  {
+   "key": "code",
+   "label": "代码",
+   "value": "NVDA",
+   "max": 6
+  },
+  {
+   "key": "event",
+   "label": "事件名（红字）",
+   "value": "黄仁勋\n被爆出轨",
+   "max": 10
+  },
+  {
+   "key": "date",
+   "label": "浮窗日期",
+   "value": "英伟达 NVDA · 11月9日",
+   "max": 18
+  },
+  {
+   "key": "head",
+   "label": "浮窗标题",
+   "value": "黄仁勋被爆出轨",
+   "max": 10
+  },
+  {
+   "key": "pct",
+   "label": "涨跌幅",
+   "value": "−4.27%",
+   "max": 8
+  },
+  {
+   "key": "desc",
+   "label": "浮窗说明",
+   "value": "消息传出，市场情绪受挫",
+   "max": 16
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 62% 18%,#ffffffbb 0 8%,transparent 30%),radial-gradient(ellipse at 13% 91%,#ffffffba 0 6%,transparent 27%),linear-gradient(167deg,#bdc2c5,#edf0f0 55%,#a8b0b3);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "x": 40,
+    "y": 300,
+    "w": 1000,
+    "h": 780,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:linear-gradient(180deg,#ffffff,#f6f7f9);box-shadow:0 30px 70px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:60px;right:90px;top:210px;height:1px;background:#e8eaee\"></div><div style=\"position:absolute;left:60px;right:90px;top:320px;height:1px;background:#e8eaee\"></div><div style=\"position:absolute;left:60px;right:90px;top:430px;height:1px;background:#e8eaee\"></div><div style=\"position:absolute;left:60px;right:90px;top:540px;height:1px;background:#e8eaee\"></div><div style=\"position:absolute;left:60px;right:90px;top:650px;height:1px;background:#e8eaee\"></div><div style=\"position:absolute;left:60px;right:90px;bottom:90px;height:22px;border-radius:6px;background:#e9eef0\"></div><div style=\"position:absolute;right:90px;bottom:90px;width:200px;height:22px;border-radius:6px;background:#bfd8d6\"></div>",
+    "fx": "soft",
+    "label": "白面板",
+    "fxd": 0.48
+   },
+   "cam": {
+    "at": 0.54,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 7,
+   "props": {
+    "x": 40,
+    "y": 340,
+    "w": 1000,
+    "h": 70,
+    "text": "{{title}}",
+    "shadow": false,
+    "color": "#2f6fd6",
+    "font": "deyi",
+    "weight": 400,
+    "size": 58,
+    "ls": 4,
+    "fx": "fade",
+    "label": "标题"
+   },
+   "cam": {
+    "at": 0.44000000000000006,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 7,
+   "props": {
+    "x": 40,
+    "y": 408,
+    "w": 1000,
+    "h": 30,
+    "text": "{{en}}",
+    "shadow": false,
+    "color": "#b8c4d8",
+    "font": "num",
+    "weight": 400,
+    "size": 20,
+    "ls": 3,
+    "fx": "fade",
+    "label": "标题英文"
+   },
+   "cam": {
+    "at": 0.39,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "band",
+   "type": "el",
+   "t0": 2,
+   "t1": 7,
+   "props": {
+    "x": 476,
+    "y": 470,
+    "w": 80,
+    "h": 520,
+    "html": "<div data-grow=\"0\" data-dur=\".47\" style=\"width:100%;height:100%;background:#fb777354\"></div>",
+    "fx": "none",
+    "label": "区间高亮带"
+   },
+   "cam": {
+    "at": -1.46,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "line",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "x": 40,
+    "y": 300,
+    "w": 1000,
+    "h": 780,
+    "html": "<svg width=\"1000\" height=\"780\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M70 377 L128 342 L186 360 L244 298 L302 333 L360 368 L418 395 L476 430 L534 465 L592 518 L650 544 L708 580 L766 628 L824 474 L882 527\" fill=\"none\" stroke=\"{{c.accent}}\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" data-draw=\"0.3\" data-dur=\"1.6\"/></svg>",
+    "fx": "none",
+    "label": "折线"
+   },
+   "cam": {
+    "at": 0.54,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "dots",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 7,
+   "props": {
+    "x": 40,
+    "y": 300,
+    "w": 1000,
+    "h": 780,
+    "html": "<svg width=\"1000\" height=\"780\" style=\"position:absolute;inset:0;overflow:visible\"><circle cx=\"70\" cy=\"377.20000000000005\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"186\" cy=\"359.6\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"302\" cy=\"333.20000000000005\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"418\" cy=\"394.79999999999995\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"534\" cy=\"465.20000000000005\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"544.4\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"766\" cy=\"628\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"882\" cy=\"526.8\" r=\"7\" fill=\"#1f8f7a\" stroke=\"#fff\" stroke-width=\"3\"/></svg>",
+    "fx": "fade",
+    "label": "折线圆点"
+   },
+   "cam": {
+    "at": -1.26,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "chipbg",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 7,
+   "props": {
+    "x": 110,
+    "y": 860,
+    "w": 130,
+    "h": 80,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.12);border:1px solid #e3e6ea\"></div>",
+    "fx": "pop",
+    "label": "股票名牌"
+   },
+   "cam": {
+    "at": -0.05999999999999994,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.65,
+   "t1": 7,
+   "props": {
+    "x": 110,
+    "y": 866,
+    "w": 130,
+    "h": 40,
+    "text": "{{name}}",
+    "shadow": false,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "weight": 900,
+    "size": 28,
+    "attach": "chipbg",
+    "fx": "fade",
+    "label": "股票名"
+   },
+   "cam": {
+    "at": -0.10999999999999999,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "code",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 7,
+   "props": {
+    "x": 110,
+    "y": 904,
+    "w": 130,
+    "h": 26,
+    "text": "{{code}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "num",
+    "weight": 400,
+    "size": 18,
+    "attach": "chipbg",
+    "fx": "fade",
+    "label": "代码"
+   },
+   "cam": {
+    "at": -0.15999999999999992,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "ev",
+   "type": "el",
+   "t0": 1.4,
+   "t1": 7,
+   "props": {
+    "x": 500,
+    "y": 714,
+    "w": 32,
+    "h": 32,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:#e0463c;box-shadow:0 0 0 6px rgba(224,70,60,.25)\"></div>",
+    "fx": "stamp",
+    "label": "事件红点"
+   },
+   "cam": {
+    "at": -0.8599999999999999,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "evarrow",
+   "type": "el",
+   "t0": 1.55,
+   "t1": 7,
+   "props": {
+    "x": 518,
+    "y": 510,
+    "w": 218,
+    "h": 226,
+    "html": "<svg width=\"218\" height=\"226\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M198 20 Q148 180 20 206\" fill=\"none\" stroke=\"#e0463c\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"0.45\"/></svg>",
+    "fx": "none",
+    "label": "弯箭头"
+   },
+   "cam": {
+    "at": -1.01,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "evarrow尖",
+   "type": "el",
+   "t0": 1.9500000000000002,
+   "t1": 7,
+   "props": {
+    "x": 522,
+    "y": 700,
+    "w": 32,
+    "h": 32,
+    "html": "<svg width=\"32\" height=\"32\" style=\"position:absolute;inset:0;transform:rotate(168.5deg)\"><path d=\"M30 16 6 4 12 16 6 28Z\" fill=\"#e0463c\"/></svg>",
+    "fx": "pop",
+    "label": "弯箭头箭头"
+   },
+   "cam": {
+    "at": -1.4100000000000001,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "event",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 7,
+   "props": {
+    "x": 656,
+    "y": 430,
+    "w": 200,
+    "h": 90,
+    "text": "{{event}}",
+    "shadow": false,
+    "color": "#e0463c",
+    "font": "sans",
+    "weight": 900,
+    "size": 28,
+    "lh": 1.25,
+    "fx": "fade",
+    "label": "事件名"
+   },
+   "cam": {
+    "at": -1.16,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "tip",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 7,
+   "props": {
+    "x": 100,
+    "y": 530,
+    "w": 400,
+    "h": 230,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:#fff;border:1px solid #e3e6ea;box-shadow:0 18px 40px rgba(0,0,0,.18)\"></div><div style=\"position:absolute;left:24px;top:112px;width:170px;height:56px;border-radius:6px;border:2px solid {{c.good}};background:color-mix(in srgb,{{c.good}} 10%,#fff)\"></div>",
+    "fx": "pop",
+    "label": "浮窗卡"
+   },
+   "cam": {
+    "at": -2.06,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "date",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 7,
+   "props": {
+    "x": 124,
+    "y": 548,
+    "w": 360,
+    "h": 30,
+    "text": "{{date}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 18,
+    "align": "left",
+    "attach": "tip",
+    "fx": "fade",
+    "label": "浮窗日期"
+   },
+   "cam": {
+    "at": -2.16,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "head",
+   "type": "tx",
+   "t0": 2.75,
+   "t1": 7,
+   "props": {
+    "x": 124,
+    "y": 582,
+    "w": 360,
+    "h": 50,
+    "text": "{{head}}",
+    "shadow": false,
+    "color": "#1f2328",
+    "font": "sans",
+    "weight": 900,
+    "size": 32,
+    "align": "left",
+    "attach": "tip",
+    "fx": "fade",
+    "label": "浮窗标题"
+   },
+   "cam": {
+    "at": -2.21,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "pct",
+   "type": "tx",
+   "t0": 2.85,
+   "t1": 7,
+   "props": {
+    "x": 124,
+    "y": 642,
+    "w": 170,
+    "h": 56,
+    "text": "{{pct}}",
+    "shadow": false,
+    "color": "{{c.good}}",
+    "font": "num",
+    "weight": 500,
+    "size": 40,
+    "attach": "tip",
+    "fx": "pop",
+    "label": "涨跌幅"
+   },
+   "cam": {
+    "at": -2.31,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  },
+  {
+   "id": "desc",
+   "type": "tx",
+   "t0": 2.95,
+   "t1": 7,
+   "props": {
+    "x": 124,
+    "y": 710,
+    "w": 360,
+    "h": 30,
+    "text": "{{desc}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 20,
+    "align": "left",
+    "attach": "tip",
+    "fx": "fade",
+    "label": "浮窗说明"
+   },
+   "cam": {
+    "at": -2.41,
+    "dur": 0.86,
+    "cx": 540,
+    "cy": 690,
+    "p": 1700,
+    "from": {
+     "rx": 0,
+     "ry": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 3,
+     "ry": -12,
+     "rz": -6,
+     "s": 1,
+     "x": 0,
+     "y": 50
+    }
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.523Z",
+ "originComponent": {
+  "id": "绿芯-事件股价图",
+  "no": 77
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 136
+}

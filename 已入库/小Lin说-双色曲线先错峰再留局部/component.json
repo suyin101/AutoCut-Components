@@ -1,0 +1,291 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-双色曲线先错峰再留局部",
+ "name": "双色曲线先错峰再留局部",
+ "duration": 8.1,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "同一横轴上先讲两条趋势错峰，再只看错峰集中在哪一段。",
+ "avoid": "取同口径横轴，曲线点位和标注须用真实数据，示例轨迹仅作占位。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "note": "调用时按成片实际口播标锚点。axes（说明两条数据看的是同一个时段，黑底先给坐标）；series（依次念到两组对象时，蓝红两线分别描出）；focus（问关键的错位时段，原线退暗并把右侧局部和虚线导引亮出来）。保留差异段让观众比较，再回口播解释怎么调节。",
+ "call": {
+  "materials": [
+   "同单位两套曲线和时轴、每条短称以及选中区间的说明；上方两处头像可选",
+   "第一对象头像（leftSpeaker）从 axes 到 组件结束，覆盖轨 fit:pip rect{ x:161,y:496,w:133,h:133 }，原声默认静音",
+   "第二对象头像（rightSpeaker）从 axes 到 组件结束，覆盖轨 fit:pip rect{ x:786,y:496,w:133,h:133 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "axes",
+    "at": 0.48,
+    "trigger": "说明两条数据看的是同一个时段，黑底先给坐标"
+   },
+   {
+    "key": "series",
+    "at": 1.66,
+    "trigger": "依次念到两组对象时，蓝红两线分别描出"
+   },
+   {
+    "key": "focus",
+    "at": 4.96,
+    "trigger": "问关键的错位时段，原线退暗并把右侧局部和虚线导引亮出来"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "保留差异段让观众比较，再回口播解释怎么调节。",
+  "requiredSlots": [
+   "labelA",
+   "labelB",
+   "period"
+  ]
+ },
+ "slots": [
+  {
+   "key": "labelA",
+   "label": "曲线甲",
+   "value": "曲线甲",
+   "max": 4
+  },
+  {
+   "key": "labelB",
+   "label": "曲线乙",
+   "value": "曲线乙",
+   "max": 4
+  },
+  {
+   "key": "period",
+   "label": "重点是这段错峰",
+   "value": "重点是这段错峰",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "background",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.1,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "background",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#10141e,#080a10);\"></div>"
+   }
+  },
+  {
+   "id": "leftSpeaker",
+   "type": "el",
+   "t0": 0.48,
+   "t1": 8.1,
+   "props": {
+    "x": 161,
+    "y": 496,
+    "w": 133,
+    "h": 133,
+    "label": "素材位置 · 第一对象头像",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:67px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "rightSpeaker",
+   "type": "el",
+   "t0": 0.48,
+   "t1": 8.1,
+   "props": {
+    "x": 786,
+    "y": 496,
+    "w": 133,
+    "h": 133,
+    "label": "素材位置 · 第二对象头像",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:67px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "grid",
+   "type": "el",
+   "t0": 0.48,
+   "t1": 8.1,
+   "props": {
+    "x": 134,
+    "y": 701,
+    "w": 799,
+    "h": 489,
+    "label": "grid",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 799 489\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 3V483H795\" fill=\"none\" stroke=\"#8591a3\" stroke-width=\"5\"/><path d=\"M3 107H795M3 223H795M3 341H795\" fill=\"none\" stroke=\"#425063\" stroke-width=\"2\" stroke-dasharray=\"5 8\"/></svg>"
+   }
+  },
+  {
+   "id": "lineA",
+   "type": "el",
+   "t0": 1.66,
+   "t1": 4.96,
+   "props": {
+    "x": 138,
+    "y": 708,
+    "w": 790,
+    "h": 470,
+    "label": "lineA",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 790 470\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M6 353C57 40 116 25 181 195S244 425 333 323 441 193 493 218 575 283 622 137 690 81 783 310\" fill=\"none\" stroke=\"#7abbf0\" stroke-width=\"8\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "lineB",
+   "type": "el",
+   "t0": 2.14,
+   "t1": 4.96,
+   "props": {
+    "x": 138,
+    "y": 708,
+    "w": 790,
+    "h": 470,
+    "label": "lineB",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 790 470\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M6 396C70 272 123 235 190 335S254 416 346 345 460 236 525 241 588 265 645 171 712 98 783 341\" fill=\"none\" stroke=\"#f6948e\" stroke-width=\"8\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "labelA",
+   "type": "tx",
+   "t0": 1.66,
+   "t1": 8.1,
+   "props": {
+    "x": 168,
+    "y": 707,
+    "w": 198,
+    "h": 70,
+    "label": "labelA",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{labelA}}",
+    "size": 43,
+    "color": "#a7d9ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "labelB",
+   "type": "tx",
+   "t0": 2.14,
+   "t1": 8.1,
+   "props": {
+    "x": 376,
+    "y": 947,
+    "w": 198,
+    "h": 72,
+    "label": "labelB",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{labelB}}",
+    "size": 43,
+    "color": "#ffb2a1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "context",
+   "type": "el",
+   "t0": 4.96,
+   "t1": 8.1,
+   "props": {
+    "x": 138,
+    "y": 708,
+    "w": 790,
+    "h": 470,
+    "label": "context",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 790 470\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 353C57 40 116 25 181 195S244 425 333 323 441 193 493 218 575 283 622 137 690 81 783 310\" fill=\"none\" stroke=\"#38526b\" stroke-width=\"5\"/><path d=\"M6 396C70 272 123 235 190 335S254 416 346 345 460 236 525 241 588 265 645 171 712 98 783 341\" fill=\"none\" stroke=\"#5a3c45\" stroke-width=\"5\"/></svg>"
+   }
+  },
+  {
+   "id": "peak",
+   "type": "el",
+   "t0": 4.96,
+   "t1": 8.1,
+   "props": {
+    "x": 138,
+    "y": 708,
+    "w": 790,
+    "h": 470,
+    "label": "peak",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 790 470\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M551 246Q590 240 622 137Q679 45 783 310\" fill=\"none\" stroke=\"#88c5f0\" stroke-width=\"7\"/><path d=\"M553 250Q603 248 645 171Q713 80 783 341\" fill=\"none\" stroke=\"#f89898\" stroke-width=\"7\"/><path d=\"M622 132V483M645 174V483\" fill=\"none\" stroke=\"#fee3b2\" stroke-width=\"3\" stroke-dasharray=\"9 12\"/></svg>"
+   }
+  },
+  {
+   "id": "period",
+   "type": "tx",
+   "t0": 4.96,
+   "t1": 8.1,
+   "props": {
+    "x": 146,
+    "y": 1272,
+    "w": 788,
+    "h": 104,
+    "label": "period",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{period}}",
+    "size": 62,
+    "color": "#e6def1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.867Z",
+ "no": 217,
+ "updatedAt": "2026-12-28T07:22:01.880Z"
+}

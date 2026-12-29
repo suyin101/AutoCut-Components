@@ -1,0 +1,275 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-原帖短词逐半翻译",
+ "name": "原帖短词逐半翻译",
+ "duration": 5.9,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "解释一个陌生英语短语，观众需要知道原文出自哪里以及每半句对应什么。",
+ "avoid": "译词长度要短，资料页用可公开展示的出处。将待解释原词放到遮罩的焦点内。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "note": "调用时按成片实际口播标锚点。source（讲原词出处，斜入原帖并暂停以便找到原词）；term（念英文短语时压暗原帖周围，保留短词）；first（念第一半中文译义，先落红色）；second（念第二半中文译义，蓝色补齐）。完整看清原词和译义后切示范。",
+ "call": {
+  "materials": [
+   "出处截图、原词两半、逐词中文解释；结果不是词源拆分，译法需和上下文一致",
+   "原帖截图（post）从 source 到 组件结束，覆盖轨 fit:pip rect{ x:120,y:510,w:840,h:765 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "source",
+    "at": 0.62,
+    "trigger": "讲原词出处，斜入原帖并暂停以便找到原词"
+   },
+   {
+    "key": "term",
+    "at": 1.82,
+    "trigger": "念英文短语时压暗原帖周围，保留短词"
+   },
+   {
+    "key": "first",
+    "at": 3.05,
+    "trigger": "念第一半中文译义，先落红色"
+   },
+   {
+    "key": "second",
+    "at": 4.44,
+    "trigger": "念第二半中文译义，蓝色补齐"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "完整看清原词和译义后切示范。",
+  "requiredSlots": [
+   "enA",
+   "enB",
+   "meaningA",
+   "meaningB"
+  ]
+ },
+ "slots": [
+  {
+   "key": "enA",
+   "label": "Sense",
+   "value": "Sense",
+   "max": 5
+  },
+  {
+   "key": "enB",
+   "label": "Making",
+   "value": "Making",
+   "max": 6
+  },
+  {
+   "key": "meaningA",
+   "label": "凭感觉",
+   "value": "凭感觉",
+   "max": 4
+  },
+  {
+   "key": "meaningB",
+   "label": "做判断",
+   "value": "做判断",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "post",
+   "type": "el",
+   "t0": 0.62,
+   "t1": 5.9,
+   "props": {
+    "x": 120,
+    "y": 510,
+    "w": 840,
+    "h": 765,
+    "label": "素材位置 · 原帖截图",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f4f6ed;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "veil",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 120,
+    "y": 510,
+    "w": 840,
+    "h": 765,
+    "label": "veil",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#12172585;\"></div>"
+   }
+  },
+  {
+   "id": "whiteclip",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 263,
+    "y": 687,
+    "w": 555,
+    "h": 102,
+    "label": "whiteclip",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f3eee3;box-shadow:0 10px 30px #080c18aa;\"></div>"
+   }
+  },
+  {
+   "id": "enA",
+   "type": "tx",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 273,
+    "y": 690,
+    "w": 257,
+    "h": 92,
+    "label": "enA",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{enA}}",
+    "size": 62,
+    "color": "#19213a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "enB",
+   "type": "tx",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 526,
+    "y": 690,
+    "w": 282,
+    "h": 92,
+    "label": "enB",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{enB}}",
+    "size": 62,
+    "color": "#19213a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "meaningAbase",
+   "type": "el",
+   "t0": 3.05,
+   "t1": 5.9,
+   "props": {
+    "x": 177,
+    "y": 827,
+    "w": 372,
+    "h": 157,
+    "label": "meaningAbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#692f36;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "meaningA",
+   "type": "tx",
+   "t0": 3.05,
+   "t1": 5.9,
+   "props": {
+    "x": 189,
+    "y": 827,
+    "w": 348,
+    "h": 157,
+    "label": "meaningA",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{meaningA}}",
+    "size": 71,
+    "color": "#ffaaa1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "meaningBbase",
+   "type": "el",
+   "t0": 4.44,
+   "t1": 5.9,
+   "props": {
+    "x": 535,
+    "y": 827,
+    "w": 372,
+    "h": 157,
+    "label": "meaningBbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#274d7b;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "meaningB",
+   "type": "tx",
+   "t0": 4.44,
+   "t1": 5.9,
+   "props": {
+    "x": 547,
+    "y": 827,
+    "w": 348,
+    "h": 157,
+    "label": "meaningB",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{meaningB}}",
+    "size": 71,
+    "color": "#b3e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.353Z",
+ "no": 201,
+ "updatedAt": "2026-12-28T07:22:00.365Z"
+}

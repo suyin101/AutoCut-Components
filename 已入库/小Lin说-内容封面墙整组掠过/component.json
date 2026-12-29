@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-内容封面墙整组掠过",
+ "name": "内容封面墙整组掠过",
+ "duration": 5.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261015-小Lin的第二本书来啦 这本《钱图》祝你有前途"
+ },
+ "when": "口播概括一组历史内容或覆盖主题，用已有成片封面快速交代规模。",
+ "avoid": "封面为同一内容集合，停留时间短，只要求认出范围，别塞关键数字。",
+ "note": "十张同系列封面；先预排成两列的竖屏滚动素材，在 wall 用 edit_broll 全幅接入，静音；主持原镜在 return 回归；素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射；wallMedia（两列封面滚动视频）：wall → return；pip rect(76,250,928,1060)；returnFrame（真人回接）：return → 组件结束；全屏 cover。wall：概括覆盖过的主题时切两列封面墙，整组连续掠过；return：复述集合价值或进入下一句前切回真人。切回真人后再解释具体主题。",
+ "call": {
+  "materials": [
+   "十张同系列封面；先预排成两列的竖屏滚动素材，在 wall 用 edit_broll 全幅接入，静音；主持原镜在 return 回归",
+   "素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射",
+   "wallMedia（两列封面滚动视频）：wall → return；pip rect(76,250,928,1060)",
+   "returnFrame（真人回接）：return → 组件结束；全屏 cover"
+  ],
+  "cues": [
+   {
+    "key": "wall",
+    "at": 0.8,
+    "trigger": "概括覆盖过的主题时切两列封面墙，整组连续掠过"
+   },
+   {
+    "key": "return",
+    "at": 4.55,
+    "trigger": "复述集合价值或进入下一句前切回真人"
+   }
+  ],
+  "handoff": "切回真人后再解释具体主题。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "summary"
+  ]
+ },
+ "slots": [
+  {
+   "key": "summary",
+   "label": "过去覆盖的主题",
+   "value": "过去覆盖的主题",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "surround",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 4.55,
+   "props": {
+    "label": "surround",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" fill=\"#151419\" d=\"M0 0H1080V1920H0Z M76 250h928v1060h-928Z\"/></svg>"
+   }
+  },
+  {
+   "id": "wallMedia",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 4.55,
+   "props": {
+    "label": "素材位置 · 两列封面滚动视频",
+    "x": 76,
+    "y": 250,
+    "w": 928,
+    "h": 1060,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "seam",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 4.55,
+   "props": {
+    "label": "seam",
+    "x": 528,
+    "y": 258,
+    "w": 22,
+    "h": 1044,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 22 1044\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 0V1040\" fill=\"none\" stroke=\"#151419\" stroke-width=\"14\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "summary",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 4.55,
+   "props": {
+    "label": "summary",
+    "x": 104,
+    "y": 1329,
+    "w": 872,
+    "h": 78,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{summary}}",
+    "size": 47,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "returnFrame",
+   "type": "el",
+   "t0": 4.55,
+   "t1": 5.8,
+   "props": {
+    "label": "素材位置 · 真人回接",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff24;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:31.653Z",
+ "no": 182,
+ "updatedAt": "2026-12-28T07:21:31.664Z"
+}

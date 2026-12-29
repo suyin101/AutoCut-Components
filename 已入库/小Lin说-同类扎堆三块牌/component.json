@@ -1,0 +1,297 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-同类扎堆三块牌",
+ "name": "同类扎堆三块牌",
+ "styled": false,
+ "duration": 4.4,
+ "when": "说一样东西很容易被模仿、同类越来越多：你做一个，他也做一个，我再来一个",
+ "avoid": "三个名字没有相似感的不用；每个最多 4 个字",
+ "note": "左右先各出一块，第三块大的弹到中间，把两边挤得往里侧过去",
+ "palette": {
+  "main": "#050506"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "念到第一个"
+   },
+   {
+    "key": "b",
+    "at": 0.9,
+    "trigger": "念到第二个"
+   },
+   {
+    "key": "c",
+    "at": 1.7,
+    "trigger": "念到第三个"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b",
+   "c"
+  ],
+  "minHold": 1,
+  "handoff": "调侃完一起淡出"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边名字",
+   "value": "XX茶",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "右边名字",
+   "value": "YY茶",
+   "max": 4
+  },
+  {
+   "key": "c",
+   "label": "中间名字",
+   "value": "我也茶",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "ca",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "左边黑牌",
+    "x": 78,
+    "y": 1042,
+    "w": 340,
+    "h": 236,
+    "html": "<div style=\"position:absolute;inset:0;background:#050506;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),0 14px 30px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 248,
+    "cy": 1160,
+    "p": 900,
+    "at": 1.6,
+    "dur": 0.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 30,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 14,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "左边名字",
+    "x": 78,
+    "y": 1100,
+    "w": 252,
+    "h": 120,
+    "text": "{{a}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 248,
+    "cy": 1160,
+    "p": 900,
+    "at": 1.6,
+    "dur": 0.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 30,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 14,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "cb",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 4.4,
+   "props": {
+    "label": "右边黑牌",
+    "x": 662,
+    "y": 1042,
+    "w": 340,
+    "h": 236,
+    "html": "<div style=\"position:absolute;inset:0;background:#050506;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),0 14px 30px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 832,
+    "cy": 1160,
+    "p": 900,
+    "at": 0.8,
+    "dur": 0.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -30,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": -14,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 4.4,
+   "props": {
+    "label": "右边名字",
+    "x": 750,
+    "y": 1100,
+    "w": 252,
+    "h": 120,
+    "text": "{{b}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 832,
+    "cy": 1160,
+    "p": 900,
+    "at": 0.8,
+    "dur": 0.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -30,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": -14,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "cc",
+   "type": "el",
+   "t0": 1.7,
+   "t1": 4.4,
+   "props": {
+    "label": "中间大黑牌",
+    "x": 330,
+    "y": 1000,
+    "w": 420,
+    "h": 320,
+    "html": "<div style=\"position:absolute;inset:0;background:#050506;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),0 14px 30px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "c",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 4.4,
+   "props": {
+    "label": "中间名字",
+    "x": 330,
+    "y": 1090,
+    "w": 420,
+    "h": 140,
+    "text": "{{c}}",
+    "size": 80,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "color": "#ffffff",
+    "ls": 10,
+    "attach": "cc"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.132Z",
+ "no": 232,
+ "updatedAt": "2026-12-29T02:17:25.139Z"
+}

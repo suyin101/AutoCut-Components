@@ -1,0 +1,573 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-什么问题该谁出手",
+ "name": "什么问题该谁出手",
+ "styled": false,
+ "duration": 6,
+ "when": "两个问题，分别由不同的人去解决：爸爸负责什么、妈妈负责什么",
+ "avoid": "必须是两问两答；办法最多 3 个字",
+ "note": "下面先摆两个问题，说到谁出手，虚线往上走，弹出一张亮卡，顶上签写着是谁",
+ "palette": {
+  "main": "#dfea74"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "p1",
+    "at": 0.1,
+    "trigger": "说到第一个问题"
+   },
+   {
+    "key": "p2",
+    "at": 0.5,
+    "trigger": "说到第二个问题"
+   },
+   {
+    "key": "w1",
+    "at": 1.6,
+    "trigger": "说第一个人怎么做"
+   },
+   {
+    "key": "w2",
+    "at": 3.2,
+    "trigger": "说第二个人怎么做"
+   }
+  ],
+  "requiredSlots": [
+   "p1",
+   "pe1",
+   "h1",
+   "w1",
+   "e1",
+   "p2",
+   "pe2",
+   "h2",
+   "w2",
+   "e2"
+  ],
+  "minHold": 1.8,
+  "handoff": "可以接「一件事两头不同结果」"
+ },
+ "slots": [
+  {
+   "key": "p1",
+   "label": "第1个问题",
+   "value": "消费低迷",
+   "max": 4
+  },
+  {
+   "key": "pe1",
+   "label": "第1个问题英文",
+   "value": "Weak Demand",
+   "max": 20
+  },
+  {
+   "key": "h1",
+   "label": "第1个身份签",
+   "value": "政府",
+   "max": 4
+  },
+  {
+   "key": "w1",
+   "label": "第1个办法",
+   "value": "减税",
+   "max": 3
+  },
+  {
+   "key": "e1",
+   "label": "第1个办法英文",
+   "value": "Cut Taxes",
+   "max": 20
+  },
+  {
+   "key": "p2",
+   "label": "第2个问题",
+   "value": "通胀压力",
+   "max": 4
+  },
+  {
+   "key": "pe2",
+   "label": "第2个问题英文",
+   "value": "Inflation",
+   "max": 20
+  },
+  {
+   "key": "h2",
+   "label": "第2个身份签",
+   "value": "央行",
+   "max": 4
+  },
+  {
+   "key": "w2",
+   "label": "第2个办法",
+   "value": "加息",
+   "max": 3
+  },
+  {
+   "key": "e2",
+   "label": "第2个办法英文",
+   "value": "Raise Rates",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "q1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "第1张问题卡",
+    "x": 110,
+    "y": 960,
+    "w": 410,
+    "h": 280,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,#7b2540,#451425);box-shadow:inset 0 0 0 2.5px rgba(238,222,190,.5),0 16px 36px rgba(0,0,0,.5)\"></div><svg style=\"position:absolute;inset:0\" width=\"410\" height=\"280\" fill=\"none\" stroke=\"rgba(238,222,190,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M372 12H398V38M12 242V268H38M372 268H398V242\"/></svg><svg width=\"410\" height=\"280\" viewBox=\"0 0 410 280\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M150 214h110M205 178v72M176 190l58 48M234 190l-58 48\" stroke=\"#f0dfc4\" stroke-opacity=\".0\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "第1个问题",
+    "x": 110,
+    "y": 1010,
+    "w": 410,
+    "h": 110,
+    "text": "{{p1}}",
+    "size": 80,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f4e6d2",
+    "ls": 2,
+    "attach": "q1"
+   }
+  },
+  {
+   "id": "pe1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "第1个问题英文",
+    "x": 110,
+    "y": 1130,
+    "w": 410,
+    "h": 40,
+    "text": "{{pe1}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#c79aa2",
+    "attach": "q1"
+   }
+  },
+  {
+   "id": "a1",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 6,
+   "props": {
+    "label": "第1条往上的虚线",
+    "x": 290,
+    "y": 800,
+    "w": 50,
+    "h": 155,
+    "html": "<svg width=\"50\" height=\"155\" viewBox=\"0 0 50 155\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M25 150V34\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M8 38h34L25 8z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 6,
+   "props": {
+    "label": "第1张办法卡（暗）",
+    "x": 110,
+    "y": 390,
+    "w": 410,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,#d9e0c0,#9aa084);box-shadow:0 16px 36px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 3.1,
+   "props": {
+    "label": "第1张办法卡（亮）",
+    "x": 110,
+    "y": 390,
+    "w": 410,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 44px rgba(232,242,120,.45)\"></div>",
+    "outro": 0.25,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 6,
+   "props": {
+    "label": "第1个身份签底",
+    "x": 215,
+    "y": 426,
+    "w": 200,
+    "h": 72,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:#7c8350\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "h1",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 6,
+   "props": {
+    "label": "第1个身份签",
+    "x": 215,
+    "y": 426,
+    "w": 200,
+    "h": 72,
+    "text": "{{h1}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f6f8dc",
+    "attach": "g1"
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 6,
+   "props": {
+    "label": "第1个办法",
+    "x": 110,
+    "y": 520,
+    "w": 410,
+    "h": 150,
+    "text": "{{w1}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#5c642c",
+    "ls": 4,
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 6,
+   "props": {
+    "label": "第1个办法英文",
+    "x": 110,
+    "y": 680,
+    "w": 410,
+    "h": 40,
+    "text": "{{e1}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#8a9148",
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "q2",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 6,
+   "props": {
+    "label": "第2张问题卡",
+    "x": 560,
+    "y": 960,
+    "w": 410,
+    "h": 280,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,#7b2540,#451425);box-shadow:inset 0 0 0 2.5px rgba(238,222,190,.5),0 16px 36px rgba(0,0,0,.5)\"></div><svg style=\"position:absolute;inset:0\" width=\"410\" height=\"280\" fill=\"none\" stroke=\"rgba(238,222,190,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M372 12H398V38M12 242V268H38M372 268H398V242\"/></svg><svg width=\"410\" height=\"280\" viewBox=\"0 0 410 280\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M150 214h110M205 178v72M176 190l58 48M234 190l-58 48\" stroke=\"#f0dfc4\" stroke-opacity=\".0\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p2",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 6,
+   "props": {
+    "label": "第2个问题",
+    "x": 560,
+    "y": 1010,
+    "w": 410,
+    "h": 110,
+    "text": "{{p2}}",
+    "size": 80,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f4e6d2",
+    "ls": 2,
+    "attach": "q2"
+   }
+  },
+  {
+   "id": "pe2",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 6,
+   "props": {
+    "label": "第2个问题英文",
+    "x": 560,
+    "y": 1130,
+    "w": 410,
+    "h": 40,
+    "text": "{{pe2}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#c79aa2",
+    "attach": "q2"
+   }
+  },
+  {
+   "id": "a2",
+   "type": "el",
+   "t0": 2.9000000000000004,
+   "t1": 6,
+   "props": {
+    "label": "第2条往上的虚线",
+    "x": 740,
+    "y": 800,
+    "w": 50,
+    "h": 155,
+    "html": "<svg width=\"50\" height=\"155\" viewBox=\"0 0 50 155\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M25 150V34\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M8 38h34L25 8z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2张办法卡（暗）",
+    "x": 560,
+    "y": 390,
+    "w": 410,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,#d9e0c0,#9aa084);box-shadow:0 16px 36px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2张办法卡（亮）",
+    "x": 560,
+    "y": 390,
+    "w": 410,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 44px rgba(232,242,120,.45)\"></div>",
+    "outro": 0.25,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2个身份签底",
+    "x": 665,
+    "y": 426,
+    "w": 200,
+    "h": 72,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:#7c8350\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2个身份签",
+    "x": 665,
+    "y": 426,
+    "w": 200,
+    "h": 72,
+    "text": "{{h2}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f6f8dc",
+    "attach": "g2"
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2个办法",
+    "x": 560,
+    "y": 520,
+    "w": 410,
+    "h": 150,
+    "text": "{{w2}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#5c642c",
+    "ls": 4,
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 3.2,
+   "t1": 6,
+   "props": {
+    "label": "第2个办法英文",
+    "x": 560,
+    "y": 680,
+    "w": 410,
+    "h": 40,
+    "text": "{{e2}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#8a9148",
+    "attach": "d2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:20.445Z",
+ "no": 296,
+ "updatedAt": "2026-12-29T03:00:20.464Z"
+}

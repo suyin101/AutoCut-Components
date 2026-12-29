@@ -1,0 +1,1421 @@
+{
+ "id": "小Lin说-八项图板配侧栏索引",
+ "name": "八项图板配侧栏索引",
+ "category": "步骤清单",
+ "duration": 7.8,
+ "kind": "scene",
+ "format": 1,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#f6f5ee",
+  "ink": "#232f39",
+  "accent": "#f3e686",
+  "blue": "#86cdd6"
+ },
+ "when": "讲规则、八项赛程或成组操作，需要先定位整组内容，再按索引带观众回看当前项。",
+ "avoid": "仅用于八个同级对象。少于八项时应换短清单；细节用单独实拍说明。",
+ "note": "素材：八项短标签和总标题；内置八个独立单色图格；用实际动作或产品图替换对应图格时，应保持编号与索引一致。动作：grid（讲到整组项目时让图板成形）、index（说到总数或组织方式时补右边索引）、focus（开始详细讲某一项时强调第一项图格与索引）。交接：同一索引让观众对位，读完切到当前项目的过程中景与细节。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "八项短标签和总标题",
+   "内置八个独立单色图格；用实际动作或产品图替换对应图格时，应保持编号与索引一致"
+  ],
+  "cues": [
+   {
+    "key": "grid",
+    "at": 0.58,
+    "trigger": "讲到整组项目时让图板成形"
+   },
+   {
+    "key": "index",
+    "at": 2.28,
+    "trigger": "说到总数或组织方式时补右边索引"
+   },
+   {
+    "key": "focus",
+    "at": 4.18,
+    "trigger": "开始详细讲某一项时强调第一项图格与索引"
+   }
+  ],
+  "handoff": "同一索引让观众对位，读完切到当前项目的过程中景与细节。",
+  "minHold": 1.2,
+  "requiredSlots": [
+   "title",
+   "num0",
+   "num1",
+   "num2",
+   "num3",
+   "num4",
+   "num5",
+   "num6",
+   "num7",
+   "item0",
+   "item1",
+   "item2",
+   "item3",
+   "item4",
+   "item5",
+   "item6",
+   "item7",
+   "hint"
+  ]
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "整组标题",
+   "value": "八项流程总览",
+   "max": 10
+  },
+  {
+   "key": "num0",
+   "label": "编号 1",
+   "value": "01",
+   "max": 2
+  },
+  {
+   "key": "num1",
+   "label": "编号 2",
+   "value": "02",
+   "max": 2
+  },
+  {
+   "key": "num2",
+   "label": "编号 3",
+   "value": "03",
+   "max": 2
+  },
+  {
+   "key": "num3",
+   "label": "编号 4",
+   "value": "04",
+   "max": 2
+  },
+  {
+   "key": "num4",
+   "label": "编号 5",
+   "value": "05",
+   "max": 2
+  },
+  {
+   "key": "num5",
+   "label": "编号 6",
+   "value": "06",
+   "max": 2
+  },
+  {
+   "key": "num6",
+   "label": "编号 7",
+   "value": "07",
+   "max": 2
+  },
+  {
+   "key": "num7",
+   "label": "编号 8",
+   "value": "08",
+   "max": 2
+  },
+  {
+   "key": "item0",
+   "label": "步骤 1",
+   "value": "准备",
+   "max": 5
+  },
+  {
+   "key": "item1",
+   "label": "步骤 2",
+   "value": "检查",
+   "max": 5
+  },
+  {
+   "key": "item2",
+   "label": "步骤 3",
+   "value": "热身",
+   "max": 5
+  },
+  {
+   "key": "item3",
+   "label": "步骤 4",
+   "value": "启动",
+   "max": 5
+  },
+  {
+   "key": "item4",
+   "label": "步骤 5",
+   "value": "分段执行",
+   "max": 5
+  },
+  {
+   "key": "item5",
+   "label": "步骤 6",
+   "value": "记录",
+   "max": 5
+  },
+  {
+   "key": "item6",
+   "label": "步骤 7",
+   "value": "复核",
+   "max": 5
+  },
+  {
+   "key": "item7",
+   "label": "步骤 8",
+   "value": "收尾",
+   "max": 5
+  },
+  {
+   "key": "hint",
+   "label": "使用状态",
+   "value": "当前项 · 准备",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.8,
+   "props": {
+    "label": "全幅底面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:radial-gradient(#a4a5a117 1px,transparent 1.8px) 0 0/22px 22px,linear-gradient(155deg,#111419,#08090b);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 7.8,
+   "props": {
+    "label": "整组标题",
+    "x": 78,
+    "y": 338,
+    "w": 922,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 65,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo0",
+   "type": "el",
+   "t0": 0.58,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 1",
+    "x": 78,
+    "y": 488,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol0",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 1",
+    "x": 187,
+    "y": 527,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M16 31H68M23 22v18m38-18v18M30 52H54M42 34v18\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox0",
+   "type": "el",
+   "t0": 0.74,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 1",
+    "x": 89,
+    "y": 615,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num0",
+   "type": "tx",
+   "t0": 0.77,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 1",
+    "x": 89,
+    "y": 615,
+    "w": 56,
+    "h": 44,
+    "text": "{{num0}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 2",
+    "x": 404,
+    "y": 488,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol1",
+   "type": "el",
+   "t0": 0.82,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 2",
+    "x": 513,
+    "y": 527,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M20 48Q42 14 66 48M12 56h60M31 53l-4 16m25-16 5 16\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox1",
+   "type": "el",
+   "t0": 0.86,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 2",
+    "x": 415,
+    "y": 615,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num1",
+   "type": "tx",
+   "t0": 0.8899999999999999,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 2",
+    "x": 415,
+    "y": 615,
+    "w": 56,
+    "h": 44,
+    "text": "{{num1}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo2",
+   "type": "el",
+   "t0": 0.82,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 3",
+    "x": 78,
+    "y": 703,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol2",
+   "type": "el",
+   "t0": 0.94,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 3",
+    "x": 187,
+    "y": 742,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M18 61H64L71 50H24ZM26 36H64l6 8H17zM24 32h46\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox2",
+   "type": "el",
+   "t0": 0.98,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 3",
+    "x": 89,
+    "y": 830,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num2",
+   "type": "tx",
+   "t0": 1.01,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 3",
+    "x": 89,
+    "y": 830,
+    "w": 56,
+    "h": 44,
+    "text": "{{num2}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo3",
+   "type": "el",
+   "t0": 0.94,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 4",
+    "x": 404,
+    "y": 703,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol3",
+   "type": "el",
+   "t0": 1.06,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 4",
+    "x": 513,
+    "y": 742,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M19 59l25-38 25 38H19zm17-1v11m19-10v10\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox3",
+   "type": "el",
+   "t0": 1.0999999999999999,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 4",
+    "x": 415,
+    "y": 830,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num3",
+   "type": "tx",
+   "t0": 1.13,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 4",
+    "x": 415,
+    "y": 830,
+    "w": 56,
+    "h": 44,
+    "text": "{{num3}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo4",
+   "type": "el",
+   "t0": 1.06,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 5",
+    "x": 78,
+    "y": 918,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol4",
+   "type": "el",
+   "t0": 1.1800000000000002,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 5",
+    "x": 187,
+    "y": 957,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M22 19h40v42H22zM28 31h28m-28 11h28m-28 11h16\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox4",
+   "type": "el",
+   "t0": 1.22,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 5",
+    "x": 89,
+    "y": 1045,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num4",
+   "type": "tx",
+   "t0": 1.25,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 5",
+    "x": 89,
+    "y": 1045,
+    "w": 56,
+    "h": 44,
+    "text": "{{num4}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo5",
+   "type": "el",
+   "t0": 1.18,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 6",
+    "x": 404,
+    "y": 918,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol5",
+   "type": "el",
+   "t0": 1.2999999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 6",
+    "x": 513,
+    "y": 957,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M20 65h44m-39-6 13-15 9 6 14-22m-12 0h12v12\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox5",
+   "type": "el",
+   "t0": 1.3399999999999999,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 6",
+    "x": 415,
+    "y": 1045,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num5",
+   "type": "tx",
+   "t0": 1.3699999999999999,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 6",
+    "x": 415,
+    "y": 1045,
+    "w": 56,
+    "h": 44,
+    "text": "{{num5}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo6",
+   "type": "el",
+   "t0": 1.2999999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 7",
+    "x": 78,
+    "y": 1133,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol6",
+   "type": "el",
+   "t0": 1.42,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 7",
+    "x": 187,
+    "y": 1172,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M20 48h44M30 34V60m24-27v27m-15-12v15m7-15v15\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox6",
+   "type": "el",
+   "t0": 1.4599999999999997,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 7",
+    "x": 89,
+    "y": 1260,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num6",
+   "type": "tx",
+   "t0": 1.4899999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 7",
+    "x": 89,
+    "y": 1260,
+    "w": 56,
+    "h": 44,
+    "text": "{{num6}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "photo7",
+   "type": "el",
+   "t0": 1.42,
+   "t1": 7.8,
+   "props": {
+    "label": "灰阶图格 8",
+    "x": 404,
+    "y": 1133,
+    "w": 302,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:repeating-linear-gradient(140deg,#6f70701e 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 12%,#696d6e,#202427);border:1px solid #858585;\"></div>",
+    "fx": "up",
+    "fxd": 0.25,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "symbol7",
+   "type": "el",
+   "t0": 1.54,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤示意图 8",
+    "x": 513,
+    "y": 1172,
+    "w": 93,
+    "h": 89,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 84 84\" width=\"100%\" height=\"100%\"><path d=\"M42 15v52M18 41h49m-41-16 32 32m0-32L26 57\" stroke=\"#e7e9e0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "numBox7",
+   "type": "el",
+   "t0": 1.5799999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "荧光编号底 8",
+    "x": 415,
+    "y": 1260,
+    "w": 56,
+    "h": 44,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "num7",
+   "type": "tx",
+   "t0": 1.6099999999999999,
+   "t1": 7.8,
+   "props": {
+    "label": "编号 8",
+    "x": 415,
+    "y": 1260,
+    "w": 56,
+    "h": 44,
+    "text": "{{num7}}",
+    "size": 31,
+    "color": "#202127",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "strip",
+   "type": "el",
+   "t0": 2.28,
+   "t1": 7.8,
+   "props": {
+    "label": "白色窄索引",
+    "x": 744,
+    "y": 489,
+    "w": 251,
+    "h": 844,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#f5f3e8;box-shadow:0 17px 35px #0009;\"></div>",
+    "fx": "right",
+    "fxd": 0.39,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge0",
+   "type": "el",
+   "t0": 2.32,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 1",
+    "x": 765,
+    "y": 522,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum0",
+   "type": "tx",
+   "t0": 2.36,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 1",
+    "x": 765,
+    "y": 522,
+    "w": 42,
+    "h": 38,
+    "text": "{{num0}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item0",
+   "type": "tx",
+   "t0": 2.3899999999999997,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 1",
+    "x": 820,
+    "y": 519,
+    "w": 170,
+    "h": 47,
+    "text": "{{item0}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge1",
+   "type": "el",
+   "t0": 2.405,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 2",
+    "x": 765,
+    "y": 619,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum1",
+   "type": "tx",
+   "t0": 2.445,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 2",
+    "x": 765,
+    "y": 619,
+    "w": 42,
+    "h": 38,
+    "text": "{{num1}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item1",
+   "type": "tx",
+   "t0": 2.4749999999999996,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 2",
+    "x": 820,
+    "y": 616,
+    "w": 170,
+    "h": 47,
+    "text": "{{item1}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge2",
+   "type": "el",
+   "t0": 2.4899999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 3",
+    "x": 765,
+    "y": 716,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum2",
+   "type": "tx",
+   "t0": 2.53,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 3",
+    "x": 765,
+    "y": 716,
+    "w": 42,
+    "h": 38,
+    "text": "{{num2}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item2",
+   "type": "tx",
+   "t0": 2.5599999999999996,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 3",
+    "x": 820,
+    "y": 713,
+    "w": 170,
+    "h": 47,
+    "text": "{{item2}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge3",
+   "type": "el",
+   "t0": 2.5749999999999997,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 4",
+    "x": 765,
+    "y": 813,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum3",
+   "type": "tx",
+   "t0": 2.6149999999999998,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 4",
+    "x": 765,
+    "y": 813,
+    "w": 42,
+    "h": 38,
+    "text": "{{num3}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item3",
+   "type": "tx",
+   "t0": 2.6449999999999996,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 4",
+    "x": 820,
+    "y": 810,
+    "w": 170,
+    "h": 47,
+    "text": "{{item3}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge4",
+   "type": "el",
+   "t0": 2.6599999999999997,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 5",
+    "x": 765,
+    "y": 910,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum4",
+   "type": "tx",
+   "t0": 2.6999999999999997,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 5",
+    "x": 765,
+    "y": 910,
+    "w": 42,
+    "h": 38,
+    "text": "{{num4}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item4",
+   "type": "tx",
+   "t0": 2.7299999999999995,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 5",
+    "x": 820,
+    "y": 907,
+    "w": 170,
+    "h": 47,
+    "text": "{{item4}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge5",
+   "type": "el",
+   "t0": 2.745,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 6",
+    "x": 765,
+    "y": 1007,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum5",
+   "type": "tx",
+   "t0": 2.785,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 6",
+    "x": 765,
+    "y": 1007,
+    "w": 42,
+    "h": 38,
+    "text": "{{num5}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item5",
+   "type": "tx",
+   "t0": 2.815,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 6",
+    "x": 820,
+    "y": 1004,
+    "w": 170,
+    "h": 47,
+    "text": "{{item5}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge6",
+   "type": "el",
+   "t0": 2.83,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 7",
+    "x": 765,
+    "y": 1104,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum6",
+   "type": "tx",
+   "t0": 2.87,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 7",
+    "x": 765,
+    "y": 1104,
+    "w": 42,
+    "h": 38,
+    "text": "{{num6}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item6",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 7",
+    "x": 820,
+    "y": 1101,
+    "w": 170,
+    "h": 47,
+    "text": "{{item6}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge7",
+   "type": "el",
+   "t0": 2.915,
+   "t1": 7.8,
+   "props": {
+    "label": "索引色签 8",
+    "x": 765,
+    "y": 1201,
+    "w": 42,
+    "h": 38,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#eaff42;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rightNum7",
+   "type": "tx",
+   "t0": 2.955,
+   "t1": 7.8,
+   "props": {
+    "label": "索引编号 8",
+    "x": 765,
+    "y": 1201,
+    "w": 42,
+    "h": 38,
+    "text": "{{num7}}",
+    "size": 25,
+    "color": "#242627",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "item7",
+   "type": "tx",
+   "t0": 2.985,
+   "t1": 7.8,
+   "props": {
+    "label": "步骤 8",
+    "x": 820,
+    "y": 1198,
+    "w": 170,
+    "h": 47,
+    "text": "{{item7}}",
+    "size": 32,
+    "color": "#282a2a",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "focusTile",
+   "type": "el",
+   "t0": 4.18,
+   "t1": 7.8,
+   "props": {
+    "label": "当前图格黄框",
+    "x": 77,
+    "y": 487,
+    "w": 304,
+    "h": 183,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:4px solid #eaff42;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "focusRow",
+   "type": "el",
+   "t0": 4.18,
+   "t1": 7.8,
+   "props": {
+    "label": "当前索引黄框",
+    "x": 753,
+    "y": 509,
+    "w": 230,
+    "h": 67,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:3px solid #afb712;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "hint",
+   "type": "tx",
+   "t0": 4.48,
+   "t1": 7.8,
+   "props": {
+    "label": "使用状态",
+    "x": 79,
+    "y": 1407,
+    "w": 918,
+    "h": 64,
+    "text": "{{hint}}",
+    "size": 40,
+    "color": "#eaff42",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  }
+ ],
+ "no": 166,
+ "updatedAt": "2026-12-28T07:20:33.122Z"
+}

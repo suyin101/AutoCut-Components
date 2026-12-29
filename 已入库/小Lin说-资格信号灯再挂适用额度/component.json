@@ -1,0 +1,392 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "提示说明",
+ "css": "",
+ "id": "小Lin说-资格信号灯再挂适用额度",
+ "name": "资格信号灯再挂适用额度",
+ "duration": 6.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "when": "解释一个方案是否满足三条条件，最后单独补金额上限或适用期限。",
+ "avoid": "信号灯是逐条核验结果；不要把限制条误解为第四项资格。",
+ "note": "一个方案名、三条短条件和实际核验状态、额度或日期；用绿色表示满足，录入否定时手动换对应灯的颜色和文字。conditions：说明判断口径时，在讲者胸前下方挂单行状态条；eligible：问是否满足三条条件并给出结果，灯逐个点亮；cap：口播补金额上限、限期等限制时，另挂红底窄条。挂条可跨一个证明镜头保持同一位置。",
+ "call": {
+  "materials": [
+   "一个方案名、三条短条件和实际核验状态、额度或日期；用绿色表示满足，录入否定时手动换对应灯的颜色和文字"
+  ],
+  "cues": [
+   {
+    "key": "conditions",
+    "at": 0.8,
+    "trigger": "说明判断口径时，在讲者胸前下方挂单行状态条"
+   },
+   {
+    "key": "eligible",
+    "at": 2.05,
+    "trigger": "问是否满足三条条件并给出结果，灯逐个点亮"
+   },
+   {
+    "key": "cap",
+    "at": 4.62,
+    "trigger": "口播补金额上限、限期等限制时，另挂红底窄条"
+   }
+  ],
+  "handoff": "挂条可跨一个证明镜头保持同一位置。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "scheme",
+   "criterion0",
+   "status0",
+   "criterion1",
+   "status1",
+   "criterion2",
+   "status2",
+   "amount"
+  ]
+ },
+ "slots": [
+  {
+   "key": "scheme",
+   "label": "当前方案",
+   "value": "当前方案",
+   "max": 5
+  },
+  {
+   "key": "criterion0",
+   "label": "条件一",
+   "value": "条件一",
+   "max": 4
+  },
+  {
+   "key": "status0",
+   "label": "✓",
+   "value": "✓",
+   "max": 1
+  },
+  {
+   "key": "criterion1",
+   "label": "条件二",
+   "value": "条件二",
+   "max": 4
+  },
+  {
+   "key": "status1",
+   "label": "✓",
+   "value": "✓",
+   "max": 1
+  },
+  {
+   "key": "criterion2",
+   "label": "条件三",
+   "value": "条件三",
+   "max": 4
+  },
+  {
+   "key": "status2",
+   "label": "✓",
+   "value": "✓",
+   "max": 1
+  },
+  {
+   "key": "amount",
+   "label": "额度以实际规则为准",
+   "value": "额度以实际规则为准",
+   "max": 15
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 6.8,
+   "props": {
+    "label": "bar",
+    "x": 114,
+    "y": 1050,
+    "w": 852,
+    "h": 292,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px solid #a4a4a8;border-radius:16px;background:linear-gradient(#111619 25%,#4c3157 25%,#302236);\"></div>"
+   }
+  },
+  {
+   "id": "scheme",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 6.8,
+   "props": {
+    "label": "scheme",
+    "x": 123,
+    "y": 1135,
+    "w": 248,
+    "h": 118,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{scheme}}",
+    "size": 49,
+    "color": "#efcff6",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "criterion0",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 6.8,
+   "props": {
+    "label": "criterion0",
+    "x": 372,
+    "y": 1064,
+    "w": 174,
+    "h": 51,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{criterion0}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp0",
+   "type": "el",
+   "t0": 2.05,
+   "t1": 6.8,
+   "props": {
+    "label": "lamp0",
+    "x": 417,
+    "y": 1155,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px solid #b7fbc1;border-radius:50%;background:radial-gradient(#cefbc4,#3fae62 66%,#24753e);box-shadow:0 0 28px #42cd6f8f;\"></div>"
+   }
+  },
+  {
+   "id": "status0",
+   "type": "tx",
+   "t0": 2.05,
+   "t1": 6.8,
+   "props": {
+    "label": "status0",
+    "x": 417,
+    "y": 1154,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{status0}}",
+    "size": 50,
+    "color": "#17472f",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "criterion1",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 6.8,
+   "props": {
+    "label": "criterion1",
+    "x": 559,
+    "y": 1064,
+    "w": 174,
+    "h": 51,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{criterion1}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp1",
+   "type": "el",
+   "t0": 2.25,
+   "t1": 6.8,
+   "props": {
+    "label": "lamp1",
+    "x": 604,
+    "y": 1155,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px solid #b7fbc1;border-radius:50%;background:radial-gradient(#cefbc4,#3fae62 66%,#24753e);box-shadow:0 0 28px #42cd6f8f;\"></div>"
+   }
+  },
+  {
+   "id": "status1",
+   "type": "tx",
+   "t0": 2.25,
+   "t1": 6.8,
+   "props": {
+    "label": "status1",
+    "x": 604,
+    "y": 1154,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{status1}}",
+    "size": 50,
+    "color": "#17472f",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "criterion2",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 6.8,
+   "props": {
+    "label": "criterion2",
+    "x": 746,
+    "y": 1064,
+    "w": 174,
+    "h": 51,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{criterion2}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp2",
+   "type": "el",
+   "t0": 2.4499999999999997,
+   "t1": 6.8,
+   "props": {
+    "label": "lamp2",
+    "x": 791,
+    "y": 1155,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px solid #b7fbc1;border-radius:50%;background:radial-gradient(#cefbc4,#3fae62 66%,#24753e);box-shadow:0 0 28px #42cd6f8f;\"></div>"
+   }
+  },
+  {
+   "id": "status2",
+   "type": "tx",
+   "t0": 2.4499999999999997,
+   "t1": 6.8,
+   "props": {
+    "label": "status2",
+    "x": 791,
+    "y": 1154,
+    "w": 88,
+    "h": 88,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{status2}}",
+    "size": 50,
+    "color": "#17472f",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "capstrip",
+   "type": "el",
+   "t0": 4.62,
+   "t1": 6.8,
+   "props": {
+    "label": "capstrip",
+    "x": 358,
+    "y": 1259,
+    "w": 588,
+    "h": 68,
+    "fx": "right",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #e0928c;background:#862d38;border-radius:9px;\"></div>"
+   }
+  },
+  {
+   "id": "amount",
+   "type": "tx",
+   "t0": 4.62,
+   "t1": 6.8,
+   "props": {
+    "label": "amount",
+    "x": 365,
+    "y": 1263,
+    "w": 576,
+    "h": 59,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{amount}}",
+    "size": 37,
+    "color": "#ffe7e4",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.187Z",
+ "no": 188,
+ "updatedAt": "2026-12-28T07:21:32.198Z"
+}

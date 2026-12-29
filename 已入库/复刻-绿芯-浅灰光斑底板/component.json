@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:52.695Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "按原片的灰白虚焦底独立制作，内容框可覆盖白板或截图。 原片 00:06–00:09.5。图表外的浅灰底保留淡白失焦斑，承接倾斜的白内容板。",
+ "id": "复刻-绿芯-浅灰光斑底板",
+ "name": "浅灰光斑底板（白面板图表的背景） · 原片复刻",
+ "category": "底板背景",
+ "duration": 8,
+ "when": "讲图表 / 网页截图的整段：整屏换成浅灰虚焦光斑底，白色图表面板浮在中间（原片股价图那几段）。配 #77 事件股价图正好对齐；也可以把行情截图放进中间的挖空窗口",
+ "avoid": "整屏不透明，人看不到（右上角放圆形头像）。中间窗口对齐 #77 的白面板（x40 y300 宽1000 高780），截图放「覆盖素材」对准窗口后删掉「素材位置」。想要原片那种斜着转过去推近，给面板加 cam",
+ "slots": [],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 62% 18%,#ffffffbb 0 8%,transparent 30%),radial-gradient(ellipse at 13% 91%,#ffffffba 0 6%,transparent 27%),linear-gradient(167deg,#bdc2c5,#edf0f0 55%,#a8b0b3);\"></div>",
+    "fx": "fade",
+    "label": "浅灰光斑底（中间挖空）"
+   }
+  },
+  {
+   "id": "win",
+   "type": "el",
+   "t0": 0,
+   "t1": 8,
+   "props": {
+    "x": 40,
+    "y": 300,
+    "w": 1000,
+    "h": 780,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(152deg,#fefefe,#e7edef);border:2px dashed #dfe8f5aa;border-radius:12px;\"></div>",
+    "fx": "soft",
+    "label": "窗口（素材位置）",
+    "fxd": 0.45
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.031Z",
+ "originComponent": {
+  "id": "绿芯-浅灰光斑底板",
+  "no": 84
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 143
+}

@@ -1,0 +1,712 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "时间线",
+ "css": "",
+ "id": "小Lin说-胸前四步小牌连成走势",
+ "name": "胸前四步小牌连成走势",
+ "styled": false,
+ "duration": 5.4,
+ "when": "一件事分四个阶段，一个一个说：先怎样、再怎样、后来怎样、最后怎样",
+ "avoid": "只能四步、每步两个字；后面的走势笔画固定是「平、涨、反复、跌」，对不上就把四笔走势删掉",
+ "note": "四张牌先暗着排好，说到第几步亮第几张；说完全部变暗，四笔走势连着划出来",
+ "palette": {
+  "main": "#dfea74"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "all",
+    "at": 0.1,
+    "trigger": "说「分四步」「一共四个阶段」"
+   },
+   {
+    "key": "w1",
+    "at": 0.6,
+    "trigger": "念到第一步"
+   },
+   {
+    "key": "w2",
+    "at": 1.3,
+    "trigger": "念到第二步"
+   },
+   {
+    "key": "w3",
+    "at": 2,
+    "trigger": "念到第三步"
+   },
+   {
+    "key": "w4",
+    "at": 2.7,
+    "trigger": "念到第四步"
+   },
+   {
+    "key": "s1",
+    "at": 4,
+    "trigger": "总结整个走势"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "g1",
+   "w2",
+   "g2",
+   "w3",
+   "g3",
+   "w4",
+   "g4"
+  ],
+  "minHold": 1.4,
+  "handoff": "走势停一下一起淡出"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "怀疑",
+   "max": 2
+  },
+  {
+   "key": "g1",
+   "label": "第1个时间签",
+   "value": "1-2月",
+   "max": 6
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "狂欢",
+   "max": 2
+  },
+  {
+   "key": "g2",
+   "label": "第2个时间签",
+   "value": "3-6月",
+   "max": 6
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "震荡",
+   "max": 2
+  },
+  {
+   "key": "g3",
+   "label": "第3个时间签",
+   "value": "7-9月",
+   "max": 6
+  },
+  {
+   "key": "w4",
+   "label": "第4个词",
+   "value": "抛售",
+   "max": 2
+  },
+  {
+   "key": "g4",
+   "label": "第4个时间签",
+   "value": "10-12月",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第1张暗牌",
+    "x": 54,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#242726,#101211);box-shadow:inset 0 0 0 2px rgba(224,232,160,.38),0 12px 26px rgba(0,0,0,.42)\"></div><svg width=\"300\" height=\"226\" viewBox=\"0 0 300 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M226 98l12 14-12 14M240 98l12 14-12 14\" stroke=\"#e9ef9a\" stroke-width=\"5\" fill=\"none\"/></svg><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 160H164\" stroke=\"#8b9168\" stroke-opacity=\".55\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第1个词（暗）",
+    "x": 54,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w1}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 3.9,
+   "props": {
+    "label": "第1张亮牌",
+    "x": 54,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 26px rgba(232,242,120,.35)\"></div><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 160H164\" stroke=\"#7e8636\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "x1",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 3.9,
+   "props": {
+    "label": "第1个词（亮）",
+    "x": 54,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w1}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#6f7726",
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第1块时间签底",
+    "x": 92,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(155deg,#f8fdb0,#dfea74)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "m1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第1块时间签字",
+    "x": 92,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "text": "{{g1}}",
+    "size": 27,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5c6420",
+    "attach": "g1"
+   }
+  },
+  {
+   "id": "s1",
+   "type": "el",
+   "t0": 4,
+   "t1": 5.4,
+   "props": {
+    "label": "第1笔走势",
+    "x": 54,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path data-draw=\"0\" data-dur=\"0.35\" d=\"M52 160H164\" stroke=\"#fff6da\" stroke-width=\"17\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"filter:drop-shadow(0 0 9px rgba(255,255,255,.75))\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.08
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 0.17,
+   "t1": 5.4,
+   "props": {
+    "label": "第2张暗牌",
+    "x": 306,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#242726,#101211);box-shadow:inset 0 0 0 2px rgba(224,232,160,.38),0 12px 26px rgba(0,0,0,.42)\"></div><svg width=\"300\" height=\"226\" viewBox=\"0 0 300 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M226 98l12 14-12 14M240 98l12 14-12 14\" stroke=\"#e9ef9a\" stroke-width=\"5\" fill=\"none\"/></svg><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 188L164 132\" stroke=\"#8b9168\" stroke-opacity=\".55\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 0.17,
+   "t1": 5.4,
+   "props": {
+    "label": "第2个词（暗）",
+    "x": 306,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w2}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 3.9,
+   "props": {
+    "label": "第2张亮牌",
+    "x": 306,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 26px rgba(232,242,120,.35)\"></div><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 188L164 132\" stroke=\"#7e8636\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "x2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 3.9,
+   "props": {
+    "label": "第2个词（亮）",
+    "x": 306,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w2}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#6f7726",
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 0.17,
+   "t1": 5.4,
+   "props": {
+    "label": "第2块时间签底",
+    "x": 344,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(155deg,#f8fdb0,#dfea74)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "m2",
+   "type": "tx",
+   "t0": 0.17,
+   "t1": 5.4,
+   "props": {
+    "label": "第2块时间签字",
+    "x": 344,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "text": "{{g2}}",
+    "size": 27,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5c6420",
+    "attach": "g2"
+   }
+  },
+  {
+   "id": "s2",
+   "type": "el",
+   "t0": 4.12,
+   "t1": 5.4,
+   "props": {
+    "label": "第2笔走势",
+    "x": 306,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path data-draw=\"0\" data-dur=\"0.35\" d=\"M52 188L164 132\" stroke=\"#dfeaff\" stroke-width=\"17\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"filter:drop-shadow(0 0 9px rgba(255,255,255,.75))\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.08
+   }
+  },
+  {
+   "id": "d3",
+   "type": "el",
+   "t0": 0.24000000000000002,
+   "t1": 5.4,
+   "props": {
+    "label": "第3张暗牌",
+    "x": 558,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#242726,#101211);box-shadow:inset 0 0 0 2px rgba(224,232,160,.38),0 12px 26px rgba(0,0,0,.42)\"></div><svg width=\"300\" height=\"226\" viewBox=\"0 0 300 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M226 98l12 14-12 14M240 98l12 14-12 14\" stroke=\"#e9ef9a\" stroke-width=\"5\" fill=\"none\"/></svg><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 132L108 190L164 132\" stroke=\"#8b9168\" stroke-opacity=\".55\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 0.24000000000000002,
+   "t1": 5.4,
+   "props": {
+    "label": "第3个词（暗）",
+    "x": 558,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w3}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 2,
+   "t1": 3.9,
+   "props": {
+    "label": "第3张亮牌",
+    "x": 558,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 26px rgba(232,242,120,.35)\"></div><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 132L108 190L164 132\" stroke=\"#7e8636\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "x3",
+   "type": "tx",
+   "t0": 2,
+   "t1": 3.9,
+   "props": {
+    "label": "第3个词（亮）",
+    "x": 558,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w3}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#6f7726",
+    "attach": "l3"
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 0.24000000000000002,
+   "t1": 5.4,
+   "props": {
+    "label": "第3块时间签底",
+    "x": 596,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(155deg,#f8fdb0,#dfea74)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "m3",
+   "type": "tx",
+   "t0": 0.24000000000000002,
+   "t1": 5.4,
+   "props": {
+    "label": "第3块时间签字",
+    "x": 596,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "text": "{{g3}}",
+    "size": 27,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5c6420",
+    "attach": "g3"
+   }
+  },
+  {
+   "id": "s3",
+   "type": "el",
+   "t0": 4.24,
+   "t1": 5.4,
+   "props": {
+    "label": "第3笔走势",
+    "x": 558,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path data-draw=\"0\" data-dur=\"0.35\" d=\"M52 132L108 190L164 132\" stroke=\"#f3dcff\" stroke-width=\"17\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"filter:drop-shadow(0 0 9px rgba(255,255,255,.75))\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.08
+   }
+  },
+  {
+   "id": "d4",
+   "type": "el",
+   "t0": 0.31000000000000005,
+   "t1": 5.4,
+   "props": {
+    "label": "第4张暗牌",
+    "x": 810,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#242726,#101211);box-shadow:inset 0 0 0 2px rgba(224,232,160,.38),0 12px 26px rgba(0,0,0,.42)\"></div><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 132L164 188\" stroke=\"#8b9168\" stroke-opacity=\".55\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w4",
+   "type": "tx",
+   "t0": 0.31000000000000005,
+   "t1": 5.4,
+   "props": {
+    "label": "第4个词（暗）",
+    "x": 810,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w4}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "d4"
+   }
+  },
+  {
+   "id": "l4",
+   "type": "el",
+   "t0": 2.7,
+   "t1": 3.9,
+   "props": {
+    "label": "第4张亮牌",
+    "x": 810,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 0 26px rgba(232,242,120,.35)\"></div><svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M52 132L164 188\" stroke=\"#7e8636\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "x4",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 3.9,
+   "props": {
+    "label": "第4个词（亮）",
+    "x": 810,
+    "y": 1106,
+    "w": 216,
+    "h": 96,
+    "text": "{{w4}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#6f7726",
+    "attach": "l4"
+   }
+  },
+  {
+   "id": "g4",
+   "type": "el",
+   "t0": 0.31000000000000005,
+   "t1": 5.4,
+   "props": {
+    "label": "第4块时间签底",
+    "x": 848,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(155deg,#f8fdb0,#dfea74)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "m4",
+   "type": "tx",
+   "t0": 0.31000000000000005,
+   "t1": 5.4,
+   "props": {
+    "label": "第4块时间签字",
+    "x": 848,
+    "y": 1038,
+    "w": 140,
+    "h": 42,
+    "text": "{{g4}}",
+    "size": 27,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5c6420",
+    "attach": "g4"
+   }
+  },
+  {
+   "id": "s4",
+   "type": "el",
+   "t0": 4.36,
+   "t1": 5.4,
+   "props": {
+    "label": "第4笔走势",
+    "x": 810,
+    "y": 1090,
+    "w": 216,
+    "h": 226,
+    "html": "<svg width=\"216\" height=\"226\" viewBox=\"0 0 216 226\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path data-draw=\"0\" data-dur=\"0.35\" d=\"M52 132L164 188\" stroke=\"#ffdcdc\" stroke-width=\"17\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"filter:drop-shadow(0 0 9px rgba(255,255,255,.75))\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.08
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:10.619Z",
+ "no": 267,
+ "updatedAt": "2026-12-29T02:40:10.631Z"
+}

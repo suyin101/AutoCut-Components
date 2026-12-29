@@ -1,0 +1,711 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关键词条",
+ "css": "",
+ "id": "小Lin说-围身圆牌列举",
+ "name": "围身圆牌列举",
+ "styled": false,
+ "duration": 5,
+ "when": "一口气列出五到七个同类选项（渠道、方法、人群），列完要接着讲其中一个",
+ "avoid": "少于 5 个用三项列举；每个词最多 4 个字；人物脸要在画面中间，近景大头不适合",
+ "note": "圆牌围着人散开，几乎同时淡入；最下面最大的那个是接下来要讲的，说到时点亮。人物太近时先把画面缩小",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "all",
+    "at": 0.1,
+    "trigger": "开始列举，说出第一个选项"
+   },
+   {
+    "key": "hot",
+    "at": 1.9,
+    "trigger": "说到接下来要展开讲的那个"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3",
+   "w4",
+   "w5",
+   "w6",
+   "w7"
+  ],
+  "minHold": 1.5,
+  "handoff": "列完淡出，切到被点亮那一项的讲解"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "代购",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Personal Shopper",
+   "max": 18
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "离岛免税",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Offshore Duty-Free",
+   "max": 18
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "转运海淘",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "第3个英文",
+   "value": "Direct Mail",
+   "max": 18
+  },
+  {
+   "key": "w4",
+   "label": "第4个词",
+   "value": "出国买",
+   "max": 4
+  },
+  {
+   "key": "e4",
+   "label": "第4个英文",
+   "value": "Buy Overseas",
+   "max": 18
+  },
+  {
+   "key": "w5",
+   "label": "第5个词",
+   "value": "机场买",
+   "max": 4
+  },
+  {
+   "key": "e5",
+   "label": "第5个英文",
+   "value": "At The Airport",
+   "max": 18
+  },
+  {
+   "key": "w7",
+   "label": "第7个词",
+   "value": "跨境电商",
+   "max": 4
+  },
+  {
+   "key": "e7",
+   "label": "第7个英文",
+   "value": "Cross-Border",
+   "max": 18
+  },
+  {
+   "key": "w6",
+   "label": "第6个词",
+   "value": "免税店",
+   "max": 4
+  },
+  {
+   "key": "e6",
+   "label": "第6个英文",
+   "value": "Duty-Free Shop",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "bw1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "代购圆底",
+    "x": 45,
+    "y": 360,
+    "w": 320,
+    "h": 320,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#2b2a5e,#15163a);box-shadow:inset 0 0 0 3px #6d6fd8,inset 0 0 53px #6d6fd866,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:80px;top:27px;width:160px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#6d6fd8\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H54.0M106.0 34H160M20.0 34c10 0 10-8 18-8M140.0 34c-10 0-10-8-18-8M80.0 6v28M80.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M71.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:80px;bottom:27px;width:160px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#6d6fd8\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H54.0M106.0 34H160M20.0 34c10 0 10-8 18-8M140.0 34c-10 0-10-8-18-8M80.0 6v28M80.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M71.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "词 代购",
+    "x": 45,
+    "y": 471.64,
+    "w": 320,
+    "h": 74.39999999999999,
+    "text": "{{w1}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#c9caff"
+    ],
+    "attach": "bw1",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "英文 Personal Shopper",
+    "x": 45,
+    "y": 551,
+    "w": 320,
+    "h": 30,
+    "text": "{{e1}}",
+    "size": 16,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#6d6fd8",
+    "attach": "bw1"
+   }
+  },
+  {
+   "id": "bw2",
+   "type": "el",
+   "t0": 0.16,
+   "t1": 5,
+   "props": {
+    "label": "离岛免税圆底",
+    "x": 423,
+    "y": 208,
+    "w": 244,
+    "h": 244,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#4a3a1c,#241b0c);box-shadow:inset 0 0 0 3px #b98a45,inset 0 0 40px #b98a4566,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:61px;top:20px;width:122px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"122\" height=\"40\" fill=\"none\" stroke=\"#b98a45\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H35.0M87.0 34H122M1.0 34c10 0 10-8 18-8M121.0 34c-10 0-10-8-18-8M61.0 6v28M61.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M52.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:61px;bottom:20px;width:122px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"122\" height=\"40\" fill=\"none\" stroke=\"#b98a45\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H35.0M87.0 34H122M1.0 34c10 0 10-8 18-8M121.0 34c-10 0-10-8-18-8M61.0 6v28M61.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M52.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw2",
+   "type": "tx",
+   "t0": 0.16,
+   "t1": 5,
+   "props": {
+    "label": "词 离岛免税",
+    "x": 423,
+    "y": 294.12,
+    "w": 244,
+    "h": 55.199999999999996,
+    "text": "{{w2}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#f0dcae"
+    ],
+    "attach": "bw2",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew2",
+   "type": "tx",
+   "t0": 0.16,
+   "t1": 5,
+   "props": {
+    "label": "英文 Offshore Duty-Free",
+    "x": 423,
+    "y": 353,
+    "w": 244,
+    "h": 30,
+    "text": "{{e2}}",
+    "size": 15,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#b98a45",
+    "attach": "bw2"
+   }
+  },
+  {
+   "id": "bw3",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 5,
+   "props": {
+    "label": "转运海淘圆底",
+    "x": 678,
+    "y": 398,
+    "w": 344,
+    "h": 344,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#3c5420,#1c2a10);box-shadow:inset 0 0 0 3px #9cc24a,inset 0 0 57px #9cc24a66,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:86px;top:29px;width:172px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"172\" height=\"40\" fill=\"none\" stroke=\"#9cc24a\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H60.0M112.0 34H172M26.0 34c10 0 10-8 18-8M146.0 34c-10 0-10-8-18-8M86.0 6v28M86.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M77.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:86px;bottom:29px;width:172px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"172\" height=\"40\" fill=\"none\" stroke=\"#9cc24a\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H60.0M112.0 34H172M26.0 34c10 0 10-8 18-8M146.0 34c-10 0-10-8-18-8M86.0 6v28M86.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M77.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw3",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 5,
+   "props": {
+    "label": "词 转运海淘",
+    "x": 678,
+    "y": 518.52,
+    "w": 344,
+    "h": 79.2,
+    "text": "{{w3}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#eaf6c0"
+    ],
+    "attach": "bw3",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew3",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 5,
+   "props": {
+    "label": "英文 Direct Mail",
+    "x": 678,
+    "y": 603,
+    "w": 344,
+    "h": 30,
+    "text": "{{e3}}",
+    "size": 17,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#9cc24a",
+    "attach": "bw3"
+   }
+  },
+  {
+   "id": "bw4",
+   "type": "el",
+   "t0": 0.28,
+   "t1": 5,
+   "props": {
+    "label": "出国买圆底",
+    "x": 43,
+    "y": 708,
+    "w": 284,
+    "h": 284,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#4b2636,#26131c);box-shadow:inset 0 0 0 3px #b85d83,inset 0 0 47px #b85d8366,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:71px;top:24px;width:142px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"142\" height=\"40\" fill=\"none\" stroke=\"#b85d83\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H45.0M97.0 34H142M11.0 34c10 0 10-8 18-8M131.0 34c-10 0-10-8-18-8M71.0 6v28M71.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M62.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:71px;bottom:24px;width:142px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"142\" height=\"40\" fill=\"none\" stroke=\"#b85d83\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H45.0M97.0 34H142M11.0 34c10 0 10-8 18-8M131.0 34c-10 0-10-8-18-8M71.0 6v28M71.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M62.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw4",
+   "type": "tx",
+   "t0": 0.28,
+   "t1": 5,
+   "props": {
+    "label": "词 出国买",
+    "x": 43,
+    "y": 806.32,
+    "w": 284,
+    "h": 67.2,
+    "text": "{{w4}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#f3cfdd"
+    ],
+    "attach": "bw4",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew4",
+   "type": "tx",
+   "t0": 0.28,
+   "t1": 5,
+   "props": {
+    "label": "英文 Buy Overseas",
+    "x": 43,
+    "y": 878,
+    "w": 284,
+    "h": 30,
+    "text": "{{e4}}",
+    "size": 15,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#b85d83",
+    "attach": "bw4"
+   }
+  },
+  {
+   "id": "bw5",
+   "type": "el",
+   "t0": 0.34,
+   "t1": 5,
+   "props": {
+    "label": "机场买圆底",
+    "x": 758,
+    "y": 768,
+    "w": 264,
+    "h": 264,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#33194f,#1a0c2b);box-shadow:inset 0 0 0 3px #8a4fd0,inset 0 0 44px #8a4fd066,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:66px;top:22px;width:132px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"132\" height=\"40\" fill=\"none\" stroke=\"#8a4fd0\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H40.0M92.0 34H132M6.0 34c10 0 10-8 18-8M126.0 34c-10 0-10-8-18-8M66.0 6v28M66.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M57.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:66px;bottom:22px;width:132px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"132\" height=\"40\" fill=\"none\" stroke=\"#8a4fd0\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H40.0M92.0 34H132M6.0 34c10 0 10-8 18-8M126.0 34c-10 0-10-8-18-8M66.0 6v28M66.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M57.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw5",
+   "type": "tx",
+   "t0": 0.34,
+   "t1": 5,
+   "props": {
+    "label": "词 机场买",
+    "x": 758,
+    "y": 859.44,
+    "w": 264,
+    "h": 62.4,
+    "text": "{{w5}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#dfc6ff"
+    ],
+    "attach": "bw5",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew5",
+   "type": "tx",
+   "t0": 0.34,
+   "t1": 5,
+   "props": {
+    "label": "英文 At The Airport",
+    "x": 758,
+    "y": 926,
+    "w": 264,
+    "h": 30,
+    "text": "{{e5}}",
+    "size": 15,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#8a4fd0",
+    "attach": "bw5"
+   }
+  },
+  {
+   "id": "bw7",
+   "type": "el",
+   "t0": 0.4,
+   "t1": 5,
+   "props": {
+    "label": "跨境电商圆底",
+    "x": 640,
+    "y": 1020,
+    "w": 320,
+    "h": 320,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#20305f,#0f1836);box-shadow:inset 0 0 0 3px #5a86d8,inset 0 0 53px #5a86d866,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:80px;top:27px;width:160px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#5a86d8\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H54.0M106.0 34H160M20.0 34c10 0 10-8 18-8M140.0 34c-10 0-10-8-18-8M80.0 6v28M80.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M71.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:80px;bottom:27px;width:160px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#5a86d8\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H54.0M106.0 34H160M20.0 34c10 0 10-8 18-8M140.0 34c-10 0-10-8-18-8M80.0 6v28M80.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M71.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw7",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5,
+   "props": {
+    "label": "词 跨境电商",
+    "x": 640,
+    "y": 1131.64,
+    "w": 320,
+    "h": 74.39999999999999,
+    "text": "{{w7}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#cfe0ff"
+    ],
+    "attach": "bw7",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew7",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5,
+   "props": {
+    "label": "英文 Cross-Border",
+    "x": 640,
+    "y": 1211,
+    "w": 320,
+    "h": 30,
+    "text": "{{e7}}",
+    "size": 16,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5a86d8",
+    "attach": "bw7"
+   }
+  },
+  {
+   "id": "bw6",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 5,
+   "props": {
+    "label": "免税店圆底",
+    "x": 90,
+    "y": 960,
+    "w": 400,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#163c3c,#0a1d1e);box-shadow:inset 0 0 0 3px #3f9c96,inset 0 0 66px #3f9c9666,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:100px;top:34px;width:200px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"200\" height=\"40\" fill=\"none\" stroke=\"#3f9c96\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H74.0M126.0 34H200M40.0 34c10 0 10-8 18-8M160.0 34c-10 0-10-8-18-8M100.0 6v28M100.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M91.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:100px;bottom:34px;width:200px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"200\" height=\"40\" fill=\"none\" stroke=\"#3f9c96\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H74.0M126.0 34H200M40.0 34c10 0 10-8 18-8M160.0 34c-10 0-10-8-18-8M100.0 6v28M100.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M91.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw6",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 5,
+   "props": {
+    "label": "词 免税店",
+    "x": 90,
+    "y": 1092.92,
+    "w": 400,
+    "h": 103.2,
+    "text": "{{w6}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#c4f1ea"
+    ],
+    "attach": "bw6",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ew6",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 5,
+   "props": {
+    "label": "英文 Duty-Free Shop",
+    "x": 90,
+    "y": 1203,
+    "w": 400,
+    "h": 30,
+    "text": "{{e6}}",
+    "size": 23,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#3f9c96",
+    "attach": "bw6"
+   }
+  },
+  {
+   "id": "hot",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5,
+   "props": {
+    "label": "点亮的大圆",
+    "x": 90,
+    "y": 960,
+    "w": 400,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#4fc4bd,#167a78);box-shadow:0 0 34px rgba(70,220,205,.45),inset 0 0 0 3px #8ff0e6,inset 0 0 66px #8ff0e666,0 14px 30px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;left:100px;top:34px;width:200px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"200\" height=\"40\" fill=\"none\" stroke=\"#8ff0e6\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H74.0M126.0 34H200M40.0 34c10 0 10-8 18-8M160.0 34c-10 0-10-8-18-8M100.0 6v28M100.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M91.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:100px;bottom:34px;width:200px;height:40px;transform:scaleY(-1)\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"200\" height=\"40\" fill=\"none\" stroke=\"#8ff0e6\" stroke-opacity=\"0.75\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H74.0M126.0 34H200M40.0 34c10 0 10-8 18-8M160.0 34c-10 0-10-8-18-8M100.0 6v28M100.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M91.0 14l9-10 9 10\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.22
+   }
+  },
+  {
+   "id": "hott",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 5,
+   "props": {
+    "label": "点亮的词",
+    "x": 90,
+    "y": 1093,
+    "w": 400,
+    "h": 103,
+    "text": "{{w6}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.22,
+    "grad": [
+     "#ffffff",
+     "#d6fffa"
+    ],
+    "attach": "hot",
+    "ls": 3
+   }
+  },
+  {
+   "id": "hote",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 5,
+   "props": {
+    "label": "点亮的英文",
+    "x": 90,
+    "y": 1203,
+    "w": 400,
+    "h": 30,
+    "text": "{{e6}}",
+    "size": 23,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.22,
+    "color": "#c9fff8",
+    "attach": "hot"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:14.513Z",
+ "no": 243,
+ "updatedAt": "2026-12-29T02:28:14.526Z"
+}

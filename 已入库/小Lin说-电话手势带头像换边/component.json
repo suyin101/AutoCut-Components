@@ -1,0 +1,207 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-电话手势带头像换边",
+ "name": "电话手势带头像换边",
+ "duration": 7.5,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "when": "复述电话、引荐或传话时，让观众一眼看出谁先联系谁、又转给谁。",
+ "avoid": "只有已知的联系顺序才能用，头像为实际当事人或明确标示的示意。",
+ "note": "有打电话手势的原口播，两到三张脱敏头像；头像贴纸分别放左右边肩外，按动作点换位置；素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射；left（原发话者）：caller → 组件结束；pip rect(90,650,210,210)；right（接话者）：receiver → relay；pip rect(780,650,210,210)；third（后续接话者）：relay → 组件结束；pip rect(780,650,210,210)。caller：讲谁先打电话，左侧白边头像先亮；receiver：念接话者，右侧头像出现；relay：说转给第三人，替换右侧头像并保留最初发话者。接实际行动或证据镜头。",
+ "call": {
+  "materials": [
+   "有打电话手势的原口播，两到三张脱敏头像；头像贴纸分别放左右边肩外，按动作点换位置",
+   "素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射",
+   "left（原发话者）：caller → 组件结束；pip rect(90,650,210,210)",
+   "right（接话者）：receiver → relay；pip rect(780,650,210,210)",
+   "third（后续接话者）：relay → 组件结束；pip rect(780,650,210,210)"
+  ],
+  "cues": [
+   {
+    "key": "caller",
+    "at": 0.7,
+    "trigger": "讲谁先打电话，左侧白边头像先亮"
+   },
+   {
+    "key": "receiver",
+    "at": 2.45,
+    "trigger": "念接话者，右侧头像出现"
+   },
+   {
+    "key": "relay",
+    "at": 4.85,
+    "trigger": "说转给第三人，替换右侧头像并保留最初发话者"
+   }
+  ],
+  "handoff": "接实际行动或证据镜头。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "callerName",
+   "receiverName",
+   "relayName"
+  ]
+ },
+ "slots": [
+  {
+   "key": "callerName",
+   "label": "发话者",
+   "value": "发话者",
+   "max": 5
+  },
+  {
+   "key": "receiverName",
+   "label": "接话者",
+   "value": "接话者",
+   "max": 5
+  },
+  {
+   "key": "relayName",
+   "label": "接手者",
+   "value": "接手者",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "left",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 7.5,
+   "props": {
+    "label": "素材位置 · 原发话者",
+    "x": 90,
+    "y": 650,
+    "w": 210,
+    "h": 210,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff;border-radius:105px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "right",
+   "type": "el",
+   "t0": 2.45,
+   "t1": 4.85,
+   "props": {
+    "label": "素材位置 · 接话者",
+    "x": 780,
+    "y": 650,
+    "w": 210,
+    "h": 210,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff;border-radius:105px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "third",
+   "type": "el",
+   "t0": 4.85,
+   "t1": 7.5,
+   "props": {
+    "label": "素材位置 · 后续接话者",
+    "x": 780,
+    "y": 650,
+    "w": 210,
+    "h": 210,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff;border-radius:105px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "callerName",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 7.5,
+   "props": {
+    "label": "callerName",
+    "x": 75,
+    "y": 866,
+    "w": 240,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{callerName}}",
+    "size": 44,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "receiverName",
+   "type": "tx",
+   "t0": 2.45,
+   "t1": 4.85,
+   "props": {
+    "label": "receiverName",
+    "x": 763,
+    "y": 866,
+    "w": 244,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{receiverName}}",
+    "size": 44,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "relayName",
+   "type": "tx",
+   "t0": 4.85,
+   "t1": 7.5,
+   "props": {
+    "label": "relayName",
+    "x": 763,
+    "y": 866,
+    "w": 244,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{relayName}}",
+    "size": 44,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.013Z",
+ "no": 186,
+ "updatedAt": "2026-12-28T07:21:32.024Z"
+}

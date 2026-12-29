@@ -1,0 +1,191 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-原机位转人体线框分两义",
+ "name": "原机位转人体线框分两义",
+ "duration": 6.6,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "解释实物由哪两个不同概念组成，先让观众认出物体，再在原位解释局部。",
+ "avoid": "线框应照实际物体结构调整；脑形示意用于解释概念，不声称是真实内部结构。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_机器人公司_20261225"
+ },
+ "note": "调用时按成片实际口播标锚点。outline（讲第一层概念时先压暗原机位，再描出正面轮廓和第一词）；brain（讲控制或判断的第二层概念时，头部线框和第二词亮起）；real（解释完两义时撤掉线框回实物或事实镜头）。回到实物做演示。",
+ "call": {
+  "materials": [
+   "正面实物录像、机身概念、头部或控制概念；套件里的机身与脑形为原创示意，可替换",
+   "原机位实物（realObject）从 组件开始 到 组件结束，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "outline",
+    "at": 1.17,
+    "trigger": "讲第一层概念时先压暗原机位，再描出正面轮廓和第一词"
+   },
+   {
+    "key": "brain",
+    "at": 3.28,
+    "trigger": "讲控制或判断的第二层概念时，头部线框和第二词亮起"
+   },
+   {
+    "key": "real",
+    "at": 5.37,
+    "trigger": "解释完两义时撤掉线框回实物或事实镜头"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "回到实物做演示。",
+  "requiredSlots": [
+   "physical",
+   "thinking"
+  ]
+ },
+ "slots": [
+  {
+   "key": "physical",
+   "label": "实物部分",
+   "value": "实物部分",
+   "max": 5
+  },
+  {
+   "key": "thinking",
+   "label": "控制部分",
+   "value": "控制部分",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "realObject",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 原机位实物",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 1.17,
+   "t1": 5.37,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "dim",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#111521bb;\"></div>"
+   }
+  },
+  {
+   "id": "body",
+   "type": "el",
+   "t0": 1.17,
+   "t1": 5.37,
+   "props": {
+    "x": 289,
+    "y": 746,
+    "w": 502,
+    "h": 490,
+    "label": "body",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 502 490\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.62\" d=\"M260 2q80 0 99 75h60l57 110 20 207-78 35-49-155-9 197H140l-17-197-55 155-65-37 21-206L79 77h61q22-75 120-75Z\" fill=\"none\" stroke=\"#c4d6f1\" stroke-width=\"8\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "brainOutline",
+   "type": "el",
+   "t0": 3.28,
+   "t1": 5.37,
+   "props": {
+    "x": 403,
+    "y": 537,
+    "w": 273,
+    "h": 273,
+    "label": "brainOutline",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 273 273\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"137\" cy=\"137\" r=\"127\" fill=\"#222c4255\" stroke=\"#dee8f6\" stroke-width=\"5\"/><path d=\"M45 141q-10-52 44-65 18-48 59-20 40-13 63 28 43 25 21 68 2 42-47 48-30 53-68 14-35 13-63-26-30-19-9-47ZM136 67v139m-49-91q25 9 22 37m77-58q-43 26-15 60m-94 19q29 17 41 49\" fill=\"none\" stroke=\"#bfd9f1\" stroke-width=\"5\" data-draw=\"0\" data-dur=\".55\"/></svg>"
+   }
+  },
+  {
+   "id": "physical",
+   "type": "tx",
+   "t0": 1.17,
+   "t1": 5.37,
+   "props": {
+    "x": 114,
+    "y": 796,
+    "w": 291,
+    "h": 120,
+    "label": "physical",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{physical}}",
+    "size": 54,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "thinking",
+   "type": "tx",
+   "t0": 3.28,
+   "t1": 5.37,
+   "props": {
+    "x": 692,
+    "y": 596,
+    "w": 284,
+    "h": 119,
+    "label": "thinking",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{thinking}}",
+    "size": 54,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.102Z",
+ "no": 209,
+ "updatedAt": "2026-12-28T07:22:01.115Z"
+}

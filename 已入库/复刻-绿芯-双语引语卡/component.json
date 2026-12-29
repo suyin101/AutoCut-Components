@@ -1,0 +1,176 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:08.147Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "保持中部暗横条，给上方人物画面留空间。两行引语分别入镜。 原片 04:31–04:33.5。对公众人物原话采用中间暗色引语条，优先保持人物脸部干净，引语中英文分两拍。",
+ "id": "复刻-绿芯-双语引语卡",
+ "name": "双语引语卡（大引号 + 中英原话） · 原片复刻",
+ "category": "金句引用",
+ "duration": 5,
+ "when": "引用某人的原话，尤其是外国人说的（「我说服了他们，这笔交易是我敲定的」I convinced them. I made the deal.）：这个人的照片 / 视频铺底，胸前压一块半透明暗卡，中文在上，英文原话在下",
+ "avoid": "中文最多两行、每行 16 个字（用换行分），英文最多 48 个字符。照片放「覆盖素材」铺满。卡在字幕上方，挡脸就往下挪",
+ "slots": [
+  {
+   "key": "cn",
+   "label": "中文原话",
+   "value": "我说服了他们（英伟达董事会）\n这笔交易是我敲定的",
+   "max": 34
+  },
+  {
+   "key": "en",
+   "label": "英文原话",
+   "value": "I convinced them. I made the deal.",
+   "max": 48
+  }
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 380,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#11101429,#0a0a0ce8 15% 85%,#1210162d);border-block:1px solid #f3e9d738;\"></div>",
+    "fx": "fade",
+    "label": "半透明暗卡"
+   }
+  },
+  {
+   "id": "q1",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 850,
+    "w": 110,
+    "h": 90,
+    "html": "<svg width=\"110\" height=\"90\" viewBox=\"0 0 110 90\" style=\"position:absolute;inset:0;\"><path d=\"M4 86V52Q4 14 42 4l5 12Q24 24 24 46h22v40ZM62 86V52Q62 14 100 4l5 12Q82 24 82 46h22v40Z\" fill=\"rgba(200,200,205,.55)\"/></svg>",
+    "fx": "pop",
+    "label": "左上引号"
+   }
+  },
+  {
+   "id": "cn",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "x": 130,
+    "y": 960,
+    "w": 820,
+    "h": 170,
+    "text": "{{cn}}",
+    "shadow": false,
+    "color": "{{c.text}}",
+    "font": "deyi",
+    "weight": 400,
+    "ls": "{{s.titleLs}}",
+    "size": 50,
+    "lh": 1.5,
+    "fx": "rise",
+    "label": "中文原话",
+    "fxd": 0.38
+   }
+  },
+  {
+   "id": "rule",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 5,
+   "props": {
+    "x": 240,
+    "y": 1160,
+    "w": 600,
+    "h": 2,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(255,255,255,.35)\" data-grow=\"0\" data-dur=\"0.5\"></div>",
+    "fx": "none",
+    "label": "细线"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 5,
+   "props": {
+    "x": 130,
+    "y": 1180,
+    "w": 820,
+    "h": 50,
+    "text": "{{en}}",
+    "shadow": false,
+    "color": "#c9ccd2",
+    "font": "num",
+    "weight": 400,
+    "ls": 1,
+    "size": 28,
+    "fx": "fade",
+    "label": "英文原话",
+    "fxd": 0.34
+   }
+  },
+  {
+   "id": "q2",
+   "type": "el",
+   "t0": 1,
+   "t1": 5,
+   "props": {
+    "x": 910,
+    "y": 1240,
+    "w": 110,
+    "h": 90,
+    "html": "<svg width=\"110\" height=\"90\" viewBox=\"0 0 110 90\" style=\"position:absolute;inset:0;transform:rotate(180deg)\"><path d=\"M4 86V52Q4 14 42 4l5 12Q24 24 24 46h22v40ZM62 86V52Q62 14 100 4l5 12Q82 24 82 46h22v40Z\" fill=\"rgba(200,200,205,.55)\"/></svg>",
+    "fx": "pop",
+    "label": "右下引号"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.013Z",
+ "originComponent": {
+  "id": "绿芯-双语引语卡",
+  "no": 82
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 141
+}

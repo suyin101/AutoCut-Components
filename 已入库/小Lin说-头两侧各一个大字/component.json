@@ -1,0 +1,175 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-头两侧各一个大字",
+ "name": "头两侧各一个大字",
+ "styled": false,
+ "duration": 2.4,
+ "when": "说到一个两字词要加重，但不想切走真人",
+ "avoid": "只能两个字；人的脸占画面一半以上时放不下，先把人物画面缩小",
+ "note": "左右各一个字，脸在中间。深蓝大字带一圈青色错位边",
+ "palette": {
+  "main": "#4a5aa6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "念到这个词"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b"
+  ],
+  "minHold": 1,
+  "handoff": "下一句开始前淡出"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边的字",
+   "value": "衰",
+   "max": 1
+  },
+  {
+   "key": "b",
+   "label": "右边的字",
+   "value": "老",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "as",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.4,
+   "props": {
+    "label": "青色错位边",
+    "x": 13,
+    "y": 447,
+    "w": 340,
+    "h": 400,
+    "text": "{{a}}",
+    "size": 310,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "color": "#8fdcf0",
+    "rot": -3,
+    "stroke": {
+     "color": "#8fdcf0",
+     "width": 5
+    }
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.4,
+   "props": {
+    "label": "大字",
+    "x": 20,
+    "y": 440,
+    "w": 340,
+    "h": 400,
+    "text": "{{a}}",
+    "size": 310,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "grad": [
+     "#4a5aa6",
+     "#262f6e"
+    ],
+    "rot": -3
+   }
+  },
+  {
+   "id": "bs",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 2.4,
+   "props": {
+    "label": "青色错位边",
+    "x": 713,
+    "y": 447,
+    "w": 340,
+    "h": 400,
+    "text": "{{b}}",
+    "size": 310,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "color": "#8fdcf0",
+    "rot": 3,
+    "stroke": {
+     "color": "#8fdcf0",
+     "width": 5
+    }
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 2.4,
+   "props": {
+    "label": "大字",
+    "x": 720,
+    "y": 440,
+    "w": 340,
+    "h": 400,
+    "text": "{{b}}",
+    "size": 310,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "grad": [
+     "#4a5aa6",
+     "#262f6e"
+    ],
+    "rot": 3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:17.583Z",
+ "no": 259,
+ "updatedAt": "2026-12-29T02:28:17.595Z"
+}

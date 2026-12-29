@@ -1,0 +1,800 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-大圆套小圆谁吞了谁",
+ "name": "大圆套小圆谁吞了谁",
+ "styled": false,
+ "duration": 6.4,
+ "when": "谁收了谁、花了多少；先说两件以前的，再说这次更大的一件",
+ "avoid": "正好三件，最后一件要最大；圆的大小是固定的，不按钱数变",
+ "note": "大圆先弹出来，被吞的小圆从里面升上来，底下挂价格；说到这一次，前两个缩小退到上面，更大的紫圆出来",
+ "palette": {
+  "main": "#9a3fd8"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a1",
+    "at": 0.2,
+    "trigger": "说第一件"
+   },
+   {
+    "key": "a2",
+    "at": 1.7,
+    "trigger": "说第二件"
+   },
+   {
+    "key": "a3",
+    "at": 3.95,
+    "trigger": "说「而这一次」"
+   }
+  ],
+  "requiredSlots": [
+   "a1",
+   "b1",
+   "v1",
+   "a2",
+   "b2",
+   "v2",
+   "a3",
+   "b3",
+   "v3"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，切回真人"
+ },
+ "slots": [
+  {
+   "key": "cur",
+   "label": "钱的符号",
+   "value": "$",
+   "max": 1
+  },
+  {
+   "key": "unit",
+   "label": "单位",
+   "value": "亿",
+   "max": 1
+  },
+  {
+   "key": "a1",
+   "label": "第1个大圆名字",
+   "value": "大公司",
+   "max": 4
+  },
+  {
+   "key": "b1",
+   "label": "第1个小圆名字",
+   "value": "老牌子",
+   "max": 4
+  },
+  {
+   "key": "v1",
+   "label": "第1个价格",
+   "value": "687",
+   "max": 4
+  },
+  {
+   "key": "a2",
+   "label": "第2个大圆名字",
+   "value": "富豪",
+   "max": 4
+  },
+  {
+   "key": "b2",
+   "label": "第2个小圆名字",
+   "value": "小网站",
+   "max": 4
+  },
+  {
+   "key": "v2",
+   "label": "第2个价格",
+   "value": "440",
+   "max": 4
+  },
+  {
+   "key": "a3",
+   "label": "第3个大圆名字",
+   "value": "这一家",
+   "max": 4
+  },
+  {
+   "key": "b3",
+   "label": "第3个小圆名字",
+   "value": "对手",
+   "max": 4
+  },
+  {
+   "key": "v3",
+   "label": "第3个价格",
+   "value": "1109",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.4,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "o1",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个大圆",
+    "x": 60,
+    "y": 480,
+    "w": 560,
+    "h": 560,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#2f7a35,#123a18 75%);box-shadow:inset 0 0 0 3px #7ad97a,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 3.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个大圆名字",
+    "x": 127.2,
+    "y": 552.8,
+    "w": 425.6,
+    "h": 89.60000000000001,
+    "text": "{{a1}}",
+    "size": 74,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f2f7ea",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 3.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "i1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个小圆",
+    "x": 163.6,
+    "y": 670.4000000000001,
+    "w": 352.8,
+    "h": 352.8,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#3fae45,#1f6a28 75%);box-shadow:inset 0 0 0 3px #7ad97a,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 2.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "b1",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个小圆名字",
+    "x": 173.6,
+    "y": 783.296,
+    "w": 332.8,
+    "h": 105.84,
+    "text": "{{b1}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4,
+    "color": "#ffffff",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 2.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个价格底",
+    "x": 190,
+    "y": 980,
+    "w": 300,
+    "h": 110,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,#101712,#050806);box-shadow:inset 0 0 0 3px #7ad97a,0 12px 26px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 2.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "v1",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个价格",
+    "x": 190,
+    "y": 980,
+    "w": 300,
+    "h": 110,
+    "text": "{{cur}}{{v1}}{{unit}}",
+    "size": 68,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#7ad97a"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 2.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "o2",
+   "type": "el",
+   "t0": 1.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个大圆",
+    "x": 650,
+    "y": 620,
+    "w": 380,
+    "h": 380,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#2c4c9c,#121f4a 75%);box-shadow:inset 0 0 0 3px #7f9cf0,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个大圆名字",
+    "x": 695.6,
+    "y": 669.4,
+    "w": 288.8,
+    "h": 60.800000000000004,
+    "text": "{{a2}}",
+    "size": 50,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f2f7ea",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.6,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "i2",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个小圆",
+    "x": 720.3,
+    "y": 749.2,
+    "w": 239.4,
+    "h": 239.4,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#3a6fd0,#1b3f8c 75%);box-shadow:inset 0 0 0 3px #7f9cf0,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "b2",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个小圆名字",
+    "x": 730.3,
+    "y": 825.808,
+    "w": 219.4,
+    "h": 71.82,
+    "text": "{{b2}}",
+    "size": 49,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4,
+    "color": "#ffffff",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个价格底",
+    "x": 738.2142857142857,
+    "y": 959.2857142857143,
+    "w": 203.57142857142858,
+    "h": 74.64285714285715,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,#101712,#050806);box-shadow:inset 0 0 0 3px #7f9cf0,0 12px 26px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "v2",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个价格",
+    "x": 738.2142857142857,
+    "y": 959.2857142857143,
+    "w": 203.57142857142858,
+    "h": 74.64285714285715,
+    "text": "{{cur}}{{v2}}{{unit}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#7f9cf0"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 2400,
+    "at": 1.1,
+    "dur": 0.7,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.52,
+     "x": 0,
+     "y": -325
+    }
+   }
+  },
+  {
+   "id": "o3",
+   "type": "el",
+   "t0": 3.95,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个大圆",
+    "x": 220,
+    "y": 690,
+    "w": 640,
+    "h": 640,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#6a2a9c,#2a0c48 75%);box-shadow:inset 0 0 0 3px #d59af5,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a3",
+   "type": "tx",
+   "t0": 3.95,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个大圆名字",
+    "x": 296.8,
+    "y": 773.2,
+    "w": 486.4,
+    "h": 102.4,
+    "text": "{{a3}}",
+    "size": 85,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f2f7ea",
+    "ls": 2
+   }
+  },
+  {
+   "id": "i3",
+   "type": "el",
+   "t0": 4.45,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个小圆",
+    "x": 338.4,
+    "y": 907.5999999999999,
+    "w": 403.2,
+    "h": 403.2,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 85%,#9a3fd8,#5a1a8c 75%);box-shadow:inset 0 0 0 3px #d59af5,inset 0 0 60px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "b3",
+   "type": "tx",
+   "t0": 4.45,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个小圆名字",
+    "x": 348.4,
+    "y": 1036.6239999999998,
+    "w": 383.2,
+    "h": 120.96,
+    "text": "{{b3}}",
+    "size": 82,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4,
+    "color": "#ffffff",
+    "ls": 2
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 4.45,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个价格底",
+    "x": 368.57142857142856,
+    "y": 1261.4285714285713,
+    "w": 342.85714285714283,
+    "h": 125.71428571428571,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,#101712,#050806);box-shadow:inset 0 0 0 3px #d59af5,0 12px 26px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "v3",
+   "type": "tx",
+   "t0": 4.45,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个价格",
+    "x": 368.57142857142856,
+    "y": 1261.4285714285713,
+    "w": 342.85714285714283,
+    "h": 125.71428571428571,
+    "text": "{{cur}}{{v3}}{{unit}}",
+    "size": 78,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#d59af5"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:12:04.904Z",
+ "no": 314,
+ "updatedAt": "2026-12-29T03:12:04.920Z"
+}

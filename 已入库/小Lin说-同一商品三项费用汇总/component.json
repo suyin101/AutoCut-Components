@@ -1,0 +1,629 @@
+{
+ "id": "小Lin说-同一商品三项费用汇总",
+ "name": "同一商品三项费用汇总",
+ "category": "关系流程",
+ "duration": 7.9,
+ "kind": "scene",
+ "format": 1,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#f6f5ee",
+  "ink": "#232f39",
+  "accent": "#f3e686",
+  "blue": "#86cdd6"
+ },
+ "when": "讲同一商品为什么贵、账单由什么组成或哪些附加成本需要相加。保持商品和费用位置不动。",
+ "avoid": "不可重复计算费用。币种、时点、税费口径必须一致，输入的合计应先算对。单一数字用数字揭示即可。",
+ "note": "素材：一件商品名称、三个费用名称与金额、合计和口径；内置无品牌商品示意和三条连线。如需展示真实商品，在该位置换已核对的商品图。动作：fee1（说到第一项费用时，从商品画线到该项）、fee2（引出第二项时，只打开第二张费用牌）、fee3（说明第三项，同时保留已有费用）、total（说到合计或结论，给三项共同阅读的数值）。交接：读完三项与合计，再回真人解释差异或比较另一种购买渠道。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "一件商品名称、三个费用名称与金额、合计和口径",
+   "内置无品牌商品示意和三条连线。如需展示真实商品，在该位置换已核对的商品图"
+  ],
+  "cues": [
+   {
+    "key": "fee1",
+    "at": 0.68,
+    "trigger": "说到第一项费用时，从商品画线到该项"
+   },
+   {
+    "key": "fee2",
+    "at": 2.14,
+    "trigger": "引出第二项时，只打开第二张费用牌"
+   },
+   {
+    "key": "fee3",
+    "at": 3.58,
+    "trigger": "说明第三项，同时保留已有费用"
+   },
+   {
+    "key": "total",
+    "at": 5.38,
+    "trigger": "说到合计或结论，给三项共同阅读的数值"
+   }
+  ],
+  "handoff": "读完三项与合计，再回真人解释差异或比较另一种购买渠道。",
+  "minHold": 1.15,
+  "requiredSlots": [
+   "title",
+   "kind0",
+   "fee0",
+   "kind1",
+   "fee1",
+   "kind2",
+   "fee2",
+   "productName",
+   "total",
+   "credit"
+  ]
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "账单说明",
+   "value": "这笔费用怎么算",
+   "max": 12
+  },
+  {
+   "key": "kind0",
+   "label": "费用名称 1",
+   "value": "费用甲",
+   "max": 5
+  },
+  {
+   "key": "fee0",
+   "label": "费用金额 1",
+   "value": "¥345",
+   "max": 8
+  },
+  {
+   "key": "kind1",
+   "label": "费用名称 2",
+   "value": "费用乙",
+   "max": 5
+  },
+  {
+   "key": "fee1",
+   "label": "费用金额 2",
+   "value": "¥160",
+   "max": 8
+  },
+  {
+   "key": "kind2",
+   "label": "费用名称 3",
+   "value": "费用丙",
+   "max": 5
+  },
+  {
+   "key": "fee2",
+   "label": "费用金额 3",
+   "value": "¥10",
+   "max": 8
+  },
+  {
+   "key": "productName",
+   "label": "商品名称",
+   "value": "同一件商品",
+   "max": 8
+  },
+  {
+   "key": "total",
+   "label": "费用合计",
+   "value": "合计 ¥515",
+   "max": 12
+  },
+  {
+   "key": "credit",
+   "label": "口径或来源",
+   "value": "示例金额 · 需同一口径",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.9,
+   "props": {
+    "label": "全幅底面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:radial-gradient(ellipse at 48% 42%,#1e222c,#07080b 75%);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.28,
+   "t1": 7.9,
+   "props": {
+    "label": "账单说明",
+    "x": 102,
+    "y": 325,
+    "w": 876,
+    "h": 94,
+    "text": "{{title}}",
+    "size": 64,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "card0",
+   "type": "el",
+   "t0": 0.18,
+   "t1": 7.9,
+   "props": {
+    "label": "固定费用卡 1",
+    "x": 116,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:2px solid #b5bbcf35;border-radius:14px;background:linear-gradient(155deg,#4c396c,#1a1b25);\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "active0",
+   "type": "el",
+   "t0": 0.68,
+   "t1": 1.62,
+   "props": {
+    "label": "本项短时点亮 1",
+    "x": 116,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:3px solid #f2df8a;border-radius:14px;background:#eee0862e;box-shadow:0 0 30px #efe17040;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "kind0",
+   "type": "tx",
+   "t0": 0.28,
+   "t1": 7.9,
+   "props": {
+    "label": "费用名称 1",
+    "x": 125,
+    "y": 581,
+    "w": 232,
+    "h": 138,
+    "text": "{{kind0}}",
+    "size": 53,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "stem0",
+   "type": "el",
+   "t0": 0.68,
+   "t1": 7.9,
+   "props": {
+    "label": "商品到费用的方向线 1",
+    "x": 221,
+    "y": 817,
+    "w": 170,
+    "h": 234,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 234\" width=\"100%\" height=\"100%\"><path data-draw=\"0\" data-dur=\".47\" d=\"M157 220Q79 130 29 8l-1 30m1-30l28 17\" fill=\"none\" stroke=\"#c5dae3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "amtBg0",
+   "type": "el",
+   "t0": 0.8800000000000001,
+   "t1": 7.9,
+   "props": {
+    "label": "读数小底 1",
+    "x": 131,
+    "y": 775,
+    "w": 219,
+    "h": 70,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:10px;background:#262b37;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "fee0",
+   "type": "tx",
+   "t0": 0.91,
+   "t1": 7.9,
+   "props": {
+    "label": "费用金额 1",
+    "x": 131,
+    "y": 769,
+    "w": 219,
+    "h": 84,
+    "text": "{{fee0}}",
+    "size": 63,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "card1",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 7.9,
+   "props": {
+    "label": "固定费用卡 2",
+    "x": 395,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:2px solid #b5bbcf35;border-radius:14px;background:linear-gradient(155deg,#324772,#1a1b25);\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "active1",
+   "type": "el",
+   "t0": 2.14,
+   "t1": 3.08,
+   "props": {
+    "label": "本项短时点亮 2",
+    "x": 395,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:3px solid #f2df8a;border-radius:14px;background:#eee0862e;box-shadow:0 0 30px #efe17040;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "kind1",
+   "type": "tx",
+   "t0": 0.35000000000000003,
+   "t1": 7.9,
+   "props": {
+    "label": "费用名称 2",
+    "x": 404,
+    "y": 581,
+    "w": 232,
+    "h": 138,
+    "text": "{{kind1}}",
+    "size": 53,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "stem1",
+   "type": "el",
+   "t0": 2.14,
+   "t1": 7.9,
+   "props": {
+    "label": "商品到费用的方向线 2",
+    "x": 500,
+    "y": 817,
+    "w": 170,
+    "h": 234,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 234\" width=\"100%\" height=\"100%\"><path data-draw=\"0\" data-dur=\".47\" d=\"M92 220Q79 130 29 8l-1 30m1-30l28 17\" fill=\"none\" stroke=\"#c5dae3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "amtBg1",
+   "type": "el",
+   "t0": 2.3400000000000003,
+   "t1": 7.9,
+   "props": {
+    "label": "读数小底 2",
+    "x": 410,
+    "y": 775,
+    "w": 219,
+    "h": 70,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:10px;background:#262b37;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "fee1",
+   "type": "tx",
+   "t0": 2.37,
+   "t1": 7.9,
+   "props": {
+    "label": "费用金额 2",
+    "x": 410,
+    "y": 769,
+    "w": 219,
+    "h": 84,
+    "text": "{{fee1}}",
+    "size": 63,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "card2",
+   "type": "el",
+   "t0": 0.32,
+   "t1": 7.9,
+   "props": {
+    "label": "固定费用卡 3",
+    "x": 674,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:2px solid #b5bbcf35;border-radius:14px;background:linear-gradient(155deg,#2c5e57,#1a1b25);\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "active2",
+   "type": "el",
+   "t0": 3.58,
+   "t1": 4.52,
+   "props": {
+    "label": "本项短时点亮 3",
+    "x": 674,
+    "y": 547,
+    "w": 251,
+    "h": 217,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:3px solid #f2df8a;border-radius:14px;background:#eee0862e;box-shadow:0 0 30px #efe17040;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "kind2",
+   "type": "tx",
+   "t0": 0.42000000000000004,
+   "t1": 7.9,
+   "props": {
+    "label": "费用名称 3",
+    "x": 683,
+    "y": 581,
+    "w": 232,
+    "h": 138,
+    "text": "{{kind2}}",
+    "size": 53,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "stem2",
+   "type": "el",
+   "t0": 3.58,
+   "t1": 7.9,
+   "props": {
+    "label": "商品到费用的方向线 3",
+    "x": 779,
+    "y": 817,
+    "w": 170,
+    "h": 234,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 234\" width=\"100%\" height=\"100%\"><path data-draw=\"0\" data-dur=\".47\" d=\"M12 220Q79 130 29 8l-1 30m1-30l28 17\" fill=\"none\" stroke=\"#c5dae3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "amtBg2",
+   "type": "el",
+   "t0": 3.7800000000000002,
+   "t1": 7.9,
+   "props": {
+    "label": "读数小底 3",
+    "x": 689,
+    "y": 775,
+    "w": 219,
+    "h": 70,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:10px;background:#262b37;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "fee2",
+   "type": "tx",
+   "t0": 3.81,
+   "t1": 7.9,
+   "props": {
+    "label": "费用金额 3",
+    "x": 689,
+    "y": 769,
+    "w": 219,
+    "h": 84,
+    "text": "{{fee2}}",
+    "size": 63,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "product",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 7.9,
+   "props": {
+    "label": "通用商品示意",
+    "x": 383,
+    "y": 1019,
+    "w": 292,
+    "h": 223,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 223\" width=\"100%\" height=\"100%\"><defs><linearGradient id=\"feeJar\"><stop stop-color=\"#a7b0b5\"/><stop offset=\".23\" stop-color=\"#fffdfa\"/><stop offset=\".72\" stop-color=\"#e5dfd2\"/><stop offset=\"1\" stop-color=\"#a7adb0\"/></linearGradient></defs><rect x=\"26\" y=\"52\" width=\"240\" height=\"157\" rx=\"41\" fill=\"url(#feeJar)\"/><rect x=\"35\" y=\"26\" width=\"222\" height=\"54\" rx=\"15\" fill=\"#e9ebeb\" stroke=\"#adb6ba\" stroke-width=\"4\"/><path d=\"M43 85h209\" stroke=\"#b7b8b1\" stroke-width=\"5\"/><rect x=\"57\" y=\"108\" width=\"178\" height=\"67\" rx=\"7\" fill=\"#bbaa79\"/><path d=\"M77 136h137m-122 17h106\" stroke=\"#e5d9b6\" stroke-width=\"5\"/></svg>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "productName",
+   "type": "tx",
+   "t0": 0.29,
+   "t1": 7.9,
+   "props": {
+    "label": "商品名称",
+    "x": 326,
+    "y": 1228,
+    "w": 417,
+    "h": 80,
+    "text": "{{productName}}",
+    "size": 45,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "totalBg",
+   "type": "el",
+   "t0": 5.38,
+   "t1": 7.9,
+   "props": {
+    "label": "合计读数背景",
+    "x": 213,
+    "y": 1345,
+    "w": 654,
+    "h": 132,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border:2px solid #d1bf70;border-radius:12px;background:linear-gradient(135deg,#2e3226,#1d2027);\"></div>",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "total",
+   "type": "tx",
+   "t0": 5.54,
+   "t1": 7.9,
+   "props": {
+    "label": "费用合计",
+    "x": 226,
+    "y": 1344,
+    "w": 628,
+    "h": 129,
+    "text": "{{total}}",
+    "size": 80,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "rise",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 7.9,
+   "props": {
+    "label": "口径或来源",
+    "x": 98,
+    "y": 1514,
+    "w": 884,
+    "h": 73,
+    "text": "{{credit}}",
+    "size": 37,
+    "color": "#9da8b8",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  }
+ ],
+ "no": 167,
+ "updatedAt": "2026-12-28T07:20:33.146Z"
+}

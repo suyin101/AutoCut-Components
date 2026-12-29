@@ -1,0 +1,171 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#468615",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:09:58.029Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "保留黑白抠像与绿色横条交错。抠像位置放自己的素材。 原片 00:00.5–00:02.5。灰白网点基底与黑白人物先出现，绿条随后扫过，竖排标题留在人物侧边。",
+ "id": "复刻-绿芯-撞色条开场",
+ "name": "撞色条开场（网点 + 主色横条 + 竖排大字） · 原片复刻",
+ "category": "开场钩子",
+ "duration": 4,
+ "when": "视频第一秒点题（「英伟达——最近到底怎么回事」）：主角照片铺满，压上一层网点，两条主色横条唰地横穿画面，左上竖排公司 / 人名大字",
+ "avoid": "大字最多 4 个字。照片放「覆盖素材」铺满，最好先在素材上调成黑白（原片是黑白网点照片 + 主色）。横条挡住脸就上下挪",
+ "slots": [
+  {
+   "key": "title",
+   "label": "竖排大字",
+   "value": "英伟达",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(#2224 1px,transparent 2px) 0 0/7px 7px,linear-gradient(140deg,#fafafa,#c8cbd0);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "dots",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#e4f1fc,#badcad);border:2px dashed #dfe8f5aa;border-radius:8px;\"><div style=\"position:absolute;inset:0;background:radial-gradient(rgba(0,0,0,.42) 30%,transparent 36%) 0 0/10px 10px;mix-blend-mode:multiply\"></div><div  style=\"inset:auto;left:0px;top:0px;width:1080px;height:1920px;border-radius:0px\"></div></div>",
+    "fx": "fade",
+    "label": "素材位置 · 网点（里面是素材位置）"
+   }
+  },
+  {
+   "id": "bar1",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 560,
+    "w": 1080,
+    "h": 92,
+    "html": "<div style=\"position:absolute;inset:0;background:{{c.accent}};opacity:.92\" data-grow=\"0.1\" data-dur=\"0.5\" data-from=\"left\"></div>",
+    "fx": "none",
+    "label": "长横条"
+   }
+  },
+  {
+   "id": "bar2",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 800,
+    "w": 420,
+    "h": 58,
+    "html": "<div style=\"position:absolute;inset:0;background:{{c.accent}};opacity:.92\" data-grow=\"0.3\" data-dur=\"0.45\" data-from=\"left\"></div>",
+    "fx": "none",
+    "label": "短横条"
+   }
+  },
+  {
+   "id": "speaker",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 4,
+   "props": {
+    "label": "素材位置 · 黑白抠像",
+    "x": 512,
+    "y": 525,
+    "w": 568,
+    "h": 990,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#282c34aa;border:2px dashed #dfe8f5aa;border-radius:0px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 4,
+   "props": {
+    "x": 352,
+    "y": 246,
+    "w": 193,
+    "h": 779,
+    "text": "{{title}}",
+    "shadow": false,
+    "color": "{{c.accent}}",
+    "font": "brush",
+    "weight": 400,
+    "size": 230,
+    "vertical": true,
+    "valign": "top",
+    "stroke": {
+     "color": "rgba(255,255,255,.85)",
+     "width": 6
+    },
+    "fx": "rise",
+    "label": "竖排大字",
+    "fxd": 0.32
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:06.961Z",
+ "originComponent": {
+  "id": "绿芯-撞色条开场",
+  "no": 76
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 135
+}

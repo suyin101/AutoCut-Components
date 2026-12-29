@@ -1,0 +1,423 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-往下追出两个原因",
+ "name": "往下追出两个原因",
+ "styled": false,
+ "duration": 5.6,
+ "when": "这个问题是怎么来的？一个是……，另一个是……",
+ "avoid": "两个原因加成一个结果的用两头夹击；每个原因最多 3 个字",
+ "note": "上面先摆问题，弹出「为什么」，虚线岔成两路，说到哪个原因哪团光亮起来",
+ "palette": {
+  "main": "#ffd98a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "q",
+    "at": 0.1,
+    "trigger": "说到这个问题"
+   },
+   {
+    "key": "why",
+    "at": 0.9,
+    "trigger": "问「为什么」"
+   },
+   {
+    "key": "k1",
+    "at": 1.7,
+    "trigger": "说第一个原因"
+   },
+   {
+    "key": "k2",
+    "at": 2.9,
+    "trigger": "说第二个原因"
+   }
+  ],
+  "requiredSlots": [
+   "q",
+   "qe",
+   "why",
+   "k1",
+   "e1",
+   "k2",
+   "e2"
+  ],
+  "minHold": 1.8,
+  "handoff": "展开其中一个原因"
+ },
+ "slots": [
+  {
+   "key": "q",
+   "label": "问题",
+   "value": "通货膨胀",
+   "max": 4
+  },
+  {
+   "key": "qe",
+   "label": "问题英文",
+   "value": "Inflation",
+   "max": 20
+  },
+  {
+   "key": "why",
+   "label": "中间小牌",
+   "value": "为什么",
+   "max": 4
+  },
+  {
+   "key": "k1",
+   "label": "第1个原因",
+   "value": "油价",
+   "max": 3
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Oil Prices",
+   "max": 22
+  },
+  {
+   "key": "k2",
+   "label": "第2个原因",
+   "value": "AI",
+   "max": 3
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Data Centers",
+   "max": 22
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "c",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.6,
+   "props": {
+    "label": "上面的问题卡",
+    "x": 330,
+    "y": 290,
+    "w": 420,
+    "h": 250,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,#7b2540,#451425);box-shadow:inset 0 0 0 2.5px rgba(238,222,190,.5),0 16px 36px rgba(0,0,0,.5)\"></div><svg style=\"position:absolute;inset:0\" width=\"420\" height=\"250\" fill=\"none\" stroke=\"rgba(238,222,190,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M382 12H408V38M12 212V238H38M382 238H408V212\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "q",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.6,
+   "props": {
+    "label": "问题",
+    "x": 330,
+    "y": 325,
+    "w": 420,
+    "h": 120,
+    "text": "{{q}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f4e6d2",
+    "ls": 2,
+    "attach": "c"
+   }
+  },
+  {
+   "id": "qe",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.6,
+   "props": {
+    "label": "问题英文",
+    "x": 330,
+    "y": 446,
+    "w": 420,
+    "h": 40,
+    "text": "{{qe}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#c79aa2",
+    "attach": "c"
+   }
+  },
+  {
+   "id": "a0",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 5.6,
+   "props": {
+    "label": "往下的虚线",
+    "x": 515,
+    "y": 545,
+    "w": 50,
+    "h": 80,
+    "html": "<svg width=\"50\" height=\"80\" viewBox=\"0 0 50 80\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M25 4V50\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M8 48h34L25 76z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 5.6,
+   "props": {
+    "label": "为什么小牌",
+    "x": 420,
+    "y": 630,
+    "w": 240,
+    "h": 90,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:45px;background:linear-gradient(180deg,#eef0e6,#b9bcae);box-shadow:0 10px 24px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "why",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 5.6,
+   "props": {
+    "label": "为什么",
+    "x": 420,
+    "y": 630,
+    "w": 240,
+    "h": 90,
+    "text": "{{why}}",
+    "size": 48,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#3a3d33",
+    "attach": "w"
+   }
+  },
+  {
+   "id": "f1",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5.6,
+   "props": {
+    "label": "左边岔路",
+    "x": 290,
+    "y": 720,
+    "w": 250,
+    "h": 130,
+    "html": "<svg width=\"250\" height=\"130\" viewBox=\"0 0 250 130\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M230 4V50H25V94\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M8 92h34L25 122z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "f2",
+   "type": "el",
+   "t0": 2.7,
+   "t1": 5.6,
+   "props": {
+    "label": "右边岔路",
+    "x": 540,
+    "y": 720,
+    "w": 250,
+    "h": 130,
+    "html": "<svg width=\"250\" height=\"130\" viewBox=\"0 0 250 130\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M20 4V50H225V94\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M208 92h34L225 122z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "o1",
+   "type": "el",
+   "t0": 1.7,
+   "t1": 5.6,
+   "props": {
+    "label": "第1团光徽",
+    "x": 110,
+    "y": 850,
+    "w": 410,
+    "h": 410,
+    "html": "<div style=\"position:absolute;inset:12px;border-radius:50%;background:radial-gradient(circle,#3a2508 45%,#c98a2a55 68%,transparent 72%);box-shadow:0 0 46px #ffd98a66\"></div><svg width=\"410\" height=\"410\" viewBox=\"0 0 410 410\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"205\" cy=\"205\" r=\"138\" fill=\"#3a2508\" fill-opacity=\".85\" stroke=\"#ffd98a\" stroke-width=\"3\"/><path d=\"M96 120l16-16 16 16M96 135l16-16 16 16\" stroke=\"#ffb27a\" stroke-opacity=\".85\" stroke-width=\"6\" fill=\"none\"/><path d=\"M284 110l16-16 16 16M284 125l16-16 16 16\" stroke=\"#ffb27a\" stroke-opacity=\".85\" stroke-width=\"6\" fill=\"none\"/><path d=\"M252 64l16-16 16 16M252 79l16-16 16 16\" stroke=\"#ffb27a\" stroke-opacity=\".85\" stroke-width=\"6\" fill=\"none\"/><path d=\"M130 74l16-16 16 16M130 89l16-16 16 16\" stroke=\"#ffb27a\" stroke-opacity=\".85\" stroke-width=\"6\" fill=\"none\"/><path d=\"M272 350L278 363\" stroke=\"#ffd98a\" stroke-opacity=\"0.92\" stroke-width=\"4\"/><path d=\"M54 211L37 211\" stroke=\"#c98a2a\" stroke-opacity=\"0.47\" stroke-width=\"4\"/><path d=\"M318 308L336 325\" stroke=\"#ffd98a\" stroke-opacity=\"0.87\" stroke-width=\"2\"/><path d=\"M272 325L279 338\" stroke=\"#ffffff\" stroke-opacity=\"0.47\" stroke-width=\"4\"/><path d=\"M333 102L347 90\" stroke=\"#ffffff\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M124 328L110 349\" stroke=\"#c98a2a\" stroke-opacity=\"0.67\" stroke-width=\"4\"/><path d=\"M79 142L67 137\" stroke=\"#ffffff\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M175 357L171 375\" stroke=\"#c98a2a\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M242 73L248 52\" stroke=\"#c98a2a\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M73 221L50 224\" stroke=\"#ffffff\" stroke-opacity=\"0.51\" stroke-width=\"3\"/><path d=\"M247 42L253 21\" stroke=\"#c98a2a\" stroke-opacity=\"0.40\" stroke-width=\"2\"/><path d=\"M55 226L43 228\" stroke=\"#ffd98a\" stroke-opacity=\"0.68\" stroke-width=\"2\"/><path d=\"M356 137L370 130\" stroke=\"#ffffff\" stroke-opacity=\"0.84\" stroke-width=\"4\"/><path d=\"M212 77L213 47\" stroke=\"#ffffff\" stroke-opacity=\"0.86\" stroke-width=\"2\"/><path d=\"M39 228L29 229\" stroke=\"#c98a2a\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M76 303L69 308\" stroke=\"#c98a2a\" stroke-opacity=\"0.79\" stroke-width=\"4\"/><path d=\"M162 332L153 360\" stroke=\"#ffffff\" stroke-opacity=\"0.87\" stroke-width=\"4\"/><path d=\"M59 281L40 291\" stroke=\"#ffffff\" stroke-opacity=\"0.88\" stroke-width=\"2\"/><path d=\"M51 191L34 189\" stroke=\"#ffd98a\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M224 58L226 42\" stroke=\"#ffffff\" stroke-opacity=\"0.69\" stroke-width=\"3\"/><path d=\"M292 61L305 39\" stroke=\"#ffd98a\" stroke-opacity=\"0.45\" stroke-width=\"2\"/><path d=\"M362 162L375 159\" stroke=\"#ffd98a\" stroke-opacity=\"0.82\" stroke-width=\"2\"/><path d=\"M354 135L375 125\" stroke=\"#ffffff\" stroke-opacity=\"0.44\" stroke-width=\"2\"/><path d=\"M195 336L193 362\" stroke=\"#ffffff\" stroke-opacity=\"0.95\" stroke-width=\"2\"/><path d=\"M302 309L316 324\" stroke=\"#ffd98a\" stroke-opacity=\"0.56\" stroke-width=\"2\"/><path d=\"M67 101L48 87\" stroke=\"#c98a2a\" stroke-opacity=\"0.77\" stroke-width=\"4\"/><path d=\"M76 288L57 300\" stroke=\"#c98a2a\" stroke-opacity=\"0.91\" stroke-width=\"4\"/><path d=\"M340 245L352 248\" stroke=\"#ffd98a\" stroke-opacity=\"0.52\" stroke-width=\"3\"/><path d=\"M310 326L321 339\" stroke=\"#ffd98a\" stroke-opacity=\"0.80\" stroke-width=\"3\"/><path d=\"M277 84L290 62\" stroke=\"#c98a2a\" stroke-opacity=\"0.67\" stroke-width=\"2\"/><path d=\"M231 334L234 351\" stroke=\"#c98a2a\" stroke-opacity=\"0.45\" stroke-width=\"4\"/><path d=\"M326 286L342 296\" stroke=\"#ffffff\" stroke-opacity=\"0.64\" stroke-width=\"4\"/><path d=\"M231 38L234 16\" stroke=\"#c98a2a\" stroke-opacity=\"0.80\" stroke-width=\"4\"/><path d=\"M101 67L94 59\" stroke=\"#ffd98a\" stroke-opacity=\"0.36\" stroke-width=\"3\"/><path d=\"M128 82L124 75\" stroke=\"#ffd98a\" stroke-opacity=\"0.52\" stroke-width=\"2\"/><path d=\"M48 166L34 163\" stroke=\"#ffd98a\" stroke-opacity=\"0.49\" stroke-width=\"4\"/><path d=\"M83 248L68 253\" stroke=\"#ffffff\" stroke-opacity=\"0.66\" stroke-width=\"3\"/><path d=\"M58 292L40 303\" stroke=\"#ffffff\" stroke-opacity=\"0.51\" stroke-width=\"2\"/><path d=\"M45 179L31 176\" stroke=\"#ffd98a\" stroke-opacity=\"0.72\" stroke-width=\"3\"/><path d=\"M255 52L262 30\" stroke=\"#ffffff\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M105 89L87 69\" stroke=\"#ffd98a\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><path d=\"M344 199L360 198\" stroke=\"#ffffff\" stroke-opacity=\"0.87\" stroke-width=\"2\"/><path d=\"M54 250L37 255\" stroke=\"#ffffff\" stroke-opacity=\"0.77\" stroke-width=\"3\"/><path d=\"M69 222L53 225\" stroke=\"#ffffff\" stroke-opacity=\"0.51\" stroke-width=\"3\"/><path d=\"M303 313L317 329\" stroke=\"#ffffff\" stroke-opacity=\"0.91\" stroke-width=\"4\"/><path d=\"M72 159L44 149\" stroke=\"#ffd98a\" stroke-opacity=\"0.37\" stroke-width=\"4\"/><path d=\"M203 47L203 19\" stroke=\"#ffd98a\" stroke-opacity=\"0.58\" stroke-width=\"2\"/><path d=\"M31 213L16 213\" stroke=\"#ffd98a\" stroke-opacity=\"0.64\" stroke-width=\"2\"/><path d=\"M300 109L310 99\" stroke=\"#c98a2a\" stroke-opacity=\"0.56\" stroke-width=\"2\"/><path d=\"M330 146L340 141\" stroke=\"#ffd98a\" stroke-opacity=\"0.72\" stroke-width=\"3\"/><path d=\"M258 78L266 59\" stroke=\"#ffd98a\" stroke-opacity=\"0.69\" stroke-width=\"3\"/><path d=\"M327 159L348 151\" stroke=\"#ffffff\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><path d=\"M151 72L144 53\" stroke=\"#ffffff\" stroke-opacity=\"0.85\" stroke-width=\"3\"/><path d=\"M295 96L305 85\" stroke=\"#c98a2a\" stroke-opacity=\"0.57\" stroke-width=\"3\"/><path d=\"M103 320L98 327\" stroke=\"#c98a2a\" stroke-opacity=\"0.44\" stroke-width=\"2\"/><path d=\"M66 213L53 214\" stroke=\"#ffd98a\" stroke-opacity=\"0.64\" stroke-width=\"3\"/><path d=\"M154 342L144 369\" stroke=\"#c98a2a\" stroke-opacity=\"0.90\" stroke-width=\"3\"/><path d=\"M154 337L151 344\" stroke=\"#c98a2a\" stroke-opacity=\"0.95\" stroke-width=\"2\"/><path d=\"M212 45L213 21\" stroke=\"#ffd98a\" stroke-opacity=\"0.66\" stroke-width=\"2\"/><path d=\"M293 90L308 70\" stroke=\"#c98a2a\" stroke-opacity=\"0.80\" stroke-width=\"2\"/><path d=\"M69 284L50 295\" stroke=\"#c98a2a\" stroke-opacity=\"0.64\" stroke-width=\"4\"/><path d=\"M259 371L266 392\" stroke=\"#c98a2a\" stroke-opacity=\"0.68\" stroke-width=\"4\"/><path d=\"M336 109L355 95\" stroke=\"#ffd98a\" stroke-opacity=\"0.48\" stroke-width=\"4\"/><path d=\"M61 192L49 191\" stroke=\"#c98a2a\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M319 100L336 84\" stroke=\"#ffffff\" stroke-opacity=\"0.46\" stroke-width=\"2\"/><path d=\"M331 234L356 240\" stroke=\"#c98a2a\" stroke-opacity=\"0.81\" stroke-width=\"3\"/><path d=\"M65 147L49 141\" stroke=\"#c98a2a\" stroke-opacity=\"0.84\" stroke-width=\"2\"/><path d=\"M108 101L88 80\" stroke=\"#ffd98a\" stroke-opacity=\"0.88\" stroke-width=\"3\"/><path d=\"M96 278L82 287\" stroke=\"#c98a2a\" stroke-opacity=\"0.55\" stroke-width=\"4\"/><path d=\"M250 366L252 373\" stroke=\"#ffd98a\" stroke-opacity=\"0.82\" stroke-width=\"4\"/><path d=\"M347 137L356 133\" stroke=\"#ffffff\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M304 313L316 327\" stroke=\"#ffffff\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M74 91L62 81\" stroke=\"#c98a2a\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M326 119L332 115\" stroke=\"#c98a2a\" stroke-opacity=\"0.87\" stroke-width=\"3\"/><path d=\"M319 118L333 108\" stroke=\"#ffffff\" stroke-opacity=\"0.63\" stroke-width=\"3\"/><path d=\"M334 287L344 293\" stroke=\"#ffd98a\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M183 374L180 395\" stroke=\"#c98a2a\" stroke-opacity=\"0.95\" stroke-width=\"2\"/><path d=\"M370 233L377 234\" stroke=\"#c98a2a\" stroke-opacity=\"0.55\" stroke-width=\"3\"/><path d=\"M57 246L30 254\" stroke=\"#c98a2a\" stroke-opacity=\"0.85\" stroke-width=\"4\"/><path d=\"M326 273L344 283\" stroke=\"#ffd98a\" stroke-opacity=\"0.94\" stroke-width=\"3\"/><path d=\"M352 162L363 158\" stroke=\"#ffd98a\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M212 47L213 31\" stroke=\"#ffd98a\" stroke-opacity=\"0.65\" stroke-width=\"4\"/><path d=\"M321 313L337 328\" stroke=\"#ffd98a\" stroke-opacity=\"0.54\" stroke-width=\"2\"/><path d=\"M72 167L62 164\" stroke=\"#ffd98a\" stroke-opacity=\"0.91\" stroke-width=\"3\"/><path d=\"M57 240L34 245\" stroke=\"#ffd98a\" stroke-opacity=\"0.44\" stroke-width=\"3\"/><path d=\"M346 193L368 191\" stroke=\"#ffd98a\" stroke-opacity=\"0.72\" stroke-width=\"3\"/><path d=\"M61 182L40 179\" stroke=\"#ffffff\" stroke-opacity=\"0.63\" stroke-width=\"3\"/><path d=\"M106 341L97 355\" stroke=\"#c98a2a\" stroke-opacity=\"0.81\" stroke-width=\"3\"/><path d=\"M339 225L358 227\" stroke=\"#ffd98a\" stroke-opacity=\"0.65\" stroke-width=\"3\"/><path d=\"M80 267L58 278\" stroke=\"#c98a2a\" stroke-opacity=\"0.77\" stroke-width=\"2\"/><path d=\"M360 250L377 255\" stroke=\"#ffffff\" stroke-opacity=\"0.61\" stroke-width=\"4\"/><path d=\"M102 307L88 321\" stroke=\"#ffffff\" stroke-opacity=\"0.93\" stroke-width=\"3\"/><path d=\"M288 87L296 76\" stroke=\"#ffd98a\" stroke-opacity=\"0.68\" stroke-width=\"4\"/><path d=\"M316 320L330 335\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"2\"/><path d=\"M306 109L316 99\" stroke=\"#ffd98a\" stroke-opacity=\"0.86\" stroke-width=\"4\"/><path d=\"M275 76L289 52\" stroke=\"#ffd98a\" stroke-opacity=\"0.74\" stroke-width=\"2\"/><path d=\"M282 312L297 332\" stroke=\"#c98a2a\" stroke-opacity=\"0.71\" stroke-width=\"4\"/><path d=\"M107 305L96 316\" stroke=\"#ffffff\" stroke-opacity=\"0.38\" stroke-width=\"2\"/><path d=\"M198 356L197 374\" stroke=\"#c98a2a\" stroke-opacity=\"0.60\" stroke-width=\"3\"/><path d=\"M349 166L376 159\" stroke=\"#c98a2a\" stroke-opacity=\"0.67\" stroke-width=\"3\"/><path d=\"M200 53L199 34\" stroke=\"#ffd98a\" stroke-opacity=\"0.81\" stroke-width=\"4\"/><path d=\"M262 339L270 360\" stroke=\"#ffd98a\" stroke-opacity=\"0.85\" stroke-width=\"4\"/><path d=\"M256 330L267 357\" stroke=\"#ffd98a\" stroke-opacity=\"0.78\" stroke-width=\"2\"/><path d=\"M318 121L324 117\" stroke=\"#c98a2a\" stroke-opacity=\"0.50\" stroke-width=\"4\"/><path d=\"M286 70L301 45\" stroke=\"#c98a2a\" stroke-opacity=\"0.36\" stroke-width=\"2\"/><path d=\"M338 179L351 176\" stroke=\"#c98a2a\" stroke-opacity=\"0.71\" stroke-width=\"2\"/><path d=\"M305 95L322 76\" stroke=\"#ffd98a\" stroke-opacity=\"0.87\" stroke-width=\"4\"/><path d=\"M61 116L40 103\" stroke=\"#c98a2a\" stroke-opacity=\"0.61\" stroke-width=\"2\"/><path d=\"M302 68L309 58\" stroke=\"#c98a2a\" stroke-opacity=\"0.88\" stroke-width=\"3\"/><path d=\"M214 61L215 39\" stroke=\"#ffd98a\" stroke-opacity=\"0.38\" stroke-width=\"4\"/><path d=\"M130 79L121 64\" stroke=\"#ffffff\" stroke-opacity=\"0.84\" stroke-width=\"4\"/><path d=\"M297 304L303 310\" stroke=\"#ffffff\" stroke-opacity=\"0.95\" stroke-width=\"4\"/><path d=\"M331 318L349 335\" stroke=\"#c98a2a\" stroke-opacity=\"0.94\" stroke-width=\"3\"/><path d=\"M350 288L365 297\" stroke=\"#ffffff\" stroke-opacity=\"0.60\" stroke-width=\"3\"/><path d=\"M238 336L242 352\" stroke=\"#ffffff\" stroke-opacity=\"0.74\" stroke-width=\"3\"/><path d=\"M91 322L77 337\" stroke=\"#c98a2a\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M64 171L48 168\" stroke=\"#c98a2a\" stroke-opacity=\"0.70\" stroke-width=\"4\"/><path d=\"M329 99L346 85\" stroke=\"#ffd98a\" stroke-opacity=\"0.37\" stroke-width=\"4\"/><path d=\"M372 225L400 228\" stroke=\"#c98a2a\" stroke-opacity=\"0.83\" stroke-width=\"3\"/><path d=\"M272 347L275 352\" stroke=\"#c98a2a\" stroke-opacity=\"0.53\" stroke-width=\"4\"/><path d=\"M326 260L352 272\" stroke=\"#c98a2a\" stroke-opacity=\"0.63\" stroke-width=\"4\"/><path d=\"M370 231L398 236\" stroke=\"#ffffff\" stroke-opacity=\"0.69\" stroke-width=\"2\"/><path d=\"M288 103L293 98\" stroke=\"#ffffff\" stroke-opacity=\"0.85\" stroke-width=\"3\"/><path d=\"M126 329L121 336\" stroke=\"#ffffff\" stroke-opacity=\"0.59\" stroke-width=\"4\"/><path d=\"M330 281L349 292\" stroke=\"#ffffff\" stroke-opacity=\"0.65\" stroke-width=\"2\"/><path d=\"M99 119L85 107\" stroke=\"#ffd98a\" stroke-opacity=\"0.44\" stroke-width=\"3\"/><path d=\"M343 239L349 240\" stroke=\"#ffd98a\" stroke-opacity=\"0.91\" stroke-width=\"2\"/><path d=\"M33 223L7 226\" stroke=\"#ffffff\" stroke-opacity=\"0.95\" stroke-width=\"4\"/><path d=\"M368 197L375 197\" stroke=\"#ffd98a\" stroke-opacity=\"0.65\" stroke-width=\"3\"/><path d=\"M302 310L316 325\" stroke=\"#c98a2a\" stroke-opacity=\"0.55\" stroke-width=\"4\"/><path d=\"M104 122L92 113\" stroke=\"#ffd98a\" stroke-opacity=\"0.39\" stroke-width=\"4\"/><path d=\"M280 98L286 89\" stroke=\"#ffffff\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M236 73L238 66\" stroke=\"#ffffff\" stroke-opacity=\"0.81\" stroke-width=\"2\"/><path d=\"M77 219L64 221\" stroke=\"#ffd98a\" stroke-opacity=\"0.50\" stroke-width=\"2\"/><path d=\"M189 353L188 364\" stroke=\"#ffffff\" stroke-opacity=\"0.94\" stroke-width=\"2\"/><path d=\"M317 297L334 311\" stroke=\"#ffd98a\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M145 364L137 385\" stroke=\"#c98a2a\" stroke-opacity=\"0.60\" stroke-width=\"2\"/><path d=\"M49 178L25 174\" stroke=\"#ffffff\" stroke-opacity=\"0.46\" stroke-width=\"2\"/><path d=\"M67 204L39 203\" stroke=\"#ffffff\" stroke-opacity=\"0.67\" stroke-width=\"2\"/><path d=\"M164 360L158 382\" stroke=\"#ffd98a\" stroke-opacity=\"0.44\" stroke-width=\"3\"/><path d=\"M43 264L17 273\" stroke=\"#c98a2a\" stroke-opacity=\"0.69\" stroke-width=\"3\"/><path d=\"M171 38L165 10\" stroke=\"#ffffff\" stroke-opacity=\"0.55\" stroke-width=\"4\"/><path d=\"M241 366L245 379\" stroke=\"#ffd98a\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M296 84L309 66\" stroke=\"#c98a2a\" stroke-opacity=\"0.72\" stroke-width=\"4\"/><path d=\"M352 132L373 121\" stroke=\"#c98a2a\" stroke-opacity=\"0.39\" stroke-width=\"3\"/><path d=\"M339 172L346 170\" stroke=\"#c98a2a\" stroke-opacity=\"0.88\" stroke-width=\"4\"/><path d=\"M168 45L165 33\" stroke=\"#c98a2a\" stroke-opacity=\"0.41\" stroke-width=\"3\"/><path d=\"M71 233L59 236\" stroke=\"#ffd98a\" stroke-opacity=\"0.72\" stroke-width=\"2\"/><path d=\"M78 231L66 234\" stroke=\"#ffffff\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M178 335L175 351\" stroke=\"#ffffff\" stroke-opacity=\"0.47\" stroke-width=\"4\"/><path d=\"M147 86L135 62\" stroke=\"#ffd98a\" stroke-opacity=\"0.84\" stroke-width=\"2\"/><path d=\"M314 281L322 287\" stroke=\"#ffd98a\" stroke-opacity=\"0.76\" stroke-width=\"4\"/><path d=\"M93 112L71 93\" stroke=\"#ffffff\" stroke-opacity=\"0.79\" stroke-width=\"3\"/><path d=\"M255 67L258 59\" stroke=\"#ffffff\" stroke-opacity=\"0.70\" stroke-width=\"2\"/><path d=\"M149 81L143 70\" stroke=\"#ffd98a\" stroke-opacity=\"0.90\" stroke-width=\"2\"/><path d=\"M308 294L313 298\" stroke=\"#ffd98a\" stroke-opacity=\"0.78\" stroke-width=\"3\"/><path d=\"M356 236L371 238\" stroke=\"#ffffff\" stroke-opacity=\"0.41\" stroke-width=\"2\"/><path d=\"M339 202L364 202\" stroke=\"#ffffff\" stroke-opacity=\"0.52\" stroke-width=\"3\"/><path d=\"M216 48L217 35\" stroke=\"#ffffff\" stroke-opacity=\"0.79\" stroke-width=\"3\"/><path d=\"M92 114L76 101\" stroke=\"#c98a2a\" stroke-opacity=\"0.89\" stroke-width=\"2\"/><path d=\"M181 31L177 6\" stroke=\"#c98a2a\" stroke-opacity=\"0.88\" stroke-width=\"2\"/><path d=\"M286 332L294 343\" stroke=\"#ffd98a\" stroke-opacity=\"0.76\" stroke-width=\"3\"/><path d=\"M149 85L146 78\" stroke=\"#ffd98a\" stroke-opacity=\"0.41\" stroke-width=\"2\"/><path d=\"M86 128L80 124\" stroke=\"#ffffff\" stroke-opacity=\"0.68\" stroke-width=\"4\"/><path d=\"M178 40L175 19\" stroke=\"#c98a2a\" stroke-opacity=\"0.54\" stroke-width=\"2\"/><path d=\"M189 373L188 380\" stroke=\"#ffd98a\" stroke-opacity=\"0.44\" stroke-width=\"3\"/><path d=\"M274 45L283 24\" stroke=\"#c98a2a\" stroke-opacity=\"0.82\" stroke-width=\"4\"/><path d=\"M172 374L169 388\" stroke=\"#c98a2a\" stroke-opacity=\"0.82\" stroke-width=\"3\"/><path d=\"M191 363L188 392\" stroke=\"#ffffff\" stroke-opacity=\"0.44\" stroke-width=\"2\"/><path d=\"M366 232L385 236\" stroke=\"#c98a2a\" stroke-opacity=\"0.52\" stroke-width=\"4\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38
+   }
+  },
+  {
+   "id": "k1",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 5.6,
+   "props": {
+    "label": "第1个原因",
+    "x": 140,
+    "y": 980,
+    "w": 350,
+    "h": 130,
+    "text": "{{k1}}",
+    "size": 100,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38,
+    "metal": "gold",
+    "attach": "o1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 5.6,
+   "props": {
+    "label": "第1个英文",
+    "x": 170,
+    "y": 1106,
+    "w": 290,
+    "h": 32,
+    "text": "{{e1}}",
+    "size": 20,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38,
+    "color": "#f0ead8",
+    "attach": "o1"
+   }
+  },
+  {
+   "id": "o2",
+   "type": "el",
+   "t0": 2.9,
+   "t1": 5.6,
+   "props": {
+    "label": "第2团光徽",
+    "x": 560,
+    "y": 850,
+    "w": 410,
+    "h": 410,
+    "html": "<div style=\"position:absolute;inset:12px;border-radius:50%;background:radial-gradient(circle,#06213f 45%,#2a78d855 68%,transparent 72%);box-shadow:0 0 46px #6fd3ff66\"></div><svg width=\"410\" height=\"410\" viewBox=\"0 0 410 410\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"205\" cy=\"205\" r=\"138\" fill=\"#06213f\" fill-opacity=\".85\" stroke=\"#6fd3ff\" stroke-width=\"3\"/><path d=\"M243 205L323 205\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M242 215L319 236\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M238 224L307 264\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M232 232L288 288\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M224 238L264 307\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M215 242L236 319\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M205 243L205 323\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M195 242L174 319\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M186 238L146 307\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M178 232L122 288\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M172 224L103 264\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M168 215L91 236\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M167 205L87 205\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M168 195L91 174\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M172 186L103 146\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M178 178L122 122\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M186 172L146 103\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M195 168L174 91\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M205 167L205 87\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M215 168L236 91\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M224 172L264 103\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M232 178L288 122\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M238 186L307 146\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M242 195L319 174\" stroke=\"#6fd3ff\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M132 56L124 40\" stroke=\"#ffffff\" stroke-opacity=\"0.47\" stroke-width=\"3\"/><path d=\"M347 202L356 202\" stroke=\"#2a78d8\" stroke-opacity=\"0.41\" stroke-width=\"3\"/><path d=\"M139 330L135 337\" stroke=\"#2a78d8\" stroke-opacity=\"0.89\" stroke-width=\"2\"/><path d=\"M80 147L73 144\" stroke=\"#6fd3ff\" stroke-opacity=\"0.42\" stroke-width=\"3\"/><path d=\"M80 310L61 326\" stroke=\"#2a78d8\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M182 42L180 27\" stroke=\"#ffffff\" stroke-opacity=\"0.94\" stroke-width=\"4\"/><path d=\"M350 119L371 107\" stroke=\"#2a78d8\" stroke-opacity=\"0.49\" stroke-width=\"4\"/><path d=\"M87 143L77 138\" stroke=\"#6fd3ff\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M51 212L34 212\" stroke=\"#2a78d8\" stroke-opacity=\"0.89\" stroke-width=\"4\"/><path d=\"M315 308L328 321\" stroke=\"#2a78d8\" stroke-opacity=\"0.61\" stroke-width=\"4\"/><path d=\"M319 78L327 69\" stroke=\"#6fd3ff\" stroke-opacity=\"0.63\" stroke-width=\"3\"/><path d=\"M327 311L337 319\" stroke=\"#6fd3ff\" stroke-opacity=\"0.64\" stroke-width=\"3\"/><path d=\"M71 298L57 308\" stroke=\"#2a78d8\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M331 272L357 285\" stroke=\"#2a78d8\" stroke-opacity=\"0.41\" stroke-width=\"2\"/><path d=\"M58 234L30 240\" stroke=\"#6fd3ff\" stroke-opacity=\"0.61\" stroke-width=\"3\"/><path d=\"M324 266L339 274\" stroke=\"#2a78d8\" stroke-opacity=\"0.85\" stroke-width=\"2\"/><path d=\"M81 88L65 73\" stroke=\"#6fd3ff\" stroke-opacity=\"0.61\" stroke-width=\"4\"/><path d=\"M302 345L314 362\" stroke=\"#2a78d8\" stroke-opacity=\"0.92\" stroke-width=\"2\"/><path d=\"M63 139L37 127\" stroke=\"#6fd3ff\" stroke-opacity=\"0.51\" stroke-width=\"3\"/><path d=\"M358 267L378 275\" stroke=\"#6fd3ff\" stroke-opacity=\"0.39\" stroke-width=\"3\"/><path d=\"M43 181L34 179\" stroke=\"#2a78d8\" stroke-opacity=\"0.83\" stroke-width=\"3\"/><path d=\"M55 143L33 134\" stroke=\"#2a78d8\" stroke-opacity=\"0.73\" stroke-width=\"4\"/><path d=\"M49 176L29 173\" stroke=\"#2a78d8\" stroke-opacity=\"0.91\" stroke-width=\"2\"/><path d=\"M290 329L306 352\" stroke=\"#ffffff\" stroke-opacity=\"0.70\" stroke-width=\"2\"/><path d=\"M195 355L194 370\" stroke=\"#2a78d8\" stroke-opacity=\"0.55\" stroke-width=\"2\"/><path d=\"M46 262L19 272\" stroke=\"#6fd3ff\" stroke-opacity=\"0.73\" stroke-width=\"4\"/><path d=\"M60 178L53 177\" stroke=\"#2a78d8\" stroke-opacity=\"0.41\" stroke-width=\"3\"/><path d=\"M100 321L90 332\" stroke=\"#2a78d8\" stroke-opacity=\"0.51\" stroke-width=\"2\"/><path d=\"M350 184L379 180\" stroke=\"#6fd3ff\" stroke-opacity=\"0.63\" stroke-width=\"4\"/><path d=\"M52 151L35 144\" stroke=\"#6fd3ff\" stroke-opacity=\"0.70\" stroke-width=\"2\"/><path d=\"M176 73L173 60\" stroke=\"#ffffff\" stroke-opacity=\"0.79\" stroke-width=\"2\"/><path d=\"M182 338L180 351\" stroke=\"#ffffff\" stroke-opacity=\"0.86\" stroke-width=\"2\"/><path d=\"M339 271L357 279\" stroke=\"#ffffff\" stroke-opacity=\"0.48\" stroke-width=\"4\"/><path d=\"M240 48L243 37\" stroke=\"#2a78d8\" stroke-opacity=\"0.63\" stroke-width=\"4\"/><path d=\"M232 352L234 365\" stroke=\"#ffffff\" stroke-opacity=\"0.86\" stroke-width=\"3\"/><path d=\"M303 301L308 306\" stroke=\"#6fd3ff\" stroke-opacity=\"0.58\" stroke-width=\"3\"/><path d=\"M32 217L15 218\" stroke=\"#ffffff\" stroke-opacity=\"0.61\" stroke-width=\"4\"/><path d=\"M227 346L229 358\" stroke=\"#2a78d8\" stroke-opacity=\"0.60\" stroke-width=\"2\"/><path d=\"M152 76L146 61\" stroke=\"#ffffff\" stroke-opacity=\"0.71\" stroke-width=\"2\"/><path d=\"M178 350L174 370\" stroke=\"#ffffff\" stroke-opacity=\"0.75\" stroke-width=\"2\"/><path d=\"M193 37L191 9\" stroke=\"#2a78d8\" stroke-opacity=\"0.50\" stroke-width=\"2\"/><path d=\"M197 58L195 29\" stroke=\"#2a78d8\" stroke-opacity=\"0.83\" stroke-width=\"2\"/><path d=\"M328 289L333 292\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"3\"/><path d=\"M365 133L376 128\" stroke=\"#6fd3ff\" stroke-opacity=\"0.81\" stroke-width=\"4\"/><path d=\"M322 151L329 147\" stroke=\"#ffffff\" stroke-opacity=\"0.81\" stroke-width=\"2\"/><path d=\"M77 177L70 176\" stroke=\"#2a78d8\" stroke-opacity=\"0.76\" stroke-width=\"3\"/><path d=\"M105 309L85 329\" stroke=\"#6fd3ff\" stroke-opacity=\"0.93\" stroke-width=\"2\"/><path d=\"M371 252L380 254\" stroke=\"#2a78d8\" stroke-opacity=\"0.64\" stroke-width=\"3\"/><path d=\"M174 58L170 39\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"2\"/><path d=\"M338 234L362 239\" stroke=\"#2a78d8\" stroke-opacity=\"0.54\" stroke-width=\"2\"/><path d=\"M43 166L36 164\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"2\"/><path d=\"M121 56L116 47\" stroke=\"#ffffff\" stroke-opacity=\"0.58\" stroke-width=\"4\"/><path d=\"M43 169L33 167\" stroke=\"#6fd3ff\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><path d=\"M55 177L45 175\" stroke=\"#6fd3ff\" stroke-opacity=\"0.94\" stroke-width=\"4\"/><path d=\"M60 265L47 271\" stroke=\"#6fd3ff\" stroke-opacity=\"0.73\" stroke-width=\"4\"/><path d=\"M368 152L393 144\" stroke=\"#6fd3ff\" stroke-opacity=\"0.76\" stroke-width=\"3\"/><path d=\"M286 80L291 72\" stroke=\"#ffffff\" stroke-opacity=\"0.89\" stroke-width=\"2\"/><path d=\"M154 67L144 40\" stroke=\"#ffffff\" stroke-opacity=\"0.72\" stroke-width=\"4\"/><path d=\"M73 251L47 260\" stroke=\"#ffffff\" stroke-opacity=\"0.69\" stroke-width=\"3\"/><path d=\"M329 126L345 115\" stroke=\"#6fd3ff\" stroke-opacity=\"0.64\" stroke-width=\"4\"/><path d=\"M371 157L380 154\" stroke=\"#ffffff\" stroke-opacity=\"0.80\" stroke-width=\"4\"/><path d=\"M242 372L244 380\" stroke=\"#6fd3ff\" stroke-opacity=\"0.86\" stroke-width=\"4\"/><path d=\"M294 322L307 339\" stroke=\"#ffffff\" stroke-opacity=\"0.71\" stroke-width=\"3\"/><path d=\"M374 251L399 258\" stroke=\"#ffffff\" stroke-opacity=\"0.64\" stroke-width=\"3\"/><path d=\"M56 217L28 219\" stroke=\"#6fd3ff\" stroke-opacity=\"0.83\" stroke-width=\"3\"/><path d=\"M153 347L149 359\" stroke=\"#ffffff\" stroke-opacity=\"0.91\" stroke-width=\"3\"/><path d=\"M125 60L115 43\" stroke=\"#6fd3ff\" stroke-opacity=\"0.57\" stroke-width=\"2\"/><path d=\"M339 216L359 218\" stroke=\"#ffffff\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M108 336L91 359\" stroke=\"#ffffff\" stroke-opacity=\"0.57\" stroke-width=\"3\"/><path d=\"M79 289L59 302\" stroke=\"#6fd3ff\" stroke-opacity=\"0.80\" stroke-width=\"4\"/><path d=\"M117 321L111 329\" stroke=\"#6fd3ff\" stroke-opacity=\"0.89\" stroke-width=\"3\"/><path d=\"M54 189L44 188\" stroke=\"#2a78d8\" stroke-opacity=\"0.92\" stroke-width=\"4\"/><path d=\"M352 236L364 239\" stroke=\"#ffffff\" stroke-opacity=\"0.91\" stroke-width=\"4\"/><path d=\"M355 292L367 298\" stroke=\"#6fd3ff\" stroke-opacity=\"0.66\" stroke-width=\"4\"/><path d=\"M84 138L76 133\" stroke=\"#ffffff\" stroke-opacity=\"0.84\" stroke-width=\"3\"/><path d=\"M268 79L279 56\" stroke=\"#ffffff\" stroke-opacity=\"0.93\" stroke-width=\"2\"/><path d=\"M48 150L24 142\" stroke=\"#6fd3ff\" stroke-opacity=\"0.84\" stroke-width=\"4\"/><path d=\"M376 235L399 239\" stroke=\"#2a78d8\" stroke-opacity=\"0.70\" stroke-width=\"3\"/><path d=\"M329 97L347 81\" stroke=\"#2a78d8\" stroke-opacity=\"0.35\" stroke-width=\"3\"/><path d=\"M325 331L338 345\" stroke=\"#6fd3ff\" stroke-opacity=\"0.88\" stroke-width=\"2\"/><path d=\"M287 100L297 87\" stroke=\"#6fd3ff\" stroke-opacity=\"0.52\" stroke-width=\"3\"/><path d=\"M64 125L53 118\" stroke=\"#ffffff\" stroke-opacity=\"0.43\" stroke-width=\"2\"/><path d=\"M105 319L88 338\" stroke=\"#ffffff\" stroke-opacity=\"0.60\" stroke-width=\"3\"/><path d=\"M65 261L54 265\" stroke=\"#2a78d8\" stroke-opacity=\"0.52\" stroke-width=\"4\"/><path d=\"M288 85L296 73\" stroke=\"#6fd3ff\" stroke-opacity=\"0.76\" stroke-width=\"3\"/><path d=\"M46 245L37 248\" stroke=\"#6fd3ff\" stroke-opacity=\"0.51\" stroke-width=\"4\"/><path d=\"M344 157L367 150\" stroke=\"#2a78d8\" stroke-opacity=\"0.70\" stroke-width=\"2\"/><path d=\"M308 290L327 307\" stroke=\"#ffffff\" stroke-opacity=\"0.44\" stroke-width=\"4\"/><path d=\"M310 337L327 360\" stroke=\"#ffffff\" stroke-opacity=\"0.65\" stroke-width=\"3\"/><path d=\"M217 36L217 26\" stroke=\"#2a78d8\" stroke-opacity=\"0.65\" stroke-width=\"2\"/><path d=\"M75 175L50 169\" stroke=\"#ffffff\" stroke-opacity=\"0.43\" stroke-width=\"3\"/><path d=\"M370 201L399 200\" stroke=\"#ffffff\" stroke-opacity=\"0.91\" stroke-width=\"4\"/><path d=\"M149 85L141 69\" stroke=\"#ffffff\" stroke-opacity=\"0.47\" stroke-width=\"3\"/><path d=\"M68 162L40 153\" stroke=\"#2a78d8\" stroke-opacity=\"0.92\" stroke-width=\"3\"/><path d=\"M322 129L341 117\" stroke=\"#2a78d8\" stroke-opacity=\"0.67\" stroke-width=\"2\"/><path d=\"M363 203L379 203\" stroke=\"#2a78d8\" stroke-opacity=\"0.63\" stroke-width=\"4\"/><path d=\"M362 194L386 192\" stroke=\"#2a78d8\" stroke-opacity=\"0.42\" stroke-width=\"2\"/><path d=\"M46 216L23 218\" stroke=\"#6fd3ff\" stroke-opacity=\"0.74\" stroke-width=\"3\"/><path d=\"M124 304L115 314\" stroke=\"#2a78d8\" stroke-opacity=\"0.71\" stroke-width=\"3\"/><path d=\"M292 83L305 64\" stroke=\"#2a78d8\" stroke-opacity=\"0.42\" stroke-width=\"2\"/><path d=\"M46 261L29 267\" stroke=\"#2a78d8\" stroke-opacity=\"0.56\" stroke-width=\"3\"/><path d=\"M64 145L56 141\" stroke=\"#2a78d8\" stroke-opacity=\"0.48\" stroke-width=\"3\"/><path d=\"M278 90L283 81\" stroke=\"#6fd3ff\" stroke-opacity=\"0.83\" stroke-width=\"3\"/><path d=\"M79 277L72 281\" stroke=\"#6fd3ff\" stroke-opacity=\"0.57\" stroke-width=\"2\"/><path d=\"M61 113L48 105\" stroke=\"#6fd3ff\" stroke-opacity=\"0.53\" stroke-width=\"3\"/><path d=\"M340 294L346 297\" stroke=\"#ffffff\" stroke-opacity=\"0.62\" stroke-width=\"3\"/><path d=\"M336 310L355 325\" stroke=\"#6fd3ff\" stroke-opacity=\"0.40\" stroke-width=\"4\"/><path d=\"M262 370L265 379\" stroke=\"#6fd3ff\" stroke-opacity=\"0.68\" stroke-width=\"3\"/><path d=\"M45 144L23 136\" stroke=\"#ffffff\" stroke-opacity=\"0.64\" stroke-width=\"3\"/><path d=\"M361 225L369 226\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"4\"/><path d=\"M104 97L87 78\" stroke=\"#2a78d8\" stroke-opacity=\"0.77\" stroke-width=\"2\"/><path d=\"M191 33L190 26\" stroke=\"#ffffff\" stroke-opacity=\"0.71\" stroke-width=\"3\"/><path d=\"M169 375L164 396\" stroke=\"#2a78d8\" stroke-opacity=\"0.56\" stroke-width=\"2\"/><path d=\"M311 128L325 118\" stroke=\"#2a78d8\" stroke-opacity=\"0.78\" stroke-width=\"2\"/><path d=\"M242 348L249 377\" stroke=\"#2a78d8\" stroke-opacity=\"0.63\" stroke-width=\"4\"/><path d=\"M107 315L93 330\" stroke=\"#6fd3ff\" stroke-opacity=\"0.71\" stroke-width=\"2\"/><path d=\"M311 302L324 314\" stroke=\"#2a78d8\" stroke-opacity=\"0.43\" stroke-width=\"2\"/><path d=\"M307 113L328 94\" stroke=\"#2a78d8\" stroke-opacity=\"0.94\" stroke-width=\"3\"/><path d=\"M269 80L280 60\" stroke=\"#6fd3ff\" stroke-opacity=\"0.75\" stroke-width=\"4\"/><path d=\"M235 371L239 396\" stroke=\"#ffffff\" stroke-opacity=\"0.49\" stroke-width=\"2\"/><path d=\"M133 329L122 348\" stroke=\"#2a78d8\" stroke-opacity=\"0.58\" stroke-width=\"3\"/><path d=\"M261 351L270 376\" stroke=\"#ffffff\" stroke-opacity=\"0.87\" stroke-width=\"2\"/><path d=\"M163 342L159 356\" stroke=\"#6fd3ff\" stroke-opacity=\"0.41\" stroke-width=\"4\"/><path d=\"M269 81L277 66\" stroke=\"#ffffff\" stroke-opacity=\"0.61\" stroke-width=\"2\"/><path d=\"M230 44L231 38\" stroke=\"#6fd3ff\" stroke-opacity=\"0.79\" stroke-width=\"3\"/><path d=\"M320 78L337 59\" stroke=\"#2a78d8\" stroke-opacity=\"0.53\" stroke-width=\"2\"/><path d=\"M32 206L8 206\" stroke=\"#2a78d8\" stroke-opacity=\"0.35\" stroke-width=\"3\"/><path d=\"M213 366L213 380\" stroke=\"#ffffff\" stroke-opacity=\"0.43\" stroke-width=\"4\"/><path d=\"M169 347L162 374\" stroke=\"#ffffff\" stroke-opacity=\"0.71\" stroke-width=\"3\"/><path d=\"M94 269L78 278\" stroke=\"#ffffff\" stroke-opacity=\"0.78\" stroke-width=\"4\"/><path d=\"M83 153L76 150\" stroke=\"#6fd3ff\" stroke-opacity=\"0.68\" stroke-width=\"3\"/><path d=\"M62 169L42 164\" stroke=\"#6fd3ff\" stroke-opacity=\"0.56\" stroke-width=\"2\"/><path d=\"M272 337L281 356\" stroke=\"#6fd3ff\" stroke-opacity=\"0.55\" stroke-width=\"4\"/><path d=\"M352 276L358 279\" stroke=\"#2a78d8\" stroke-opacity=\"0.85\" stroke-width=\"3\"/><path d=\"M105 109L85 90\" stroke=\"#6fd3ff\" stroke-opacity=\"0.62\" stroke-width=\"3\"/><path d=\"M46 193L31 192\" stroke=\"#ffffff\" stroke-opacity=\"0.56\" stroke-width=\"2\"/><path d=\"M254 64L257 54\" stroke=\"#ffffff\" stroke-opacity=\"0.48\" stroke-width=\"3\"/><path d=\"M72 251L50 258\" stroke=\"#2a78d8\" stroke-opacity=\"0.52\" stroke-width=\"4\"/><path d=\"M302 335L318 356\" stroke=\"#2a78d8\" stroke-opacity=\"0.64\" stroke-width=\"4\"/><path d=\"M223 351L226 371\" stroke=\"#6fd3ff\" stroke-opacity=\"0.89\" stroke-width=\"2\"/><path d=\"M44 200L26 199\" stroke=\"#2a78d8\" stroke-opacity=\"0.46\" stroke-width=\"4\"/><path d=\"M333 158L344 154\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"3\"/><path d=\"M302 333L307 339\" stroke=\"#2a78d8\" stroke-opacity=\"0.62\" stroke-width=\"2\"/><path d=\"M295 342L302 352\" stroke=\"#6fd3ff\" stroke-opacity=\"0.40\" stroke-width=\"3\"/><path d=\"M245 337L248 348\" stroke=\"#ffffff\" stroke-opacity=\"0.93\" stroke-width=\"4\"/><path d=\"M81 105L76 101\" stroke=\"#2a78d8\" stroke-opacity=\"0.46\" stroke-width=\"3\"/><path d=\"M163 333L156 354\" stroke=\"#6fd3ff\" stroke-opacity=\"0.87\" stroke-width=\"4\"/><path d=\"M56 294L44 302\" stroke=\"#ffffff\" stroke-opacity=\"0.57\" stroke-width=\"2\"/><path d=\"M346 218L356 219\" stroke=\"#6fd3ff\" stroke-opacity=\"0.56\" stroke-width=\"3\"/><path d=\"M79 285L64 294\" stroke=\"#6fd3ff\" stroke-opacity=\"0.73\" stroke-width=\"4\"/><path d=\"M371 230L390 233\" stroke=\"#6fd3ff\" stroke-opacity=\"0.95\" stroke-width=\"2\"/><path d=\"M374 220L400 222\" stroke=\"#2a78d8\" stroke-opacity=\"0.62\" stroke-width=\"2\"/><path d=\"M357 277L366 281\" stroke=\"#2a78d8\" stroke-opacity=\"0.39\" stroke-width=\"3\"/><path d=\"M312 129L323 122\" stroke=\"#ffffff\" stroke-opacity=\"0.82\" stroke-width=\"2\"/><path d=\"M125 339L117 353\" stroke=\"#6fd3ff\" stroke-opacity=\"0.89\" stroke-width=\"3\"/><path d=\"M171 49L166 27\" stroke=\"#6fd3ff\" stroke-opacity=\"0.49\" stroke-width=\"3\"/><path d=\"M250 47L256 28\" stroke=\"#2a78d8\" stroke-opacity=\"0.69\" stroke-width=\"2\"/><path d=\"M355 203L374 202\" stroke=\"#ffffff\" stroke-opacity=\"0.54\" stroke-width=\"4\"/><path d=\"M70 281L47 294\" stroke=\"#ffffff\" stroke-opacity=\"0.55\" stroke-width=\"3\"/><path d=\"M297 107L309 94\" stroke=\"#ffffff\" stroke-opacity=\"0.84\" stroke-width=\"2\"/><path d=\"M76 198L57 197\" stroke=\"#2a78d8\" stroke-opacity=\"0.36\" stroke-width=\"4\"/><path d=\"M69 164L63 162\" stroke=\"#2a78d8\" stroke-opacity=\"0.63\" stroke-width=\"3\"/><path d=\"M283 86L292 72\" stroke=\"#ffffff\" stroke-opacity=\"0.55\" stroke-width=\"4\"/><path d=\"M212 349L212 358\" stroke=\"#2a78d8\" stroke-opacity=\"0.42\" stroke-width=\"4\"/><path d=\"M166 338L164 344\" stroke=\"#ffffff\" stroke-opacity=\"0.92\" stroke-width=\"2\"/><path d=\"M71 275L45 288\" stroke=\"#2a78d8\" stroke-opacity=\"0.35\" stroke-width=\"3\"/><path d=\"M324 92L332 85\" stroke=\"#2a78d8\" stroke-opacity=\"0.71\" stroke-width=\"2\"/><path d=\"M189 370L187 395\" stroke=\"#6fd3ff\" stroke-opacity=\"0.68\" stroke-width=\"4\"/><path d=\"M357 207L363 207\" stroke=\"#ffffff\" stroke-opacity=\"0.71\" stroke-width=\"2\"/><path d=\"M122 342L107 367\" stroke=\"#6fd3ff\" stroke-opacity=\"0.58\" stroke-width=\"4\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38
+   }
+  },
+  {
+   "id": "k2",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5.6,
+   "props": {
+    "label": "第2个原因",
+    "x": 590,
+    "y": 980,
+    "w": 350,
+    "h": 130,
+    "text": "{{k2}}",
+    "size": 100,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38,
+    "metal": "chrome",
+    "attach": "o2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5.6,
+   "props": {
+    "label": "第2个英文",
+    "x": 620,
+    "y": 1106,
+    "w": 290,
+    "h": 32,
+    "text": "{{e2}}",
+    "size": 20,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.38,
+    "color": "#f0ead8",
+    "attach": "o2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:21.413Z",
+ "no": 304,
+ "updatedAt": "2026-12-29T03:00:21.432Z"
+}

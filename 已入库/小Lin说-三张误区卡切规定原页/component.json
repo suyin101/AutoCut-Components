@@ -1,0 +1,373 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "观点卡片",
+ "css": "",
+ "id": "小Lin说-三张误区卡切规定原页",
+ "name": "三张误区卡切规定原页",
+ "duration": 8,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "连续说出三个常见说法，再用同一份规定纠正。",
+ "avoid": "误区与文件必须明确对应；不要给假截图或伪造出处。",
+ "note": "素材：三个误区短句、三个可替换示意图、一张脱敏的权威文件截图、文件标题/出处；规定截图 pip (109,416,862,870)，从 rule 起覆盖。动作：myth1（说出第一个常见说法）；myth2（说出第二个常见说法）；myth3（说出第三个常见说法）；rule（转折到实际发布的规定，三卡切成文件页）。交接：引用结论读完回真人，再补适用条件。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "三个误区短句、三个可替换示意图、一张脱敏的权威文件截图、文件标题/出处；规定截图 pip (109,416,862,870)，从 rule 起覆盖"
+  ],
+  "cues": [
+   {
+    "key": "myth1",
+    "at": 0.65,
+    "trigger": "说出第一个常见说法"
+   },
+   {
+    "key": "myth2",
+    "at": 1.6,
+    "trigger": "说出第二个常见说法"
+   },
+   {
+    "key": "myth3",
+    "at": 3.05,
+    "trigger": "说出第三个常见说法"
+   },
+   {
+    "key": "rule",
+    "at": 5.45,
+    "trigger": "转折到实际发布的规定，三卡切成文件页"
+   }
+  ],
+  "handoff": "引用结论读完回真人，再补适用条件。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "myth0",
+   "myth1",
+   "myth2",
+   "documentTitle",
+   "credit"
+  ]
+ },
+ "slots": [
+  {
+   "key": "myth0",
+   "label": "常见说法一",
+   "value": "常见说法一",
+   "max": 6
+  },
+  {
+   "key": "myth1",
+   "label": "常见说法二",
+   "value": "常见说法二",
+   "max": 6
+  },
+  {
+   "key": "myth2",
+   "label": "常见说法三",
+   "value": "常见说法三",
+   "max": 6
+  },
+  {
+   "key": "documentTitle",
+   "label": "查原文的适用条件",
+   "value": "查原文的适用条件",
+   "max": 8
+  },
+  {
+   "key": "credit",
+   "label": "发布机构 · 日期",
+   "value": "发布机构 · 日期",
+   "max": 9
+  }
+ ],
+ "parts": [
+  {
+   "id": "mythCard0",
+   "type": "el",
+   "t0": 0.65,
+   "t1": 5.45,
+   "props": {
+    "label": "mythCard0",
+    "x": 108,
+    "y": 1020,
+    "w": 270,
+    "h": 358,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #c48275;background:linear-gradient(#952a31,#53191b 46%,#21151680 47%,#2b1c1d17);\"></div>"
+   }
+  },
+  {
+   "id": "myth0",
+   "type": "tx",
+   "t0": 0.65,
+   "t1": 5.45,
+   "props": {
+    "label": "myth0",
+    "x": 114,
+    "y": 1050,
+    "w": 258,
+    "h": 100,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{myth0}}",
+    "size": 41,
+    "color": "#fff0d1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "illustration0",
+   "type": "el",
+   "t0": 0.65,
+   "t1": 5.45,
+   "props": {
+    "label": "素材位置 · 误区示意",
+    "x": 116,
+    "y": 1180,
+    "w": 254,
+    "h": 184,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "mythCard1",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 5.45,
+   "props": {
+    "label": "mythCard1",
+    "x": 396,
+    "y": 1020,
+    "w": 270,
+    "h": 358,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #c48275;background:linear-gradient(#952a31,#53191b 46%,#21151680 47%,#2b1c1d17);\"></div>"
+   }
+  },
+  {
+   "id": "myth1",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 5.45,
+   "props": {
+    "label": "myth1",
+    "x": 402,
+    "y": 1050,
+    "w": 258,
+    "h": 100,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{myth1}}",
+    "size": 41,
+    "color": "#fff0d1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "illustration1",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 5.45,
+   "props": {
+    "label": "素材位置 · 误区示意",
+    "x": 404,
+    "y": 1180,
+    "w": 254,
+    "h": 184,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "mythCard2",
+   "type": "el",
+   "t0": 3.05,
+   "t1": 5.45,
+   "props": {
+    "label": "mythCard2",
+    "x": 684,
+    "y": 1020,
+    "w": 270,
+    "h": 358,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #c48275;background:linear-gradient(#952a31,#53191b 46%,#21151680 47%,#2b1c1d17);\"></div>"
+   }
+  },
+  {
+   "id": "myth2",
+   "type": "tx",
+   "t0": 3.05,
+   "t1": 5.45,
+   "props": {
+    "label": "myth2",
+    "x": 690,
+    "y": 1050,
+    "w": 258,
+    "h": 100,
+    "fx": "up",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{myth2}}",
+    "size": 41,
+    "color": "#fff0d1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "illustration2",
+   "type": "el",
+   "t0": 3.05,
+   "t1": 5.45,
+   "props": {
+    "label": "素材位置 · 误区示意",
+    "x": 692,
+    "y": 1180,
+    "w": 254,
+    "h": 184,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "paperEdge",
+   "type": "el",
+   "t0": 5.45,
+   "t1": 8,
+   "props": {
+    "label": "paperEdge",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:38px solid #e5e3dc;\"></div>"
+   }
+  },
+  {
+   "id": "document",
+   "type": "el",
+   "t0": 5.45,
+   "t1": 8,
+   "props": {
+    "label": "素材位置 · 规定原页",
+    "x": 109,
+    "y": 416,
+    "w": 862,
+    "h": 870,
+    "fx": "soft",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "ruleTab",
+   "type": "el",
+   "t0": 5.45,
+   "t1": 8,
+   "props": {
+    "label": "ruleTab",
+    "x": 111,
+    "y": 310,
+    "w": 858,
+    "h": 104,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e8edf0;border-bottom:8px solid #3e648b;\"></div>"
+   }
+  },
+  {
+   "id": "documentTitle",
+   "type": "tx",
+   "t0": 5.45,
+   "t1": 8,
+   "props": {
+    "label": "documentTitle",
+    "x": 125,
+    "y": 321,
+    "w": 830,
+    "h": 80,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{documentTitle}}",
+    "size": 51,
+    "color": "#244665",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 5.69,
+   "t1": 8,
+   "props": {
+    "label": "credit",
+    "x": 129,
+    "y": 1305,
+    "w": 815,
+    "h": 72,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{credit}}",
+    "size": 38,
+    "color": "#65809c",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.568Z",
+ "no": 172,
+ "updatedAt": "2026-12-28T07:21:06.579Z"
+}

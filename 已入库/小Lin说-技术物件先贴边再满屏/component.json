@@ -1,0 +1,187 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材框",
+ "css": "",
+ "id": "小Lin说-技术物件先贴边再满屏",
+ "name": "技术物件先贴边再满屏",
+ "duration": 6.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "when": "讲者先点名一个设备或设施，随后要切到全景解释结构。",
+ "avoid": "贴边和全屏须使用同一种设备。留空字幕带，并保持讲者原声。",
+ "note": "原讲者，设备或设施授权图，设备全景；物件小窗 pip (724,528,246,565)，台词说到全貌时切全幅素材；素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射；mini（右侧设备卡）：intro → overview；pip rect(724,528,246,565)；overviewImage（设备全景）：overview → details；全屏 cover；details（设备细节）：details → 组件结束；全屏 cover。intro：初次说设备名，在讲者肩外放高竖物件卡；overview：开始解释整体结构，切设备全景并将名称换到左侧竖排；details：说到装配或用途时，撤竖标题转现场细节。顺着设备细节继续，不停留在标题。",
+ "call": {
+  "materials": [
+   "原讲者，设备或设施授权图，设备全景；物件小窗 pip (724,528,246,565)，台词说到全貌时切全幅素材",
+   "素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射",
+   "mini（右侧设备卡）：intro → overview；pip rect(724,528,246,565)",
+   "overviewImage（设备全景）：overview → details；全屏 cover",
+   "details（设备细节）：details → 组件结束；全屏 cover"
+  ],
+  "cues": [
+   {
+    "key": "intro",
+    "at": 0.8,
+    "trigger": "初次说设备名，在讲者肩外放高竖物件卡"
+   },
+   {
+    "key": "overview",
+    "at": 3.48,
+    "trigger": "开始解释整体结构，切设备全景并将名称换到左侧竖排"
+   },
+   {
+    "key": "details",
+    "at": 5.42,
+    "trigger": "说到装配或用途时，撤竖标题转现场细节"
+   }
+  ],
+  "handoff": "顺着设备细节继续，不停留在标题。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "device"
+  ]
+ },
+ "slots": [
+  {
+   "key": "device",
+   "label": "设施名称",
+   "value": "设施名称",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "mini",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 3.48,
+   "props": {
+    "label": "素材位置 · 右侧设备卡",
+    "x": 724,
+    "y": 528,
+    "w": 246,
+    "h": 565,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "tab",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 3.48,
+   "props": {
+    "label": "tab",
+    "x": 724,
+    "y": 462,
+    "w": 246,
+    "h": 66,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#d6cd85;border-radius:6px;\"></div>"
+   }
+  },
+  {
+   "id": "device",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 3.48,
+   "props": {
+    "label": "device",
+    "x": 728,
+    "y": 465,
+    "w": 238,
+    "h": 59,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{device}}",
+    "size": 35,
+    "color": "#172034",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "overviewImage",
+   "type": "el",
+   "t0": 3.48,
+   "t1": 5.42,
+   "props": {
+    "label": "素材位置 · 设备全景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff24;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "vertical",
+   "type": "tx",
+   "t0": 3.48,
+   "t1": 5.42,
+   "props": {
+    "label": "vertical",
+    "x": 113,
+    "y": 524,
+    "w": 131,
+    "h": 642,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{device}}",
+    "size": 102,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "vertical": true
+   }
+  },
+  {
+   "id": "details",
+   "type": "el",
+   "t0": 5.42,
+   "t1": 6.8,
+   "props": {
+    "label": "素材位置 · 设备细节",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff24;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.458Z",
+ "no": 191,
+ "updatedAt": "2026-12-28T07:21:32.470Z"
+}

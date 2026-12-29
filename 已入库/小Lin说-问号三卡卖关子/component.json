@@ -1,0 +1,310 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "开场钩子",
+ "css": "",
+ "id": "小Lin说-问号三卡卖关子",
+ "name": "问号三卡卖关子",
+ "styled": false,
+ "duration": 4.2,
+ "when": "先告诉观众「一共有三种 / 三家 / 三步」，内容留到后面讲",
+ "avoid": "三项内容马上就要说完的不用；小签最多 4 个字",
+ "note": "先出三张空问号卡，说到分类名时小签才落上去。后面讲到每一种，可以接三项列举或并列短词",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "cards",
+    "at": 0.1,
+    "trigger": "说出「三种 / 三家 / 三个」这个数量"
+   },
+   {
+    "key": "labels",
+    "at": 1.1,
+    "trigger": "说到它们分别叫什么、怎么分"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 1.3,
+  "handoff": "说「第一种」时整组退掉，切进第一项"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个小签",
+   "value": "玩法一",
+   "max": 4
+  },
+  {
+   "key": "w2",
+   "label": "第2个小签",
+   "value": "玩法二",
+   "max": 4
+  },
+  {
+   "key": "w3",
+   "label": "第3个小签",
+   "value": "玩法三",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.2,
+   "props": {
+    "label": "第1张暗卡",
+    "x": 82,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,rgba(20,20,21,.95),rgba(74,75,76,.94));box-shadow:inset 0 0 0 2px rgba(190,194,196,.55),0 14px 30px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" fill=\"none\" stroke=\"rgba(220,224,226,.5)\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M250 10H276V36M10 294V320H36M250 320H276V294\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "q1",
+   "type": "el",
+   "t0": 0.16,
+   "t1": 4.2,
+   "props": {
+    "label": "第1个问号",
+    "x": 82,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" viewBox=\"0 10 286 330\" fill=\"none\" stroke-linecap=\"round\"><g stroke=\"#d6d8da\" style=\"filter:blur(5px)\" stroke-opacity=\".55\" stroke-width=\"15\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g><g stroke=\"#f1f2f2\" style=\"filter:blur(1.2px)\" stroke-opacity=\".5\" stroke-width=\"4\" stroke-dasharray=\"46 7 18 5\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 1.1,
+   "t1": 4.2,
+   "props": {
+    "label": "第1个小签底",
+    "x": 144,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:4px;background:linear-gradient(100deg,#b9bcbd,#85898b);box-shadow:0 4px 12px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 4.2,
+   "props": {
+    "label": "第1个小签字",
+    "x": 144,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "text": "{{w1}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#26292b",
+    "ls": 2,
+    "attach": "g1"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 0.17,
+   "t1": 4.2,
+   "props": {
+    "label": "第2张暗卡",
+    "x": 397,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,rgba(20,20,21,.95),rgba(74,75,76,.94));box-shadow:inset 0 0 0 2px rgba(190,194,196,.55),0 14px 30px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" fill=\"none\" stroke=\"rgba(220,224,226,.5)\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M250 10H276V36M10 294V320H36M250 320H276V294\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "q2",
+   "type": "el",
+   "t0": 0.23,
+   "t1": 4.2,
+   "props": {
+    "label": "第2个问号",
+    "x": 397,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" viewBox=\"0 10 286 330\" fill=\"none\" stroke-linecap=\"round\"><g stroke=\"#d6d8da\" style=\"filter:blur(5px)\" stroke-opacity=\".55\" stroke-width=\"15\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g><g stroke=\"#f1f2f2\" style=\"filter:blur(1.2px)\" stroke-opacity=\".5\" stroke-width=\"4\" stroke-dasharray=\"46 7 18 5\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 1.2000000000000002,
+   "t1": 4.2,
+   "props": {
+    "label": "第2个小签底",
+    "x": 459,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:4px;background:linear-gradient(100deg,#b9bcbd,#85898b);box-shadow:0 4px 12px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 1.2000000000000002,
+   "t1": 4.2,
+   "props": {
+    "label": "第2个小签字",
+    "x": 459,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "text": "{{w2}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#26292b",
+    "ls": 2,
+    "attach": "g2"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "el",
+   "t0": 0.24000000000000002,
+   "t1": 4.2,
+   "props": {
+    "label": "第3张暗卡",
+    "x": 712,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,rgba(20,20,21,.95),rgba(74,75,76,.94));box-shadow:inset 0 0 0 2px rgba(190,194,196,.55),0 14px 30px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" fill=\"none\" stroke=\"rgba(220,224,226,.5)\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M250 10H276V36M10 294V320H36M250 320H276V294\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "q3",
+   "type": "el",
+   "t0": 0.30000000000000004,
+   "t1": 4.2,
+   "props": {
+    "label": "第3个问号",
+    "x": 712,
+    "y": 1040,
+    "w": 286,
+    "h": 330,
+    "html": "<svg style=\"position:absolute;inset:0\" width=\"286\" height=\"330\" viewBox=\"0 10 286 330\" fill=\"none\" stroke-linecap=\"round\"><g stroke=\"#d6d8da\" style=\"filter:blur(5px)\" stroke-opacity=\".55\" stroke-width=\"15\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g><g stroke=\"#f1f2f2\" style=\"filter:blur(1.2px)\" stroke-opacity=\".5\" stroke-width=\"4\" stroke-dasharray=\"46 7 18 5\"><path d=\"M86 122c4-46 34-70 70-66 42 4 62 40 46 78-12 28-50 40-56 78\"/><path d=\"M130 298c0-14 24-14 26 0s-26 16-26 0\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c3"
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 4.2,
+   "props": {
+    "label": "第3个小签底",
+    "x": 774,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:4px;background:linear-gradient(100deg,#b9bcbd,#85898b);box-shadow:0 4px 12px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c3"
+   }
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 4.2,
+   "props": {
+    "label": "第3个小签字",
+    "x": 774,
+    "y": 1006,
+    "w": 162,
+    "h": 56,
+    "text": "{{w3}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#26292b",
+    "ls": 2,
+    "attach": "g3"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:14.936Z",
+ "no": 245,
+ "updatedAt": "2026-12-29T02:28:14.947Z"
+}

@@ -1,0 +1,424 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "结尾引导",
+ "css": "",
+ "id": "小Lin说-谢谢观看彩色片尾",
+ "name": "谢谢观看彩色片尾",
+ "styled": false,
+ "duration": 3.6,
+ "when": "整条片子讲完，轻松收尾",
+ "avoid": "正好四个字；内容沉重的不要用。原片旁边有她自己的卡通形象，这里没搬，需要可以放自己的",
+ "note": "四个歪歪的胖字一个一个弹出来，背景是绿色和深蓝的圆润色块",
+ "palette": {
+  "main": "#9cc9a4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "c1",
+    "at": 0.2,
+    "trigger": "最后一句话说完"
+   }
+  ],
+  "requiredSlots": [
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住结束"
+ },
+ "slots": [
+  {
+   "key": "c1",
+   "label": "第1个字",
+   "value": "谢",
+   "max": 1
+  },
+  {
+   "key": "c2",
+   "label": "第2个字",
+   "value": "谢",
+   "max": 1
+  },
+  {
+   "key": "c3",
+   "label": "第3个字",
+   "value": "观",
+   "max": 1
+  },
+  {
+   "key": "c4",
+   "label": "第4个字",
+   "value": "看",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.6,
+   "props": {
+    "label": "色块底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect width=\"1080\" height=\"1920\" fill=\"#f1f5f3\"/><path d=\"M0 0H520Q560 190 380 300T150 470 0 420Z\" fill=\"#22344e\"/><path d=\"M620 0H1080V330Q900 380 800 260T620 0Z\" fill=\"#9cc9a4\"/><path d=\"M1080 420V900Q960 930 900 800T960 520Z\" fill=\"#33485f\"/><path d=\"M0 1130Q190 1060 300 1210T220 1560 0 1620Z\" fill=\"#9cc9a4\"/><path d=\"M330 1920Q300 1560 560 1470T900 1640 860 1920Z\" fill=\"#33485f\"/><path d=\"M1080 1240Q900 1220 860 1380T960 1660 1080 1690Z\" fill=\"#8fbf99\"/><path d=\"M0 560Q260 640 480 540T1080 600M0 1090Q300 1000 560 1110T1080 1060\" stroke=\"#2a3c52\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"150\" cy=\"640\" r=\"34\" fill=\"#22344e\"/><circle cx=\"800\" cy=\"480\" r=\"14\" fill=\"#22344e\"/><circle cx=\"980\" cy=\"1140\" r=\"22\" fill=\"#33485f\"/><circle cx=\"420\" cy=\"1330\" r=\"16\" fill=\"#22344e\"/><circle cx=\"660\" cy=\"1390\" r=\"30\" fill=\"#9cc9a4\"/><circle cx=\"250\" cy=\"1010\" r=\"12\" fill=\"#33485f\"/><path d=\"M640 480l46 20-34 40zM90 940l54-14-8 56zM880 1130l40 26-46 22z\" fill=\"#33485f\"/></svg><div style=\"position:absolute;inset:0;opacity:.18;background:radial-gradient(rgba(20,30,40,.5) 1px,transparent 1.6px);background-size:8px 8px\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "s1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 3.6,
+   "props": {
+    "label": "第1个字厚度",
+    "x": 67,
+    "y": 700,
+    "w": 230,
+    "h": 280,
+    "text": "{{c1}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#7a2a9c",
+    "stroke": {
+     "width": 26,
+     "color": "#7a2a9c"
+    },
+    "rot": -7
+   }
+  },
+  {
+   "id": "c1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 3.6,
+   "props": {
+    "label": "第1个字",
+    "x": 60,
+    "y": 690,
+    "w": 230,
+    "h": 280,
+    "text": "{{c1}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#f0782a",
+    "stroke": {
+     "width": 15,
+     "color": "#f0782a"
+    },
+    "rot": -7
+   }
+  },
+  {
+   "id": "d1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 3.6,
+   "props": {
+    "label": "第1个字面",
+    "x": 60,
+    "y": 690,
+    "w": 230,
+    "h": 280,
+    "text": "{{c1}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#ffeccb",
+    "rot": -7
+   }
+  },
+  {
+   "id": "s2",
+   "type": "tx",
+   "t0": 0.33,
+   "t1": 3.6,
+   "props": {
+    "label": "第2个字厚度",
+    "x": 292,
+    "y": 682,
+    "w": 230,
+    "h": 280,
+    "text": "{{c2}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#7a2a9c",
+    "stroke": {
+     "width": 26,
+     "color": "#7a2a9c"
+    },
+    "rot": 4
+   }
+  },
+  {
+   "id": "c2",
+   "type": "tx",
+   "t0": 0.33,
+   "t1": 3.6,
+   "props": {
+    "label": "第2个字",
+    "x": 285,
+    "y": 672,
+    "w": 230,
+    "h": 280,
+    "text": "{{c2}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#f0782a",
+    "stroke": {
+     "width": 15,
+     "color": "#f0782a"
+    },
+    "rot": 4
+   }
+  },
+  {
+   "id": "d2",
+   "type": "tx",
+   "t0": 0.33,
+   "t1": 3.6,
+   "props": {
+    "label": "第2个字面",
+    "x": 285,
+    "y": 672,
+    "w": 230,
+    "h": 280,
+    "text": "{{c2}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#ffeccb",
+    "rot": 4
+   }
+  },
+  {
+   "id": "s3",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 3.6,
+   "props": {
+    "label": "第3个字厚度",
+    "x": 517,
+    "y": 708,
+    "w": 230,
+    "h": 280,
+    "text": "{{c3}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#7a2a9c",
+    "stroke": {
+     "width": 26,
+     "color": "#7a2a9c"
+    },
+    "rot": -4
+   }
+  },
+  {
+   "id": "c3",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 3.6,
+   "props": {
+    "label": "第3个字",
+    "x": 510,
+    "y": 698,
+    "w": 230,
+    "h": 280,
+    "text": "{{c3}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#f0782a",
+    "stroke": {
+     "width": 15,
+     "color": "#f0782a"
+    },
+    "rot": -4
+   }
+  },
+  {
+   "id": "d3",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 3.6,
+   "props": {
+    "label": "第3个字面",
+    "x": 510,
+    "y": 698,
+    "w": 230,
+    "h": 280,
+    "text": "{{c3}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#ffeccb",
+    "rot": -4
+   }
+  },
+  {
+   "id": "s4",
+   "type": "tx",
+   "t0": 0.5900000000000001,
+   "t1": 3.6,
+   "props": {
+    "label": "第4个字厚度",
+    "x": 742,
+    "y": 690,
+    "w": 230,
+    "h": 280,
+    "text": "{{c4}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#7a2a9c",
+    "stroke": {
+     "width": 26,
+     "color": "#7a2a9c"
+    },
+    "rot": 8
+   }
+  },
+  {
+   "id": "c4",
+   "type": "tx",
+   "t0": 0.5900000000000001,
+   "t1": 3.6,
+   "props": {
+    "label": "第4个字",
+    "x": 735,
+    "y": 680,
+    "w": 230,
+    "h": 280,
+    "text": "{{c4}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#f0782a",
+    "stroke": {
+     "width": 15,
+     "color": "#f0782a"
+    },
+    "rot": 8
+   }
+  },
+  {
+   "id": "d4",
+   "type": "tx",
+   "t0": 0.5900000000000001,
+   "t1": 3.6,
+   "props": {
+    "label": "第4个字面",
+    "x": 735,
+    "y": 680,
+    "w": 230,
+    "h": 280,
+    "text": "{{c4}}",
+    "size": 220,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "color": "#ffeccb",
+    "rot": 8
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:22.346Z",
+ "no": 311,
+ "updatedAt": "2026-12-29T03:00:22.365Z"
+}

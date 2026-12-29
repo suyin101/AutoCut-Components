@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:06.644Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "银色纵向光环与铬银中文独立成层，适合充当整章过门。 原片 03:20–03:25。黑底先出现纵向同心银环，金属中文标题在环中心读完后回棚拍。",
+ "id": "复刻-绿芯-光环章节卡",
+ "name": "光环章节卡（黑底银环 + 金属字） · 原片复刻",
+ "category": "章节标题",
+ "duration": 3,
+ "when": "进入一个新的大段落（「接下来说循环融资的问题」）：整屏切黑，银色光环一圈圈亮起，金属质感章节名 + 一行英文",
+ "avoid": "章节名最多 6 个字，英文最多 24 个字符。整屏不透明，放的这几秒看不到人，一条视频两三次就够",
+ "slots": [
+  {
+   "key": "title",
+   "label": "章节名",
+   "value": "循环融资",
+   "max": 6
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "Revolving financing",
+   "max": 24
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 3,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 50%,#1a1b1e,#050506)\"></div><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><defs><filter id=\"gl\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"><feGaussianBlur stdDeviation=\"6\"/></filter></defs><circle cx=\"0\" cy=\"0\" r=\"1\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"197\" cy=\"389\" r=\"1.6\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"394\" cy=\"778\" r=\"2.2\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"591\" cy=\"1167\" r=\"1\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"788\" cy=\"1556\" r=\"1.6\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"985\" cy=\"25\" r=\"2.2\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"102\" cy=\"414\" r=\"1\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"299\" cy=\"803\" r=\"1.6\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"496\" cy=\"1192\" r=\"2.2\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"693\" cy=\"1581\" r=\"1\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"890\" cy=\"50\" r=\"1.6\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"7\" cy=\"439\" r=\"2.2\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"204\" cy=\"828\" r=\"1\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"401\" cy=\"1217\" r=\"1.6\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"598\" cy=\"1606\" r=\"2.2\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"795\" cy=\"75\" r=\"1\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"992\" cy=\"464\" r=\"1.6\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"109\" cy=\"853\" r=\"2.2\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"306\" cy=\"1242\" r=\"1\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"503\" cy=\"1631\" r=\"1.6\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"700\" cy=\"100\" r=\"2.2\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"897\" cy=\"489\" r=\"1\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"14\" cy=\"878\" r=\"1.6\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"211\" cy=\"1267\" r=\"2.2\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"408\" cy=\"1656\" r=\"1\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"605\" cy=\"125\" r=\"1.6\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"802\" cy=\"514\" r=\"2.2\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"999\" cy=\"903\" r=\"1\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"116\" cy=\"1292\" r=\"1.6\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"313\" cy=\"1681\" r=\"2.2\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"510\" cy=\"150\" r=\"1\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"707\" cy=\"539\" r=\"1.6\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"904\" cy=\"928\" r=\"2.2\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"21\" cy=\"1317\" r=\"1\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"218\" cy=\"1706\" r=\"1.6\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"415\" cy=\"175\" r=\"2.2\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"612\" cy=\"564\" r=\"1\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"809\" cy=\"953\" r=\"1.6\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"1006\" cy=\"1342\" r=\"2.2\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"123\" cy=\"1731\" r=\"1\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"320\" cy=\"200\" r=\"1.6\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"517\" cy=\"589\" r=\"2.2\" fill=\"rgba(255,255,255,0.18)\"/><circle cx=\"714\" cy=\"978\" r=\"1\" fill=\"rgba(255,255,255,0.24)\"/><circle cx=\"911\" cy=\"1367\" r=\"1.6\" fill=\"rgba(255,255,255,0.3)\"/><circle cx=\"28\" cy=\"1756\" r=\"2.2\" fill=\"rgba(255,255,255,0.12)\"/><circle cx=\"225\" cy=\"225\" r=\"1\" fill=\"rgba(255,255,255,0.18)\"/></svg>",
+    "fx": "fade",
+    "fxd": 0.3,
+    "label": "黑底星点"
+   }
+  },
+  {
+   "id": "rings",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 3,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\"><defs><filter id=\"haloSilver\"><feGaussianBlur stdDeviation=\"5\"/></filter></defs><ellipse cx=\"540\" cy=\"955\" rx=\"296\" ry=\"330\" data-at=\"0\" data-fx=\"fade\" fill=\"none\" stroke=\"#dfe4f0\" stroke-opacity=\"0.75\" stroke-width=\"8\" filter=\"url(#haloSilver)\"/><ellipse cx=\"540\" cy=\"955\" rx=\"405\" ry=\"470\" data-at=\"0.1\" data-fx=\"fade\" fill=\"none\" stroke=\"#dfe4f0\" stroke-opacity=\"0.65\" stroke-width=\"7\" filter=\"url(#haloSilver)\"/><ellipse cx=\"540\" cy=\"955\" rx=\"514\" ry=\"605\" data-at=\"0.2\" data-fx=\"fade\" fill=\"none\" stroke=\"#dfe4f0\" stroke-opacity=\"0.55\" stroke-width=\"6\" filter=\"url(#haloSilver)\"/><ellipse cx=\"540\" cy=\"955\" rx=\"619\" ry=\"745\" data-at=\"0.30000000000000004\" data-fx=\"fade\" fill=\"none\" stroke=\"#dfe4f0\" stroke-opacity=\"0.44999999999999996\" stroke-width=\"5\" filter=\"url(#haloSilver)\"/><ellipse cx=\"540\" cy=\"955\" rx=\"742\" ry=\"880\" data-at=\"0.4\" data-fx=\"fade\" fill=\"none\" stroke=\"#dfe4f0\" stroke-opacity=\"0.35\" stroke-width=\"4\" filter=\"url(#haloSilver)\"/></svg>",
+    "fx": "soft",
+    "fxd": 0.55,
+    "label": "银色光环"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 3,
+   "props": {
+    "x": 0,
+    "y": 820,
+    "w": 1080,
+    "h": 50,
+    "text": "{{en}}",
+    "shadow": false,
+    "color": "#c9ccd2",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 34,
+    "fx": "fade",
+    "label": "英文"
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 3,
+   "props": {
+    "x": 0,
+    "y": 870,
+    "w": 1080,
+    "h": 190,
+    "text": "{{title}}",
+    "shadow": false,
+    "color": "{{c.text}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 124,
+    "ls": 10,
+    "metal": "chrome",
+    "fx": "rise",
+    "label": "章节名",
+    "fxd": 0.5
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.524Z",
+ "originComponent": {
+  "id": "绿芯-光环章节卡",
+  "no": 80
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 139
+}

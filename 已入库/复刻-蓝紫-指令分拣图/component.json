@@ -1,0 +1,368 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:46.800Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "用浅纸面及三个独立物件位置。短波形和分类方向由不同层承载。 原片 02:33.5–02:38。浅灰俯视纸面带指令、短波形和三件物体。先展示物体，去向随解释补上。",
+ "id": "复刻-蓝紫-指令分拣图",
+ "name": "指令分拣图（对话指令 + 物品归类） · 原片复刻",
+ "category": "关系流程",
+ "duration": 7,
+ "when": "演示「给它一句话，它自己判断怎么做」（「你告诉它把桌子收拾干净，它自己就能理解：杯子放回、纸巾放回、纸团扔掉」）：浅灰纸面上弹出对话气泡和声波，下面几样东西，讲到哪样就画箭头、弹出该去的地方",
+ "avoid": "指令最多 8 个字，归类说明最多 4 个字。三样东西的照片 / 抠图放覆盖素材，对准下面三个透明窗口（240×240）；右上圆形头像窗口放人物。图标是放回（托盘）/ 扔掉（垃圾桶），换成别的就删掉图标层，只留文字。自带外观（浅灰纸面）",
+ "slots": [
+  {
+   "key": "cmd",
+   "label": "指令",
+   "value": "把桌子收拾干净",
+   "max": 8
+  },
+  {
+   "key": "r1",
+   "label": "第 1 样去哪",
+   "value": "放回",
+   "max": 4
+  },
+  {
+   "key": "r2",
+   "label": "第 2 样去哪",
+   "value": "放回",
+   "max": 4
+  },
+  {
+   "key": "r3",
+   "label": "第 3 样去哪",
+   "value": "扔掉",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "paper",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(154deg,#fafafa 0 2px,#ececee 3px 11px),#edeef1;\"></div>",
+    "fx": "fade",
+    "label": "浅灰纸面（三个物品素材位置）"
+   }
+  },
+  {
+   "id": "avatar",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 7,
+   "props": {
+    "x": 760,
+    "y": 330,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#7c899488;border-radius:50%;border:5px solid #e8ebe99e;box-shadow:0 6px 25px #0d1b3240;\"></div>",
+    "fx": "pop",
+    "label": "素材位置 · 原画中圆形讲者"
+   }
+  },
+  {
+   "id": "bubble",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 7,
+   "props": {
+    "x": 80,
+    "y": 300,
+    "w": 640,
+    "h": 170,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:28px;background:rgba(255,255,255,.75);border:2px solid #fff;box-shadow:0 16px 40px rgba(0,0,0,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)\"></div><svg width=\"40\" height=\"30\" style=\"position:absolute;left:70px;bottom:-26px\"><path d=\"M0 0H40L10 28Z\" fill=\"rgba(255,255,255,.85)\"/></svg>",
+    "fx": "pop",
+    "label": "对话气泡"
+   }
+  },
+  {
+   "id": "cmd",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 7,
+   "props": {
+    "x": 80,
+    "y": 300,
+    "w": 640,
+    "h": 170,
+    "text": "{{cmd}}",
+    "shadow": false,
+    "color": "#3b3d44",
+    "font": "deyi",
+    "weight": 400,
+    "size": 72,
+    "stroke": {
+     "color": "#ffffff",
+     "width": 4
+    },
+    "fx": "wipe",
+    "label": "指令"
+   }
+  },
+  {
+   "id": "wave",
+   "type": "el",
+   "t0": 0.4,
+   "t1": 7,
+   "props": {
+    "x": 140,
+    "y": 530,
+    "w": 450,
+    "h": 90,
+    "html": "<svg width=\"450\" height=\"90\" style=\"position:absolute;inset:0\"><rect x=\"0\" y=\"41\" width=\"5\" height=\"8\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"13\" y=\"9.5\" width=\"5\" height=\"71\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"26\" y=\"27.5\" width=\"5\" height=\"35\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"39\" y=\"30.5\" width=\"5\" height=\"29\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"52\" y=\"38\" width=\"5\" height=\"14\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"65\" y=\"39\" width=\"5\" height=\"12\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"78\" y=\"20\" width=\"5\" height=\"50\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"91\" y=\"31.5\" width=\"5\" height=\"27\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"104\" y=\"12.5\" width=\"5\" height=\"65\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"117\" y=\"15\" width=\"5\" height=\"60\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"130\" y=\"28.5\" width=\"5\" height=\"33\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"143\" y=\"20.5\" width=\"5\" height=\"49\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"156\" y=\"40\" width=\"5\" height=\"10\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"169\" y=\"38\" width=\"5\" height=\"14\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"182\" y=\"31.5\" width=\"5\" height=\"27\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"195\" y=\"25.5\" width=\"5\" height=\"39\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"208\" y=\"10.5\" width=\"5\" height=\"69\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"221\" y=\"37\" width=\"5\" height=\"16\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"234\" y=\"9\" width=\"5\" height=\"72\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"247\" y=\"30\" width=\"5\" height=\"30\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"260\" y=\"29.5\" width=\"5\" height=\"31\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"273\" y=\"38.5\" width=\"5\" height=\"13\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"286\" y=\"38\" width=\"5\" height=\"14\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"299\" y=\"19.5\" width=\"5\" height=\"51\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"312\" y=\"34.5\" width=\"5\" height=\"21\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"325\" y=\"10.5\" width=\"5\" height=\"69\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"338\" y=\"17.5\" width=\"5\" height=\"55\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"351\" y=\"25.5\" width=\"5\" height=\"39\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"364\" y=\"21\" width=\"5\" height=\"48\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/><rect x=\"377\" y=\"41\" width=\"5\" height=\"8\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.8500000000000001\"/><rect x=\"390\" y=\"37.5\" width=\"5\" height=\"15\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.45\"/><rect x=\"403\" y=\"33\" width=\"5\" height=\"24\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.55\"/><rect x=\"416\" y=\"23\" width=\"5\" height=\"44\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.65\"/><rect x=\"429\" y=\"12\" width=\"5\" height=\"66\" rx=\"2.5\" fill=\"#4b6fe0\" opacity=\"0.75\"/></svg>",
+    "fx": "wipe",
+    "label": "声波"
+   }
+  },
+  {
+   "id": "ar1",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 7,
+   "props": {
+    "x": 220,
+    "y": 1260,
+    "w": 40,
+    "h": 110,
+    "html": "<svg width=\"40\" height=\"110\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 0V96M6 82 20 98 34 82\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-draw=\"0\" data-dur=\"0.45\"/></svg>",
+    "fx": "none",
+    "label": "第 1 样：箭头"
+   }
+  },
+  {
+   "id": "ic1",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 7,
+   "props": {
+    "x": 195,
+    "y": 1390,
+    "w": 90,
+    "h": 90,
+    "html": "<svg width=\"90\" height=\"90\" viewBox=\"0 0 48 48\" style=\"position:absolute;inset:0\"><path d=\"M6 30H16L19 35H29L32 30H42V40H6Z\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 8V26M17 19 24 26 31 19\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "pop",
+    "label": "第 1 样：图标"
+   }
+  },
+  {
+   "id": "r1",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 7,
+   "props": {
+    "x": 120,
+    "y": 1492,
+    "w": 240,
+    "h": 50,
+    "text": "{{r1}}",
+    "shadow": false,
+    "color": "#3a6fe0",
+    "font": "sans",
+    "weight": 700,
+    "size": 36,
+    "fx": "fade",
+    "label": "第 1 样：去哪"
+   }
+  },
+  {
+   "id": "ar2",
+   "type": "el",
+   "t0": 3.1,
+   "t1": 7,
+   "props": {
+    "x": 520,
+    "y": 1260,
+    "w": 40,
+    "h": 110,
+    "html": "<svg width=\"40\" height=\"110\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 0V96M6 82 20 98 34 82\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-draw=\"0\" data-dur=\"0.45\"/></svg>",
+    "fx": "none",
+    "label": "第 2 样：箭头"
+   }
+  },
+  {
+   "id": "ic2",
+   "type": "el",
+   "t0": 3.5,
+   "t1": 7,
+   "props": {
+    "x": 495,
+    "y": 1390,
+    "w": 90,
+    "h": 90,
+    "html": "<svg width=\"90\" height=\"90\" viewBox=\"0 0 48 48\" style=\"position:absolute;inset:0\"><path d=\"M6 30H16L19 35H29L32 30H42V40H6Z\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 8V26M17 19 24 26 31 19\" fill=\"none\" stroke=\"#3a6fe0\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "pop",
+    "label": "第 2 样：图标"
+   }
+  },
+  {
+   "id": "r2",
+   "type": "tx",
+   "t0": 3.6,
+   "t1": 7,
+   "props": {
+    "x": 420,
+    "y": 1492,
+    "w": 240,
+    "h": 50,
+    "text": "{{r2}}",
+    "shadow": false,
+    "color": "#3a6fe0",
+    "font": "sans",
+    "weight": 700,
+    "size": 36,
+    "fx": "fade",
+    "label": "第 2 样：去哪"
+   }
+  },
+  {
+   "id": "ar3",
+   "type": "el",
+   "t0": 4,
+   "t1": 7,
+   "props": {
+    "x": 820,
+    "y": 1260,
+    "w": 40,
+    "h": 110,
+    "html": "<svg width=\"40\" height=\"110\" style=\"position:absolute;inset:0;overflow:visible\"><path d=\"M20 0V96M6 82 20 98 34 82\" fill=\"none\" stroke=\"#e0463c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-draw=\"0\" data-dur=\"0.45\"/></svg>",
+    "fx": "none",
+    "label": "第 3 样：箭头"
+   }
+  },
+  {
+   "id": "ic3",
+   "type": "el",
+   "t0": 4.4,
+   "t1": 7,
+   "props": {
+    "x": 795,
+    "y": 1390,
+    "w": 90,
+    "h": 90,
+    "html": "<svg width=\"90\" height=\"90\" viewBox=\"0 0 48 48\" style=\"position:absolute;inset:0\"><path d=\"M10 13H38M19 13V9H29V13M13 13 15 41H33L35 13M21 20V34M27 20V34\" fill=\"none\" stroke=\"#e0463c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "pop",
+    "label": "第 3 样：图标"
+   }
+  },
+  {
+   "id": "r3",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 7,
+   "props": {
+    "x": 720,
+    "y": 1492,
+    "w": 240,
+    "h": 50,
+    "text": "{{r3}}",
+    "shadow": false,
+    "color": "#e0463c",
+    "font": "sans",
+    "weight": 700,
+    "size": 36,
+    "fx": "fade",
+    "label": "第 3 样：去哪"
+   }
+  },
+  {
+   "id": "itemMaterial0",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 7,
+   "props": {
+    "x": 117,
+    "y": 938,
+    "w": 237,
+    "h": 231,
+    "label": "素材位置 · 桌面物品 1",
+    "html": "<div style=\"position:absolute;inset:0;border:2px dashed #a5a9b3;border-radius:20px;background:radial-gradient(ellipse at 40% 27%,#fff,#c8cbd1);box-shadow:0 12px 22px #30343a33\"></div>",
+    "fx": "soft",
+    "fxd": 0.32,
+    "outro": 0.2
+   }
+  },
+  {
+   "id": "itemMaterial1",
+   "type": "el",
+   "t0": 0.94,
+   "t1": 7,
+   "props": {
+    "x": 417,
+    "y": 938,
+    "w": 237,
+    "h": 231,
+    "label": "素材位置 · 桌面物品 2",
+    "html": "<div style=\"position:absolute;inset:0;border:2px dashed #a5a9b3;border-radius:20px;background:radial-gradient(ellipse at 40% 27%,#fff,#c8cbd1);box-shadow:0 12px 22px #30343a33\"></div>",
+    "fx": "soft",
+    "fxd": 0.32,
+    "outro": 0.2
+   }
+  },
+  {
+   "id": "itemMaterial2",
+   "type": "el",
+   "t0": 1.16,
+   "t1": 7,
+   "props": {
+    "x": 717,
+    "y": 938,
+    "w": 237,
+    "h": 231,
+    "label": "素材位置 · 桌面物品 3",
+    "html": "<div style=\"position:absolute;inset:0;border:2px dashed #a5a9b3;border-radius:20px;background:radial-gradient(ellipse at 40% 27%,#fff,#c8cbd1);box-shadow:0 12px 22px #30343a33\"></div>",
+    "fx": "soft",
+    "fxd": 0.32,
+    "outro": 0.2
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.527Z",
+ "originComponent": {
+  "id": "蓝紫-指令分拣图",
+  "no": 93
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 152
+}

@@ -1,0 +1,568 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "styled": false,
+ "palette": {
+  "bg1": "#1c3252",
+  "bg2": "#0a1322",
+  "base": "#0a0b0e",
+  "texture": "dots",
+  "textureColor": "rgba(150,180,220,.10)",
+  "panel": "rgba(14,22,38,.86)",
+  "panel2": "rgba(30,31,36,.92)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2f6fd0",
+  "chipB": "#1a8fb0",
+  "highlight": "rgba(214,238,143,.85)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "name": "逐页演示转四格回顾 · 原片复刻",
+ "duration": 8.5,
+ "when": "四个同类案例逐个演示，结尾需要同时回看。",
+ "avoid": "单页仅辨认标题和结果，复杂操作应另给完整录屏。",
+ "note": "浅蓝纹理页、彩色页签及四张覆盖素材均可编辑。末段在真人后方排成四格。 原片 00:22.5–00:30.5。高信息密度的界面短展示，浅蓝底、彩色标签在画面中轮换，之后在真人背后同时保留四页。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117.mp4"
+ },
+ "slots": [
+  {
+   "key": "item1",
+   "label": "项目1",
+   "value": "文本检测",
+   "max": 8
+  },
+  {
+   "key": "item2",
+   "label": "项目2",
+   "value": "话术翻译",
+   "max": 8
+  },
+  {
+   "key": "item3",
+   "label": "项目3",
+   "value": "热量计算",
+   "max": 8
+  },
+  {
+   "key": "item4",
+   "label": "项目4",
+   "value": "开销记录",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.5,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 20% 30%,#ffffffe0 0 3px,transparent 4px) 0 0/90px 90px,linear-gradient(150deg,#cfe6f1,#91bacd);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "screen1",
+   "type": "el",
+   "t0": 0,
+   "t1": 2,
+   "props": {
+    "label": "结果页1",
+    "x": 92,
+    "y": 470,
+    "w": 832,
+    "h": 500,
+    "fx": "none",
+    "fxd": 0.01,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:18px;\"></div>"
+   }
+  },
+  {
+   "id": "strip1",
+   "type": "el",
+   "t0": 0.04,
+   "t1": 2,
+   "props": {
+    "label": "标题底1",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#2f6886,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2,
+   "props": {
+    "label": "项目1",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item1}}",
+    "attach": "strip1",
+    "font": "deyi",
+    "weight": 700,
+    "size": 49,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen1recap",
+   "type": "el",
+   "t0": 5.6,
+   "t1": 8.5,
+   "props": {
+    "label": "结果页1回顾",
+    "x": 92,
+    "y": 448,
+    "w": 406,
+    "h": 244,
+    "fx": "pop",
+    "fxd": 0.27,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:8px;\"></div>"
+   }
+  },
+  {
+   "id": "strip1recap",
+   "type": "el",
+   "t0": 5.64,
+   "t1": 8.5,
+   "props": {
+    "label": "标题底1",
+    "x": 92,
+    "y": 692,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#2f6886,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item1recap",
+   "type": "tx",
+   "t0": 5.699999999999999,
+   "t1": 8.5,
+   "props": {
+    "label": "项目1",
+    "x": 92,
+    "y": 692,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item1}}",
+    "attach": "strip1recap",
+    "font": "deyi",
+    "weight": 700,
+    "size": 39,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen2",
+   "type": "el",
+   "t0": 2,
+   "t1": 3.2,
+   "props": {
+    "label": "结果页2",
+    "x": 92,
+    "y": 470,
+    "w": 832,
+    "h": 500,
+    "fx": "none",
+    "fxd": 0.01,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:18px;\"></div>"
+   }
+  },
+  {
+   "id": "strip2",
+   "type": "el",
+   "t0": 2.04,
+   "t1": 3.2,
+   "props": {
+    "label": "标题底2",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#427757,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item2",
+   "type": "tx",
+   "t0": 2.1,
+   "t1": 3.2,
+   "props": {
+    "label": "项目2",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item2}}",
+    "attach": "strip2",
+    "font": "deyi",
+    "weight": 700,
+    "size": 49,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen2recap",
+   "type": "el",
+   "t0": 5.71,
+   "t1": 8.5,
+   "props": {
+    "label": "结果页2回顾",
+    "x": 518,
+    "y": 448,
+    "w": 406,
+    "h": 244,
+    "fx": "pop",
+    "fxd": 0.27,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:8px;\"></div>"
+   }
+  },
+  {
+   "id": "strip2recap",
+   "type": "el",
+   "t0": 5.75,
+   "t1": 8.5,
+   "props": {
+    "label": "标题底2",
+    "x": 518,
+    "y": 692,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#427757,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item2recap",
+   "type": "tx",
+   "t0": 5.81,
+   "t1": 8.5,
+   "props": {
+    "label": "项目2",
+    "x": 518,
+    "y": 692,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item2}}",
+    "attach": "strip2recap",
+    "font": "deyi",
+    "weight": 700,
+    "size": 39,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen3",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 4.4,
+   "props": {
+    "label": "结果页3",
+    "x": 92,
+    "y": 470,
+    "w": 832,
+    "h": 500,
+    "fx": "none",
+    "fxd": 0.01,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:18px;\"></div>"
+   }
+  },
+  {
+   "id": "strip3",
+   "type": "el",
+   "t0": 3.24,
+   "t1": 4.4,
+   "props": {
+    "label": "标题底3",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#565c98,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item3",
+   "type": "tx",
+   "t0": 3.3000000000000003,
+   "t1": 4.4,
+   "props": {
+    "label": "项目3",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item3}}",
+    "attach": "strip3",
+    "font": "deyi",
+    "weight": 700,
+    "size": 49,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen3recap",
+   "type": "el",
+   "t0": 5.82,
+   "t1": 8.5,
+   "props": {
+    "label": "结果页3回顾",
+    "x": 92,
+    "y": 804,
+    "w": 406,
+    "h": 244,
+    "fx": "pop",
+    "fxd": 0.27,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:8px;\"></div>"
+   }
+  },
+  {
+   "id": "strip3recap",
+   "type": "el",
+   "t0": 5.86,
+   "t1": 8.5,
+   "props": {
+    "label": "标题底3",
+    "x": 92,
+    "y": 1048,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#565c98,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item3recap",
+   "type": "tx",
+   "t0": 5.92,
+   "t1": 8.5,
+   "props": {
+    "label": "项目3",
+    "x": 92,
+    "y": 1048,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item3}}",
+    "attach": "strip3recap",
+    "font": "deyi",
+    "weight": 700,
+    "size": 39,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen4",
+   "type": "el",
+   "t0": 4.4,
+   "t1": 5.6,
+   "props": {
+    "label": "结果页4",
+    "x": 92,
+    "y": 470,
+    "w": 832,
+    "h": 500,
+    "fx": "none",
+    "fxd": 0.01,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:18px;\"></div>"
+   }
+  },
+  {
+   "id": "strip4",
+   "type": "el",
+   "t0": 4.44,
+   "t1": 5.6,
+   "props": {
+    "label": "标题底4",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#4363a6,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item4",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 5.6,
+   "props": {
+    "label": "项目4",
+    "x": 92,
+    "y": 970,
+    "w": 832,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item4}}",
+    "attach": "strip4",
+    "font": "deyi",
+    "weight": 700,
+    "size": 49,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen4recap",
+   "type": "el",
+   "t0": 5.93,
+   "t1": 8.5,
+   "props": {
+    "label": "结果页4回顾",
+    "x": 518,
+    "y": 804,
+    "w": 406,
+    "h": 244,
+    "fx": "pop",
+    "fxd": 0.27,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#dae9f0,#a5c0d3);border:2px dashed #dfe8f5aa;border-radius:8px;\"></div>"
+   }
+  },
+  {
+   "id": "strip4recap",
+   "type": "el",
+   "t0": 5.97,
+   "t1": 8.5,
+   "props": {
+    "label": "标题底4",
+    "x": 518,
+    "y": 1048,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#4363a6,#294057);border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "item4recap",
+   "type": "tx",
+   "t0": 6.029999999999999,
+   "t1": 8.5,
+   "props": {
+    "label": "项目4",
+    "x": 518,
+    "y": 1048,
+    "w": 406,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{item4}}",
+    "attach": "strip4recap",
+    "font": "deyi",
+    "weight": 700,
+    "size": 39,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "id": "复刻-双片-逐页演示转四格回顾",
+ "createdAt": "2026-12-28T07:19:25.724Z",
+ "updatedAt": "2026-12-28T07:20:06.952Z",
+ "originComponent": {
+  "id": "双片-逐页演示转四格回顾",
+  "no": null
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 133
+}

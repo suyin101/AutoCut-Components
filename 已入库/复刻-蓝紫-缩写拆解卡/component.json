@@ -1,0 +1,317 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:46.609Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "白色缩写板减小并贴到棚拍胸前；三栏按口播逐次进入。 原片 02:25–02:30。棚拍仍可见，白色缩写板放人物胸前，三栏分别展开缩写的三个部分。",
+ "id": "复刻-蓝紫-缩写拆解卡",
+ "name": "缩写拆解卡（缩写 + 三个图标小卡） · 原片复刻",
+ "category": "名词解释",
+ "duration": 5,
+ "when": "解释一个英文缩写由哪几部分组成（「VLA = 视觉、语言、动作」）：人物胸前弹出白卡，先写缩写，再三张图标小卡一张张出现，每张英文 + 中文",
+ "avoid": "缩写最多 6 个字母，小卡英文最多 10 个字母、中文最多 4 个字。图标是眼睛 / 对话 / 手，换内容时在属性里换图标层或删掉。白卡是自带外观，换风格只换细线点的颜色。放在人物胸前，别挡脸",
+ "slots": [
+  {
+   "key": "abbr",
+   "label": "缩写",
+   "value": "VLA",
+   "max": 6
+  },
+  {
+   "key": "e1",
+   "label": "第 1 张英文",
+   "value": "Vision",
+   "max": 10
+  },
+  {
+   "key": "c1",
+   "label": "第 1 张中文",
+   "value": "视觉",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第 2 张英文",
+   "value": "Language",
+   "max": 10
+  },
+  {
+   "key": "c2",
+   "label": "第 2 张中文",
+   "value": "语言",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "第 3 张英文",
+   "value": "Action",
+   "max": 10
+  },
+  {
+   "key": "c3",
+   "label": "第 3 张中文",
+   "value": "动作",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "x": 192,
+    "y": 1243,
+    "w": 697,
+    "h": 260,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,#ffffff,#f6f7f7);border:2px solid #e4e7eb;border-radius:13px;box-shadow:0 16px 32px #17233444;\"></div>",
+    "fx": "pop",
+    "label": "白卡"
+   }
+  },
+  {
+   "id": "abbr",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5,
+   "props": {
+    "x": 192,
+    "y": 1255,
+    "w": 697,
+    "h": 56,
+    "text": "{{abbr}}",
+    "shadow": false,
+    "color": "#15171d",
+    "font": "sans",
+    "weight": 700,
+    "size": 53,
+    "ls": 2,
+    "fx": "fade",
+    "label": "缩写"
+   }
+  },
+  {
+   "id": "rule",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "x": 233,
+    "y": 1316,
+    "w": 616,
+    "h": 7,
+    "html": "<div style=\"position:absolute;left:0;right:0;top:5px;height:2px;background:linear-gradient(90deg,transparent,#c9d4ee 20%,#c9d4ee 80%,transparent)\" data-grow=\"0\" data-dur=\"0.5\"></div><div style=\"position:absolute;left:50%;top:2px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:{{c.shape2}}\"></div>",
+    "fx": "none",
+    "label": "细线 + 圆点"
+   }
+  },
+  {
+   "id": "m1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 5,
+   "props": {
+    "x": 225,
+    "y": 1336,
+    "w": 194,
+    "h": 149,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:#fff;border:1.5px solid #e3e6ee;box-shadow:0 8px 20px rgba(30,40,80,.12)\"></div><div style=\"position:absolute;left:50%;top:22px;width:64px;height:64px;margin-left:-32px;border-radius:50%;background:#eef4ff\"></div><svg width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" style=\"position:absolute;left:50%;top:30px;margin-left:-24px\"><path d=\"M4 24C12 12 36 12 44 24 36 36 12 36 4 24Z\" fill=\"none\" stroke=\"#4b8cf0\" stroke-width=\"3\"/><circle cx=\"24\" cy=\"24\" r=\"7\" fill=\"none\" stroke=\"#4b8cf0\" stroke-width=\"3\"/></svg>",
+    "fx": "pop",
+    "label": "第 1 张小卡（图标）"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.7999999999999999,
+   "t1": 5,
+   "props": {
+    "x": 225,
+    "y": 1403,
+    "w": 194,
+    "h": 27,
+    "text": "{{e1}}",
+    "shadow": false,
+    "color": "#2a2d36",
+    "font": "sans",
+    "weight": 500,
+    "size": 23,
+    "fx": "fade",
+    "label": "第 1 张英文"
+   }
+  },
+  {
+   "id": "c1",
+   "type": "tx",
+   "t0": 0.85,
+   "t1": 5,
+   "props": {
+    "x": 225,
+    "y": 1433,
+    "w": 194,
+    "h": 25,
+    "text": "{{c1}}",
+    "shadow": false,
+    "color": "#7a7f8c",
+    "font": "sans",
+    "weight": 400,
+    "size": 21,
+    "fx": "fade",
+    "label": "第 1 张中文"
+   }
+  },
+  {
+   "id": "m2",
+   "type": "el",
+   "t0": 1.1,
+   "t1": 5,
+   "props": {
+    "x": 443,
+    "y": 1336,
+    "w": 194,
+    "h": 149,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:#fff;border:1.5px solid #e3e6ee;box-shadow:0 8px 20px rgba(30,40,80,.12)\"></div><div style=\"position:absolute;left:50%;top:22px;width:64px;height:64px;margin-left:-32px;border-radius:50%;background:#eef4ff\"></div><svg width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" style=\"position:absolute;left:50%;top:30px;margin-left:-24px\"><path d=\"M8 10H40Q44 10 44 14V30Q44 34 40 34H20L11 41V34H8Q4 34 4 30V14Q4 10 8 10Z\" fill=\"none\" stroke=\"#4b8cf0\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"16\" cy=\"22\" r=\"2.4\" fill=\"#4b8cf0\"/><circle cx=\"24\" cy=\"22\" r=\"2.4\" fill=\"#4b8cf0\"/><circle cx=\"32\" cy=\"22\" r=\"2.4\" fill=\"#4b8cf0\"/></svg>",
+    "fx": "pop",
+    "label": "第 2 张小卡（图标）"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 1.2000000000000002,
+   "t1": 5,
+   "props": {
+    "x": 443,
+    "y": 1403,
+    "w": 194,
+    "h": 27,
+    "text": "{{e2}}",
+    "shadow": false,
+    "color": "#2a2d36",
+    "font": "sans",
+    "weight": 500,
+    "size": 23,
+    "fx": "fade",
+    "label": "第 2 张英文"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "tx",
+   "t0": 1.25,
+   "t1": 5,
+   "props": {
+    "x": 443,
+    "y": 1433,
+    "w": 194,
+    "h": 25,
+    "text": "{{c2}}",
+    "shadow": false,
+    "color": "#7a7f8c",
+    "font": "sans",
+    "weight": 400,
+    "size": 21,
+    "fx": "fade",
+    "label": "第 2 张中文"
+   }
+  },
+  {
+   "id": "m3",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5,
+   "props": {
+    "x": 662,
+    "y": 1336,
+    "w": 194,
+    "h": 149,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:#fff;border:1.5px solid #e3e6ee;box-shadow:0 8px 20px rgba(30,40,80,.12)\"></div><div style=\"position:absolute;left:50%;top:22px;width:64px;height:64px;margin-left:-32px;border-radius:50%;background:#eef4ff\"></div><svg width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" style=\"position:absolute;left:50%;top:30px;margin-left:-24px\"><path d=\"M16 26V10Q16 7 19 7T22 10V22M22 20V7Q22 4 25 4T28 7V21M28 21V9Q28 6 31 6T34 9V24M34 22V15Q34 12 37 12T40 15V28Q40 42 27 42H24Q16 42 11 34L6 26Q5 23 8 22T13 24L16 28\" fill=\"none\" stroke=\"#4b8cf0\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "fx": "pop",
+    "label": "第 3 张小卡（图标）"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 5,
+   "props": {
+    "x": 662,
+    "y": 1403,
+    "w": 194,
+    "h": 27,
+    "text": "{{e3}}",
+    "shadow": false,
+    "color": "#2a2d36",
+    "font": "sans",
+    "weight": 500,
+    "size": 23,
+    "fx": "fade",
+    "label": "第 3 张英文"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "tx",
+   "t0": 1.65,
+   "t1": 5,
+   "props": {
+    "x": 662,
+    "y": 1433,
+    "w": 194,
+    "h": 25,
+    "text": "{{c3}}",
+    "shadow": false,
+    "color": "#7a7f8c",
+    "font": "sans",
+    "weight": 400,
+    "size": 21,
+    "fx": "fade",
+    "label": "第 3 张中文"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.103Z",
+ "originComponent": {
+  "id": "蓝紫-缩写拆解卡",
+  "no": 92
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 151
+}

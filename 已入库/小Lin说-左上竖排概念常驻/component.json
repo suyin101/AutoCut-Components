@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-左上竖排概念常驻",
+ "name": "左上竖排概念常驻",
+ "styled": false,
+ "duration": 6,
+ "when": "提出一个概念或理论的名字，后面几句都在解释它",
+ "avoid": "只有一句话带过的不用；最多 7 个字",
+ "note": "名字一直挂在左上角，下面的画面随便换；这个概念讲完才收",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "后面换的画面用覆盖素材，不用素材也可以"
+  ],
+  "cues": [
+   {
+    "key": "word",
+    "at": 0.1,
+    "trigger": "第一次念出这个概念的名字"
+   }
+  ],
+  "requiredSlots": [
+   "word"
+  ],
+  "minHold": 3,
+  "handoff": "解释完、进入下一个话题时淡出"
+ },
+ "slots": [
+  {
+   "key": "word",
+   "label": "概念名",
+   "value": "劳动总量谬误",
+   "max": 7
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "Lump of Labor Fallacy",
+   "max": 26
+  }
+ ],
+ "parts": [
+  {
+   "id": "shade",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "左侧暗边",
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 1250,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,9,16,.82),rgba(5,9,16,.45) 45%,transparent);-webkit-mask:linear-gradient(#000 75%,transparent)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "竖排概念",
+    "x": 112,
+    "y": 270,
+    "w": 130,
+    "h": 820,
+    "text": "{{word}}",
+    "size": 98,
+    "align": "left",
+    "valign": "top",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.45,
+    "vertical": true,
+    "grad": [
+     "#ffffff",
+     "#cfd6dc"
+    ],
+    "ls": 8
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "竖排英文",
+    "x": 62,
+    "y": 280,
+    "w": 44,
+    "h": 700,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "left",
+    "valign": "top",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.45,
+    "vertical": true,
+    "color": "#9aa4ae",
+    "ls": 3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:16.134Z",
+ "no": 251,
+ "updatedAt": "2026-12-29T02:28:16.144Z"
+}

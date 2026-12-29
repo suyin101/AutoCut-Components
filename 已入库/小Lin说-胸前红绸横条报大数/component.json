@@ -1,0 +1,165 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-胸前红绸横条报大数",
+ "name": "胸前红绸横条报大数",
+ "styled": false,
+ "duration": 4.4,
+ "when": "报一个很长很精确的大数：人口、总人数、播放量",
+ "avoid": "数字要准确，最多 11 位（带逗号）；短数字用大数字类组件",
+ "note": "红白绸带从下面升上来，银色长数字跟着推出来，人一直在画面里。人脸太近会被挡，先把画面缩小往上挪",
+ "palette": {
+  "main": "#d02a36"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261116-我闯进了东南亚一个神秘的园区... #燃起来了大"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "t",
+    "at": 0.3,
+    "trigger": "说这是什么数"
+   },
+   {
+    "key": "num",
+    "at": 0.45,
+    "trigger": "念出数字"
+   }
+  ],
+  "requiredSlots": [
+   "t",
+   "num"
+  ],
+  "minHold": 1.8,
+  "handoff": "收走，接着讲"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "上面小字",
+   "value": "全国家庭数",
+   "max": 10
+  },
+  {
+   "key": "num",
+   "label": "大数字",
+   "value": "494,157,423",
+   "max": 11
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "红白绸带底",
+    "x": 0,
+    "y": 1010,
+    "w": 1080,
+    "h": 330,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#d02a36,#8f1220)\"></div><svg width=\"1080\" height=\"330\" viewBox=\"0 0 1080 330\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0 120Q150 66 300 104T600 104 900 96 1080 74V330H0Z\" fill=\"#f4f2ee\"/><path d=\"M0 120Q150 66 300 104T600 104 900 96 1080 74V104Q940 128 780 120T460 132 200 112 0 150Z\" fill=\"#c9c5bf\" fill-opacity=\".6\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.4,
+   "props": {
+    "label": "上面小字",
+    "x": 140,
+    "y": 1020,
+    "w": 800,
+    "h": 70,
+    "text": "{{t}}",
+    "size": 50,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#fff4ee",
+    "ls": 4
+   }
+  },
+  {
+   "id": "g",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 4.4,
+   "props": {
+    "label": "数字影子",
+    "x": 46,
+    "y": 1116,
+    "w": 1000,
+    "h": 190,
+    "text": "{{num}}",
+    "size": 150,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4,
+    "color": "#6f6c69",
+    "ls": 2
+   }
+  },
+  {
+   "id": "num",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 4.4,
+   "props": {
+    "label": "大数字",
+    "x": 40,
+    "y": 1108,
+    "w": 1000,
+    "h": 190,
+    "text": "{{num}}",
+    "size": 150,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4,
+    "grad": [
+     "#ffffff",
+     "#b9b6b2"
+    ],
+    "stroke": {
+     "width": 3,
+     "color": "#8c8986"
+    },
+    "ls": 2
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:12:05.305Z",
+ "no": 317,
+ "updatedAt": "2026-12-29T03:12:05.319Z"
+}

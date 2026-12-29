@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:53.261Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "保持同一图表，先标红区间，再落一张白色数值卡。 原片 00:21–00:26.5。股价区间沿横轴出现透明粉红标记，白悬浮卡给出数字，底层图轴持续。",
+ "id": "复刻-绿芯-区间涨跌卡",
+ "name": "区间涨跌卡（浅红区间 + 白卡） · 原片复刻",
+ "category": "素材标注",
+ "duration": 5,
+ "when": "说「这一段时间一共跌了多少」（「到老黄出事之前，英伟达已经跌了 20%」）：图表上从起点到终点整块铺一层浅红，左边弹出白卡写区间和涨跌幅。单独一天的事件用 #78 事件浮窗卡",
+ "avoid": "区间行最多 20 个字，股票名最多 5 个字。浅红块的左右边要对准图表上的两个日期：拉宽 / 挪动「区间色块」即可。涨了就把色块和涨跌幅改成绿色",
+ "slots": [
+  {
+   "key": "range",
+   "label": "区间行",
+   "value": "10/06 – 11/06 · 区间涨跌幅",
+   "max": 20
+  },
+  {
+   "key": "name",
+   "label": "股票名",
+   "value": "英伟达",
+   "max": 5
+  },
+  {
+   "key": "pct",
+   "label": "涨跌幅",
+   "value": "−21.99%",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "band",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "x": 380,
+    "y": 440,
+    "w": 420,
+    "h": 700,
+    "html": "<div data-grow=\"0\" data-dur=\".43\" style=\"height:100%;width:100%;background:#ea66795e\"></div>",
+    "fx": "none",
+    "label": "区间色块"
+   }
+  },
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 5,
+   "props": {
+    "x": 70,
+    "y": 600,
+    "w": 380,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(177deg,#fff,#f2f4f0);border:1.8px solid #e2e4e688;border-radius:13px;box-shadow:0 10px 32px #1317202d;\"></div>",
+    "fx": "soft",
+    "label": "白卡",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "range",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 5,
+   "props": {
+    "x": 94,
+    "y": 616,
+    "w": 340,
+    "h": 40,
+    "text": "{{range}}",
+    "shadow": false,
+    "color": "#8b9098",
+    "font": "sans",
+    "weight": 400,
+    "size": 20,
+    "align": "left",
+    "attach": "card",
+    "fx": "fade",
+    "label": "区间行"
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.65,
+   "t1": 5,
+   "props": {
+    "x": 94,
+    "y": 690,
+    "w": 160,
+    "h": 70,
+    "text": "{{name}}",
+    "shadow": false,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "weight": 900,
+    "size": 30,
+    "align": "left",
+    "attach": "card",
+    "fx": "fade",
+    "label": "股票名"
+   }
+  },
+  {
+   "id": "pct",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 5,
+   "props": {
+    "x": 240,
+    "y": 684,
+    "w": 190,
+    "h": 80,
+    "text": "{{pct}}",
+    "shadow": false,
+    "color": "{{c.bad}}",
+    "font": "num",
+    "weight": 500,
+    "size": 46,
+    "align": "right",
+    "attach": "card",
+    "fx": "pop",
+    "label": "涨跌幅"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.040Z",
+ "originComponent": {
+  "id": "绿芯-区间涨跌卡",
+  "no": 85
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 144
+}

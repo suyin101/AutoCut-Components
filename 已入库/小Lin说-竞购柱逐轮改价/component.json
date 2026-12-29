@@ -1,0 +1,579 @@
+{
+ "id": "小Lin说-竞购柱逐轮改价",
+ "name": "竞购柱逐轮改价",
+ "kind": "scene",
+ "format": 1,
+ "category": "对比",
+ "duration": 8.6,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "when": "讲同一交易里多家竞买方的初轮报价，其中一家随后调价，需要保持其他方作为参照。",
+ "avoid": "必须统一币种、报价单位和同一收购口径。总估值与每股报价不可直接放进同一组柱。图中柱高默认是示意。",
+ "palette": {
+  "main": "#e9ebed",
+  "accent": "#eadb9d",
+  "dark": "#232b35"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "note": "素材：三个竞买方的简名、首轮报价、修订报价和报价单位；内置圆形身份牌；有标识授权时可换圆牌视觉，文字仍独立。触发：baseline（说到基准出价或第一位竞买方）、competitors（引出其余竞买方，同基线增加两列）、revision（说到中间一方调价，保留旧刻度并升起新高度）。交接：保留旧价短横线和其余竞买方，读清本轮差异后切成交原因或真实公告。",
+ "call": {
+  "materials": [
+   "三个竞买方的简名、首轮报价、修订报价和报价单位",
+   "内置圆形身份牌；有标识授权时可换圆牌视觉，文字仍独立"
+  ],
+  "cues": [
+   {
+    "key": "baseline",
+    "at": 0.68,
+    "trigger": "说到基准出价或第一位竞买方"
+   },
+   {
+    "key": "competitors",
+    "at": 2.16,
+    "trigger": "引出其余竞买方，同基线增加两列"
+   },
+   {
+    "key": "revision",
+    "at": 4.69,
+    "trigger": "说到中间一方调价，保留旧刻度并升起新高度"
+   }
+  ],
+  "handoff": "保留旧价短横线和其余竞买方，读清本轮差异后切成交原因或真实公告。",
+  "minHold": 1.15,
+  "requiredSlots": [
+   "title",
+   "unit",
+   "bidder0",
+   "price0",
+   "bidder1",
+   "price1",
+   "bidder2",
+   "price2",
+   "revised",
+   "credit"
+  ]
+ },
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "全幅背景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 51% 45%,#242639,#10111a 72%);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "grid",
+   "type": "el",
+   "t0": 0.08,
+   "t1": 8.6,
+   "props": {
+    "label": "固定参照网格",
+    "x": 72,
+    "y": 631,
+    "w": 936,
+    "h": 512,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 936 512\" width=\"100%\" height=\"100%\"><path d=\"M0 500H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.55\" stroke-width=\"2\"/><path d=\"M0 422H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M0 344H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M0 266H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M0 188H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M0 110H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><path d=\"M0 32H936\" fill=\"none\" stroke=\"#a8a7b0\" stroke-opacity=\"0.15\" stroke-width=\"2\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 8.6,
+   "props": {
+    "label": "竞购对象",
+    "x": 91,
+    "y": 365,
+    "w": 898,
+    "h": 112,
+    "text": "{{title}}",
+    "font": "sans",
+    "size": 72,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "unit",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 8.6,
+   "props": {
+    "label": "价格口径",
+    "x": 95,
+    "y": 480,
+    "w": 890,
+    "h": 57,
+    "text": "{{unit}}",
+    "font": "sans",
+    "size": 35,
+    "color": "#a3acc2",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar0",
+   "type": "el",
+   "t0": 0.68,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮报价柱 1",
+    "x": 169,
+    "y": 902,
+    "w": 99,
+    "h": 229,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"bottom\" style=\"width:100%;height:100%;background:linear-gradient(#aa383c,#56252b)\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge0",
+   "type": "el",
+   "t0": 0.8400000000000001,
+   "t1": 8.6,
+   "props": {
+    "label": "竞买方圆牌 1",
+    "x": 136,
+    "y": 741,
+    "w": 166,
+    "h": 166,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;border:2px solid #aa383c;background:radial-gradient(ellipse at 27% 22%,#aa383c,#56252b);box-shadow:0 16px 30px #0008;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "bidder0",
+   "type": "tx",
+   "t0": 0.92,
+   "t1": 8.6,
+   "props": {
+    "label": "竞买方 1",
+    "x": 121,
+    "y": 778,
+    "w": 194,
+    "h": 86,
+    "text": "{{bidder0}}",
+    "font": "sans",
+    "size": 33,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price0",
+   "type": "tx",
+   "t0": 1,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮价格 1",
+    "x": 111,
+    "y": 1160,
+    "w": 214,
+    "h": 112,
+    "text": "{{price0}}",
+    "font": "num",
+    "size": 70,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar1",
+   "type": "el",
+   "t0": 2.16,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮报价柱 2",
+    "x": 490,
+    "y": 852,
+    "w": 99,
+    "h": 279,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"bottom\" style=\"width:100%;height:100%;background:linear-gradient(#9a65df,#513486)\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge1",
+   "type": "el",
+   "t0": 2.3200000000000003,
+   "t1": 4.69,
+   "props": {
+    "label": "竞买方圆牌 2",
+    "x": 457,
+    "y": 691,
+    "w": 166,
+    "h": 166,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;border:2px solid #9a65df;background:radial-gradient(ellipse at 27% 22%,#9a65df,#513486);box-shadow:0 16px 30px #0008;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "bidder1",
+   "type": "tx",
+   "t0": 2.4000000000000004,
+   "t1": 4.69,
+   "props": {
+    "label": "竞买方 2",
+    "x": 442,
+    "y": 728,
+    "w": 194,
+    "h": 86,
+    "text": "{{bidder1}}",
+    "font": "sans",
+    "size": 33,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price1",
+   "type": "tx",
+   "t0": 2.48,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮价格 2",
+    "x": 432,
+    "y": 1160,
+    "w": 214,
+    "h": 112,
+    "text": "{{price1}}",
+    "font": "num",
+    "size": 70,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar2",
+   "type": "el",
+   "t0": 2.63,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮报价柱 3",
+    "x": 811,
+    "y": 804,
+    "w": 99,
+    "h": 327,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"bottom\" style=\"width:100%;height:100%;background:linear-gradient(#6668ba,#454374)\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badge2",
+   "type": "el",
+   "t0": 2.79,
+   "t1": 8.6,
+   "props": {
+    "label": "竞买方圆牌 3",
+    "x": 778,
+    "y": 643,
+    "w": 166,
+    "h": 166,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;border:2px solid #6668ba;background:radial-gradient(ellipse at 27% 22%,#6668ba,#454374);box-shadow:0 16px 30px #0008;\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "bidder2",
+   "type": "tx",
+   "t0": 2.87,
+   "t1": 8.6,
+   "props": {
+    "label": "竞买方 3",
+    "x": 763,
+    "y": 680,
+    "w": 194,
+    "h": 86,
+    "text": "{{bidder2}}",
+    "font": "sans",
+    "size": 33,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price2",
+   "type": "tx",
+   "t0": 2.9499999999999997,
+   "t1": 8.6,
+   "props": {
+    "label": "首轮价格 3",
+    "x": 753,
+    "y": 1160,
+    "w": 214,
+    "h": 112,
+    "text": "{{price2}}",
+    "font": "num",
+    "size": 70,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "manual",
+   "type": "el",
+   "t0": 4.69,
+   "t1": 8.6,
+   "props": {
+    "label": "中间报价的原高度对照线",
+    "x": 455,
+    "y": 851,
+    "w": 150,
+    "h": 4,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"left\" style=\"width:100%;height:100%;background:#f4c9f4ba\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "revision",
+   "type": "el",
+   "t0": 4.69,
+   "t1": 8.6,
+   "props": {
+    "label": "新价增量",
+    "x": 490,
+    "y": 717,
+    "w": 99,
+    "h": 135,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"bottom\" style=\"width:100%;height:100%;background:linear-gradient(#cc9cf2,#8551be)\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "badgeNew",
+   "type": "el",
+   "t0": 4.69,
+   "t1": 8.6,
+   "props": {
+    "label": "上移后的竞买方圆牌",
+    "x": 457,
+    "y": 558,
+    "w": 166,
+    "h": 166,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 25% 22%,#b480f0,#513486);border-radius:50%;border:2px solid #d1a0f7;box-shadow:0 0 32px #9b70e744;\"></div>",
+    "fx": "up",
+    "fxd": 0.34,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "bidderRevised",
+   "type": "tx",
+   "t0": 4.84,
+   "t1": 8.6,
+   "props": {
+    "label": "调价方",
+    "x": 442,
+    "y": 595,
+    "w": 194,
+    "h": 86,
+    "text": "{{bidder1}}",
+    "font": "sans",
+    "size": 33,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "revised",
+   "type": "tx",
+   "t0": 5.01,
+   "t1": 8.6,
+   "props": {
+    "label": "调价后读数",
+    "x": 433,
+    "y": 1294,
+    "w": 214,
+    "h": 115,
+    "text": "{{revised}}",
+    "font": "num",
+    "size": 83,
+    "color": "{{c.accent}}",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "rise",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.32,
+   "t1": 8.6,
+   "props": {
+    "label": "来源或口径声明",
+    "x": 89,
+    "y": 1458,
+    "w": 900,
+    "h": 75,
+    "text": "{{credit}}",
+    "font": "sans",
+    "size": 37,
+    "color": "#bbc0cd",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  }
+ ],
+ "slots": [
+  {
+   "key": "title",
+   "label": "竞购对象",
+   "value": "三方竞购报价",
+   "max": 10
+  },
+  {
+   "key": "unit",
+   "label": "价格口径",
+   "value": "每股 · 示例报价",
+   "max": 16
+  },
+  {
+   "key": "bidder0",
+   "label": "竞买方 1",
+   "value": "竞买方甲",
+   "max": 6
+  },
+  {
+   "key": "price0",
+   "label": "首轮价格 1",
+   "value": "27.8",
+   "max": 8
+  },
+  {
+   "key": "bidder1",
+   "label": "竞买方 2",
+   "value": "竞买方乙",
+   "max": 6
+  },
+  {
+   "key": "price1",
+   "label": "首轮价格 2",
+   "value": "29.0",
+   "max": 8
+  },
+  {
+   "key": "bidder2",
+   "label": "竞买方 3",
+   "value": "竞买方丙",
+   "max": 6
+  },
+  {
+   "key": "price2",
+   "label": "首轮价格 3",
+   "value": "30.0",
+   "max": 8
+  },
+  {
+   "key": "revised",
+   "label": "调价后读数",
+   "value": "31.0",
+   "max": 8
+  },
+  {
+   "key": "credit",
+   "label": "来源或口径声明",
+   "value": "示例价格 · 柱高示意",
+   "max": 18
+  }
+ ],
+ "no": 163,
+ "updatedAt": "2026-12-28T07:20:26.860Z"
+}

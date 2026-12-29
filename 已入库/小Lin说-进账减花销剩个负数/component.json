@@ -1,0 +1,404 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-进账减花销剩个负数",
+ "name": "进账减花销剩个负数",
+ "styled": false,
+ "duration": 5.4,
+ "when": "算一笔账：赚了多少、花了多少，最后倒欠多少",
+ "avoid": "必须是花的比赚的多；「剩下的数字」要自己算对，不写负号；满格填比进账大一点",
+ "note": "第一根是进账，第二根从同样的高度往下扣，扣穿横线，多出来的那截就是最后的红柱",
+ "palette": {
+  "main": "#d3263f"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.6,
+    "trigger": "念进账"
+   },
+   {
+    "key": "w2",
+    "at": 1.5,
+    "trigger": "念花销"
+   },
+   {
+    "key": "res",
+    "at": 2.8,
+    "trigger": "念最后倒欠多少"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "v1",
+   "v2",
+   "res",
+   "top",
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 1.6,
+  "handoff": "停在红色数字上，切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "这个月的账",
+   "max": 11
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "This Month",
+   "max": 36
+  },
+  {
+   "key": "v1",
+   "label": "进账",
+   "value": "423",
+   "max": 5
+  },
+  {
+   "key": "v2",
+   "label": "花销",
+   "value": "514",
+   "max": 5
+  },
+  {
+   "key": "res",
+   "label": "剩下的数字",
+   "value": "91",
+   "max": 4
+  },
+  {
+   "key": "top",
+   "label": "满格对应的数",
+   "value": "500",
+   "max": 5
+  },
+  {
+   "key": "w1",
+   "label": "第1根名字",
+   "value": "进账",
+   "max": 5
+  },
+  {
+   "key": "w2",
+   "label": "第2根名字",
+   "value": "花销",
+   "max": 5
+  },
+  {
+   "key": "w3",
+   "label": "第3根名字",
+   "value": "剩下的",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,13,14,.8)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "白色面板",
+    "x": 80,
+    "y": 390,
+    "w": 920,
+    "h": 930,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 3px #f1f3da\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "标题",
+    "x": 120,
+    "y": 440,
+    "w": 840,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#8a3fa0",
+     "#b0285f"
+    ],
+    "ls": 2
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "英文标题",
+    "x": 120,
+    "y": 528,
+    "w": 840,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9a4ae"
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 5.4,
+   "props": {
+    "label": "进账柱",
+    "x": 170,
+    "y": 660,
+    "w": 190,
+    "h": 440,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(440px*{{v1}}/{{top}});background:#dfe3e6;box-shadow:inset 0 0 0 2px #b6bbc0\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5.4,
+   "props": {
+    "label": "花销柱",
+    "x": 445,
+    "y": 660,
+    "w": 190,
+    "h": 880,
+    "html": "<div style=\"position:absolute;left:0;right:0;top:calc(440px - 440px*{{v1}}/{{top}});height:calc(440px*{{v2}}/{{top}});background:#dfe3e6;box-shadow:inset 0 0 0 2px #b6bbc0\"></div><div style=\"position:absolute;left:-85px;width:85px;top:calc(440px - 440px*{{v1}}/{{top}});border-top:3px dashed #aeb3b9\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.45
+   }
+  },
+  {
+   "id": "b3",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 5.4,
+   "props": {
+    "label": "剩下的红柱",
+    "x": 720,
+    "y": 1096,
+    "w": 190,
+    "h": 440,
+    "html": "<div style=\"position:absolute;left:0;right:0;top:4px;height:calc(440px*({{v2}} - {{v1}})/{{top}});background:linear-gradient(180deg,#f0603c,#d3263f);box-shadow:0 10px 24px rgba(210,40,60,.35)\"></div><div style=\"position:absolute;left:-85px;width:85px;top:calc(4px + 440px*({{v2}} - {{v1}})/{{top}});border-top:3px dashed #aeb3b9\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "z",
+   "type": "el",
+   "t0": 0.4,
+   "t1": 5.4,
+   "props": {
+    "label": "零线",
+    "x": 140,
+    "y": 1098,
+    "w": 800,
+    "h": 4,
+    "html": "<div style=\"position:absolute;inset:0;background:#8d9299\"></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p1",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 5.4,
+   "props": {
+    "label": "进账数字",
+    "x": 150,
+    "y": 570,
+    "w": 230,
+    "h": 530,
+    "html": "<div style=\"position:absolute;left:0;right:0;bottom:calc(440px*{{v1}}/{{top}} + 8px);text-align:center;font-weight:800;font-size:54px;font-family:'Noto Sans SC';color:#6a7077\">+{{v1}}</div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p2",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 5.4,
+   "props": {
+    "label": "花销数字",
+    "x": 425,
+    "y": 570,
+    "w": 230,
+    "h": 530,
+    "html": "<div style=\"position:absolute;left:0;right:0;bottom:calc(440px*{{v1}}/{{top}} + 8px);text-align:center;font-weight:800;font-size:54px;font-family:'Noto Sans SC';color:#6a7077\">−{{v2}}</div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "res",
+   "type": "tx",
+   "t0": 2.8,
+   "t1": 5.4,
+   "props": {
+    "label": "剩下的数字",
+    "x": 670,
+    "y": 970,
+    "w": 290,
+    "h": 110,
+    "text": "−{{res}}",
+    "size": 92,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#cf2440"
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 5.4,
+   "props": {
+    "label": "第1根名字",
+    "x": 140,
+    "y": 1226,
+    "w": 250,
+    "h": 64,
+    "text": "{{w1}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6a7077"
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 5.4,
+   "props": {
+    "label": "第2根名字",
+    "x": 415,
+    "y": 1226,
+    "w": 250,
+    "h": 64,
+    "text": "{{w2}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6a7077"
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 2.6,
+   "t1": 5.4,
+   "props": {
+    "label": "第3根名字",
+    "x": 690,
+    "y": 1226,
+    "w": 250,
+    "h": 64,
+    "text": "{{w3}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#cf2440"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:20.132Z",
+ "no": 294,
+ "updatedAt": "2026-12-29T03:00:20.154Z"
+}

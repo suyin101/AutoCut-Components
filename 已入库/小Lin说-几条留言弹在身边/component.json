@@ -1,0 +1,396 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "界面模拟",
+ "css": "",
+ "id": "小Lin说-几条留言弹在身边",
+ "name": "几条留言弹在身边",
+ "styled": false,
+ "duration": 4.8,
+ "when": "很多人都这么说、都遇到过：把大家的话一条条摆出来",
+ "avoid": "只能放真实留言或口播里说到的话，不要编；昵称别用真人全名；每行最多 9 个字",
+ "note": "说一个弹一条，围着人错开放，不挡脸。人物太近时先把画面缩小往上挪",
+ "palette": {
+  "main": "#4a679c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "n1",
+    "at": 0.1,
+    "trigger": "说第一种人"
+   },
+   {
+    "key": "n2",
+    "at": 1,
+    "trigger": "说第二种人"
+   },
+   {
+    "key": "n3",
+    "at": 1.9,
+    "trigger": "说第三种人"
+   }
+  ],
+  "requiredSlots": [
+   "n1",
+   "s1a",
+   "s1b",
+   "n2",
+   "s2a",
+   "s2b",
+   "n3",
+   "s3a",
+   "s3b"
+  ],
+  "minHold": 1.6,
+  "handoff": "一起收走，接着讲"
+ },
+ "slots": [
+  {
+   "key": "n1",
+   "label": "第1个昵称",
+   "value": "小王妈妈",
+   "max": 8
+  },
+  {
+   "key": "s1a",
+   "label": "第1条评论第1行",
+   "value": "我家孩子也这样",
+   "max": 10
+  },
+  {
+   "key": "s1b",
+   "label": "第1条评论第2行",
+   "value": "说什么都不听",
+   "max": 10
+  },
+  {
+   "key": "n2",
+   "label": "第2个昵称",
+   "value": "阿杰爸爸",
+   "max": 8
+  },
+  {
+   "key": "s2a",
+   "label": "第2条评论第1行",
+   "value": "试过没收手机",
+   "max": 10
+  },
+  {
+   "key": "s2b",
+   "label": "第2条评论第2行",
+   "value": "第二天又吵起来",
+   "max": 10
+  },
+  {
+   "key": "n3",
+   "label": "第3个昵称",
+   "value": "初二家长",
+   "max": 8
+  },
+  {
+   "key": "s3a",
+   "label": "第3条评论第1行",
+   "value": "到底该怎么管",
+   "max": 10
+  },
+  {
+   "key": "s3b",
+   "label": "第3条评论第2行",
+   "value": "有没有人能说说",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1张评论卡",
+    "x": 450,
+    "y": 270,
+    "w": 580,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.32)\"></div><div style=\"position:absolute;left:22px;top:22px;width:96px;height:96px;border-radius:6px;overflow:hidden\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 96 96\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect width=\"96\" height=\"96\" fill=\"#f2b8a0\"/><circle cx=\"48\" cy=\"38\" r=\"18\" fill=\"#7a4a3a\"/><path d=\"M12 96c2-28 16-38 36-38s34 10 36 38z\" fill=\"#7a4a3a\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1个昵称",
+    "x": 588,
+    "y": 288,
+    "w": 420,
+    "h": 46,
+    "text": "{{n1}}",
+    "size": 34,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#4a679c",
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "s1a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1条评论第1行",
+    "x": 588,
+    "y": 338,
+    "w": 424,
+    "h": 56,
+    "text": "{{s1a}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "s1b",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1条评论第2行",
+    "x": 588,
+    "y": 394,
+    "w": 424,
+    "h": 56,
+    "text": "{{s1b}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2张评论卡",
+    "x": 60,
+    "y": 1010,
+    "w": 580,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.32)\"></div><div style=\"position:absolute;left:22px;top:22px;width:96px;height:96px;border-radius:6px;overflow:hidden\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 96 96\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect width=\"96\" height=\"96\" fill=\"#a8c8e8\"/><circle cx=\"48\" cy=\"38\" r=\"18\" fill=\"#35506e\"/><path d=\"M12 96c2-28 16-38 36-38s34 10 36 38z\" fill=\"#35506e\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2个昵称",
+    "x": 198,
+    "y": 1028,
+    "w": 420,
+    "h": 46,
+    "text": "{{n2}}",
+    "size": 34,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#4a679c",
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "s2a",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2条评论第1行",
+    "x": 198,
+    "y": 1078,
+    "w": 424,
+    "h": 56,
+    "text": "{{s2a}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "s2b",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2条评论第2行",
+    "x": 198,
+    "y": 1134,
+    "w": 424,
+    "h": 56,
+    "text": "{{s2b}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 4.8,
+   "props": {
+    "label": "第3张评论卡",
+    "x": 420,
+    "y": 1200,
+    "w": 580,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.32)\"></div><div style=\"position:absolute;left:22px;top:22px;width:96px;height:96px;border-radius:6px;overflow:hidden\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 96 96\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect width=\"96\" height=\"96\" fill=\"#b8dca8\"/><circle cx=\"48\" cy=\"38\" r=\"18\" fill=\"#3f6a3a\"/><path d=\"M12 96c2-28 16-38 36-38s34 10 36 38z\" fill=\"#3f6a3a\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "n3",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.8,
+   "props": {
+    "label": "第3个昵称",
+    "x": 558,
+    "y": 1218,
+    "w": 420,
+    "h": 46,
+    "text": "{{n3}}",
+    "size": 34,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#4a679c",
+    "attach": "c3"
+   }
+  },
+  {
+   "id": "s3a",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.8,
+   "props": {
+    "label": "第3条评论第1行",
+    "x": 558,
+    "y": 1268,
+    "w": 424,
+    "h": 56,
+    "text": "{{s3a}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c3"
+   }
+  },
+  {
+   "id": "s3b",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.8,
+   "props": {
+    "label": "第3条评论第2行",
+    "x": 558,
+    "y": 1324,
+    "w": 424,
+    "h": 56,
+    "text": "{{s3b}}",
+    "size": 40,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1c1e22",
+    "attach": "c3"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:12:05.043Z",
+ "no": 315,
+ "updatedAt": "2026-12-29T03:12:05.059Z"
+}

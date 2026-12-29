@@ -1,0 +1,100 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-黄字箭头指位置",
+ "name": "黄字箭头指位置",
+ "styled": false,
+ "duration": 2.6,
+ "when": "画面里的东西很小或不显眼，要让观众马上看到「在这儿」",
+ "avoid": "一个画面只指一个地方；最多 5 个字",
+ "note": "字先弹出，箭头跟着弹。箭头尖默认在画面 x 525、y 985，放进去后整组拖到要指的东西旁边",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "call": {
+  "materials": [
+   "有要指的东西的画面"
+  ],
+  "cues": [
+   {
+    "key": "word",
+    "at": 0.1,
+    "trigger": "说出「在这」或那样东西的名字"
+   }
+  ],
+  "requiredSlots": [
+   "word"
+  ],
+  "minHold": 1,
+  "handoff": "看清楚就硬切走"
+ },
+ "slots": [
+  {
+   "key": "word",
+   "label": "标注字",
+   "value": "我在这",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.6,
+   "props": {
+    "label": "标注字",
+    "x": 120,
+    "y": 560,
+    "w": 560,
+    "h": 170,
+    "text": "{{word}}",
+    "size": 138,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "color": "#ffef62",
+    "ls": 6,
+    "stroke": {
+     "color": "rgba(90,80,10,.45)",
+     "width": 4
+    }
+   }
+  },
+  {
+   "id": "arrow",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 2.6,
+   "props": {
+    "label": "黄色箭头",
+    "x": 330,
+    "y": 730,
+    "w": 230,
+    "h": 270,
+    "html": "<svg width=\"230\" height=\"270\" viewBox=\"0 0 230 270\" style=\"overflow:visible;filter:drop-shadow(4px 7px 5px rgba(0,0,0,.4))\"><path d=\"M20 38L76 6L146 128L190 100L196 256L56 184L98 158Z\" fill=\"#fff36b\" stroke=\"#fffbd0\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:16.279Z",
+ "no": 252,
+ "updatedAt": "2026-12-29T02:28:16.290Z"
+}

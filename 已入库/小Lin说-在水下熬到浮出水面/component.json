@@ -1,0 +1,301 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-在水下熬到浮出水面",
+ "name": "在水下熬到浮出水面",
+ "styled": false,
+ "duration": 5.2,
+ "when": "一直欠着、一直很差，熬了很多年终于翻过来，虽然只多一点点",
+ "avoid": "曲线是示意：一直在零线下面、中间最深、最后冒出一点；没翻正的别用",
+ "note": "红色一直压在零线下面，掉到最深再爬回来，最后冒出一小块绿的，用虚线框起来",
+ "palette": {
+  "main": "#d8274a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "r",
+    "at": 0.6,
+    "trigger": "说到那几年"
+   },
+   {
+    "key": "low",
+    "at": 1.5,
+    "trigger": "说最难的时候"
+   },
+   {
+    "key": "up",
+    "at": 3.1,
+    "trigger": "说「终于熬过来了」"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "zt",
+   "low",
+   "up"
+  ],
+  "minHold": 1.7,
+  "handoff": "停在绿框上，切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "这些年的结余",
+   "max": 11
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Year By Year",
+   "max": 36
+  },
+  {
+   "key": "zt",
+   "label": "零线的话",
+   "value": "不赚不亏",
+   "max": 6
+  },
+  {
+   "key": "low",
+   "label": "最低点的话",
+   "value": "最难的两年",
+   "max": 7
+  },
+  {
+   "key": "up",
+   "label": "转正的话",
+   "value": "连续三年有余",
+   "max": 7
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.2,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,6,8,.9)\"></div><div style=\"position:absolute;inset:0;opacity:.4;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 8px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "标题",
+    "x": 90,
+    "y": 360,
+    "w": 900,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#c9b3f2",
+     "#e08ab0"
+    ],
+    "ls": 3
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "英文标题",
+    "x": 90,
+    "y": 446,
+    "w": 900,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#8d7f8c"
+   }
+  },
+  {
+   "id": "z",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5.2,
+   "props": {
+    "label": "零线",
+    "x": 90,
+    "y": 698,
+    "w": 900,
+    "h": 4,
+    "html": "<div style=\"position:absolute;inset:0;background:#d8c9cc;opacity:.7\"></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "zt",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5.2,
+   "props": {
+    "label": "零线的话",
+    "x": 90,
+    "y": 634,
+    "w": 420,
+    "h": 56,
+    "text": "{{zt}}",
+    "size": 36,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#b9a9ae"
+   }
+  },
+  {
+   "id": "r",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 5.2,
+   "props": {
+    "label": "水下的红色",
+    "x": 110,
+    "y": 530,
+    "w": 860,
+    "h": 700,
+    "html": "<svg width=\"860\" height=\"700\" viewBox=\"0 0 860 700\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"rg_r\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#5a1220\"/><stop offset=\"1\" stop-color=\"#d8274a\"/></linearGradient></defs><path d=\"M0.0 230.0L70.0 265.0L140.0 250.0L210.0 320.0L290.0 300.0L350.0 420.0L420.0 690.0L470.0 600.0L530.0 470.0L590.0 430.0L640.0 260.0L680.0 170.0L680.0 170L0.0 170Z\" fill=\"url(#rg_r)\"/><path d=\"M0.0 230.0L70.0 265.0L140.0 250.0L210.0 320.0L290.0 300.0L350.0 420.0L420.0 690.0L470.0 600.0L530.0 470.0L590.0 430.0L640.0 260.0L680.0 170.0\" fill=\"none\" stroke=\"#f0607c\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M0 184H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 200H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 216H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 232H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 248H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 264H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 280H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 296H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 312H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 328H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 344H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 360H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 376H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 392H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 408H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 424H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 440H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 456H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 472H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 488H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 504H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 520H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 536H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 552H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 568H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 584H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 600H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 616H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 632H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 648H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 664H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 680H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/><path d=\"M0 696H680\" stroke=\"#12060a\" stroke-opacity=\".45\" stroke-width=\"3\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 1.5
+   }
+  },
+  {
+   "id": "low",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 5.2,
+   "props": {
+    "label": "最低点的话",
+    "x": 300,
+    "y": 1232,
+    "w": 460,
+    "h": 90,
+    "text": "{{low}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ff8fa4"
+   }
+  },
+  {
+   "id": "g",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 5.2,
+   "props": {
+    "label": "浮出水面的绿色",
+    "x": 110,
+    "y": 530,
+    "w": 860,
+    "h": 700,
+    "html": "<svg width=\"860\" height=\"700\" viewBox=\"0 0 860 700\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M680.0 170.0L720.0 136.0L770.0 110.0L820.0 118.0L860.0 122.0L860.0 170L680.0 170Z\" fill=\"rgba(110,210,120,.75)\"/><path d=\"M680.0 170.0L720.0 136.0L770.0 110.0L820.0 118.0L860.0 122.0\" fill=\"none\" stroke=\"#a6f0a0\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.6
+   }
+  },
+  {
+   "id": "bx",
+   "type": "el",
+   "t0": 3,
+   "t1": 5.2,
+   "props": {
+    "label": "绿色虚线框",
+    "x": 776,
+    "y": 596,
+    "w": 214,
+    "h": 122,
+    "html": "<div style=\"position:absolute;inset:0;border:4px dashed #c4f08a;background:rgba(180,240,120,.14);border-radius:8px\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "up",
+   "type": "tx",
+   "t0": 3.1,
+   "t1": 5.2,
+   "props": {
+    "label": "转正的话",
+    "x": 600,
+    "y": 496,
+    "w": 390,
+    "h": 90,
+    "text": "{{up}}",
+    "size": 60,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#c9f59a"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:22.474Z",
+ "no": 312,
+ "updatedAt": "2026-12-29T03:00:22.502Z"
+}

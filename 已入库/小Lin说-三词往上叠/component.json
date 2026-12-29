@@ -1,0 +1,249 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-三词往上叠",
+ "name": "三词往上叠",
+ "styled": false,
+ "duration": 4,
+ "when": "几样东西一层加一层、越滚越大（先有这个，再来那个，然后又有……）",
+ "avoid": "没有先后递进的用并列列举；每个词最多 5 个字",
+ "note": "从最下面开始，说一个往上加一个，前面的不动。原片叠在滚雪球的画面上，讲「越来越多」时配这种画面最好",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "能表现越滚越大的画面（可选）"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念到最早的那个"
+   },
+   {
+    "key": "w2",
+    "at": 0.8,
+    "trigger": "念到第二个"
+   },
+   {
+    "key": "w3",
+    "at": 1.5,
+    "trigger": "念到第三个"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 1.2,
+  "handoff": "说完「越来越大」之类的结论再淡出"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "最下面（最先说）",
+   "value": "赛事",
+   "max": 5
+  },
+  {
+   "key": "w2",
+   "label": "中间",
+   "value": "赞助商",
+   "max": 5
+  },
+  {
+   "key": "w3",
+   "label": "最上面（最后说）",
+   "value": "参赛者",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "w1s",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "1号词暗边",
+    "x": 95,
+    "y": 1255,
+    "w": 890,
+    "h": 130,
+    "text": "{{w1}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "rgba(28,30,26,.9)",
+    "stroke": {
+     "color": "rgba(28,30,26,.85)",
+     "width": 14
+    },
+    "ls": 8
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "1号词",
+    "x": 95,
+    "y": 1250,
+    "w": 890,
+    "h": 130,
+    "text": "{{w1}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "grad": [
+     "#ffd9ae",
+     "#e39a5e"
+    ],
+    "ls": 8
+   }
+  },
+  {
+   "id": "w2s",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 4,
+   "props": {
+    "label": "2号词暗边",
+    "x": 95,
+    "y": 1130,
+    "w": 890,
+    "h": 130,
+    "text": "{{w2}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "rgba(28,30,26,.9)",
+    "stroke": {
+     "color": "rgba(28,30,26,.85)",
+     "width": 14
+    },
+    "ls": 8
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 4,
+   "props": {
+    "label": "2号词",
+    "x": 95,
+    "y": 1125,
+    "w": 890,
+    "h": 130,
+    "text": "{{w2}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "grad": [
+     "#ffffe0",
+     "#eceb8c"
+    ],
+    "ls": 8
+   }
+  },
+  {
+   "id": "w3s",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 4,
+   "props": {
+    "label": "3号词暗边",
+    "x": 95,
+    "y": 1005,
+    "w": 890,
+    "h": 130,
+    "text": "{{w3}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "rgba(28,30,26,.9)",
+    "stroke": {
+     "color": "rgba(28,30,26,.85)",
+     "width": 14
+    },
+    "ls": 8
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 4,
+   "props": {
+    "label": "3号词",
+    "x": 95,
+    "y": 1000,
+    "w": 890,
+    "h": 130,
+    "text": "{{w3}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "grad": [
+     "#eaffd0",
+     "#a9dd86"
+    ],
+    "ls": 8
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:17.405Z",
+ "no": 258,
+ "updatedAt": "2026-12-29T02:28:17.415Z"
+}

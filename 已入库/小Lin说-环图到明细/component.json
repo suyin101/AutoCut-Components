@@ -1,0 +1,404 @@
+{
+ "id": "小Lin说-环图到明细",
+ "format": 1,
+ "kind": "scene",
+ "name": "环图到明细",
+ "category": "数据数字",
+ "duration": 7,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#261d16",
+  "text": "#fffdf1",
+  "sub": "#665b4c",
+  "accent": "#84392d",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "由总收入中的一项转入两个明细价格。",
+ "avoid": "更改分段比例时同步调整圆环色段。示例比例仅作版式占位。",
+ "note": "黑底营收环先换白底报名费环，档案纸浮出时保留短暂环图残影，再逐条揭示票种与价格。 参考：Hyrox 背后的资本游戏 01:08–01:18。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 Hyrox 背后的资本游戏"
+ },
+ "slots": [
+  {
+   "key": "total",
+   "label": "环心主题",
+   "value": "营收构成",
+   "max": 8
+  },
+  {
+   "key": "focus",
+   "label": "环心主题",
+   "value": "报名费",
+   "max": 8
+  },
+  {
+   "key": "title",
+   "label": "档案标题",
+   "value": "报名费明细",
+   "max": 10
+  },
+  {
+   "key": "kind0",
+   "label": "票种",
+   "value": "单人参赛票",
+   "max": 9
+  },
+  {
+   "key": "fee0",
+   "label": "票价",
+   "value": "799 元",
+   "max": 8
+  },
+  {
+   "key": "kind1",
+   "label": "票种",
+   "value": "观众票",
+   "max": 9
+  },
+  {
+   "key": "fee1",
+   "label": "票价",
+   "value": "80 元",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "dark",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.33,
+   "props": {
+    "label": "营收黑底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 45% 36%,#262934,#090a0f 72%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.015
+   }
+  },
+  {
+   "id": "white",
+   "type": "el",
+   "t0": 1.33,
+   "t1": 2.92,
+   "props": {
+    "label": "报名费浅底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(#f8f8f7,#ccc9c4);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.01
+   }
+  },
+  {
+   "id": "ring0",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.33,
+   "props": {
+    "label": "收入圆环 1",
+    "x": 90,
+    "y": 450,
+    "w": 900,
+    "h": 900,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#edf0f1 0deg 227deg,#303336 227deg 360deg);border-radius:500px;border:3px solid #919292;box-shadow:0 13px 45px #18161160\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.1
+   }
+  },
+  {
+   "id": "hole0",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.33,
+   "props": {
+    "label": "环心底",
+    "x": 279,
+    "y": 639,
+    "w": 522,
+    "h": 522,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#111216;border-radius:280px;border:3px solid #7a7b7e\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.1
+   }
+  },
+  {
+   "id": "total",
+   "type": "tx",
+   "t0": 0.11,
+   "t1": 1.33,
+   "props": {
+    "label": "环心主题",
+    "x": 306,
+    "y": 819,
+    "w": 468,
+    "h": 160,
+    "text": "{{total}}",
+    "size": 89,
+    "color": "#f4f4f3",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "ring1",
+   "type": "el",
+   "t0": 1.33,
+   "t1": 3.16,
+   "props": {
+    "label": "收入圆环 2",
+    "x": 90,
+    "y": 450,
+    "w": 900,
+    "h": 900,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#272625 0deg 227deg,#d6d4cf 227deg 360deg);border-radius:500px;border:3px solid #919292;box-shadow:0 13px 45px #18161160\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.1
+   }
+  },
+  {
+   "id": "hole1",
+   "type": "el",
+   "t0": 1.33,
+   "t1": 3.16,
+   "props": {
+    "label": "环心底",
+    "x": 279,
+    "y": 639,
+    "w": 522,
+    "h": 522,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#edece9;border-radius:280px;border:3px solid #7a7b7e\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.1
+   }
+  },
+  {
+   "id": "focus",
+   "type": "tx",
+   "t0": 1.4400000000000002,
+   "t1": 3.16,
+   "props": {
+    "label": "环心主题",
+    "x": 306,
+    "y": 819,
+    "w": 468,
+    "h": 160,
+    "text": "{{focus}}",
+    "size": 89,
+    "color": "#1f1e1e",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "paper",
+   "type": "el",
+   "t0": 2.87,
+   "t1": 7,
+   "props": {
+    "label": "票种档案纸",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#5947260c 0 1px,transparent 1px 5px),linear-gradient(135deg,#efe1be,#d5bf95);border-radius:0px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.4,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 3.11,
+   "t1": 7,
+   "props": {
+    "label": "档案标题",
+    "x": 140,
+    "y": 383,
+    "w": 800,
+    "h": 108,
+    "text": "{{title}}",
+    "size": 83,
+    "color": "{{c.main}}",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "ticket0",
+   "type": "el",
+   "t0": 3.55,
+   "t1": 7,
+   "props": {
+    "label": "票种档案条",
+    "x": 105,
+    "y": 659,
+    "w": 870,
+    "h": 141,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(105deg,#943b31 0 18%,#5e342d 18% 100%);border-radius:8px;border:2px solid #cab183\"></div>",
+    "fx": "right",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "kind0",
+   "type": "tx",
+   "t0": 3.6599999999999997,
+   "t1": 7,
+   "props": {
+    "label": "票种",
+    "x": 277,
+    "y": 659,
+    "w": 430,
+    "h": 141,
+    "text": "{{kind0}}",
+    "size": 48,
+    "color": "#fff4db",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "fee0",
+   "type": "tx",
+   "t0": 3.8899999999999997,
+   "t1": 7,
+   "props": {
+    "label": "票价",
+    "x": 701,
+    "y": 659,
+    "w": 238,
+    "h": 141,
+    "text": "{{fee0}}",
+    "size": 58,
+    "color": "#fff0d7",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "ticket1",
+   "type": "el",
+   "t0": 4.2,
+   "t1": 7,
+   "props": {
+    "label": "票种档案条",
+    "x": 105,
+    "y": 856,
+    "w": 870,
+    "h": 141,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(105deg,#943b31 0 18%,#5e342d 18% 100%);border-radius:8px;border:2px solid #cab183\"></div>",
+    "fx": "right",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "kind1",
+   "type": "tx",
+   "t0": 4.3100000000000005,
+   "t1": 7,
+   "props": {
+    "label": "票种",
+    "x": 277,
+    "y": 856,
+    "w": 430,
+    "h": 141,
+    "text": "{{kind1}}",
+    "size": 48,
+    "color": "#fff4db",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "fee1",
+   "type": "tx",
+   "t0": 4.54,
+   "t1": 7,
+   "props": {
+    "label": "票价",
+    "x": 701,
+    "y": 856,
+    "w": 238,
+    "h": 141,
+    "text": "{{fee1}}",
+    "size": 58,
+    "color": "#fff0d7",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  }
+ ],
+ "no": 125,
+ "updatedAt": "2026-12-28T07:19:50.379Z",
+ "css": ""
+}

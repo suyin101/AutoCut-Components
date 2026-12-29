@@ -1,0 +1,1611 @@
+{
+ "id": "小Lin说-固定矩阵逐格显现",
+ "format": 1,
+ "kind": "scene",
+ "name": "固定矩阵逐格显现",
+ "category": "对比",
+ "duration": 8.3,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#eff5f6",
+  "text": "#fffdf1",
+  "sub": "#d8d9db",
+  "accent": "#bbe5ba",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "同时比较四种渠道的三个条件，逐行解释并在结尾复盘。",
+ "avoid": "每格只放一个短状态，长规则放口播或另出说明。",
+ "note": "先立固定列头和四个渠道，问号逐格替换为彩色状态灯。限额条随对应行出现，结尾保持全表可读。 参考：免税到底免什么 00:25–00:30、免税到底免什么 02:05–02:35、免税到底免什么 03:05–03:50、免税到底免什么 04:35–04:50、免税到底免什么 06:05–06:14.5。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 免税到底免什么"
+ },
+ "slots": [
+  {
+   "key": "head0",
+   "label": "税种 1",
+   "value": "增值税",
+   "max": 7
+  },
+  {
+   "key": "head1",
+   "label": "税种 2",
+   "value": "消费税",
+   "max": 7
+  },
+  {
+   "key": "head2",
+   "label": "税种 3",
+   "value": "关税",
+   "max": 7
+  },
+  {
+   "key": "row0",
+   "label": "渠道名 1",
+   "value": "出国买",
+   "max": 7
+  },
+  {
+   "key": "limit0",
+   "label": "适用条件 1",
+   "value": "示例 · 按入境规则",
+   "max": 17
+  },
+  {
+   "key": "cell0_0",
+   "label": "税目状态 1–1",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell0_1",
+   "label": "税目状态 1–2",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell0_2",
+   "label": "税目状态 1–3",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "row1",
+   "label": "渠道名 2",
+   "value": "免税店",
+   "max": 7
+  },
+  {
+   "key": "limit1",
+   "label": "适用条件 2",
+   "value": "示例 · 按购买地点",
+   "max": 17
+  },
+  {
+   "key": "cell1_0",
+   "label": "税目状态 2–1",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell1_1",
+   "label": "税目状态 2–2",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell1_2",
+   "label": "税目状态 2–3",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "row2",
+   "label": "渠道名 3",
+   "value": "离岛免税",
+   "max": 7
+  },
+  {
+   "key": "limit2",
+   "label": "适用条件 3",
+   "value": "示例 · 适用年度限额",
+   "max": 17
+  },
+  {
+   "key": "cell2_0",
+   "label": "税目状态 3–1",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell2_1",
+   "label": "税目状态 3–2",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "cell2_2",
+   "label": "税目状态 3–3",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "row3",
+   "label": "渠道名 4",
+   "value": "跨境电商",
+   "max": 7
+  },
+  {
+   "key": "limit3",
+   "label": "适用条件 4",
+   "value": "示例 · 适用单次限额",
+   "max": 17
+  },
+  {
+   "key": "cell3_0",
+   "label": "税目状态 4–1",
+   "value": "减",
+   "max": 3
+  },
+  {
+   "key": "cell3_1",
+   "label": "税目状态 4–2",
+   "value": "减",
+   "max": 3
+  },
+  {
+   "key": "cell3_2",
+   "label": "税目状态 4–3",
+   "value": "免",
+   "max": 3
+  },
+  {
+   "key": "pendingMark",
+   "label": "待揭状态符号",
+   "value": "？",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.3,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 52% 45%,#272c33,#09090c 70%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "frame",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.3,
+   "props": {
+    "label": "矩阵金属外框",
+    "x": 74,
+    "y": 417,
+    "w": 932,
+    "h": 1070,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(160deg,#29312f,#101521 50%,#201b29);border-radius:27px;border:3px solid #979fa6;box-shadow:0 22px 50px #0008\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "head0",
+   "type": "tx",
+   "t0": 0.16,
+   "t1": 8.3,
+   "props": {
+    "label": "税种 1",
+    "x": 375,
+    "y": 458,
+    "w": 155,
+    "h": 78,
+    "text": "{{head0}}",
+    "size": 40,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "head1",
+   "type": "tx",
+   "t0": 0.24,
+   "t1": 8.3,
+   "props": {
+    "label": "税种 2",
+    "x": 566,
+    "y": 458,
+    "w": 155,
+    "h": 78,
+    "text": "{{head1}}",
+    "size": 40,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "head2",
+   "type": "tx",
+   "t0": 0.32,
+   "t1": 8.3,
+   "props": {
+    "label": "税种 3",
+    "x": 757,
+    "y": 458,
+    "w": 155,
+    "h": 78,
+    "text": "{{head2}}",
+    "size": 40,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rowBg0",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道色带 1",
+    "x": 100,
+    "y": 558,
+    "w": 880,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(120deg,#365d52,#222935);border-radius:18px;border:1px solid #dbe6f462\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "row0",
+   "type": "tx",
+   "t0": 0.63,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道名 1",
+    "x": 120,
+    "y": 575,
+    "w": 228,
+    "h": 96,
+    "text": "{{row0}}",
+    "size": 42,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "rowBg0"
+   }
+  },
+  {
+   "id": "limitBg0",
+   "type": "el",
+   "t0": 1.13,
+   "t1": 8.3,
+   "props": {
+    "label": "限额底条",
+    "x": 142,
+    "y": 682,
+    "w": 713,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#150f1a88;border-radius:8px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "limit0",
+   "type": "tx",
+   "t0": 1.21,
+   "t1": 8.3,
+   "props": {
+    "label": "适用条件 1",
+    "x": 150,
+    "y": 681,
+    "w": 699,
+    "h": 44,
+    "text": "{{limit0}}",
+    "size": 25,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "limitBg0"
+   }
+  },
+  {
+   "id": "dim0_0",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 1.03,
+   "props": {
+    "label": "待揭状态底",
+    "x": 404,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark0_0",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 1.03,
+   "props": {
+    "label": "待揭状态",
+    "x": 404,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp0_0",
+   "type": "el",
+   "t0": 1.03,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 404,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell0_0",
+   "type": "tx",
+   "t0": 1.1600000000000001,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 1–1",
+    "x": 404,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell0_0}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim0_1",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 1.17,
+   "props": {
+    "label": "待揭状态底",
+    "x": 595,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark0_1",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 1.17,
+   "props": {
+    "label": "待揭状态",
+    "x": 595,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp0_1",
+   "type": "el",
+   "t0": 1.17,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 595,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell0_1",
+   "type": "tx",
+   "t0": 1.2999999999999998,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 1–2",
+    "x": 595,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell0_1}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim0_2",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 1.31,
+   "props": {
+    "label": "待揭状态底",
+    "x": 786,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark0_2",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 1.31,
+   "props": {
+    "label": "待揭状态",
+    "x": 786,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp0_2",
+   "type": "el",
+   "t0": 1.31,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 786,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell0_2",
+   "type": "tx",
+   "t0": 1.44,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 1–3",
+    "x": 786,
+    "y": 583,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell0_2}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rowBg1",
+   "type": "el",
+   "t0": 1.29,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道色带 2",
+    "x": 100,
+    "y": 767,
+    "w": 880,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(120deg,#59417d,#222935);border-radius:18px;border:1px solid #dbe6f462\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "row1",
+   "type": "tx",
+   "t0": 1.4000000000000001,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道名 2",
+    "x": 120,
+    "y": 784,
+    "w": 228,
+    "h": 96,
+    "text": "{{row1}}",
+    "size": 42,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "rowBg1"
+   }
+  },
+  {
+   "id": "limitBg1",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 8.3,
+   "props": {
+    "label": "限额底条",
+    "x": 142,
+    "y": 891,
+    "w": 713,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#150f1a88;border-radius:8px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "limit1",
+   "type": "tx",
+   "t0": 1.98,
+   "t1": 8.3,
+   "props": {
+    "label": "适用条件 2",
+    "x": 150,
+    "y": 890,
+    "w": 699,
+    "h": 44,
+    "text": "{{limit1}}",
+    "size": 25,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "limitBg1"
+   }
+  },
+  {
+   "id": "dim1_0",
+   "type": "el",
+   "t0": 1.29,
+   "t1": 1.8,
+   "props": {
+    "label": "待揭状态底",
+    "x": 404,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark1_0",
+   "type": "tx",
+   "t0": 1.37,
+   "t1": 1.8,
+   "props": {
+    "label": "待揭状态",
+    "x": 404,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp1_0",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 404,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell1_0",
+   "type": "tx",
+   "t0": 1.9300000000000002,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 2–1",
+    "x": 404,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell1_0}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim1_1",
+   "type": "el",
+   "t0": 1.29,
+   "t1": 1.94,
+   "props": {
+    "label": "待揭状态底",
+    "x": 595,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark1_1",
+   "type": "tx",
+   "t0": 1.37,
+   "t1": 1.94,
+   "props": {
+    "label": "待揭状态",
+    "x": 595,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp1_1",
+   "type": "el",
+   "t0": 1.94,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 595,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell1_1",
+   "type": "tx",
+   "t0": 2.07,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 2–2",
+    "x": 595,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell1_1}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim1_2",
+   "type": "el",
+   "t0": 1.29,
+   "t1": 2.08,
+   "props": {
+    "label": "待揭状态底",
+    "x": 786,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark1_2",
+   "type": "tx",
+   "t0": 1.37,
+   "t1": 2.08,
+   "props": {
+    "label": "待揭状态",
+    "x": 786,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp1_2",
+   "type": "el",
+   "t0": 2.08,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 786,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell1_2",
+   "type": "tx",
+   "t0": 2.21,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 2–3",
+    "x": 786,
+    "y": 792,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell1_2}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rowBg2",
+   "type": "el",
+   "t0": 2.06,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道色带 3",
+    "x": 100,
+    "y": 976,
+    "w": 880,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(120deg,#354578,#222935);border-radius:18px;border:1px solid #dbe6f462\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "row2",
+   "type": "tx",
+   "t0": 2.17,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道名 3",
+    "x": 120,
+    "y": 993,
+    "w": 228,
+    "h": 96,
+    "text": "{{row2}}",
+    "size": 42,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "rowBg2"
+   }
+  },
+  {
+   "id": "limitBg2",
+   "type": "el",
+   "t0": 2.67,
+   "t1": 8.3,
+   "props": {
+    "label": "限额底条",
+    "x": 142,
+    "y": 1100,
+    "w": 713,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#150f1a88;border-radius:8px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "limit2",
+   "type": "tx",
+   "t0": 2.75,
+   "t1": 8.3,
+   "props": {
+    "label": "适用条件 3",
+    "x": 150,
+    "y": 1099,
+    "w": 699,
+    "h": 44,
+    "text": "{{limit2}}",
+    "size": 25,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "limitBg2"
+   }
+  },
+  {
+   "id": "dim2_0",
+   "type": "el",
+   "t0": 2.06,
+   "t1": 2.5700000000000003,
+   "props": {
+    "label": "待揭状态底",
+    "x": 404,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark2_0",
+   "type": "tx",
+   "t0": 2.14,
+   "t1": 2.5700000000000003,
+   "props": {
+    "label": "待揭状态",
+    "x": 404,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp2_0",
+   "type": "el",
+   "t0": 2.5700000000000003,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 404,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell2_0",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 3–1",
+    "x": 404,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell2_0}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim2_1",
+   "type": "el",
+   "t0": 2.06,
+   "t1": 2.7100000000000004,
+   "props": {
+    "label": "待揭状态底",
+    "x": 595,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark2_1",
+   "type": "tx",
+   "t0": 2.14,
+   "t1": 2.7100000000000004,
+   "props": {
+    "label": "待揭状态",
+    "x": 595,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp2_1",
+   "type": "el",
+   "t0": 2.7100000000000004,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 595,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell2_1",
+   "type": "tx",
+   "t0": 2.8400000000000003,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 3–2",
+    "x": 595,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell2_1}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim2_2",
+   "type": "el",
+   "t0": 2.06,
+   "t1": 2.8500000000000005,
+   "props": {
+    "label": "待揭状态底",
+    "x": 786,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark2_2",
+   "type": "tx",
+   "t0": 2.14,
+   "t1": 2.8500000000000005,
+   "props": {
+    "label": "待揭状态",
+    "x": 786,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp2_2",
+   "type": "el",
+   "t0": 2.8500000000000005,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 786,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell2_2",
+   "type": "tx",
+   "t0": 2.9800000000000004,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 3–3",
+    "x": 786,
+    "y": 1001,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell2_2}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rowBg3",
+   "type": "el",
+   "t0": 2.83,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道色带 4",
+    "x": 100,
+    "y": 1185,
+    "w": 880,
+    "h": 181,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(120deg,#632842,#222935);border-radius:18px;border:1px solid #dbe6f462\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "row3",
+   "type": "tx",
+   "t0": 2.94,
+   "t1": 8.3,
+   "props": {
+    "label": "渠道名 4",
+    "x": 120,
+    "y": 1202,
+    "w": 228,
+    "h": 96,
+    "text": "{{row3}}",
+    "size": 42,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "rowBg3"
+   }
+  },
+  {
+   "id": "limitBg3",
+   "type": "el",
+   "t0": 3.44,
+   "t1": 8.3,
+   "props": {
+    "label": "限额底条",
+    "x": 142,
+    "y": 1309,
+    "w": 713,
+    "h": 42,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#150f1a88;border-radius:8px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "limit3",
+   "type": "tx",
+   "t0": 3.52,
+   "t1": 8.3,
+   "props": {
+    "label": "适用条件 4",
+    "x": 150,
+    "y": 1308,
+    "w": 699,
+    "h": 44,
+    "text": "{{limit3}}",
+    "size": 25,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "limitBg3"
+   }
+  },
+  {
+   "id": "dim3_0",
+   "type": "el",
+   "t0": 2.83,
+   "t1": 3.34,
+   "props": {
+    "label": "待揭状态底",
+    "x": 404,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark3_0",
+   "type": "tx",
+   "t0": 2.91,
+   "t1": 3.34,
+   "props": {
+    "label": "待揭状态",
+    "x": 404,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp3_0",
+   "type": "el",
+   "t0": 3.34,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 404,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 25%,#ffeabb,#b98748 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell3_0",
+   "type": "tx",
+   "t0": 3.4699999999999998,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 4–1",
+    "x": 404,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell3_0}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim3_1",
+   "type": "el",
+   "t0": 2.83,
+   "t1": 3.48,
+   "props": {
+    "label": "待揭状态底",
+    "x": 595,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark3_1",
+   "type": "tx",
+   "t0": 2.91,
+   "t1": 3.48,
+   "props": {
+    "label": "待揭状态",
+    "x": 595,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp3_1",
+   "type": "el",
+   "t0": 3.48,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 595,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 25%,#ffeabb,#b98748 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell3_1",
+   "type": "tx",
+   "t0": 3.61,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 4–2",
+    "x": 595,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell3_1}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim3_2",
+   "type": "el",
+   "t0": 2.83,
+   "t1": 3.62,
+   "props": {
+    "label": "待揭状态底",
+    "x": 786,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#eaf9ff21;border-radius:42px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "mark3_2",
+   "type": "tx",
+   "t0": 2.91,
+   "t1": 3.62,
+   "props": {
+    "label": "待揭状态",
+    "x": 786,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{pendingMark}}",
+    "size": 35,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "lamp3_2",
+   "type": "el",
+   "t0": 3.62,
+   "t1": 8.3,
+   "props": {
+    "label": "税目高亮灯",
+    "x": 786,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 34% 28%,#d9ffc0,#45875b 70%);border-radius:42px;box-shadow:0 0 18px #d5ffc044\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "cell3_2",
+   "type": "tx",
+   "t0": 3.75,
+   "t1": 8.3,
+   "props": {
+    "label": "税目状态 4–3",
+    "x": 786,
+    "y": 1210,
+    "w": 75,
+    "h": 75,
+    "text": "{{cell3_2}}",
+    "size": 35,
+    "color": "#12231b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  }
+ ],
+ "no": 124,
+ "updatedAt": "2026-12-28T07:19:50.379Z",
+ "css": ""
+}

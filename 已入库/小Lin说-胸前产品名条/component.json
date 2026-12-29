@@ -1,0 +1,185 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-胸前产品名条",
+ "name": "胸前产品名条",
+ "styled": false,
+ "duration": 5.4,
+ "when": "口播里带产品：第一次说出产品全名，后面几句讲它的好处时一直挂着",
+ "avoid": "没有真实产品图时不要正式使用；产品名最多 9 个字",
+ "note": "产品图比底条高出一截，更立体。默认是瓶罐示意图，正式用一定换成真实产品抠像",
+ "palette": {
+  "main": "#1c3d5a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "真实产品抠像一张（必须）"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "第一次念到产品名"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b",
+   "en"
+  ],
+  "minHold": 2.5,
+  "handoff": "产品讲完往下收走"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "品牌或品类",
+   "value": "日常护肤",
+   "max": 5
+  },
+  {
+   "key": "b",
+   "label": "产品名",
+   "value": "男士淡纹套装",
+   "max": 9
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "Men Anti-Wrinkle Set",
+   "max": 26
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "深蓝底条",
+    "x": 130,
+    "y": 1078,
+    "w": 830,
+    "h": 262,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:16px;background:linear-gradient(110deg,#1c3d5a,#0c1a28 55%,#13293c);box-shadow:inset 0 0 0 3px rgba(214,222,180,.55),0 18px 36px rgba(0,0,0,.45)\"></div><div style=\"position:absolute;inset:0;border-radius:16px;opacity:.5;background:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 26px),repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 26px)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "prod",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 5.4,
+   "props": {
+    "label": "产品图（换成真实抠像）",
+    "x": 146,
+    "y": 990,
+    "w": 360,
+    "h": 340,
+    "html": "<svg width=\"360\" height=\"340\"><defs><linearGradient id=\"pb\"><stop stop-color=\"#0d1c2c\"/><stop offset=\".35\" stop-color=\"#3d6384\"/><stop offset=\"1\" stop-color=\"#0a1624\"/></linearGradient><linearGradient id=\"pc\"><stop stop-color=\"#0b0f14\"/><stop offset=\".4\" stop-color=\"#5a6670\"/><stop offset=\"1\" stop-color=\"#0b0f14\"/></linearGradient></defs><g transform=\"translate(10 66)\"><rect y=\"84\" width=\"72\" height=\"180\" rx=\"10\" fill=\"url(#pb)\"/><rect x=\"4\" width=\"65\" height=\"84\" rx=\"5\" fill=\"url(#pc)\"/><rect x=\"12\" y=\"100\" width=\"6\" height=\"144\" rx=\"3\" fill=\"#fff\" fill-opacity=\".25\"/><path d=\"M22 165h29M22 181h20\" stroke=\"#cfe0ee\" stroke-width=\"4\"/></g><g transform=\"translate(94 114)\"><rect y=\"70\" width=\"60\" height=\"146\" rx=\"10\" fill=\"url(#pb)\"/><rect x=\"13\" width=\"33\" height=\"70\" rx=\"5\" fill=\"url(#pc)\"/><rect x=\"10\" y=\"86\" width=\"6\" height=\"110\" rx=\"3\" fill=\"#fff\" fill-opacity=\".25\"/><path d=\"M18 136h24M18 152h17\" stroke=\"#cfe0ee\" stroke-width=\"4\"/></g><g transform=\"translate(166 20)\"><rect y=\"60\" width=\"86\" height=\"250\" rx=\"10\" fill=\"url(#pb)\"/><rect x=\"6\" width=\"74\" height=\"60\" rx=\"5\" fill=\"url(#pc)\"/><rect x=\"14\" y=\"76\" width=\"6\" height=\"214\" rx=\"3\" fill=\"#fff\" fill-opacity=\".25\"/><path d=\"M26 172h34M26 188h24\" stroke=\"#cfe0ee\" stroke-width=\"4\"/></g><g transform=\"translate(262 226)\"><rect y=\"36\" width=\"96\" height=\"68\" rx=\"10\" fill=\"url(#pb)\"/><rect x=\"0\" width=\"96\" height=\"36\" rx=\"5\" fill=\"url(#pc)\"/><rect x=\"15\" y=\"52\" width=\"6\" height=\"32\" rx=\"3\" fill=\"#fff\" fill-opacity=\".25\"/><path d=\"M29 67h38M29 83h27\" stroke=\"#cfe0ee\" stroke-width=\"4\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 5.4,
+   "props": {
+    "label": "品牌或品类",
+    "x": 520,
+    "y": 1120,
+    "w": 420,
+    "h": 84,
+    "text": "{{a}}",
+    "size": 66,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#fffce0",
+     "#e3e59a"
+    ],
+    "ls": 5,
+    "attach": "bar"
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5.4,
+   "props": {
+    "label": "产品名",
+    "x": 520,
+    "y": 1204,
+    "w": 420,
+    "h": 60,
+    "text": "{{b}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#fffce0",
+     "#d9dd8c"
+    ],
+    "ls": 2,
+    "attach": "bar"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5.4,
+   "props": {
+    "label": "英文",
+    "x": 522,
+    "y": 1268,
+    "w": 420,
+    "h": 32,
+    "text": "{{en}}",
+    "size": 20,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#8ea6b8",
+    "attach": "bar"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.475Z",
+ "no": 237,
+ "updatedAt": "2026-12-29T02:17:25.483Z"
+}

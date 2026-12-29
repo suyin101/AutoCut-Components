@@ -1,0 +1,148 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "提示说明",
+ "css": "",
+ "id": "小Lin说-红底到手价横条",
+ "name": "红底到手价横条",
+ "styled": false,
+ "duration": 3.6,
+ "when": "给出观众最该记住的一条实用信息：到手价、截止日期、活动时间",
+ "avoid": "不是具体数字或日期的不用；最多 9 个字",
+ "note": "说到时弹出来，整句说完再收。方括号里的字会变黄",
+ "palette": {
+  "main": "#c22a38"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "t",
+    "at": 0.1,
+    "trigger": "念到价格或日期"
+   }
+  ],
+  "requiredSlots": [
+   "t",
+   "k"
+  ],
+  "minHold": 1.5,
+  "handoff": "说完淡出"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "横条里的字",
+   "value": "叠加后到手[1789]",
+   "max": 11
+  },
+  {
+   "key": "k",
+   "label": "小签",
+   "value": "最后到手",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 3.6,
+   "props": {
+    "label": "红色横条",
+    "x": 120,
+    "y": 1060,
+    "w": 840,
+    "h": 176,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(100deg,#c22a38,#8f1524 55%,#6d0e1b);box-shadow:inset 0 0 0 3px #f1dcb8,0 16px 34px rgba(0,0,0,.45)\"></div><div style=\"position:absolute;left:0;right:0;top:0;height:50%;border-radius:14px 14px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.2),transparent)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.6,
+   "props": {
+    "label": "横条里的字",
+    "x": 140,
+    "y": 1068,
+    "w": 800,
+    "h": 160,
+    "text": "{{t}}",
+    "size": 88,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff3dc",
+    "ls": 3,
+    "attach": "bar",
+    "emColor": "#ffe27a"
+   }
+  },
+  {
+   "id": "tag",
+   "type": "el",
+   "t0": 0.35,
+   "t1": 3.6,
+   "props": {
+    "label": "上方小签底",
+    "x": 156,
+    "y": 1002,
+    "w": 260,
+    "h": 70,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(100deg,#fbf0d8,#ecd3a0);box-shadow:0 6px 16px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "k",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 3.6,
+   "props": {
+    "label": "上方小签字",
+    "x": 156,
+    "y": 1002,
+    "w": 260,
+    "h": 70,
+    "text": "{{k}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "#7d1420",
+    "ls": 3,
+    "attach": "tag"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.887Z",
+ "no": 228,
+ "updatedAt": "2026-12-29T02:17:24.897Z"
+}

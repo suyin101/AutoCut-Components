@@ -1,0 +1,134 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-白色人名铭牌只在初见",
+ "name": "白色人名铭牌只在初见",
+ "duration": 5.3,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "视频第一次交给受访者时交代姓名和身份，采访开始后收掉铭牌。",
+ "avoid": "首次出现时才用。放在胸口外的空位，避开人脸、麦克风和字幕。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_机器人公司_20261225"
+ },
+ "note": "调用时按成片实际口播标锚点。introduce（第一次提到或把话交给受访者时，左下出白色身份牌）；clear（受访者进入完整回答时，撤身份牌，让画面回到对谈）。继续保留受访者的回答声。",
+ "call": {
+  "materials": [
+   "可用姓名、准确身份、初见受访者镜头"
+  ],
+  "cues": [
+   {
+    "key": "introduce",
+    "at": 0.53,
+    "trigger": "第一次提到或把话交给受访者时，左下出白色身份牌"
+   },
+   {
+    "key": "clear",
+    "at": 3.89,
+    "trigger": "受访者进入完整回答时，撤身份牌，让画面回到对谈"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "继续保留受访者的回答声。",
+  "requiredSlots": [
+   "name",
+   "role"
+  ]
+ },
+ "slots": [
+  {
+   "key": "name",
+   "label": "受访者姓名",
+   "value": "受访者姓名",
+   "max": 8
+  },
+  {
+   "key": "role",
+   "label": "职位 / 与事件的关系",
+   "value": "职位 / 与事件的关系",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "namePlate",
+   "type": "el",
+   "t0": 0.53,
+   "t1": 3.89,
+   "props": {
+    "x": 92,
+    "y": 1120,
+    "w": 509,
+    "h": 186,
+    "label": "namePlate",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f8f8ef;border-left:10px solid #bab370;border-radius:5px;box-shadow:0 16px 56px #171a274a;\"></div>"
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.53,
+   "t1": 3.89,
+   "props": {
+    "x": 126,
+    "y": 1142,
+    "w": 447,
+    "h": 79,
+    "label": "name",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{name}}",
+    "size": 55,
+    "color": "#262820",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "role",
+   "type": "tx",
+   "t0": 0.72,
+   "t1": 3.89,
+   "props": {
+    "x": 128,
+    "y": 1221,
+    "w": 454,
+    "h": 58,
+    "label": "role",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{role}}",
+    "size": 36,
+    "color": "#74745e",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.196Z",
+ "no": 210,
+ "updatedAt": "2026-12-28T07:22:01.209Z"
+}

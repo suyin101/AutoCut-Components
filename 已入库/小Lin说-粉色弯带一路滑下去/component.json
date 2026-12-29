@@ -1,0 +1,541 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-粉色弯带一路滑下去",
+ "name": "粉色弯带一路滑下去",
+ "styled": false,
+ "duration": 5.2,
+ "when": "从最高点到现在一共掉了多少，重点是整段下滑的趋势",
+ "avoid": "曲线是示意：平、猛冲、然后一路掉；跌幅数字不写负号",
+ "note": "线先冲到顶再往下走，一条粉色宽带顺着滑下去，最后弹出总跌幅",
+ "palette": {
+  "main": "#ee5a72"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "真实走势图（正式使用建议替换）"
+  ],
+  "cues": [
+   {
+    "key": "l",
+    "at": 0.5,
+    "trigger": "说到这个数据"
+   },
+   {
+    "key": "top",
+    "at": 1.3,
+    "trigger": "说到最高点"
+   },
+   {
+    "key": "num",
+    "at": 3,
+    "trigger": "说一共跌了多少"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "top",
+   "num",
+   "unit"
+  ],
+  "minHold": 1.6,
+  "handoff": "停在数字上，切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "热度变化",
+   "max": 11
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "From The Peak",
+   "max": 36
+  },
+  {
+   "key": "top",
+   "label": "最高点的话",
+   "value": "9月最高",
+   "max": 6
+  },
+  {
+   "key": "num",
+   "label": "跌幅数字",
+   "value": "40",
+   "max": 2
+  },
+  {
+   "key": "unit",
+   "label": "单位",
+   "value": "%",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.2,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,13,14,.8)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "白色面板",
+    "x": 80,
+    "y": 390,
+    "w": 920,
+    "h": 930,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 3px #f1f3da\"></div><div style=\"position:absolute;left:60px;right:60px;top:240px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:344px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:448px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:552px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:656px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:760px;height:2px;background:#f0f1f3\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "标题",
+    "x": 120,
+    "y": 440,
+    "w": 840,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#8a3fa0",
+     "#b0285f"
+    ],
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "英文标题",
+    "x": 120,
+    "y": 528,
+    "w": 840,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9a4ae"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "l",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 5.2,
+   "props": {
+    "label": "前面的线",
+    "x": 150,
+    "y": 630,
+    "w": 790,
+    "h": 560,
+    "html": "<svg width=\"790\" height=\"560\" viewBox=\"0 0 790 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0.0 319.0L9.6 307.9L19.2 297.0L28.8 298.9L38.5 304.8L48.1 300.7L57.7 300.9L67.3 313.1L76.9 320.4L86.5 324.6L96.2 345.0L105.8 352.6L115.4 355.6L125.0 346.6L134.6 343.9L144.2 331.2L153.8 339.1L163.5 317.5L173.1 301.3L182.7 292.6L192.3 301.7L201.9 300.5L211.5 294.1L221.2 320.1L230.8 313.4L240.4 323.5L250.0 336.2\" fill=\"none\" stroke=\"#a62a78\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.5
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "up",
+   "type": "el",
+   "t0": 1,
+   "t1": 5.2,
+   "props": {
+    "label": "冲上去那一下",
+    "x": 150,
+    "y": 630,
+    "w": 790,
+    "h": 560,
+    "html": "<svg width=\"790\" height=\"560\" viewBox=\"0 0 790 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M250 336V30\" stroke=\"#a62a78\" stroke-width=\"6\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "o",
+   "type": "el",
+   "t0": 1.15,
+   "t1": 5.2,
+   "props": {
+    "label": "最高点",
+    "x": 376,
+    "y": 636,
+    "w": 48,
+    "h": 48,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:#c0205c;box-shadow:0 0 0 10px rgba(192,32,92,.18)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "band",
+   "type": "el",
+   "t0": 2,
+   "t1": 5.2,
+   "props": {
+    "label": "粉色下坡带",
+    "x": 150,
+    "y": 630,
+    "w": 790,
+    "h": 560,
+    "html": "<svg width=\"790\" height=\"560\" viewBox=\"0 0 790 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"bd_band\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#f7c0c6\" stop-opacity=\".5\"/><stop offset=\"1\" stop-color=\"#ee5a72\" stop-opacity=\".6\"/></linearGradient></defs><path d=\"M250 20Q560 60 700 470 730 540 660 548 600 552 560 440 480 230 250 190Z\" fill=\"url(#bd_band)\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "d",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 5.2,
+   "props": {
+    "label": "往下的线",
+    "x": 150,
+    "y": 630,
+    "w": 790,
+    "h": 560,
+    "html": "<svg width=\"790\" height=\"560\" viewBox=\"0 0 790 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M250.0 30.0L262.0 71.5L271.3 64.2L280.7 52.5L290.0 35.3L299.4 60.4L308.7 68.1L318.1 75.5L327.4 105.8L336.8 113.8L346.1 128.2L355.5 172.4L364.8 186.3L374.2 184.9L383.5 176.5L392.9 171.4L402.2 185.9L411.6 183.3L420.9 166.9L430.3 170.8L439.6 170.0L449.0 203.6L458.3 195.9L467.7 221.7L477.0 268.2L486.3 290.9L495.7 314.1L505.0 324.0L514.4 339.8L523.7 339.5L533.1 330.6L542.4 327.7L551.8 326.3L561.1 346.5L570.5 330.4L579.8 340.7L589.2 366.2L598.5 367.0L607.9 396.7L617.2 417.6L626.6 439.7L635.9 483.5L645.3 489.2L654.6 498.4L664.0 502.2L673.3 513.5L682.7 510.8L692.0 518.1L695.0 502.6L702.5 493.0L710.0 493.4L717.5 486.4L725.0 493.4L732.5 491.8L740.0 496.1L747.5 491.9L755.0 475.8L762.5 482.0L770.0 469.5L777.5 468.6L785.0 482.5\" fill=\"none\" stroke=\"#a62a78\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.9
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "num",
+   "type": "tx",
+   "t0": 3,
+   "t1": 5.2,
+   "props": {
+    "label": "跌幅数字",
+    "x": 540,
+    "y": 560,
+    "w": 400,
+    "h": 200,
+    "text": "−{{num}}{{unit}}",
+    "size": 150,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#b01c2e"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "top",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5.2,
+   "props": {
+    "label": "最高点的话",
+    "x": 150,
+    "y": 560,
+    "w": 300,
+    "h": 70,
+    "text": "{{top}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#c0205c"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:21.522Z",
+ "no": 305,
+ "updatedAt": "2026-12-29T03:00:21.541Z"
+}

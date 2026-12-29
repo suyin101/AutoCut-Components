@@ -1,0 +1,314 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-身边分数牌比谁掉得快",
+ "name": "身边分数牌比谁掉得快",
+ "styled": false,
+ "duration": 5.2,
+ "when": "解释一个比例为什么变大：不是上面变多了，是下面掉得更快",
+ "avoid": "两个量必须是相除的关系；每个词最多 3 个字；箭头固定是上面掉一格、下面掉两格",
+ "note": "先出上面那个，再出横线和下面那个；说到关键时把下面圈住，红箭头往下掉。牌在右边，人偏左",
+ "palette": {
+  "main": "#5c628e"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.5,
+    "trigger": "念到上面那个"
+   },
+   {
+    "key": "b",
+    "at": 1,
+    "trigger": "念到下面那个"
+   },
+   {
+    "key": "ci",
+    "at": 2,
+    "trigger": "说「下面掉得更快」"
+   },
+   {
+    "key": "d1",
+    "at": 3,
+    "trigger": "说到上面也在掉"
+   }
+  ],
+  "requiredSlots": [
+   "k",
+   "a",
+   "ae",
+   "b",
+   "be"
+  ],
+  "minHold": 1.6,
+  "handoff": "说完往右滑走"
+ },
+ "slots": [
+  {
+   "key": "k",
+   "label": "顶上的名字",
+   "value": "希腊",
+   "max": 5
+  },
+  {
+   "key": "a",
+   "label": "上面（分子）",
+   "value": "债务",
+   "max": 3
+  },
+  {
+   "key": "ae",
+   "label": "上面英文",
+   "value": "Government Debt",
+   "max": 22
+  },
+  {
+   "key": "b",
+   "label": "下面（分母）",
+   "value": "收入",
+   "max": 3
+  },
+  {
+   "key": "be",
+   "label": "下面英文",
+   "value": "Total Income",
+   "max": 22
+  }
+ ],
+ "parts": [
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "深色大牌",
+    "x": 590,
+    "y": 840,
+    "w": 404,
+    "h": 500,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:rgba(14,15,17,.94);box-shadow:inset 0 0 0 3px rgba(232,240,170,.75),0 18px 40px rgba(0,0,0,.45)\"></div><svg style=\"position:absolute;inset:0\" width=\"404\" height=\"500\" fill=\"none\" stroke=\"rgba(232,240,170,.5)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M364 14H390V40M14 460V486H40M364 486H390V460\"/></svg><div style=\"position:absolute;left:36px;right:36px;top:124px;bottom:40px;border-radius:8px;background:linear-gradient(165deg,#5c628e,#3c4064)\"></div>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "k",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "顶上的名字",
+    "x": 590,
+    "y": 870,
+    "w": 404,
+    "h": 76,
+    "text": "{{k}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.35,
+    "color": "#f4f6e6",
+    "ls": 4,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.2,
+   "props": {
+    "label": "分子",
+    "x": 626,
+    "y": 986,
+    "w": 332,
+    "h": 100,
+    "text": "{{a}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#eef3ae",
+    "ls": 3,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "ae",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.2,
+   "props": {
+    "label": "分子英文",
+    "x": 626,
+    "y": 1080,
+    "w": 332,
+    "h": 28,
+    "text": "{{ae}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9aed0",
+    "attach": "p"
+   }
+  },
+  {
+   "id": "ln",
+   "type": "el",
+   "t0": 1,
+   "t1": 5.2,
+   "props": {
+    "label": "分数线",
+    "x": 656,
+    "y": 1126,
+    "w": 272,
+    "h": 4,
+    "html": "<div style=\"position:absolute;inset:0;background:#d9dcf0;opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.25,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 1,
+   "t1": 5.2,
+   "props": {
+    "label": "分母",
+    "x": 626,
+    "y": 1144,
+    "w": 332,
+    "h": 100,
+    "text": "{{b}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#eef3ae",
+    "ls": 3,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "be",
+   "type": "tx",
+   "t0": 1,
+   "t1": 5.2,
+   "props": {
+    "label": "分母英文",
+    "x": 626,
+    "y": 1238,
+    "w": 332,
+    "h": 28,
+    "text": "{{be}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9aed0",
+    "attach": "p"
+   }
+  },
+  {
+   "id": "ci",
+   "type": "el",
+   "t0": 2,
+   "t1": 5.2,
+   "props": {
+    "label": "圈住分母",
+    "x": 628,
+    "y": 1136,
+    "w": 328,
+    "h": 144,
+    "html": "<svg width=\"328\" height=\"144\" viewBox=\"0 0 328 144\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path data-draw=\"0\" data-dur=\"0.4\" d=\"M166 8C60 4 6 38 8 74c4 40 80 62 164 60 90-2 150-30 148-66C318 30 250 6 150 12\" stroke=\"#eef3ae\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 2.3,
+   "t1": 5.2,
+   "props": {
+    "label": "分母往下掉",
+    "x": 902,
+    "y": 1166,
+    "w": 60,
+    "h": 64,
+    "html": "<svg width=\"60\" height=\"64\" viewBox=\"0 0 60 64\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M14 4v36M46 4v36\" stroke=\"#e0303c\" stroke-width=\"10\"/><path d=\"M0 34h28L14 62zM32 34h28L46 62z\" fill=\"#e0303c\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 3,
+   "t1": 5.2,
+   "props": {
+    "label": "分子往下掉",
+    "x": 918,
+    "y": 1010,
+    "w": 30,
+    "h": 64,
+    "html": "<svg width=\"30\" height=\"64\" viewBox=\"0 0 30 64\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M14 4v36\" stroke=\"#e0303c\" stroke-width=\"10\"/><path d=\"M0 34h28L14 62z\" fill=\"#e0303c\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3,
+    "attach": "p"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.981Z",
+ "no": 284,
+ "updatedAt": "2026-12-29T02:40:11.992Z"
+}

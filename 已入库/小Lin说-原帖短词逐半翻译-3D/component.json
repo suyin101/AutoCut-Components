@@ -1,0 +1,537 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-原帖短词逐半翻译-3D",
+ "name": "原帖短词逐半翻译 · 斜入证据页版",
+ "duration": 5.9,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "解释一个陌生英语短语，观众需要知道原文出自哪里以及每半句对应什么。",
+ "avoid": "译词长度要短，资料页用可公开展示的出处。将待解释原词放到遮罩的焦点内。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "note": "52.66 秒白页从下方斜进，52.8–53.5 秒推近，原文保留右边较近的透视；红蓝翻译在相同页面上逐拍出现。实际原帖可同步替换 postEnter 与 postRead 两个独立素材层。 调用时按成片实际口播标锚点。source（讲原词出处，斜入原帖并暂停以便找到原词）；term（念英文短语时压暗原帖周围，保留短词）；first（念第一半中文译义，先落红色）；second（念第二半中文译义，蓝色补齐）。完整看清原词和译义后切示范。",
+ "call": {
+  "materials": [
+   "出处截图、原词两半、逐词中文解释；结果不是词源拆分，译法需和上下文一致",
+   "原帖截图（post）从 source 到 组件结束，覆盖轨 fit:pip rect{ x:120,y:510,w:840,h:765 }，原声默认静音",
+   "原帖图片对应 postEnter 与 postRead 两阶段。替换图层内容时保留 cam，英文词条、译词与半透明遮罩独立可编辑。"
+  ],
+  "cues": [
+   {
+    "key": "source",
+    "at": 0.62,
+    "trigger": "讲原词出处，斜入原帖并暂停以便找到原词"
+   },
+   {
+    "key": "term",
+    "at": 1.82,
+    "trigger": "念英文短语时压暗原帖周围，保留短词"
+   },
+   {
+    "key": "first",
+    "at": 3.05,
+    "trigger": "念第一半中文译义，先落红色"
+   },
+   {
+    "key": "second",
+    "at": 4.44,
+    "trigger": "念第二半中文译义，蓝色补齐"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "完整看清原词和译义后切示范。",
+  "requiredSlots": [
+   "enA",
+   "enB",
+   "meaningA",
+   "meaningB"
+  ]
+ },
+ "slots": [
+  {
+   "key": "enA",
+   "label": "Sense",
+   "value": "Sense",
+   "max": 5
+  },
+  {
+   "key": "enB",
+   "label": "Making",
+   "value": "Making",
+   "max": 6
+  },
+  {
+   "key": "meaningA",
+   "label": "凭感觉",
+   "value": "凭感觉",
+   "max": 4
+  },
+  {
+   "key": "meaningB",
+   "label": "做判断",
+   "value": "做判断",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "background",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.9,
+   "props": {
+    "label": "原帖背景压黑",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 50% 43%,#252a2a,#0a1012 68%);\"></div>",
+    "fx": "none",
+    "outro": 0
+   }
+  },
+  {
+   "id": "postEnter",
+   "type": "el",
+   "t0": 0.62,
+   "t1": 1.82,
+   "props": {
+    "label": "独立原帖素材 · 可替换示意页",
+    "x": 120,
+    "y": 510,
+    "w": 840,
+    "h": 765,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 840 765\"><rect width=\"840\" height=\"765\" rx=\"5\" fill=\"#eeede7\"/><rect x=\"41\" y=\"46\" width=\"58\" height=\"58\" rx=\"15\" fill=\"#769393\"/><path d=\"M119 59H455M119 88H332\" stroke=\"#899ca0\" stroke-width=\"12\"/><path d=\"M43 143H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 180H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 217H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 254H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 291H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 328H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 365H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 402H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 439H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 476H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 513H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 550H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 587H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 624H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 661H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>",
+    "fx": "none",
+    "outro": 0
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 0.67,
+    "from": {
+     "rx": -12,
+     "ry": 37,
+     "rz": -7,
+     "s": 0.41,
+     "x": 0,
+     "y": 395
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "postRead",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "label": "独立原帖素材 · 可替换示意页",
+    "x": 120,
+    "y": 510,
+    "w": 840,
+    "h": 765,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 840 765\"><rect width=\"840\" height=\"765\" rx=\"5\" fill=\"#eeede7\"/><rect x=\"41\" y=\"46\" width=\"58\" height=\"58\" rx=\"15\" fill=\"#769393\"/><path d=\"M119 59H455M119 88H332\" stroke=\"#899ca0\" stroke-width=\"12\"/><path d=\"M43 143H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 180H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 217H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 254H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 291H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 328H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 365H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 402H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 439H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 476H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 513H711\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 550H758\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 587H672\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 624H745\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M43 661H596\" stroke=\"#77796f\" stroke-opacity=\".51\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>",
+    "fx": "none",
+    "outro": 0
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "veil",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 120,
+    "y": 510,
+    "w": 840,
+    "h": 765,
+    "label": "veil",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#12172585;\"></div>"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "whiteclip",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 263,
+    "y": 687,
+    "w": 555,
+    "h": 102,
+    "label": "whiteclip",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f3eee3;box-shadow:0 10px 30px #080c18aa;\"></div>"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "enA",
+   "type": "tx",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 273,
+    "y": 690,
+    "w": 257,
+    "h": 92,
+    "label": "enA",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0,
+    "text": "{{enA}}",
+    "size": 62,
+    "color": "#19213a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "enB",
+   "type": "tx",
+   "t0": 1.82,
+   "t1": 5.9,
+   "props": {
+    "x": 526,
+    "y": 690,
+    "w": 282,
+    "h": 92,
+    "label": "enB",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0,
+    "text": "{{enB}}",
+    "size": 62,
+    "color": "#19213a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "meaningAbase",
+   "type": "el",
+   "t0": 3.05,
+   "t1": 5.9,
+   "props": {
+    "x": 177,
+    "y": 827,
+    "w": 372,
+    "h": 157,
+    "label": "meaningAbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#692f36;box-shadow:0 12px 33px #11172d44;\"></div>"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "meaningA",
+   "type": "tx",
+   "t0": 3.05,
+   "t1": 5.9,
+   "props": {
+    "x": 189,
+    "y": 827,
+    "w": 348,
+    "h": 157,
+    "label": "meaningA",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0,
+    "text": "{{meaningA}}",
+    "size": 71,
+    "color": "#ffaaa1",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "meaningBbase",
+   "type": "el",
+   "t0": 4.44,
+   "t1": 5.9,
+   "props": {
+    "x": 535,
+    "y": 827,
+    "w": 372,
+    "h": 157,
+    "label": "meaningBbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#274d7b;box-shadow:0 12px 33px #11172d44;\"></div>"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "meaningB",
+   "type": "tx",
+   "t0": 4.44,
+   "t1": 5.9,
+   "props": {
+    "x": 547,
+    "y": 827,
+    "w": 348,
+    "h": 157,
+    "label": "meaningB",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0,
+    "text": "{{meaningB}}",
+    "size": 71,
+    "color": "#b3e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 895,
+    "p": 1450,
+    "at": 0,
+    "dur": 1,
+    "from": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "rx": 1,
+     "ry": -20,
+     "rz": 0,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:23:08.417Z",
+ "no": 221,
+ "updatedAt": "2026-12-28T07:23:08.432Z"
+}

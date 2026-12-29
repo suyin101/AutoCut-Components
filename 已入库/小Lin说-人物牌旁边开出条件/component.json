@@ -1,0 +1,245 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "界面模拟",
+ "css": "",
+ "id": "小Lin说-人物牌旁边开出条件",
+ "name": "人物牌旁边开出条件",
+ "styled": false,
+ "duration": 5.4,
+ "when": "学一个人说话、替他开条件：你听我的，我给你什么",
+ "avoid": "人物是示意的小人，要换成自己的插画；每个条件最多 5 个字",
+ "note": "左边人物牌先滑进来，旁边展开紫色板子，念一个条件写一个。人像要往上挪，别被牌子挡住脸",
+ "palette": {
+  "main": "#8a5ac0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "人物插画一张（可选）"
+  ],
+  "cues": [
+   {
+    "key": "name",
+    "at": 0.2,
+    "trigger": "说到这个人"
+   },
+   {
+    "key": "l1",
+    "at": 1.4,
+    "trigger": "念第一个条件"
+   },
+   {
+    "key": "l2",
+    "at": 3,
+    "trigger": "念第二个条件"
+   }
+  ],
+  "requiredSlots": [
+   "name",
+   "s",
+   "l1",
+   "l2"
+  ],
+  "minHold": 1.4,
+  "handoff": "换另一个人时改名字再放一次"
+ },
+ "slots": [
+  {
+   "key": "name",
+   "label": "名字",
+   "value": "大卫",
+   "max": 3
+  },
+  {
+   "key": "s",
+   "label": "台词小字",
+   "value": "你的股票",
+   "max": 9
+  },
+  {
+   "key": "l1",
+   "label": "第1个条件",
+   "value": "高价收购",
+   "max": 5
+  },
+  {
+   "key": "l2",
+   "label": "第2个条件",
+   "value": "我来兜底",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "c",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "人物竖牌",
+    "x": 60,
+    "y": 820,
+    "w": 340,
+    "h": 470,
+    "html": "<div style=\"position:absolute;inset:0;overflow:hidden;border-radius:14px;background:linear-gradient(180deg,#8a5ac0,#3d1f66);box-shadow:inset 0 0 0 3px rgba(238,220,250,.55),0 18px 40px rgba(0,0,0,.45)\"><svg width=\"340\" height=\"470\" viewBox=\"0 0 340 470\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(20 20)\"><path d=\"M150 70c50 0 78 34 78 84 0 56-34 98-78 98s-78-42-78-98c0-50 28-84 78-84z\" fill=\"#e9c6a6\"/><path d=\"M66 150c-12-84 40-116 90-114 62 0 88 44 76 116-10-30-20-44-34-54-40 14-80 10-104-4-16 12-24 30-28 56z\" fill=\"#4a2e22\"/><path d=\"M14 460c4-130 60-186 136-186s132 56 136 186z\" fill=\"#5a2f8a\"/><path d=\"M112 276l38 60 38-60z\" fill=\"#f3efe6\"/><circle cx=\"122\" cy=\"156\" r=\"7\" fill=\"#3a2a22\"/><circle cx=\"178\" cy=\"156\" r=\"7\" fill=\"#3a2a22\"/><path d=\"M124 200q26 20 52 0\" stroke=\"#8a4a3a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "np",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5.4,
+   "props": {
+    "label": "名字牌底",
+    "x": 110,
+    "y": 1240,
+    "w": 240,
+    "h": 96,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(180deg,#5a2a86,#2e1248);box-shadow:inset 0 0 0 2.5px rgba(238,220,250,.6),0 10px 22px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5.4,
+   "props": {
+    "label": "名字",
+    "x": 110,
+    "y": 1240,
+    "w": 240,
+    "h": 96,
+    "text": "{{name}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "np"
+   }
+  },
+  {
+   "id": "b",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 5.4,
+   "props": {
+    "label": "紫色台词板",
+    "x": 430,
+    "y": 820,
+    "w": 580,
+    "h": 470,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,rgba(90,42,122,.95),rgba(46,18,72,.96));box-shadow:inset 0 0 0 3px rgba(238,220,250,.4),0 18px 40px rgba(0,0,0,.45)\"></div><svg style=\"position:absolute;inset:0\" width=\"580\" height=\"470\" fill=\"none\" stroke=\"rgba(238,220,250,.4)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M540 14H566V40M14 430V456H40M540 456H566V430\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "s",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 5.4,
+   "props": {
+    "label": "台词小字",
+    "x": 474,
+    "y": 856,
+    "w": 500,
+    "h": 64,
+    "text": "{{s}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#dcc6ea",
+    "attach": "b"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 1.4,
+   "t1": 5.4,
+   "props": {
+    "label": "第一个条件",
+    "x": 474,
+    "y": 930,
+    "w": 520,
+    "h": 130,
+    "text": "{{l1}}",
+    "size": 98,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.4,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "b"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 3,
+   "t1": 5.4,
+   "props": {
+    "label": "第二个条件",
+    "x": 474,
+    "y": 1100,
+    "w": 520,
+    "h": 130,
+    "text": "{{l2}}",
+    "size": 98,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.4,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "b"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:21.952Z",
+ "no": 308,
+ "updatedAt": "2026-12-29T03:00:21.972Z"
+}

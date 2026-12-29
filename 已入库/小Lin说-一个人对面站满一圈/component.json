@@ -1,0 +1,450 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-一个人对面站满一圈",
+ "name": "一个人对面站满一圈",
+ "styled": false,
+ "duration": 5.2,
+ "when": "一个人要面对一大堆：妈妈对着作业、老师、老人、工作",
+ "avoid": "对面正好六个，每个最多 3 个字",
+ "note": "头顶左边先出一块大圆牌，说一个，右边就多挤进来一块小圆牌，直到挤满。人脸太近时先把画面缩小往下挪",
+ "palette": {
+  "main": "#8a3a9a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "说这个人"
+   },
+   {
+    "key": "w1",
+    "at": 1.3,
+    "trigger": "说第一件"
+   },
+   {
+    "key": "w6",
+    "at": 2.6,
+    "trigger": "说到最后一件"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "t",
+   "w1",
+   "w2",
+   "w3",
+   "w4",
+   "w5",
+   "w6"
+  ],
+  "minHold": 1.6,
+  "handoff": "一起收走"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边名字",
+   "value": "妈妈",
+   "max": 3
+  },
+  {
+   "key": "t",
+   "label": "标签上的字",
+   "value": "一个人扛",
+   "max": 4
+  },
+  {
+   "key": "w1",
+   "label": "对面第1个字",
+   "value": "作业",
+   "max": 3
+  },
+  {
+   "key": "w2",
+   "label": "对面第2个字",
+   "value": "家长群",
+   "max": 3
+  },
+  {
+   "key": "w3",
+   "label": "对面第3个字",
+   "value": "老师",
+   "max": 3
+  },
+  {
+   "key": "w4",
+   "label": "对面第4个字",
+   "value": "老人",
+   "max": 3
+  },
+  {
+   "key": "w5",
+   "label": "对面第5个字",
+   "value": "工作",
+   "max": 3
+  },
+  {
+   "key": "w6",
+   "label": "对面第6个字",
+   "value": "二宝",
+   "max": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "a",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "左边这一位",
+    "x": 50,
+    "y": 330,
+    "w": 330,
+    "h": 330,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#8a3a9a,#350c40 78%);box-shadow:inset 0 0 0 4px #e3a8f0,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #e3a8f0;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "aw",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "左边名字",
+    "x": 65,
+    "y": 420,
+    "w": 300,
+    "h": 150,
+    "text": "{{a}}",
+    "size": 104,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 2,
+    "attach": "a"
+   }
+  },
+  {
+   "id": "t",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 5.2,
+   "props": {
+    "label": "左边小标签",
+    "x": 95,
+    "y": 285,
+    "w": 240,
+    "h": 76,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(180deg,#d9a0f0,#9a4fc0);box-shadow:0 8px 20px rgba(0,0,0,.4)\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "tw",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.2,
+   "props": {
+    "label": "标签上的字",
+    "x": 95,
+    "y": 285,
+    "w": 240,
+    "h": 76,
+    "text": "{{t}}",
+    "size": 48,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28,
+    "color": "#2a0a35",
+    "attach": "t"
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第1个",
+    "x": 440,
+    "y": 275,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#4a55c8,#1c2468 78%);box-shadow:inset 0 0 0 4px #a9b4ff,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #a9b4ff;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第1个字",
+    "x": 445,
+    "y": 325,
+    "w": 180,
+    "h": 90,
+    "text": "{{w1}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 1.56,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第2个",
+    "x": 636,
+    "y": 275,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#3a78c0,#163a68 78%);box-shadow:inset 0 0 0 4px #a8d2ff,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #a8d2ff;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1.56,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第2个字",
+    "x": 641,
+    "y": 325,
+    "w": 180,
+    "h": 90,
+    "text": "{{w2}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "d3",
+   "type": "el",
+   "t0": 1.82,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第3个",
+    "x": 832,
+    "y": 275,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#2f8a5a,#12402a 78%);box-shadow:inset 0 0 0 4px #a5efc6,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #a5efc6;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 1.82,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第3个字",
+    "x": 837,
+    "y": 325,
+    "w": 180,
+    "h": 90,
+    "text": "{{w3}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "d4",
+   "type": "el",
+   "t0": 2.08,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第4个",
+    "x": 462,
+    "y": 475,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#3f8fa0,#153f4a 78%);box-shadow:inset 0 0 0 4px #a9ecf8,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #a9ecf8;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w4",
+   "type": "tx",
+   "t0": 2.08,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第4个字",
+    "x": 467,
+    "y": 525,
+    "w": 180,
+    "h": 90,
+    "text": "{{w4}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d4"
+   }
+  },
+  {
+   "id": "d5",
+   "type": "el",
+   "t0": 2.34,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第5个",
+    "x": 658,
+    "y": 475,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#4a5a78,#1c2536 78%);box-shadow:inset 0 0 0 4px #bccbe6,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #bccbe6;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w5",
+   "type": "tx",
+   "t0": 2.34,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第5个字",
+    "x": 663,
+    "y": 525,
+    "w": 180,
+    "h": 90,
+    "text": "{{w5}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d5"
+   }
+  },
+  {
+   "id": "d6",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第6个",
+    "x": 854,
+    "y": 475,
+    "w": 190,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#5f9a2f,#294a10 78%);box-shadow:inset 0 0 0 4px #d2f5a0,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #d2f5a0;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w6",
+   "type": "tx",
+   "t0": 2.6,
+   "t1": 5.2,
+   "props": {
+    "label": "对面第6个字",
+    "x": 859,
+    "y": 525,
+    "w": 180,
+    "h": 90,
+    "text": "{{w6}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f8ff",
+    "attach": "d6"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:52:02.571Z",
+ "no": 333,
+ "updatedAt": "2026-12-29T03:52:02.592Z"
+}

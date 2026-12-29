@@ -1,0 +1,274 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "界面模拟",
+ "css": "",
+ "id": "小Lin说-双手机并排操作与局部放大",
+ "name": "双手机并排操作与局部放大",
+ "duration": 8,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "口播讲怎么查、查到什么和最后看哪个结果，需要保留真人反应。",
+ "avoid": "列表和结果用自己录屏；放大窗里只能填真实条目。",
+ "note": "素材：真人竖屏、首页、明细、结果、焦点条目裁图；edit_broll 用 pip，左(89,451,390,805)贯穿，右(520,451,454,805)按锚点换页；局部裁图(638,506,265,265)、圆角 132，在 focus 至 result 期间上层显示，所有素材静音。动作：home（说入口名称时出现双手机）；list（说到具体查询路径时右机换明细）；focus（念唯一要读的明细字段时右机叠圆形放大）；result（得出结果时撤放大窗并换结果页）。交接：结果保留一拍后退出双手机。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "真人竖屏、首页、明细、结果、焦点条目裁图；edit_broll 用 pip，左(89,451,390,805)贯穿，右(520,451,454,805)按锚点换页；局部裁图(638,506,265,265)、圆角 132，在 focus 至 result 期间上层显示，所有素材静音"
+  ],
+  "cues": [
+   {
+    "key": "home",
+    "at": 0.5,
+    "trigger": "说入口名称时出现双手机"
+   },
+   {
+    "key": "list",
+    "at": 2.36,
+    "trigger": "说到具体查询路径时右机换明细"
+   },
+   {
+    "key": "focus",
+    "at": 3.65,
+    "trigger": "念唯一要读的明细字段时右机叠圆形放大"
+   },
+   {
+    "key": "result",
+    "at": 5.8,
+    "trigger": "得出结果时撤放大窗并换结果页"
+   }
+  ],
+  "handoff": "结果保留一拍后退出双手机。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "screen0",
+   "screen1",
+   "screen2",
+   "field"
+  ]
+ },
+ "slots": [
+  {
+   "key": "screen0",
+   "label": "查询入口",
+   "value": "查询入口",
+   "max": 6
+  },
+  {
+   "key": "screen1",
+   "label": "明细列表",
+   "value": "明细列表",
+   "max": 6
+  },
+  {
+   "key": "screen2",
+   "label": "查询结果",
+   "value": "查询结果",
+   "max": 6
+  },
+  {
+   "key": "field",
+   "label": "当前字段",
+   "value": "当前字段",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "surround",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8,
+   "props": {
+    "label": "surround",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#101013\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M89 451H479V1256H89Z M520 451H974V1256H520Z\"/></svg>"
+   }
+  },
+  {
+   "id": "host",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8,
+   "props": {
+    "label": "素材位置 · 真人手机",
+    "x": 89,
+    "y": 451,
+    "w": 390,
+    "h": 805,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:36px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "phone",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8,
+   "props": {
+    "label": "素材位置 · 右机录屏",
+    "x": 520,
+    "y": 451,
+    "w": 454,
+    "h": 805,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:36px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "camera",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8,
+   "props": {
+    "label": "camera",
+    "x": 638,
+    "y": 464,
+    "w": 217,
+    "h": 26,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#13141b;border-radius:19px;\"></div>"
+   }
+  },
+  {
+   "id": "screen0",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 2.36,
+   "props": {
+    "label": "screen0",
+    "x": 522,
+    "y": 1285,
+    "w": 449,
+    "h": 75,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{screen0}}",
+    "size": 43,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen1",
+   "type": "tx",
+   "t0": 2.36,
+   "t1": 5.8,
+   "props": {
+    "label": "screen1",
+    "x": 522,
+    "y": 1285,
+    "w": 449,
+    "h": 75,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{screen1}}",
+    "size": 43,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "screen2",
+   "type": "tx",
+   "t0": 5.8,
+   "t1": 8,
+   "props": {
+    "label": "screen2",
+    "x": 522,
+    "y": 1285,
+    "w": 449,
+    "h": 75,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{screen2}}",
+    "size": 43,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "magnify",
+   "type": "el",
+   "t0": 3.65,
+   "t1": 5.8,
+   "props": {
+    "label": "magnify",
+    "x": 638,
+    "y": 506,
+    "w": 265,
+    "h": 265,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:8px solid #d3e9ff;border-radius:50%;box-shadow:0 5px 32px #060e28a3;\"></div>"
+   }
+  },
+  {
+   "id": "field",
+   "type": "tx",
+   "t0": 3.65,
+   "t1": 5.8,
+   "props": {
+    "label": "field",
+    "x": 560,
+    "y": 382,
+    "w": 374,
+    "h": 65,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{field}}",
+    "size": 40,
+    "color": "#b5d8fc",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.656Z",
+ "no": 173,
+ "updatedAt": "2026-12-28T07:21:06.667Z"
+}

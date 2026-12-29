@@ -1,0 +1,382 @@
+{
+ "id": "小Lin说-同版章节牌",
+ "format": 1,
+ "kind": "scene",
+ "name": "同版章节牌",
+ "category": "章节标题",
+ "duration": 6,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#8d131b",
+  "text": "#fffdf1",
+  "sub": "#745646",
+  "accent": "#ffd945",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "系列解释进入下一个同级步骤，需要保留已完成进度。",
+ "avoid": "三个进度格用短词，只使用对当前段落有意义的格子。",
+ "note": "三张旧牌作为进度留在浅色板上。当前竖牌弹入，爆炸底纹和手写大字随后出现；末段翻到结果牌。 参考：最亏钱的车为什么活了 30 年 03:00.5–03:09.5、510 万太空旅游 06:50.5–07:01.5、免税到底免什么 01:40–01:45、一口气了解 2026 全球经济 15:59–16:05、一口气了解 2026 全球经济 21:30–21:35。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 最亏钱的车为什么活了 30 年"
+ },
+ "slots": [
+  {
+   "key": "progress0",
+   "label": "旧章节 1",
+   "value": "第一招",
+   "max": 6
+  },
+  {
+   "key": "progress1",
+   "label": "旧章节 2",
+   "value": "第二招",
+   "max": 6
+  },
+  {
+   "key": "progress2",
+   "label": "旧章节 3",
+   "value": "第三招",
+   "max": 6
+  },
+  {
+   "key": "number",
+   "label": "当前章节大字",
+   "value": "第四招",
+   "max": 5
+  },
+  {
+   "key": "subtitle",
+   "label": "本章结果",
+   "value": "转向中国制造",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(90deg,#ffffff0c 0 1px,transparent 1px 6px),linear-gradient(135deg,#414f79,#6a6990 65%,#31273e);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "tray",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 6,
+   "props": {
+    "label": "章节浅色卡盘",
+    "x": 54,
+    "y": 168,
+    "w": 972,
+    "h": 1390,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#e8e5e6,#c5c1cd);border-radius:44px;border:12px solid #adb4c5;box-shadow:0 18px 33px #17132186\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "prev0",
+   "type": "el",
+   "t0": 0.27,
+   "t1": 6,
+   "props": {
+    "label": "旧章节牌 1",
+    "x": 98,
+    "y": 245,
+    "w": 280,
+    "h": 418,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 22% 26%,#ffffffaa,transparent 40%),linear-gradient(140deg,#9bdaf1,#fff3d6);border-radius:24px;border:5px solid #335773;transform:rotate(-5deg)\"></div>",
+    "fx": "up",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "prevArt0",
+   "type": "el",
+   "t0": 0.37,
+   "t1": 6,
+   "props": {
+    "label": "素材位置 · 旧章插画",
+    "x": 132,
+    "y": 321,
+    "w": 212,
+    "h": 227,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#9bdaf1;border-radius:16px;border:2px dashed #335773;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "progress0",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 6,
+   "props": {
+    "label": "旧章节 1",
+    "x": 123,
+    "y": 542,
+    "w": 230,
+    "h": 81,
+    "text": "{{progress0}}",
+    "size": 46,
+    "color": "#335773",
+    "font": "brush",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "prev1",
+   "type": "el",
+   "t0": 0.41000000000000003,
+   "t1": 6,
+   "props": {
+    "label": "旧章节牌 2",
+    "x": 399,
+    "y": 245,
+    "w": 280,
+    "h": 418,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 22% 26%,#ffffffaa,transparent 40%),linear-gradient(140deg,#c8e58c,#fff3d6);border-radius:24px;border:5px solid #4c653c;transform:rotate(1deg)\"></div>",
+    "fx": "up",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "prevArt1",
+   "type": "el",
+   "t0": 0.51,
+   "t1": 6,
+   "props": {
+    "label": "素材位置 · 旧章插画",
+    "x": 433,
+    "y": 321,
+    "w": 212,
+    "h": 227,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#c8e58c;border-radius:16px;border:2px dashed #4c653c;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "progress1",
+   "type": "tx",
+   "t0": 0.54,
+   "t1": 6,
+   "props": {
+    "label": "旧章节 2",
+    "x": 424,
+    "y": 542,
+    "w": 230,
+    "h": 81,
+    "text": "{{progress1}}",
+    "size": 46,
+    "color": "#4c653c",
+    "font": "brush",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "prev2",
+   "type": "el",
+   "t0": 0.55,
+   "t1": 6,
+   "props": {
+    "label": "旧章节牌 3",
+    "x": 700,
+    "y": 245,
+    "w": 280,
+    "h": 418,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle at 22% 26%,#ffffffaa,transparent 40%),linear-gradient(140deg,#c3acef,#fff3d6);border-radius:24px;border:5px solid #514071;transform:rotate(5deg)\"></div>",
+    "fx": "up",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "prevArt2",
+   "type": "el",
+   "t0": 0.65,
+   "t1": 6,
+   "props": {
+    "label": "素材位置 · 旧章插画",
+    "x": 734,
+    "y": 321,
+    "w": 212,
+    "h": 227,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#c3acef;border-radius:16px;border:2px dashed #514071;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "progress2",
+   "type": "tx",
+   "t0": 0.68,
+   "t1": 6,
+   "props": {
+    "label": "旧章节 3",
+    "x": 725,
+    "y": 542,
+    "w": 230,
+    "h": 81,
+    "text": "{{progress2}}",
+    "size": 46,
+    "color": "#514071",
+    "font": "brush",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "front",
+   "type": "el",
+   "t0": 1.05,
+   "t1": 4.13,
+   "props": {
+    "label": "当前竖章节牌",
+    "x": 228,
+    "y": 469,
+    "w": 624,
+    "h": 992,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(132deg,#fff4d9,#f7d4c2);border-radius:35px;border:16px solid #a83436;box-shadow:0 30px 35px #18090e99\"></div>",
+    "fx": "pop",
+    "fxd": 0.37,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "burst",
+   "type": "el",
+   "t0": 1.22,
+   "t1": 4.13,
+   "props": {
+    "label": "漫画爆炸线纹",
+    "x": 292,
+    "y": 672,
+    "w": 497,
+    "h": 538,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 540\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><polygon points=\"250,8 284,167 383,74 375,200 486,169 427,261 498,330 390,327 451,453 336,395 320,537 250,440 176,536 160,398 48,459 108,330 6,326 77,263 8,171 122,199 109,76 216,167\" fill=\"#ed583d\" opacity=\".68\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.09
+   }
+  },
+  {
+   "id": "number",
+   "type": "tx",
+   "t0": 1.38,
+   "t1": 4.13,
+   "props": {
+    "label": "当前章节大字",
+    "x": 345,
+    "y": 559,
+    "w": 389,
+    "h": 765,
+    "text": "{{number}}",
+    "size": 157,
+    "color": "{{c.main}}",
+    "font": "brush",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "stamp",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true,
+    "attach": "front",
+    "vertical": true
+   }
+  },
+  {
+   "id": "outcome",
+   "type": "el",
+   "t0": 4,
+   "t1": 6,
+   "props": {
+    "label": "翻牌结果底",
+    "x": 233,
+    "y": 469,
+    "w": 614,
+    "h": 992,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(35deg,#bb352429 0 8px,transparent 8px 30px),linear-gradient(128deg,#f9e3a0,#f0b568);border-radius:33px;border:15px solid #9f201d;box-shadow:0 24px 42px #28120b80\"></div>",
+    "fx": "right",
+    "fxd": 0.34,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "subtitle",
+   "type": "tx",
+   "t0": 4.25,
+   "t1": 6,
+   "props": {
+    "label": "本章结果",
+    "x": 381,
+    "y": 608,
+    "w": 318,
+    "h": 714,
+    "text": "{{subtitle}}",
+    "size": 89,
+    "color": "#8a1518",
+    "font": "brush",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "stamp",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "outcome",
+    "vertical": true
+   }
+  }
+ ],
+ "no": 128,
+ "updatedAt": "2026-12-28T07:19:50.612Z",
+ "css": ""
+}

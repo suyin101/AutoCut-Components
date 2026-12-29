@@ -1,0 +1,421 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-双人状态交棒与直播标",
+ "name": "双人状态交棒与直播标",
+ "duration": 8,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "讲两条竞争线或接力事件；每次只点亮口播当前人物，直播是一个独立事件。",
+ "avoid": "只在原事件确为直播时填 LIVE；相同时间轴不能制造先后或竞争。",
+ "note": "素材：两位当事人的授权头像、姓名、职责/组织与各自关键日期；edit_broll 左(95,600,265,284)、右(714,600,265,284)静音，中心留给原真人。动作：right（开始讲右侧人物，同步给其公司或项目）；date（念右侧关键日期时挂黄标签）；live（明确提到正在直播的事件时亮红标）；left（口播转入左侧下一件事，右侧退灰）。交接：两侧保持位置，点亮角色交接后接对应实拍。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "两位当事人的授权头像、姓名、职责/组织与各自关键日期；edit_broll 左(95,600,265,284)、右(714,600,265,284)静音，中心留给原真人"
+  ],
+  "cues": [
+   {
+    "key": "right",
+    "at": 0.6,
+    "trigger": "开始讲右侧人物，同步给其公司或项目"
+   },
+   {
+    "key": "date",
+    "at": 2.2,
+    "trigger": "念右侧关键日期时挂黄标签"
+   },
+   {
+    "key": "live",
+    "at": 4.05,
+    "trigger": "明确提到正在直播的事件时亮红标"
+   },
+   {
+    "key": "left",
+    "at": 5.85,
+    "trigger": "口播转入左侧下一件事，右侧退灰"
+   }
+  ],
+  "handoff": "两侧保持位置，点亮角色交接后接对应实拍。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "name0",
+   "org0",
+   "name1",
+   "org1",
+   "dateTag",
+   "event"
+  ]
+ },
+ "slots": [
+  {
+   "key": "name0",
+   "label": "甲方人物",
+   "value": "甲方人物",
+   "max": 6
+  },
+  {
+   "key": "org0",
+   "label": "甲方项目",
+   "value": "甲方项目",
+   "max": 6
+  },
+  {
+   "key": "name1",
+   "label": "乙方人物",
+   "value": "乙方人物",
+   "max": 6
+  },
+  {
+   "key": "org1",
+   "label": "乙方项目",
+   "value": "乙方项目",
+   "max": 6
+  },
+  {
+   "key": "dateTag",
+   "label": "日期 / 节点",
+   "value": "日期 / 节点",
+   "max": 7
+  },
+  {
+   "key": "event",
+   "label": "● LIVE",
+   "value": "● LIVE",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "portrait0",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "素材位置 · 当事人头像",
+    "x": 95,
+    "y": 600,
+    "w": 265,
+    "h": 284,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "shadow0",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.85,
+   "props": {
+    "label": "shadow0",
+    "x": 95,
+    "y": 600,
+    "w": 265,
+    "h": 284,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#0c1426a8;border-radius:15px;\"></div>"
+   }
+  },
+  {
+   "id": "neutral0",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "neutral0",
+    "x": 95,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#182132d8;border:2px solid #8796a4;\"></div>"
+   }
+  },
+  {
+   "id": "on0",
+   "type": "el",
+   "t0": 5.85,
+   "t1": 8,
+   "props": {
+    "label": "on0",
+    "x": 95,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#23517a;border:2px solid #d5c3f2;\"></div>"
+   }
+  },
+  {
+   "id": "name0",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "name0",
+    "x": 95,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{name0}}",
+    "size": 44,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "org0",
+   "type": "tx",
+   "t0": 5.85,
+   "t1": 8,
+   "props": {
+    "label": "org0",
+    "x": 95,
+    "y": 535,
+    "w": 265,
+    "h": 55,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{org0}}",
+    "size": 39,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "portrait1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "素材位置 · 当事人头像",
+    "x": 714,
+    "y": 600,
+    "w": 265,
+    "h": 284,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "shadow1",
+   "type": "el",
+   "t0": 5.85,
+   "t1": 8,
+   "props": {
+    "label": "shadow1",
+    "x": 714,
+    "y": 600,
+    "w": 265,
+    "h": 284,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#0c1426a8;border-radius:15px;\"></div>"
+   }
+  },
+  {
+   "id": "neutral1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "neutral1",
+    "x": 714,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#182132d8;border:2px solid #8796a4;\"></div>"
+   }
+  },
+  {
+   "id": "on1",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 5.85,
+   "props": {
+    "label": "on1",
+    "x": 714,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#553980;border:2px solid #d5c3f2;\"></div>"
+   }
+  },
+  {
+   "id": "name1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "name1",
+    "x": 714,
+    "y": 876,
+    "w": 265,
+    "h": 73,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{name1}}",
+    "size": 44,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "org1",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 5.85,
+   "props": {
+    "label": "org1",
+    "x": 714,
+    "y": 535,
+    "w": 265,
+    "h": 55,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{org1}}",
+    "size": 39,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "datePlate",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 5.85,
+   "props": {
+    "label": "datePlate",
+    "x": 741,
+    "y": 961,
+    "w": 211,
+    "h": 62,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#f6e990;border-radius:6px;\"></div>"
+   }
+  },
+  {
+   "id": "dateTag",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 5.85,
+   "props": {
+    "label": "dateTag",
+    "x": 740,
+    "y": 962,
+    "w": 214,
+    "h": 60,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{dateTag}}",
+    "size": 34,
+    "color": "#292538",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "livePlate",
+   "type": "el",
+   "t0": 4.05,
+   "t1": 5.85,
+   "props": {
+    "label": "livePlate",
+    "x": 757,
+    "y": 458,
+    "w": 185,
+    "h": 64,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#bb2f4a;border-radius:7px;\"></div>"
+   }
+  },
+  {
+   "id": "event",
+   "type": "tx",
+   "t0": 4.05,
+   "t1": 5.85,
+   "props": {
+    "label": "event",
+    "x": 757,
+    "y": 458,
+    "w": 185,
+    "h": 64,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{event}}",
+    "size": 37,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.919Z",
+ "no": 176,
+ "updatedAt": "2026-12-28T07:21:06.931Z"
+}

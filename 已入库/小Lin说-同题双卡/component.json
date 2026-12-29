@@ -1,0 +1,319 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关键词条",
+ "css": "",
+ "id": "小Lin说-同题双卡",
+ "name": "同题双卡",
+ "styled": false,
+ "duration": 3.8,
+ "when": "同一件事要从两个方面讲（玩法和价格、做法和效果），先把两个方面亮出来",
+ "avoid": "两边是谁好谁坏的，用红绿判断双卡；每个词最多 4 个字",
+ "note": "说到哪个出哪个。两张卡顶上挂同一个题签，观众一眼知道是同一件事",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念到第一个方面"
+   },
+   {
+    "key": "w2",
+    "at": 0.75,
+    "trigger": "念到第二个方面"
+   }
+  ],
+  "requiredSlots": [
+   "topic",
+   "w1",
+   "w2"
+  ],
+  "minHold": 1,
+  "handoff": "这句总结完一起淡出，回到真人"
+ },
+ "slots": [
+  {
+   "key": "topic",
+   "label": "共同题签",
+   "value": "太空旅游",
+   "max": 4
+  },
+  {
+   "key": "w1",
+   "label": "第一个方面",
+   "value": "“游”法",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "第一个英文",
+   "value": "Experience",
+   "max": 14
+  },
+  {
+   "key": "w2",
+   "label": "第二个方面",
+   "value": "价格",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第二个英文",
+   "value": "Price",
+   "max": 14
+  }
+ ],
+ "parts": [
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 3.8,
+   "props": {
+    "label": "第1张卡",
+    "x": 92,
+    "y": 1082,
+    "w": 420,
+    "h": 284,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:rgba(22,23,22,.88);box-shadow:inset 0 0 0 2.5px rgba(226,230,200,.8),0 14px 32px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;inset:11px;border-radius:8px;border:2px dotted rgba(225,230,190,.38)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 3.8,
+   "props": {
+    "label": "第1个题签底",
+    "x": 200,
+    "y": 1050,
+    "w": 204,
+    "h": 60,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(100deg,#f6f6c4,#dfe67c);box-shadow:0 5px 14px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "k1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.8,
+   "props": {
+    "label": "第1个题签字",
+    "x": 200,
+    "y": 1050,
+    "w": 204,
+    "h": 60,
+    "text": "{{topic}}",
+    "size": 36,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#4e542a",
+    "ls": 3,
+    "attach": "g1"
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.8,
+   "props": {
+    "label": "第1个词",
+    "x": 92,
+    "y": 1156,
+    "w": 420,
+    "h": 116,
+    "text": "{{w1}}",
+    "size": 92,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fffff4",
+     "#f8f7b0",
+     "#e9ec84"
+    ],
+    "ls": 6,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.8,
+   "props": {
+    "label": "第1个英文",
+    "x": 92,
+    "y": 1276,
+    "w": 420,
+    "h": 34,
+    "text": "{{e1}}",
+    "size": 23,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "ls": 3,
+    "color": "#d5d8c6",
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 3.8,
+   "props": {
+    "label": "第2张卡",
+    "x": 548,
+    "y": 1082,
+    "w": 420,
+    "h": 284,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:rgba(22,23,22,.88);box-shadow:inset 0 0 0 2.5px rgba(226,230,200,.8),0 14px 32px rgba(0,0,0,.4)\"></div><div style=\"position:absolute;inset:11px;border-radius:8px;border:2px dotted rgba(225,230,190,.38)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 3.8,
+   "props": {
+    "label": "第2个题签底",
+    "x": 656,
+    "y": 1050,
+    "w": 204,
+    "h": 60,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:5px;background:linear-gradient(100deg,#f6f6c4,#dfe67c);box-shadow:0 5px 14px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "k2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 3.8,
+   "props": {
+    "label": "第2个题签字",
+    "x": 656,
+    "y": 1050,
+    "w": 204,
+    "h": 60,
+    "text": "{{topic}}",
+    "size": 36,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#4e542a",
+    "ls": 3,
+    "attach": "g2"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 3.8,
+   "props": {
+    "label": "第2个词",
+    "x": 548,
+    "y": 1156,
+    "w": 420,
+    "h": 116,
+    "text": "{{w2}}",
+    "size": 92,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fffff4",
+     "#f8f7b0",
+     "#e9ec84"
+    ],
+    "ls": 6,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 3.8,
+   "props": {
+    "label": "第2个英文",
+    "x": 548,
+    "y": 1276,
+    "w": 420,
+    "h": 34,
+    "text": "{{e2}}",
+    "size": 23,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "ls": 3,
+    "color": "#d5d8c6",
+    "attach": "c2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:15.075Z",
+ "no": 246,
+ "updatedAt": "2026-12-29T02:28:15.084Z"
+}

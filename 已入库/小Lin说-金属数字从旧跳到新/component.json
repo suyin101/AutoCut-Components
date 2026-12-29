@@ -1,0 +1,228 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-金属数字从旧跳到新",
+ "name": "金属数字从旧跳到新",
+ "styled": false,
+ "duration": 4.6,
+ "when": "一个数从多少直接变成多少：从 1.8 拉到 4.0",
+ "avoid": "两个数的位数最好一样，最多 4 个字符；只报一个数字的用压暗滚动大数字",
+ "note": "金属质感的旧数字先停一下，说到「变成」时换成新数字，上下说明不动",
+ "palette": {
+  "main": "#d9b765"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.15,
+    "trigger": "念原来的数"
+   },
+   {
+    "key": "b",
+    "at": 2.05,
+    "trigger": "念新的数"
+   }
+  ],
+  "requiredSlots": [
+   "t",
+   "a",
+   "b",
+   "u",
+   "d"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，切到原因"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "上面说明",
+   "value": "预期增速",
+   "max": 8
+  },
+  {
+   "key": "a",
+   "label": "原来的数字",
+   "value": "1.8",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "新的数字",
+   "value": "4.0",
+   "max": 4
+  },
+  {
+   "key": "u",
+   "label": "单位",
+   "value": "%",
+   "max": 1
+  },
+  {
+   "key": "d",
+   "label": "下面说明",
+   "value": "一年之内",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "压暗底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(52,50,44,.93),rgba(10,10,10,.96) 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.35;background:radial-gradient(rgba(255,255,255,.16) 1.4px,transparent 2px);background-size:9px 9px\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "上面说明",
+    "x": 90,
+    "y": 520,
+    "w": 900,
+    "h": 90,
+    "text": "{{t}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "metal": "gold",
+    "ls": 16
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 1.9,
+   "props": {
+    "label": "原来的数字",
+    "x": 60,
+    "y": 620,
+    "w": 800,
+    "h": 380,
+    "text": "{{a}}",
+    "size": 330,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.14,
+    "fx": "pop",
+    "fxd": 0.3,
+    "metal": "gold",
+    "ls": -6
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2.05,
+   "t1": 4.6,
+   "props": {
+    "label": "新的数字",
+    "x": 60,
+    "y": 620,
+    "w": 800,
+    "h": 380,
+    "text": "{{b}}",
+    "size": 330,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "metal": "gold",
+    "ls": -6
+   }
+  },
+  {
+   "id": "u",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 4.6,
+   "props": {
+    "label": "单位",
+    "x": 775,
+    "y": 820,
+    "w": 170,
+    "h": 150,
+    "text": "{{u}}",
+    "size": 120,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "metal": "gold"
+   }
+  },
+  {
+   "id": "d",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.6,
+   "props": {
+    "label": "下面说明",
+    "x": 90,
+    "y": 1030,
+    "w": 900,
+    "h": 90,
+    "text": "{{d}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "metal": "gold",
+    "ls": 16
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:20.704Z",
+ "no": 298,
+ "updatedAt": "2026-12-29T03:00:20.723Z"
+}

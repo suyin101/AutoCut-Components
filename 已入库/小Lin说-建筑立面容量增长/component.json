@@ -1,0 +1,316 @@
+{
+ "id": "小Lin说-建筑立面容量增长",
+ "name": "建筑立面容量增长",
+ "category": "数据数字",
+ "kind": "scene",
+ "format": 1,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "duration": 7.1,
+ "palette": {
+  "main": "#eff6fa",
+  "accent": "#eade8a",
+  "cool": "#a2d1e7",
+  "red": "#ff665e"
+ },
+ "when": "同一设施的前后容量变化，或同口径的规划与达产比较，要始终看见建筑参照。",
+ "avoid": "不能把不同设施、不同统计口径或规划值当作已实现扩容。柱长只示意，换数据应按比例调整柱的高度。",
+ "note": "素材：需注明设施、前后统计时间、数值和统一单位；默认内置无品牌的建筑示意；使用实拍时将实景覆盖素材置于包装下，隐藏「建筑立面示意」图层。触发：baseline（报前一阶段容量及时间，短柱与标签进入）、expanded（报后阶段容量，长柱同基线增长）、trend（确认量级差异后画向上轨迹）。退出：两个数值继续留在同一立面，读完再切真实现场或客户案例。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261116-我闯进了东南亚一个神秘的园区... #燃起来了大"
+ },
+ "call": {
+  "materials": [
+   "需注明设施、前后统计时间、数值和统一单位",
+   "默认内置无品牌的建筑示意；使用实拍时将实景覆盖素材置于包装下，隐藏「建筑立面示意」图层"
+  ],
+  "handoff": "两个数值继续留在同一立面，读完再切真实现场或客户案例。",
+  "minHold": 1,
+  "cues": [
+   {
+    "key": "baseline",
+    "at": 0.72,
+    "trigger": "报前一阶段容量及时间，短柱与标签进入"
+   },
+   {
+    "key": "expanded",
+    "at": 2.86,
+    "trigger": "报后阶段容量，长柱同基线增长"
+   },
+   {
+    "key": "trend",
+    "at": 4.56,
+    "trigger": "确认量级差异后画向上轨迹"
+   }
+  ],
+  "requiredSlots": [
+   "data0",
+   "period0",
+   "data1",
+   "period1",
+   "credit"
+  ]
+ },
+ "slots": [
+  {
+   "key": "data0",
+   "label": "容量数 1",
+   "value": "120 MW",
+   "max": 11
+  },
+  {
+   "key": "period0",
+   "label": "阶段 1",
+   "value": "一期",
+   "max": 8
+  },
+  {
+   "key": "data1",
+   "label": "容量数 2",
+   "value": "800 MW",
+   "max": 11
+  },
+  {
+   "key": "period1",
+   "label": "阶段 2",
+   "value": "扩容后",
+   "max": 8
+  },
+  {
+   "key": "credit",
+   "label": "设施或数据出处",
+   "value": "容量示意 · 同口径",
+   "max": 19
+  }
+ ],
+ "parts": [
+  {
+   "id": "facade",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.1,
+   "props": {
+    "label": "建筑立面示意",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 1920\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><rect width=\"1080\" height=\"1920\" fill=\"#354553\"/><path d=\"M0 389L812 236l268 81v160l-1080 238z\" fill=\"#697681\"/><path d=\"M0 405L814 251l266 82M0 446l1080-74\" stroke=\"#a1a9ae\" stroke-width=\"9\" fill=\"none\"/><path d=\"M0 506l1080-179v1570H0z\" fill=\"#3a4d58\"/><g transform=\"translate(0 592)\" opacity=\".8\"><path d=\"M0 0l-107 1220h35l94-1035h55v-185z\" fill=\"#1d2830\" opacity=\".82\"/><path d=\"M107 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M214 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M321 0l-107 1220h35l94-1035h55v-185z\" fill=\"#1d2830\" opacity=\".82\"/><path d=\"M428 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M535 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M642 0l-107 1220h35l94-1035h55v-185z\" fill=\"#1d2830\" opacity=\".82\"/><path d=\"M749 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M856 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/><path d=\"M963 0l-107 1220h35l94-1035h55v-185z\" fill=\"#1d2830\" opacity=\".82\"/><path d=\"M1070 0l-107 1220h35l94-1035h55v-185z\" fill=\"#293740\" opacity=\".82\"/></g><path d=\"M173 643L91 1426m300-817l-63 952m357-1016l-40 1290\" stroke=\"#82969e\" stroke-width=\"2\" opacity=\".55\"/></svg>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0
+   }
+  },
+  {
+   "id": "wash",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.1,
+   "props": {
+    "label": "立面数字阅读暗层",
+    "x": 0,
+    "y": 416,
+    "w": 1080,
+    "h": 1033,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#07101d3d,#0b14285b);\"></div>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.12
+   }
+  },
+  {
+   "id": "rail",
+   "type": "el",
+   "t0": 0.45,
+   "t1": 7.1,
+   "props": {
+    "label": "共用的底部基线",
+    "x": 132,
+    "y": 1323,
+    "w": 815,
+    "h": 4,
+    "html": "<div data-grow=\"0\" data-dur=\".38\" data-from=\"left\" style=\"width:100%;height:100%;background:#adc5d4a8\"></div>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.12
+   }
+  },
+  {
+   "id": "capacity0",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 7.1,
+   "props": {
+    "label": "容量柱 1",
+    "x": 240,
+    "y": 1244,
+    "w": 115,
+    "h": 79,
+    "html": "<div data-grow=\"0\" data-dur=\".38\" data-from=\"bottom\" style=\"width:100%;height:100%;background:repeating-linear-gradient(0deg,#dceefe 0 18px,#acc5d8 18px 20px)\"></div>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.12
+   }
+  },
+  {
+   "id": "data0",
+   "type": "tx",
+   "t0": 0.98,
+   "t1": 7.1,
+   "props": {
+    "label": "容量数 1",
+    "x": 139,
+    "y": 1139,
+    "w": 316,
+    "h": 100,
+    "text": "{{data0}}",
+    "font": "num",
+    "size": 74,
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "color": "{{c.main}}",
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.1,
+    "shadow": true
+   }
+  },
+  {
+   "id": "period0",
+   "type": "tx",
+   "t0": 0.9299999999999999,
+   "t1": 7.1,
+   "props": {
+    "label": "阶段 1",
+    "x": 140,
+    "y": 1360,
+    "w": 316,
+    "h": 76,
+    "text": "{{period0}}",
+    "font": "sans",
+    "size": 43,
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "color": "{{c.main}}",
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.1,
+    "shadow": true
+   }
+  },
+  {
+   "id": "capacity1",
+   "type": "el",
+   "t0": 2.86,
+   "t1": 7.1,
+   "props": {
+    "label": "容量柱 2",
+    "x": 755,
+    "y": 801,
+    "w": 115,
+    "h": 522,
+    "html": "<div data-grow=\"0\" data-dur=\".38\" data-from=\"bottom\" style=\"width:100%;height:100%;background:repeating-linear-gradient(0deg,#dceefe 0 18px,#acc5d8 18px 20px)\"></div>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.12
+   }
+  },
+  {
+   "id": "data1",
+   "type": "tx",
+   "t0": 3.12,
+   "t1": 7.1,
+   "props": {
+    "label": "容量数 2",
+    "x": 654,
+    "y": 696,
+    "w": 316,
+    "h": 100,
+    "text": "{{data1}}",
+    "font": "num",
+    "size": 74,
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "color": "{{c.main}}",
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.1,
+    "shadow": true
+   }
+  },
+  {
+   "id": "period1",
+   "type": "tx",
+   "t0": 3.07,
+   "t1": 7.1,
+   "props": {
+    "label": "阶段 2",
+    "x": 655,
+    "y": 1360,
+    "w": 316,
+    "h": 76,
+    "text": "{{period1}}",
+    "font": "sans",
+    "size": 43,
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "color": "{{c.main}}",
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.1,
+    "shadow": true
+   }
+  },
+  {
+   "id": "trend",
+   "type": "el",
+   "t0": 4.56,
+   "t1": 7.1,
+   "props": {
+    "label": "增长轨迹",
+    "x": 346,
+    "y": 843,
+    "w": 390,
+    "h": 442,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 442\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><path data-draw=\"0\" data-dur=\".62\" d=\"M16 427Q246 407 278 252Q318 160 362 15l-35 28m35-28l7 48\" fill=\"none\" stroke=\"#e7f9ff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.12
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.34,
+   "t1": 7.1,
+   "props": {
+    "label": "设施或数据出处",
+    "x": 96,
+    "y": 604,
+    "w": 900,
+    "h": 85,
+    "text": "{{credit}}",
+    "font": "sans",
+    "size": 41,
+    "align": "left",
+    "weight": 700,
+    "valign": "middle",
+    "color": "{{c.main}}",
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.1,
+    "shadow": true
+   }
+  }
+ ],
+ "no": 161,
+ "updatedAt": "2026-12-28T07:20:20.969Z"
+}

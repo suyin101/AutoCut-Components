@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "开场钩子",
+ "css": "",
+ "id": "小Lin说-暗线圆牌停一下再揭晓",
+ "name": "暗线圆牌停一下再揭晓",
+ "styled": false,
+ "duration": 5.2,
+ "when": "背后还有一个人、一个原因没说：是谁呀？是……",
+ "avoid": "名字最多 4 个字；答案要马上说出来，别吊太久",
+ "note": "画面右边漫上暗红，竖排「暗线」和一块看不清的圆牌先挂着，说出答案时圆牌一下亮开。人脸太近时先把画面缩小往下挪",
+ "palette": {
+  "main": "#c0333c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "k",
+    "at": 0.2,
+    "trigger": "说「还有一条暗线」"
+   },
+   {
+    "key": "w",
+    "at": 2.4,
+    "trigger": "说出答案"
+   }
+  ],
+  "requiredSlots": [
+   "k",
+   "w",
+   "s"
+  ],
+  "minHold": 1.6,
+  "handoff": "收走，讲这个人"
+ },
+ "slots": [
+  {
+   "key": "k",
+   "label": "竖排毛笔字",
+   "value": "暗线",
+   "max": 2
+  },
+  {
+   "key": "w",
+   "label": "揭开的名字",
+   "value": "手机",
+   "max": 4
+  },
+  {
+   "key": "s",
+   "label": "名字下面小字",
+   "value": "才是真正的推手",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "rd",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.2,
+   "props": {
+    "label": "右边暗红",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,transparent 30%,rgba(90,8,16,.72)),linear-gradient(180deg,rgba(60,6,12,.55),transparent 45%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "k",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5.2,
+   "props": {
+    "label": "竖排毛笔字",
+    "x": 820,
+    "y": 250,
+    "w": 230,
+    "h": 470,
+    "text": "{{k}}",
+    "size": 190,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.4,
+    "vertical": true,
+    "color": "#d8404a"
+   }
+  },
+  {
+   "id": "d0",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 2.4,
+   "props": {
+    "label": "没揭开的圆牌",
+    "x": 330,
+    "y": 280,
+    "w": 440,
+    "h": 440,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#4a1f24,#1c0a0c 78%);box-shadow:inset 0 0 0 4px #a8626a,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #a8626a;opacity:.5\"></div><div style=\"position:absolute;left:120px;top:150px;width:200px;height:34px;background:rgba(160,90,96,.3)\"></div><div style=\"position:absolute;left:120px;top:205px;width:200px;height:90px;background:rgba(160,90,96,.22)\"></div>",
+    "outro": 0.12,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 2.4,
+   "t1": 5.2,
+   "props": {
+    "label": "揭开的圆牌",
+    "x": 330,
+    "y": 280,
+    "w": 440,
+    "h": 440,
+    "html": "<div style=\"position:absolute;inset:-50px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,90,.45),transparent 68%)\"></div><div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#c0333c,#5a0e16 78%);box-shadow:inset 0 0 0 4px #ffb3b0,inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid #ffb3b0;opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.22
+   }
+  },
+  {
+   "id": "w",
+   "type": "tx",
+   "t0": 2.4,
+   "t1": 5.2,
+   "props": {
+    "label": "揭开的名字",
+    "x": 345,
+    "y": 400,
+    "w": 410,
+    "h": 150,
+    "text": "{{w}}",
+    "size": 110,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.22,
+    "color": "#fff",
+    "ls": 2
+   }
+  },
+  {
+   "id": "s",
+   "type": "tx",
+   "t0": 2.55,
+   "t1": 5.2,
+   "props": {
+    "label": "名字下面小字",
+    "x": 365,
+    "y": 545,
+    "w": 370,
+    "h": 64,
+    "text": "{{s}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffd6d2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:52:02.963Z",
+ "no": 337,
+ "updatedAt": "2026-12-29T03:52:02.991Z"
+}

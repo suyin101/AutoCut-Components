@@ -1,0 +1,185 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "styled": false,
+ "palette": {
+  "bg1": "#1c3252",
+  "bg2": "#0a1322",
+  "base": "#0a0b0e",
+  "texture": "dots",
+  "textureColor": "rgba(150,180,220,.10)",
+  "panel": "rgba(14,22,38,.86)",
+  "panel2": "rgba(30,31,36,.92)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#20cbff",
+  "good": "#3d8449",
+  "bad": "#ff5154",
+  "chipA": "#2f6fd0",
+  "chipB": "#1a8fb0",
+  "highlight": "rgba(214,238,143,.85)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "name": "实景双向管路 · 原片复刻",
+ "duration": 3.4,
+ "when": "同一现场画面能看清来回两条路径，口播解释流向。",
+ "avoid": "需确认方向。镜头移动时只在稳定片段使用或另做跟踪。",
+ "note": "实拍下方透明。两条绘线分别保留图层，直接挪到真实管道上。 原片 03:15–03:23。镜头沿机柜移到两根并排的管路，随讲解标出一蓝一红的方向，下一镜回到管路全景。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123.mp4"
+ },
+ "slots": [
+  {
+   "key": "label0",
+   "label": "供水名称",
+   "value": "供水",
+   "max": 4
+  },
+  {
+   "key": "label1",
+   "label": "回水名称",
+   "value": "回水",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "pipe0",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.95,
+   "props": {
+    "label": "供水流向",
+    "x": 290,
+    "y": 526,
+    "w": 120,
+    "h": 430,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<svg width=\"120\" height=\"430\" style=\"filter:drop-shadow(0 3px 5px #0009)\"><path data-draw=\"0\" data-dur=\".54\" d=\"M60 10V415 M16 356L60 415L104 356\" stroke=\"{{c.accent}}\" fill=\"none\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+   }
+  },
+  {
+   "id": "tag0",
+   "type": "el",
+   "t0": 0.32,
+   "t1": 2.95,
+   "props": {
+    "label": "供水底牌",
+    "x": 233,
+    "y": 987,
+    "w": 234,
+    "h": 94,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#1552a0e8,#0b1b36bf);border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>"
+   }
+  },
+  {
+   "id": "label0",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.95,
+   "props": {
+    "label": "供水名称",
+    "x": 233,
+    "y": 987,
+    "w": 234,
+    "h": 94,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{label0}}",
+    "attach": "tag0",
+    "font": "deyi",
+    "weight": 700,
+    "size": 46,
+    "color": "{{c.accent}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "pipe1",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 2.95,
+   "props": {
+    "label": "回水流向",
+    "x": 646,
+    "y": 526,
+    "w": 120,
+    "h": 430,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<svg width=\"120\" height=\"430\" style=\"filter:drop-shadow(0 3px 5px #0009)\"><path data-draw=\"0\" data-dur=\".54\" d=\"M60 415V10 M16 69L60 10L104 69\" stroke=\"{{c.bad}}\" fill=\"none\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+   }
+  },
+  {
+   "id": "tag1",
+   "type": "el",
+   "t0": 1.04,
+   "t1": 2.95,
+   "props": {
+    "label": "回水底牌",
+    "x": 589,
+    "y": 409,
+    "w": 234,
+    "h": 94,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#9a222be8,#3e1117bf);border:1.8px solid #e2e4e688;border-radius:8px;box-shadow:0 10px 32px #1317202d;\"></div>"
+   }
+  },
+  {
+   "id": "label1",
+   "type": "tx",
+   "t0": 1.14,
+   "t1": 2.95,
+   "props": {
+    "label": "回水名称",
+    "x": 589,
+    "y": 409,
+    "w": 234,
+    "h": 94,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{label1}}",
+    "attach": "tag1",
+    "font": "deyi",
+    "weight": 700,
+    "size": 46,
+    "color": "{{c.bad}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "id": "复刻-双片-实景双向管路",
+ "createdAt": "2026-12-28T07:19:25.572Z",
+ "updatedAt": "2026-12-28T07:20:06.926Z",
+ "originComponent": {
+  "id": "双片-实景双向管路",
+  "no": null
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 131
+}

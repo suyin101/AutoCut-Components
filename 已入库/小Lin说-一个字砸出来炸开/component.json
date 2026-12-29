@@ -1,0 +1,344 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-一个字砸出来炸开",
+ "name": "一个字砸出来炸开",
+ "styled": false,
+ "duration": 4.4,
+ "when": "钱从哪儿来？时间从哪儿来？答案就一个字，说出来要很重",
+ "avoid": "只能一个字；下面两件事是引出这个字的原因，每个 4 个字以内；一条片子一次",
+ "note": "下面两张卡先摆好，虚线往上走，说出那个字时一砸，碎块往四周炸开",
+ "palette": {
+  "main": "#e08a9a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "说到这两件事"
+   },
+   {
+    "key": "word",
+    "at": 1,
+    "trigger": "说出那个字"
+   }
+  ],
+  "requiredSlots": [
+   "word",
+   "en",
+   "a",
+   "b"
+  ],
+  "minHold": 1.6,
+  "handoff": "碎块停住后切走"
+ },
+ "slots": [
+  {
+   "key": "word",
+   "label": "中间大字",
+   "value": "借",
+   "max": 1
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "Borrow",
+   "max": 14
+  },
+  {
+   "key": "a",
+   "label": "左边小卡字",
+   "value": "能源补贴",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "右边小卡字",
+   "value": "减税",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "glow",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 4.4,
+   "props": {
+    "label": "中间红光",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle 560px at 540px 800px,rgba(224,120,140,.75),rgba(130,40,66,.42) 38%,transparent 100%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "ring",
+   "type": "el",
+   "t0": 0.95,
+   "t1": 4.4,
+   "props": {
+    "label": "扩散光圈",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><ellipse cx=\"540\" cy=\"800\" rx=\"250\" ry=\"238\" fill=\"none\" stroke=\"#d08a9a\" stroke-opacity=\"0.35\" stroke-width=\"3\" stroke-dasharray=\"3 14\"/><ellipse cx=\"540\" cy=\"800\" rx=\"330\" ry=\"314\" fill=\"none\" stroke=\"#d08a9a\" stroke-opacity=\"0.22\" stroke-width=\"2\" stroke-dasharray=\"2 18\"/><ellipse cx=\"540\" cy=\"800\" rx=\"430\" ry=\"408\" fill=\"none\" stroke=\"#d08a9a\" stroke-opacity=\"0.14\" stroke-width=\"2\" stroke-dasharray=\"2 22\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 1600,
+    "at": 0,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 24,
+     "s": 0.35,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "deb",
+   "type": "el",
+   "t0": 0.95,
+   "t1": 4.4,
+   "props": {
+    "label": "炸开的碎块",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><polygon points=\"826,933 805,938 813,904 827,919\" fill=\"#a0707c\" fill-opacity=\"0.81\"/><polygon points=\"199,899 208,872 221,876 223,883\" fill=\"#2d2226\" fill-opacity=\"0.94\"/><polygon points=\"851,519 843,525 839,523 839,510\" fill=\"#2d2226\" fill-opacity=\"0.89\"/><polygon points=\"495,609 501,587 502,589 510,591\" fill=\"#2d2226\" fill-opacity=\"0.85\"/><polygon points=\"741,838 719,791 717,787 725,800\" fill=\"#4a333b\" fill-opacity=\"0.70\"/><polygon points=\"437,612 432,616 428,616 427,597\" fill=\"#4a333b\" fill-opacity=\"0.84\"/><polygon points=\"753,495 751,495 747,491 755,490\" fill=\"#2d2226\" fill-opacity=\"0.92\"/><polygon points=\"462,531 456,532 441,519 461,523\" fill=\"#6e4650\" fill-opacity=\"0.79\"/><polygon points=\"728,897 725,897 718,877 721,872\" fill=\"#a0707c\" fill-opacity=\"0.94\"/><polygon points=\"24,664 29,652 39,652 45,658\" fill=\"#4a333b\" fill-opacity=\"0.77\"/><polygon points=\"542,595 520,595 519,590 525,581\" fill=\"#d9b9b0\" fill-opacity=\"0.88\"/><polygon points=\"576,327 570,326 571,326 574,325\" fill=\"#d9b9b0\" fill-opacity=\"0.73\"/><polygon points=\"889,781 857,762 878,759 887,758\" fill=\"#d9b9b0\" fill-opacity=\"0.92\"/><polygon points=\"563,1053 544,1041 559,1037 560,1036\" fill=\"#6e4650\" fill-opacity=\"0.71\"/><polygon points=\"417,453 383,451 377,447 413,434\" fill=\"#2d2226\" fill-opacity=\"0.46\"/><polygon points=\"826,699 823,701 812,703 815,692\" fill=\"#a0707c\" fill-opacity=\"0.61\"/><polygon points=\"634,521 633,529 605,524 604,521\" fill=\"#6e4650\" fill-opacity=\"0.63\"/><polygon points=\"303,987 299,988 297,988 294,979\" fill=\"#a0707c\" fill-opacity=\"0.84\"/><polygon points=\"778,799 749,800 749,778 771,770\" fill=\"#d9b9b0\" fill-opacity=\"0.93\"/><polygon points=\"402,928 391,941 373,941 372,935\" fill=\"#6e4650\" fill-opacity=\"0.75\"/><polygon points=\"699,734 702,735 716,706 733,711\" fill=\"#2d2226\" fill-opacity=\"0.47\"/><polygon points=\"199,1082 195,1074 198,1075 203,1077\" fill=\"#2d2226\" fill-opacity=\"0.72\"/><polygon points=\"356,517 352,526 344,533 336,487\" fill=\"#d9b9b0\" fill-opacity=\"0.63\"/><polygon points=\"122,965 122,966 127,956 129,960\" fill=\"#4a333b\" fill-opacity=\"0.51\"/><polygon points=\"333,936 325,932 344,916 346,919\" fill=\"#2d2226\" fill-opacity=\"0.60\"/><polygon points=\"606,424 605,427 614,409 616,411\" fill=\"#4a333b\" fill-opacity=\"0.79\"/><polygon points=\"78,805 77,806 73,805 73,802\" fill=\"#4a333b\" fill-opacity=\"0.60\"/><polygon points=\"870,1004 866,1004 846,995 869,982\" fill=\"#a0707c\" fill-opacity=\"0.80\"/><polygon points=\"279,421 273,432 258,404 265,402\" fill=\"#4a333b\" fill-opacity=\"0.62\"/><polygon points=\"978,912 981,897 985,900 995,908\" fill=\"#a0707c\" fill-opacity=\"0.89\"/><polygon points=\"333,962 326,964 320,950 331,952\" fill=\"#4a333b\" fill-opacity=\"0.82\"/><polygon points=\"687,1245 686,1247 678,1240 682,1225\" fill=\"#2d2226\" fill-opacity=\"0.66\"/><polygon points=\"327,1150 303,1158 296,1156 314,1126\" fill=\"#2d2226\" fill-opacity=\"0.78\"/><polygon points=\"412,694 396,700 394,698 409,668\" fill=\"#a0707c\" fill-opacity=\"0.53\"/><polygon points=\"361,955 359,949 360,951 360,952\" fill=\"#a0707c\" fill-opacity=\"0.81\"/><polygon points=\"492,624 488,626 479,612 485,610\" fill=\"#d9b9b0\" fill-opacity=\"0.49\"/><polygon points=\"669,1202 664,1212 660,1208 649,1199\" fill=\"#2d2226\" fill-opacity=\"0.75\"/><polygon points=\"791,764 783,757 792,749 795,750\" fill=\"#4a333b\" fill-opacity=\"0.65\"/><polygon points=\"708,714 694,716 695,707 700,700\" fill=\"#d9b9b0\" fill-opacity=\"0.90\"/><polygon points=\"870,891 861,889 862,885 873,877\" fill=\"#d9b9b0\" fill-opacity=\"0.53\"/><polygon points=\"600,435 594,437 591,435 598,431\" fill=\"#4a333b\" fill-opacity=\"0.90\"/><polygon points=\"67,855 62,853 64,844 64,842\" fill=\"#4a333b\" fill-opacity=\"0.76\"/><polygon points=\"413,326 415,319 423,316 426,317\" fill=\"#2d2226\" fill-opacity=\"0.49\"/><polygon points=\"505,636 493,624 509,580 511,585\" fill=\"#d9b9b0\" fill-opacity=\"0.84\"/><polygon points=\"489,1005 484,997 498,992 496,995\" fill=\"#d9b9b0\" fill-opacity=\"0.89\"/><polygon points=\"900,1049 892,1045 906,1030 911,1030\" fill=\"#4a333b\" fill-opacity=\"0.88\"/><polygon points=\"575,1159 576,1134 600,1132 609,1146\" fill=\"#4a333b\" fill-opacity=\"0.74\"/><polygon points=\"743,887 749,877 755,869 776,887\" fill=\"#6e4650\" fill-opacity=\"0.94\"/><polygon points=\"801,838 790,840 789,837 794,832\" fill=\"#4a333b\" fill-opacity=\"0.59\"/><polygon points=\"239,905 237,904 236,895 255,899\" fill=\"#a0707c\" fill-opacity=\"0.68\"/><polygon points=\"478,417 478,417 475,419 474,419\" fill=\"#6e4650\" fill-opacity=\"0.74\"/><polygon points=\"791,1113 777,1134 759,1102 786,1102\" fill=\"#d9b9b0\" fill-opacity=\"0.82\"/><polygon points=\"597,1183 611,1168 631,1169 636,1172\" fill=\"#6e4650\" fill-opacity=\"0.80\"/><polygon points=\"804,830 792,856 763,821 793,802\" fill=\"#2d2226\" fill-opacity=\"0.84\"/><polygon points=\"297,381 277,381 305,367 306,369\" fill=\"#d9b9b0\" fill-opacity=\"0.58\"/><polygon points=\"341,792 303,785 304,763 303,759\" fill=\"#d9b9b0\" fill-opacity=\"0.73\"/><polygon points=\"613,665 612,662 607,664 603,661\" fill=\"#6e4650\" fill-opacity=\"0.64\"/><polygon points=\"863,947 861,949 862,944 865,944\" fill=\"#a0707c\" fill-opacity=\"0.88\"/><polygon points=\"212,936 178,914 179,913 186,898\" fill=\"#6e4650\" fill-opacity=\"0.54\"/><polygon points=\"495,1099 493,1100 480,1105 478,1087\" fill=\"#a0707c\" fill-opacity=\"0.48\"/><polygon points=\"929,725 928,725 924,723 931,720\" fill=\"#4a333b\" fill-opacity=\"0.58\"/><polygon points=\"51,593 41,578 46,573 48,577\" fill=\"#a0707c\" fill-opacity=\"0.84\"/><polygon points=\"664,394 664,394 675,392 676,392\" fill=\"#4a333b\" fill-opacity=\"0.57\"/><polygon points=\"856,1008 852,1010 848,1011 843,1005\" fill=\"#4a333b\" fill-opacity=\"0.86\"/><polygon points=\"1007,974 1005,973 1003,962 1004,959\" fill=\"#6e4650\" fill-opacity=\"0.71\"/><polygon points=\"418,640 411,640 408,627 420,632\" fill=\"#a0707c\" fill-opacity=\"0.90\"/><polygon points=\"934,607 914,599 928,593 930,593\" fill=\"#d9b9b0\" fill-opacity=\"0.59\"/><polygon points=\"117,583 116,584 112,580 114,578\" fill=\"#2d2226\" fill-opacity=\"0.84\"/><polygon points=\"619,505 606,503 603,492 631,492\" fill=\"#a0707c\" fill-opacity=\"0.57\"/><polygon points=\"639,417 637,413 643,412 644,414\" fill=\"#d9b9b0\" fill-opacity=\"0.71\"/><polygon points=\"308,594 309,587 310,587 312,585\" fill=\"#2d2226\" fill-opacity=\"0.71\"/><polygon points=\"312,688 295,663 309,663 318,675\" fill=\"#d9b9b0\" fill-opacity=\"0.67\"/><polygon points=\"309,658 307,657 304,650 312,650\" fill=\"#d9b9b0\" fill-opacity=\"0.85\"/><polygon points=\"560,659 555,656 555,650 567,652\" fill=\"#d9b9b0\" fill-opacity=\"0.48\"/><polygon points=\"641,1197 641,1198 638,1199 638,1191\" fill=\"#2d2226\" fill-opacity=\"0.51\"/><polygon points=\"492,1031 462,997 480,981 496,975\" fill=\"#a0707c\" fill-opacity=\"0.82\"/><polygon points=\"776,370 773,361 774,357 777,358\" fill=\"#4a333b\" fill-opacity=\"0.63\"/><polygon points=\"984,932 976,929 976,927 979,926\" fill=\"#d9b9b0\" fill-opacity=\"0.71\"/><polygon points=\"351,826 334,818 308,824 350,779\" fill=\"#d9b9b0\" fill-opacity=\"0.95\"/><polygon points=\"777,1116 776,1114 771,1112 791,1098\" fill=\"#6e4650\" fill-opacity=\"0.59\"/><polygon points=\"655,1105 637,1070 681,1080 679,1083\" fill=\"#2d2226\" fill-opacity=\"0.84\"/><polygon points=\"894,1028 897,1022 899,1023 911,1023\" fill=\"#2d2226\" fill-opacity=\"0.74\"/><polygon points=\"749,1108 711,1093 733,1081 742,1086\" fill=\"#4a333b\" fill-opacity=\"0.62\"/><polygon points=\"291,515 295,510 298,509 302,511\" fill=\"#a0707c\" fill-opacity=\"0.73\"/><polygon points=\"967,1083 961,1075 966,1077 966,1081\" fill=\"#d9b9b0\" fill-opacity=\"0.59\"/><polygon points=\"390,1215 389,1218 380,1226 371,1214\" fill=\"#4a333b\" fill-opacity=\"0.48\"/><polygon points=\"725,696 700,699 712,681 722,687\" fill=\"#6e4650\" fill-opacity=\"0.58\"/><polygon points=\"188,846 185,847 187,819 197,826\" fill=\"#6e4650\" fill-opacity=\"0.78\"/><polygon points=\"461,980 443,985 453,964 462,973\" fill=\"#a0707c\" fill-opacity=\"0.81\"/><polygon points=\"288,1113 279,1112 278,1116 282,1086\" fill=\"#4a333b\" fill-opacity=\"0.75\"/><polygon points=\"155,1059 153,1060 148,1062 148,1060\" fill=\"#d9b9b0\" fill-opacity=\"0.61\"/><polygon points=\"741,971 714,948 739,925 752,929\" fill=\"#a0707c\" fill-opacity=\"0.66\"/><polygon points=\"212,660 214,660 189,637 209,650\" fill=\"#4a333b\" fill-opacity=\"0.93\"/><polygon points=\"255,865 240,868 241,858 252,859\" fill=\"#6e4650\" fill-opacity=\"0.88\"/><polygon points=\"654,631 648,625 649,623 653,628\" fill=\"#2d2226\" fill-opacity=\"0.63\"/><polygon points=\"561,528 568,511 572,511 578,516\" fill=\"#2d2226\" fill-opacity=\"0.50\"/><polygon points=\"353,603 337,615 331,588 336,590\" fill=\"#2d2226\" fill-opacity=\"0.85\"/><polygon points=\"363,703 363,704 355,702 352,698\" fill=\"#a0707c\" fill-opacity=\"0.86\"/><polygon points=\"643,527 643,530 621,520 626,518\" fill=\"#a0707c\" fill-opacity=\"0.72\"/><polygon points=\"226,593 223,590 225,589 235,584\" fill=\"#6e4650\" fill-opacity=\"0.74\"/><polygon points=\"803,1221 800,1214 801,1215 806,1217\" fill=\"#6e4650\" fill-opacity=\"0.64\"/><polygon points=\"258,857 248,864 239,872 245,838\" fill=\"#a0707c\" fill-opacity=\"0.77\"/><polygon points=\"315,979 314,980 309,985 317,975\" fill=\"#2d2226\" fill-opacity=\"0.68\"/><polygon points=\"721,1086 711,1090 709,1087 709,1084\" fill=\"#4a333b\" fill-opacity=\"0.59\"/><polygon points=\"177,634 173,630 173,627 174,626\" fill=\"#2d2226\" fill-opacity=\"0.82\"/><polygon points=\"81,931 78,933 79,930 75,918\" fill=\"#4a333b\" fill-opacity=\"0.82\"/><polygon points=\"759,515 743,518 725,497 738,490\" fill=\"#a0707c\" fill-opacity=\"0.73\"/><polygon points=\"709,981 708,978 712,973 720,974\" fill=\"#2d2226\" fill-opacity=\"0.46\"/><polygon points=\"712,1098 709,1103 704,1101 706,1102\" fill=\"#4a333b\" fill-opacity=\"0.88\"/><polygon points=\"143,763 141,764 128,764 128,754\" fill=\"#d9b9b0\" fill-opacity=\"0.46\"/><polygon points=\"355,441 349,417 358,418 357,421\" fill=\"#4a333b\" fill-opacity=\"0.63\"/><polygon points=\"489,1116 489,1118 483,1116 491,1112\" fill=\"#2d2226\" fill-opacity=\"0.61\"/><polygon points=\"651,1235 646,1231 652,1227 652,1229\" fill=\"#d9b9b0\" fill-opacity=\"0.61\"/><polygon points=\"366,1048 358,1039 368,1005 375,1002\" fill=\"#2d2226\" fill-opacity=\"0.51\"/><polygon points=\"853,532 832,540 830,539 830,541\" fill=\"#4a333b\" fill-opacity=\"0.90\"/><polygon points=\"400,543 396,553 382,538 394,516\" fill=\"#2d2226\" fill-opacity=\"0.76\"/><polygon points=\"460,1040 451,1040 453,1035 462,1037\" fill=\"#4a333b\" fill-opacity=\"0.65\"/><polygon points=\"1024,937 1015,937 1009,909 1030,924\" fill=\"#2d2226\" fill-opacity=\"0.53\"/><polygon points=\"657,1169 660,1135 677,1145 674,1142\" fill=\"#6e4650\" fill-opacity=\"0.75\"/><polygon points=\"937,629 939,628 940,625 942,627\" fill=\"#4a333b\" fill-opacity=\"0.92\"/><polygon points=\"1058,897 1056,898 1053,896 1052,890\" fill=\"#6e4650\" fill-opacity=\"0.63\"/><polygon points=\"978,935 977,927 977,927 979,923\" fill=\"#4a333b\" fill-opacity=\"0.94\"/><polygon points=\"404,1032 387,1022 397,1009 399,1011\" fill=\"#2d2226\" fill-opacity=\"0.50\"/><polygon points=\"366,968 362,943 373,943 417,936\" fill=\"#6e4650\" fill-opacity=\"0.77\"/><polygon points=\"944,813 931,818 943,809 946,811\" fill=\"#4a333b\" fill-opacity=\"0.56\"/><polygon points=\"795,969 789,975 780,966 787,960\" fill=\"#d9b9b0\" fill-opacity=\"0.50\"/><polygon points=\"174,778 164,783 154,770 156,761\" fill=\"#a0707c\" fill-opacity=\"0.93\"/><polygon points=\"559,1112 553,1113 552,1116 558,1101\" fill=\"#d9b9b0\" fill-opacity=\"0.78\"/><polygon points=\"622,989 606,978 624,966 629,966\" fill=\"#4a333b\" fill-opacity=\"0.72\"/><polygon points=\"785,1211 779,1212 761,1196 786,1193\" fill=\"#d9b9b0\" fill-opacity=\"0.86\"/><polygon points=\"270,852 256,852 255,851 266,843\" fill=\"#d9b9b0\" fill-opacity=\"0.90\"/><polygon points=\"202,500 191,496 188,483 201,471\" fill=\"#a0707c\" fill-opacity=\"0.56\"/><polygon points=\"640,590 638,582 640,581 644,582\" fill=\"#d9b9b0\" fill-opacity=\"0.62\"/><polygon points=\"343,569 339,567 343,563 351,562\" fill=\"#d9b9b0\" fill-opacity=\"0.95\"/><polygon points=\"262,556 243,565 252,523 259,538\" fill=\"#4a333b\" fill-opacity=\"0.66\"/><polygon points=\"70,535 72,536 70,529 86,522\" fill=\"#4a333b\" fill-opacity=\"0.83\"/><polygon points=\"888,979 877,971 889,973 889,978\" fill=\"#a0707c\" fill-opacity=\"0.46\"/><polygon points=\"643,687 615,666 619,664 645,653\" fill=\"#a0707c\" fill-opacity=\"0.77\"/><polygon points=\"633,1025 632,1025 629,1017 635,1015\" fill=\"#d9b9b0\" fill-opacity=\"0.52\"/><polygon points=\"690,1243 691,1246 673,1254 667,1231\" fill=\"#2d2226\" fill-opacity=\"0.90\"/><polygon points=\"356,592 314,606 358,586 364,589\" fill=\"#2d2226\" fill-opacity=\"0.76\"/><polygon points=\"613,1199 581,1183 591,1183 599,1171\" fill=\"#a0707c\" fill-opacity=\"0.88\"/><polygon points=\"499,1256 499,1258 483,1257 494,1251\" fill=\"#2d2226\" fill-opacity=\"0.75\"/><polygon points=\"221,792 220,761 224,749 242,748\" fill=\"#4a333b\" fill-opacity=\"0.57\"/><polygon points=\"710,695 699,694 699,690 709,688\" fill=\"#2d2226\" fill-opacity=\"0.88\"/><polygon points=\"682,746 684,746 684,743 684,741\" fill=\"#d9b9b0\" fill-opacity=\"0.87\"/><polygon points=\"769,616 722,636 720,628 767,604\" fill=\"#4a333b\" fill-opacity=\"0.50\"/><polygon points=\"860,453 838,449 842,436 867,436\" fill=\"#d9b9b0\" fill-opacity=\"0.64\"/><polygon points=\"389,502 387,500 389,493 389,492\" fill=\"#6e4650\" fill-opacity=\"0.66\"/><polygon points=\"451,670 446,664 441,656 451,651\" fill=\"#d9b9b0\" fill-opacity=\"0.66\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 1600,
+    "at": 0,
+    "dur": 0.9,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -30,
+     "s": 0.3,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "左边小卡",
+    "x": 150,
+    "y": 1210,
+    "w": 340,
+    "h": 150,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#f3dfe0,#cfa9ae);box-shadow:0 14px 30px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "左边小卡字",
+    "x": 150,
+    "y": 1210,
+    "w": 340,
+    "h": 150,
+    "text": "{{a}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "color": "#6d2f3b",
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 4.4,
+   "props": {
+    "label": "右边小卡",
+    "x": 590,
+    "y": 1210,
+    "w": 340,
+    "h": 150,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#f3dfe0,#cfa9ae);box-shadow:0 14px 30px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.4,
+   "props": {
+    "label": "右边小卡字",
+    "x": 590,
+    "y": 1210,
+    "w": 340,
+    "h": 150,
+    "text": "{{b}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "color": "#6d2f3b",
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "ar",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 4.4,
+   "props": {
+    "label": "往上的虚线",
+    "x": 300,
+    "y": 1040,
+    "w": 480,
+    "h": 170,
+    "html": "<svg width=\"480\" height=\"170\" viewBox=\"0 0 480 170\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M20 164V96H206V22M460 164V96H274V22\" stroke=\"#e9edc0\" stroke-width=\"5\" stroke-dasharray=\"4 11\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M192 26h28l-14-24zM260 26h28l-14-24z\" fill=\"#e9edc0\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.4,
+   "props": {
+    "label": "中间大字",
+    "x": 290,
+    "y": 600,
+    "w": 500,
+    "h": 380,
+    "text": "{{word}}",
+    "size": 330,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "stamp",
+    "fxd": 0.32,
+    "metal": "chrome"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 4.4,
+   "props": {
+    "label": "英文",
+    "x": 340,
+    "y": 962,
+    "w": 400,
+    "h": 50,
+    "text": "{{en}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#e9c6cc",
+    "ls": 6
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:19.914Z",
+ "no": 292,
+ "updatedAt": "2026-12-29T03:00:19.932Z"
+}

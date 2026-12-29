@@ -1,0 +1,364 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-两边握手第三个来搅局",
+ "name": "两边握手第三个来搅局",
+ "styled": false,
+ "duration": 6,
+ "when": "两边本来谈好了、站到一起了，第三个人插进来",
+ "avoid": "正好三方；名字最多 3 个字",
+ "note": "两块圆牌各伸一只手握上，红光亮起；说到第三方，紫色圆牌从下面升上来，一支箭射向右边那个",
+ "palette": {
+  "main": "#a24be0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "说第一方"
+   },
+   {
+    "key": "w2",
+    "at": 0.5,
+    "trigger": "说第二方"
+   },
+   {
+    "key": "deal",
+    "at": 1.5,
+    "trigger": "说两边谈好了"
+   },
+   {
+    "key": "w3",
+    "at": 2.8,
+    "trigger": "说第三方来了"
+   },
+   {
+    "key": "act",
+    "at": 3.7,
+    "trigger": "说他做了什么"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "deal",
+   "w3",
+   "act"
+  ],
+  "minHold": 1.6,
+  "handoff": "切回真人讲他怎么做"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "左边名字",
+   "value": "妈妈",
+   "max": 3
+  },
+  {
+   "key": "w2",
+   "label": "右边名字",
+   "value": "孩子",
+   "max": 3
+  },
+  {
+   "key": "deal",
+   "label": "相握上面的话",
+   "value": "说好了",
+   "max": 5
+  },
+  {
+   "key": "w3",
+   "label": "搅局的名字",
+   "value": "爸爸",
+   "max": 3
+  },
+  {
+   "key": "act",
+   "label": "箭头旁边的话",
+   "value": "突然插手",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "hot",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 6,
+   "props": {
+    "label": "相握处的红光",
+    "x": 240,
+    "y": 380,
+    "w": 640,
+    "h": 640,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle,rgba(210,40,50,.5),transparent 65%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "la",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "左边的手臂",
+    "x": 330,
+    "y": 560,
+    "w": 275,
+    "h": 170,
+    "html": "<svg width=\"275\" height=\"170\" viewBox=\"0 0 275 170\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"la_la\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#4f8fe0\"/><stop offset=\"1\" stop-color=\"#1f4a94\"/></linearGradient></defs><path d=\"M0 26C44-6 92 0 118 34 150 62 178 60 214 84L236 128 196 146C158 134 128 138 92 118 52 104 22 98 0 92Z\" fill=\"url(#la_la)\"/><path d=\"M52 24c30 6 50 24 58 48M126 60c14 14 16 30 6 48\" stroke=\"#1f4a94\" stroke-width=\"5\" fill=\"none\" stroke-opacity=\".8\"/><path d=\"M196 88c26-12 62-4 72 18 6 20-8 44-34 50-24 4-46-10-50-30z\" fill=\"url(#la_la)\" stroke=\"#1f4a94\" stroke-width=\"4\"/></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "ra",
+   "type": "el",
+   "t0": 1,
+   "t1": 6,
+   "props": {
+    "label": "右边的手臂",
+    "x": 500,
+    "y": 570,
+    "w": 275,
+    "h": 170,
+    "html": "<svg width=\"275\" height=\"170\" viewBox=\"0 0 275 170\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"ra_ra\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#e8505a\"/><stop offset=\"1\" stop-color=\"#8f1a28\"/></linearGradient></defs><path d=\"M270 26C226-6 178 0 152 34 120 62 92 60 56 84L34 128 74 146C112 134 142 138 178 118 218 104 248 98 270 92Z\" fill=\"url(#ra_ra)\"/><path d=\"M218 24c-30 6-50 24-58 48M144 60c-14 14-16 30-6 48\" stroke=\"#8f1a28\" stroke-width=\"5\" fill=\"none\" stroke-opacity=\".8\"/><path d=\"M74 88C48 76 12 84 4 106c-6 20 8 44 32 50 24 4 46-10 50-30z\" fill=\"url(#ra_ra)\" stroke=\"#8f1a28\" stroke-width=\"4\"/><path d=\"M16 104h40M14 120h42M20 136h34\" stroke=\"#8f1a28\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "左边圆牌",
+    "x": 60,
+    "y": 410,
+    "w": 320,
+    "h": 320,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 26%,#4a90e0,#173f86);box-shadow:inset 0 0 0 4px rgba(190,215,255,.7),0 20px 44px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;inset:18px;border-radius:50%;border:1.5px solid rgba(190,215,255,.7);opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "左边名字",
+    "x": 75,
+    "y": 500,
+    "w": 290,
+    "h": 130,
+    "text": "{{w1}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff",
+    "ls": 2,
+    "attach": "b1"
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 6,
+   "props": {
+    "label": "右边圆牌",
+    "x": 710,
+    "y": 500,
+    "w": 300,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 26%,#d04450,#6a121e);box-shadow:inset 0 0 0 4px rgba(255,195,195,.6),0 20px 44px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;inset:18px;border-radius:50%;border:1.5px solid rgba(255,195,195,.6);opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 6,
+   "props": {
+    "label": "右边名字",
+    "x": 722,
+    "y": 585,
+    "w": 276,
+    "h": 120,
+    "text": "{{w2}}",
+    "size": 78,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff",
+    "ls": 2,
+    "attach": "b2"
+   }
+  },
+  {
+   "id": "deal",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 6,
+   "props": {
+    "label": "相握上面的话",
+    "x": 390,
+    "y": 400,
+    "w": 340,
+    "h": 90,
+    "text": "{{deal}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ffd9a8"
+   }
+  },
+  {
+   "id": "b3",
+   "type": "el",
+   "t0": 2.8,
+   "t1": 6,
+   "props": {
+    "label": "下面搅局的圆牌",
+    "x": 130,
+    "y": 1010,
+    "w": 320,
+    "h": 320,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 26%,#8a3fc0,#3a1060);box-shadow:inset 0 0 0 4px rgba(230,195,255,.7),0 20px 44px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;inset:18px;border-radius:50%;border:1.5px solid rgba(230,195,255,.7);opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 2.8,
+   "t1": 6,
+   "props": {
+    "label": "搅局的名字",
+    "x": 145,
+    "y": 1100,
+    "w": 290,
+    "h": 130,
+    "text": "{{w3}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35,
+    "color": "#fff",
+    "ls": 2,
+    "attach": "b3"
+   }
+  },
+  {
+   "id": "ar",
+   "type": "el",
+   "t0": 3.5,
+   "t1": 6,
+   "props": {
+    "label": "射过去的紫箭头",
+    "x": 430,
+    "y": 790,
+    "w": 360,
+    "h": 290,
+    "html": "<svg width=\"360\" height=\"290\" viewBox=\"0 0 360 290\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M6 262L262 74 240 44 344 20 318 128 294 100 34 288Z\" fill=\"#a24be0\" stroke=\"#e6c4ff\" stroke-width=\"3\"/></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "act",
+   "type": "tx",
+   "t0": 3.7,
+   "t1": 6,
+   "props": {
+    "label": "箭头旁边的话",
+    "x": 600,
+    "y": 960,
+    "w": 410,
+    "h": 110,
+    "text": "{{act}}",
+    "size": 74,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#d9a4ff"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:12:05.543Z",
+ "no": 319,
+ "updatedAt": "2026-12-29T03:12:05.558Z"
+}

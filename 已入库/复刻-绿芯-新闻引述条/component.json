@@ -1,0 +1,135 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:01:22.074Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "采用实片的白底细蓝边新闻条，去掉旧模板的全蓝填色。把新闻视频盖在上方占位。 原片 02:20.5–02:22。采访横幅下缘自带白底新闻条，下沿细蓝线，文字留在新闻画面内。",
+ "id": "复刻-绿芯-新闻引述条",
+ "name": "新闻引述条（白底蓝边） · 原片复刻",
+ "category": "金句引用",
+ "duration": 4,
+ "when": "放某人接受采访 / 发言的画面时，一句话交代他说了什么（「马斯克：没有人能够真正取代黄仁勋。」）：画面底部滑出一条新闻台那样的蓝色字幕条",
+ "avoid": "最多 22 个字，「人名：」开头。横条贴在素材画面的下边（默认对齐「暗格中屏底板」的横幅下边 y=1260），素材位置不同就整条挪",
+ "slots": [
+  {
+   "key": "q",
+   "label": "引述",
+   "value": "马斯克：没有人能够真正取代黄仁勋。",
+   "max": 22
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(#ffffff0d 1px,transparent 1px) 0 0/9px 9px,radial-gradient(ellipse at 54% 32%,#23272d,#07090d 72%);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "interview",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "label": "素材位置 · 中部采访画面",
+    "x": 0,
+    "y": 535,
+    "w": 1080,
+    "h": 608,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#63727d;border:2px dashed #dfe8f5aa;border-radius:0px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 1065,
+    "w": 1080,
+    "h": 82,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(0deg,#3064c8 0 10px,#fafafa 10px 100%);box-shadow:0 12px 27px #0006;\"></div>",
+    "fx": "none",
+    "label": "蓝色横条"
+   }
+  },
+  {
+   "id": "q",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4,
+   "props": {
+    "x": 37,
+    "y": 1065,
+    "w": 1006,
+    "h": 75,
+    "text": "{{q}}",
+    "shadow": false,
+    "color": "#141a26",
+    "font": "sans",
+    "weight": 700,
+    "size": 37,
+    "align": "left",
+    "fx": "left",
+    "label": "引述"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.525Z",
+ "originComponent": {
+  "id": "绿芯-新闻引述条",
+  "no": 83
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 142
+}

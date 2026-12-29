@@ -1,0 +1,374 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "金句引用",
+ "css": "",
+ "id": "小Lin说-黑白人像逐行念名言",
+ "name": "黑白人像逐行念名言",
+ "styled": false,
+ "duration": 6.8,
+ "when": "搬出一位名人、专家说过的话，先认人，再一句一句念",
+ "avoid": "必须是真话、有出处；必须换上真实人像；每行最多 12 个字",
+ "note": "先亮黑白照片和名牌，名牌收掉、照片压暗，原话按念的速度从左到右写出来，最狠的几个字用方括号变红",
+ "palette": {
+  "main": "#ff5560"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "这个人的真实照片一张（必须）"
+  ],
+  "cues": [
+   {
+    "key": "nn",
+    "at": 0.2,
+    "trigger": "念到这个人是谁"
+   },
+   {
+    "key": "l1",
+    "at": 1.8,
+    "trigger": "念第一行"
+   },
+   {
+    "key": "l2",
+    "at": 2.9,
+    "trigger": "念第二行"
+   },
+   {
+    "key": "l3",
+    "at": 4.1,
+    "trigger": "念第三行"
+   }
+  ],
+  "requiredSlots": [
+   "name",
+   "role",
+   "l1",
+   "e1",
+   "l2",
+   "e2",
+   "l3",
+   "e3"
+  ],
+  "minHold": 1.4,
+  "handoff": "念完停一秒切回真人"
+ },
+ "slots": [
+  {
+   "key": "name",
+   "label": "人名",
+   "value": "某位经济学家",
+   "max": 7
+  },
+  {
+   "key": "role",
+   "label": "身份",
+   "value": "英国经济学家",
+   "max": 10
+  },
+  {
+   "key": "l1",
+   "label": "第1行",
+   "value": "通过持续的通胀，",
+   "max": 14
+  },
+  {
+   "key": "e1",
+   "label": "第1行英文",
+   "value": "By a continuing process of inflation,",
+   "max": 44
+  },
+  {
+   "key": "l2",
+   "label": "第2行",
+   "value": "可以[悄悄地、不被察觉地]",
+   "max": 14
+  },
+  {
+   "key": "e2",
+   "label": "第2行英文",
+   "value": "secretly and unobserved,",
+   "max": 44
+  },
+  {
+   "key": "l3",
+   "label": "第3行",
+   "value": "拿走大家的一部分财富。",
+   "max": 14
+  },
+  {
+   "key": "e3",
+   "label": "第3行英文",
+   "value": "an important part of the wealth.",
+   "max": 44
+  }
+ ],
+ "parts": [
+  {
+   "id": "photo",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.8,
+   "props": {
+    "label": "黑白人像（换成真实照片）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#0b0c0c,#1c1d1e 55%,#2a2b2c)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"mg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#8d8f91\"/><stop offset=\".5\" stop-color=\"#4a4c4e\"/><stop offset=\"1\" stop-color=\"#1b1c1d\"/></linearGradient><linearGradient id=\"ms\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#1a1b1c\"/><stop offset=\".6\" stop-color=\"#3b3d3f\"/><stop offset=\"1\" stop-color=\"#151617\"/></linearGradient><linearGradient id=\"mh\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\".3\"><stop stop-color=\"#1b1c1e\"/><stop offset=\".72\" stop-color=\"#2c2e30\"/><stop offset=\"1\" stop-color=\"#8e9194\"/></linearGradient><filter id=\"mb\"><feGaussianBlur stdDeviation=\"2.5\"/></filter></defs><g filter=\"url(#mb)\"><path d=\"M330 1920V1130Q330 900 560 880H900Q1060 890 1080 1040V1920Z\" fill=\"url(#mg)\"/><path d=\"M400 1920V1180Q410 980 590 960H880Q1000 970 1010 1100V1920Z\" fill=\"#2d2f31\"/><circle cx=\"460\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"460\" cy=\"1130\" r=\"7\" fill=\"#111\"/><circle cx=\"550\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"550\" cy=\"1130\" r=\"7\" fill=\"#111\"/><circle cx=\"640\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"640\" cy=\"1130\" r=\"7\" fill=\"#111\"/><circle cx=\"730\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"730\" cy=\"1130\" r=\"7\" fill=\"#111\"/><circle cx=\"820\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"820\" cy=\"1130\" r=\"7\" fill=\"#111\"/><circle cx=\"910\" cy=\"1040\" r=\"7\" fill=\"#111\"/><circle cx=\"910\" cy=\"1130\" r=\"7\" fill=\"#111\"/><path d=\"M718 960c66 0 104 48 104 116 0 74-42 132-104 132s-104-58-104-132c0-68 38-116 104-116z\" fill=\"url(#mh)\" stroke=\"#a9acae\" stroke-opacity=\".5\" stroke-width=\"3\"/><path d=\"M612 1070c-6-90 48-132 106-132s114 42 106 132c-14-44-30-60-54-68-34 12-78 10-106 0-22 10-40 28-52 68z\" fill=\"#0f1011\"/><path d=\"M660 1190h116l14 70H646z\" fill=\"#232527\"/><path d=\"M430 1920c0-420 60-600 216-664l72 90 72-90c156 60 220 244 220 664z\" fill=\"url(#ms)\"/><path d=\"M646 1256l72 100 72-100 20 24-92 250-92-250z\" fill=\"#7c7f82\"/><path d=\"M700 1350h36l16 200-34 60-34-60z\" fill=\"#1c1d1e\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "sh",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 6.8,
+   "props": {
+    "label": "压暗",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.92) 0,rgba(0,0,0,.78) 46%,rgba(0,0,0,.45))\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "np",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 1.7,
+   "props": {
+    "label": "黑色名牌",
+    "x": 84,
+    "y": 1120,
+    "w": 460,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:rgba(12,12,12,.92);box-shadow:0 14px 34px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;left:40px;right:40px;top:122px;height:1.5px;background:rgba(255,255,255,.35)\"></div>",
+    "outro": 0.25,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "nn",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 1.7,
+   "props": {
+    "label": "人名",
+    "x": 84,
+    "y": 1136,
+    "w": 460,
+    "h": 100,
+    "text": "{{name}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.25,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 2,
+    "attach": "np"
+   }
+  },
+  {
+   "id": "nr",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 1.7,
+   "props": {
+    "label": "身份",
+    "x": 84,
+    "y": 1250,
+    "w": 460,
+    "h": 48,
+    "text": "{{role}}",
+    "size": 29,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.25,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c4c6c8",
+    "ls": 3,
+    "attach": "np"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 1.8,
+   "t1": 6.8,
+   "props": {
+    "label": "第1行",
+    "x": 84,
+    "y": 350,
+    "w": 930,
+    "h": 110,
+    "text": "{{l1}}",
+    "size": 72,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#f2f3f4",
+    "emColor": "#ff5560",
+    "ls": 3
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 1.9000000000000001,
+   "t1": 6.8,
+   "props": {
+    "label": "第1行英文",
+    "x": 86,
+    "y": 458,
+    "w": 930,
+    "h": 36,
+    "text": "{{e1}}",
+    "size": 24,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#85898d",
+    "ls": 2
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 6.8,
+   "props": {
+    "label": "第2行",
+    "x": 84,
+    "y": 540,
+    "w": 930,
+    "h": 110,
+    "text": "{{l2}}",
+    "size": 72,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#f2f3f4",
+    "emColor": "#ff5560",
+    "ls": 3
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 3,
+   "t1": 6.8,
+   "props": {
+    "label": "第2行英文",
+    "x": 86,
+    "y": 648,
+    "w": 930,
+    "h": 36,
+    "text": "{{e2}}",
+    "size": 24,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#85898d",
+    "ls": 2
+   }
+  },
+  {
+   "id": "l3",
+   "type": "tx",
+   "t0": 4.1,
+   "t1": 6.8,
+   "props": {
+    "label": "第3行",
+    "x": 84,
+    "y": 730,
+    "w": 930,
+    "h": 110,
+    "text": "{{l3}}",
+    "size": 72,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#f2f3f4",
+    "emColor": "#ff5560",
+    "ls": 3
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 4.199999999999999,
+   "t1": 6.8,
+   "props": {
+    "label": "第3行英文",
+    "x": 86,
+    "y": 838,
+    "w": 930,
+    "h": 36,
+    "text": "{{e3}}",
+    "size": 24,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8,
+    "color": "#85898d",
+    "ls": 2
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.912Z",
+ "no": 283,
+ "updatedAt": "2026-12-29T02:40:11.923Z"
+}

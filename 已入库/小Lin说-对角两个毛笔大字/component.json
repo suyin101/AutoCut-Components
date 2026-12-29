@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-对角两个毛笔大字",
+ "name": "对角两个毛笔大字",
+ "styled": false,
+ "duration": 2.4,
+ "when": "一段的核心就是一个两字词，而且带情绪（替代、焦虑、失控）",
+ "avoid": "只能两个字；全片最多用两次",
+ "note": "两个字一左上一右下，后面画面压暗；反问句或停顿的地方用最好",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "后面可以是真人，也可以换成有情绪的画面"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "念到这个词的第一个字"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b"
+  ],
+  "minHold": 1,
+  "handoff": "词说完就硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "第一个字",
+   "value": "替",
+   "max": 1
+  },
+  {
+   "key": "b",
+   "label": "第二个字",
+   "value": "代",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.4,
+   "props": {
+    "label": "上下暗角",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,6,10,.72),rgba(2,8,12,.38) 40%,rgba(2,8,12,.5) 65%,rgba(2,6,10,.85))\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.4,
+   "props": {
+    "label": "左上大字",
+    "x": 70,
+    "y": 230,
+    "w": 560,
+    "h": 560,
+    "text": "{{a}}",
+    "size": 470,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.35,
+    "grad": [
+     "#17434c",
+     "#6fb7bd",
+     "#e9fbfa"
+    ],
+    "lh": 1.05
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 2.4,
+   "props": {
+    "label": "右下大字",
+    "x": 440,
+    "y": 840,
+    "w": 560,
+    "h": 560,
+    "text": "{{b}}",
+    "size": 470,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.35,
+    "grad": [
+     "#f4fffd",
+     "#bfe3e0",
+     "#4e8d92"
+    ],
+    "lh": 1.05
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:16.425Z",
+ "no": 253,
+ "updatedAt": "2026-12-29T02:28:16.436Z"
+}

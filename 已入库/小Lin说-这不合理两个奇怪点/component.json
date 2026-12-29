@@ -1,0 +1,708 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "观点卡片",
+ "css": "",
+ "id": "小Lin说-这不合理两个奇怪点",
+ "name": "这不合理两个奇怪点",
+ "styled": false,
+ "duration": 5,
+ "when": "讲完大家都信的解释，话锋一转：不对啊，有两个地方说不通",
+ "avoid": "疑点不是两个的不用；每张卡两行、每行最多 5 个字",
+ "note": "紫色大字先质疑，疑点一、疑点二一张一张弹出来，留着悬念再往下拆",
+ "palette": {
+  "main": "#9a55cc"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "h",
+    "at": 0.1,
+    "trigger": "说「不对劲」「不合理啊」"
+   },
+   {
+    "key": "a1",
+    "at": 1,
+    "trigger": "念第一个疑点"
+   },
+   {
+    "key": "a2",
+    "at": 2.3,
+    "trigger": "念第二个疑点"
+   }
+  ],
+  "requiredSlots": [
+   "h",
+   "a1",
+   "b1",
+   "g1",
+   "a2",
+   "b2",
+   "g2"
+  ],
+  "minHold": 1.5,
+  "handoff": "带着疑问切回真人"
+ },
+ "slots": [
+  {
+   "key": "h",
+   "label": "大标题",
+   "value": "这不合理啊?!",
+   "max": 7
+  },
+  {
+   "key": "a1",
+   "label": "第1张上行",
+   "value": "前两年",
+   "max": 5
+  },
+  {
+   "key": "b1",
+   "label": "第1张下行",
+   "value": "涨得更猛啊",
+   "max": 5
+  },
+  {
+   "key": "g1",
+   "label": "第1张小签",
+   "value": "奇怪点一",
+   "max": 4
+  },
+  {
+   "key": "a2",
+   "label": "第2张上行",
+   "value": "长期的",
+   "max": 5
+  },
+  {
+   "key": "b2",
+   "label": "第2张下行",
+   "value": "反而跌了",
+   "max": 5
+  },
+  {
+   "key": "g2",
+   "label": "第2张小签",
+   "value": "奇怪点二",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "bd",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "紫色大板",
+    "x": 70,
+    "y": 420,
+    "w": 940,
+    "h": 880,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:linear-gradient(180deg,#2c1a3a,#1c1026);box-shadow:inset 0 0 0 2px rgba(190,140,230,.3),0 30px 70px rgba(0,0,0,.6)\"></div><div style=\"position:absolute;inset:26px;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgba(190,140,230,.18)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.9,
+    "from": {
+     "ry": 0,
+     "rx": 34,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "大标题厚度",
+    "x": 74,
+    "y": 482,
+    "w": 940,
+    "h": 180,
+    "text": "{{h}}",
+    "size": 128,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "color": "#3d1a58",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.9,
+    "from": {
+     "ry": 0,
+     "rx": 34,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "h",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "大标题",
+    "x": 70,
+    "y": 474,
+    "w": 940,
+    "h": 180,
+    "text": "{{h}}",
+    "size": 128,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "grad": [
+     "#c98af0",
+     "#7a3cad"
+    ],
+    "ls": 4
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.9,
+    "from": {
+     "ry": 0,
+     "rx": 34,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 1,
+   "t1": 5,
+   "props": {
+    "label": "第1张疑点卡",
+    "x": 128,
+    "y": 730,
+    "w": 402,
+    "h": 420,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,#6b1d24,#3a0e14);box-shadow:inset 0 0 0 3px rgba(238,224,160,.75),0 16px 34px rgba(0,0,0,.45)\"></div><svg style=\"position:absolute;inset:0\" width=\"402\" height=\"420\" fill=\"none\" stroke=\"rgba(238,224,160,.5)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M362 14H388V40M14 380V406H40M362 406H388V380\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 1,
+   "t1": 5,
+   "props": {
+    "label": "第1张上行",
+    "x": 128,
+    "y": 820,
+    "w": 402,
+    "h": 100,
+    "text": "{{a1}}",
+    "size": 70,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f4efb4",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b1",
+   "type": "tx",
+   "t0": 1,
+   "t1": 5,
+   "props": {
+    "label": "第1张下行",
+    "x": 128,
+    "y": 924,
+    "w": 402,
+    "h": 100,
+    "text": "{{b1}}",
+    "size": 70,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f4efb4",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 1.2,
+   "t1": 5,
+   "props": {
+    "label": "第1张小签",
+    "x": 224,
+    "y": 1114,
+    "w": 210,
+    "h": 72,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:7px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 8px 18px rgba(0,0,0,.4)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m1",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 5,
+   "props": {
+    "label": "第1张小签字",
+    "x": 224,
+    "y": 1114,
+    "w": 210,
+    "h": 72,
+    "text": "{{g1}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "#575e1c"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 2.3,
+   "t1": 5,
+   "props": {
+    "label": "第2张疑点卡",
+    "x": 550,
+    "y": 730,
+    "w": 402,
+    "h": 420,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,#45206a,#251038);box-shadow:inset 0 0 0 3px rgba(238,224,160,.75),0 16px 34px rgba(0,0,0,.45)\"></div><svg style=\"position:absolute;inset:0\" width=\"402\" height=\"420\" fill=\"none\" stroke=\"rgba(238,224,160,.5)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M362 14H388V40M14 380V406H40M362 406H388V380\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 2.3,
+   "t1": 5,
+   "props": {
+    "label": "第2张上行",
+    "x": 550,
+    "y": 820,
+    "w": 402,
+    "h": 100,
+    "text": "{{a2}}",
+    "size": 70,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f4efb4",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b2",
+   "type": "tx",
+   "t0": 2.3,
+   "t1": 5,
+   "props": {
+    "label": "第2张下行",
+    "x": 550,
+    "y": 924,
+    "w": 402,
+    "h": 100,
+    "text": "{{b2}}",
+    "size": 70,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "color": "#f4efb4",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第2张小签",
+    "x": 646,
+    "y": 1114,
+    "w": 210,
+    "h": 72,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:7px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 8px 18px rgba(0,0,0,.4)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m2",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第2张小签字",
+    "x": 646,
+    "y": 1114,
+    "w": 210,
+    "h": 72,
+    "text": "{{g2}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.25,
+    "color": "#575e1c"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 1100,
+    "p": 1200,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 16,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:12.096Z",
+ "no": 285,
+ "updatedAt": "2026-12-29T02:40:12.110Z"
+}

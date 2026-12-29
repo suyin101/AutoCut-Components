@@ -1,0 +1,324 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-主体分挂两条解释线",
+ "name": "主体分挂两条解释线",
+ "duration": 7.6,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "when": "解释同一主体的两项并列原因，讲完先保留两张，再深入其中一条原因的后续结果。",
+ "avoid": "顶层代表同一对象，两个并列原因都要有出处，箭头不自动表示因果证明。",
+ "note": "主体短名、两条解释、一条需要细讲的结果；准备两张可选的小示意图。root：念到主体名称，先挂最上方红色主卡；left：说第一条影响时沿竖向连接线拉出左黄卡；right：说第二条影响时右卡同步出现，左卡继续保留；detail：念要细讲的结果时，左黄卡变暗并出右侧结果条。结果条引向这一条原因的案例镜头。",
+ "call": {
+  "materials": [
+   "主体短名、两条解释、一条需要细讲的结果；准备两张可选的小示意图"
+  ],
+  "cues": [
+   {
+    "key": "root",
+    "at": 0.48,
+    "trigger": "念到主体名称，先挂最上方红色主卡"
+   },
+   {
+    "key": "left",
+    "at": 1.74,
+    "trigger": "说第一条影响时沿竖向连接线拉出左黄卡"
+   },
+   {
+    "key": "right",
+    "at": 3.14,
+    "trigger": "说第二条影响时右卡同步出现，左卡继续保留"
+   },
+   {
+    "key": "detail",
+    "at": 5.45,
+    "trigger": "念要细讲的结果时，左黄卡变暗并出右侧结果条"
+   }
+  ],
+  "handoff": "结果条引向这一条原因的案例镜头。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "policy",
+   "impactA",
+   "impactB",
+   "effect"
+  ]
+ },
+ "slots": [
+  {
+   "key": "policy",
+   "label": "当前主体",
+   "value": "当前主体",
+   "max": 7
+  },
+  {
+   "key": "impactA",
+   "label": "影响供应端",
+   "value": "影响供应端",
+   "max": 7
+  },
+  {
+   "key": "impactB",
+   "label": "影响使用端",
+   "value": "影响使用端",
+   "max": 7
+  },
+  {
+   "key": "effect",
+   "label": "再看具体结果",
+   "value": "再看具体结果",
+   "max": 9
+  }
+ ],
+ "parts": [
+  {
+   "id": "back",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.6,
+   "props": {
+    "label": "back",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 49% 54%,#252221,#0f1015 76%);\"></div>"
+   }
+  },
+  {
+   "id": "policyPlate",
+   "type": "el",
+   "t0": 0.48,
+   "t1": 7.6,
+   "props": {
+    "label": "policyPlate",
+    "x": 317,
+    "y": 430,
+    "w": 446,
+    "h": 140,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px double #c7a674;border-radius:15px;background:linear-gradient(#7e403e,#4b252b);box-shadow:0 10px 32px #08090b70;\"></div>"
+   }
+  },
+  {
+   "id": "policy",
+   "type": "tx",
+   "t0": 0.48,
+   "t1": 7.6,
+   "props": {
+    "label": "policy",
+    "x": 327,
+    "y": 434,
+    "w": 426,
+    "h": 132,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{policy}}",
+    "size": 58,
+    "color": "#fff0c7",
+    "font": "serif",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "leftBeam",
+   "type": "el",
+   "t0": 1.74,
+   "t1": 7.6,
+   "props": {
+    "label": "leftBeam",
+    "x": 265,
+    "y": 563,
+    "w": 280,
+    "h": 189,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 189\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M270 4V86H17V182\" fill=\"none\" stroke=\"#ceb77d\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "rightBeam",
+   "type": "el",
+   "t0": 3.14,
+   "t1": 7.6,
+   "props": {
+    "label": "rightBeam",
+    "x": 535,
+    "y": 563,
+    "w": 280,
+    "h": 189,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 189\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 4V86H260V182\" fill=\"none\" stroke=\"#ceb77d\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "impactAPlate",
+   "type": "el",
+   "t0": 1.74,
+   "t1": 7.6,
+   "props": {
+    "label": "impactAPlate",
+    "x": 111,
+    "y": 749,
+    "w": 354,
+    "h": 162,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px double #8e7547;border-radius:15px;background:#eddaa0;box-shadow:0 10px 32px #08090b70;\"></div>"
+   }
+  },
+  {
+   "id": "impactA",
+   "type": "tx",
+   "t0": 1.74,
+   "t1": 7.6,
+   "props": {
+    "label": "impactA",
+    "x": 121,
+    "y": 753,
+    "w": 334,
+    "h": 154,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{impactA}}",
+    "size": 44,
+    "color": "#463819",
+    "font": "serif",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "impactBPlate",
+   "type": "el",
+   "t0": 3.14,
+   "t1": 7.6,
+   "props": {
+    "label": "impactBPlate",
+    "x": 615,
+    "y": 749,
+    "w": 354,
+    "h": 162,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:4px double #8e7547;border-radius:15px;background:#f8e7a7;box-shadow:0 10px 32px #08090b70;\"></div>"
+   }
+  },
+  {
+   "id": "impactB",
+   "type": "tx",
+   "t0": 3.14,
+   "t1": 7.6,
+   "props": {
+    "label": "impactB",
+    "x": 625,
+    "y": 753,
+    "w": 334,
+    "h": 154,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{impactB}}",
+    "size": 44,
+    "color": "#463819",
+    "font": "serif",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 5.45,
+   "t1": 7.6,
+   "props": {
+    "label": "dim",
+    "x": 112,
+    "y": 750,
+    "w": 352,
+    "h": 160,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:15px;background:#15121783;\"></div>"
+   }
+  },
+  {
+   "id": "resultLine",
+   "type": "el",
+   "t0": 5.45,
+   "t1": 7.6,
+   "props": {
+    "label": "resultLine",
+    "x": 666,
+    "y": 911,
+    "w": 243,
+    "h": 176,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 243 176\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 1V171\" fill=\"none\" stroke=\"#f9d087\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "effect",
+   "type": "tx",
+   "t0": 5.45,
+   "t1": 7.6,
+   "props": {
+    "label": "effect",
+    "x": 570,
+    "y": 1091,
+    "w": 448,
+    "h": 116,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{effect}}",
+    "size": 47,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:33.012Z",
+ "no": 197,
+ "updatedAt": "2026-12-28T07:21:33.024Z"
+}

@@ -1,0 +1,358 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-两头电话一起打过来",
+ "name": "两头电话一起打过来",
+ "styled": false,
+ "duration": 5.6,
+ "when": "一个人被两头拉扯：一边担心成绩，一边担心情绪",
+ "avoid": "正好两头，每头最多 2 个字；曲线只是背景示意",
+ "note": "漫画小人先接左边的蓝电话，说到另一头，红电话也打进来，汗都冒出来了。人物是自己画的示意",
+ "palette": {
+  "main": "#4f86c8"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "who",
+    "at": 0.45,
+    "trigger": "说这个人"
+   },
+   {
+    "key": "a",
+    "at": 1.2,
+    "trigger": "说第一头担心"
+   },
+   {
+    "key": "b",
+    "at": 2.9,
+    "trigger": "说「又开始担心」另一头"
+   }
+  ],
+  "requiredSlots": [
+   "t",
+   "who",
+   "a",
+   "b"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，切回真人"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "上面标题",
+   "value": "家长每天都这样",
+   "max": 10
+  },
+  {
+   "key": "who",
+   "label": "桌牌上的字",
+   "value": "家长",
+   "max": 3
+  },
+  {
+   "key": "a",
+   "label": "左边担心",
+   "value": "成绩",
+   "max": 2
+  },
+  {
+   "key": "b",
+   "label": "右边担心",
+   "value": "情绪",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "白纸底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#fbfbf9\"></div><div style=\"position:absolute;left:60px;right:60px;top:420px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:540px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:660px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:780px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:900px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:1020px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:1140px;height:2px;background:#f0f1f3\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "qa",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.6,
+   "props": {
+    "label": "左半段蓝走势",
+    "x": 0,
+    "y": 420,
+    "w": 1080,
+    "h": 900,
+    "html": "<svg width=\"1080\" height=\"900\" viewBox=\"0 0 1080 900\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"qa_b86_qa\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#8fc0f5\" stop-opacity=\".6\"/><stop offset=\"1\" stop-color=\"#8fc0f5\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M0.0 415.4L18.0 401.5L36.0 378.2L54.0 354.4L72.0 374.1L90.0 366.8L108.0 351.9L126.0 315.9L144.0 339.0L162.0 299.5L180.0 294.9L198.0 313.6L216.0 284.1L234.0 280.1L252.0 273.2L270.0 234.2L288.0 272.5L306.0 267.6L324.0 211.1L342.0 230.4L360.0 232.3L378.0 216.8L396.0 206.4L414.0 167.0L432.0 197.1L450.0 188.1L468.0 160.3L486.0 153.5L504.0 123.7L522.0 121.1L540.0 137.5L540.0 900L0.0 900Z\" fill=\"url(#qa_b86_qa)\"/><path d=\"M0.0 415.4L18.0 401.5L36.0 378.2L54.0 354.4L72.0 374.1L90.0 366.8L108.0 351.9L126.0 315.9L144.0 339.0L162.0 299.5L180.0 294.9L198.0 313.6L216.0 284.1L234.0 280.1L252.0 273.2L270.0 234.2L288.0 272.5L306.0 267.6L324.0 211.1L342.0 230.4L360.0 232.3L378.0 216.8L396.0 206.4L414.0 167.0L432.0 197.1L450.0 188.1L468.0 160.3L486.0 153.5L504.0 123.7L522.0 121.1L540.0 137.5\" fill=\"none\" stroke=\"#4a8fe0\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.6
+   }
+  },
+  {
+   "id": "qb",
+   "type": "el",
+   "t0": 2,
+   "t1": 5.6,
+   "props": {
+    "label": "右半段红走势",
+    "x": 0,
+    "y": 420,
+    "w": 1080,
+    "h": 900,
+    "html": "<svg width=\"1080\" height=\"900\" viewBox=\"0 0 1080 900\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"qb_b86_qb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffb08a\" stop-opacity=\".6\"/><stop offset=\"1\" stop-color=\"#ffb08a\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M540.0 146.8L558.0 148.4L576.0 152.4L594.0 130.0L612.0 159.7L630.0 156.7L648.0 197.6L666.0 185.0L684.0 176.3L702.0 201.6L720.0 188.3L738.0 200.3L756.0 235.5L774.0 263.4L792.0 232.9L810.0 274.2L828.0 289.0L846.0 260.1L864.0 263.0L882.0 272.0L900.0 274.6L918.0 322.3L936.0 337.2L954.0 343.9L972.0 308.0L990.0 361.6L1008.0 367.8L1026.0 383.8L1044.0 390.9L1062.0 400.1L1080.0 392.4L1080.0 900L540.0 900Z\" fill=\"url(#qb_b86_qb)\"/><path d=\"M540.0 146.8L558.0 148.4L576.0 152.4L594.0 130.0L612.0 159.7L630.0 156.7L648.0 197.6L666.0 185.0L684.0 176.3L702.0 201.6L720.0 188.3L738.0 200.3L756.0 235.5L774.0 263.4L792.0 232.9L810.0 274.2L828.0 289.0L846.0 260.1L864.0 263.0L882.0 272.0L900.0 274.6L918.0 322.3L936.0 337.2L954.0 343.9L972.0 308.0L990.0 361.6L1008.0 367.8L1026.0 383.8L1044.0 390.9L1062.0 400.1L1080.0 392.4\" fill=\"none\" stroke=\"#e8683f\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M540 40V900\" stroke=\"#b9bcc4\" stroke-width=\"4\" stroke-dasharray=\"12 12\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.8
+   }
+  },
+  {
+   "id": "mn",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5.6,
+   "props": {
+    "label": "中间的人",
+    "x": 230,
+    "y": 740,
+    "w": 620,
+    "h": 560,
+    "html": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#1c2130\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M60 560c6-120 50-170 150-186h200c100 16 144 66 150 186z\" fill=\"#3a4a72\"/><path d=\"M250 372l60 80 60-80-14-30H264z\" fill=\"#fff\"/><path d=\"M296 420h28l12 110-26 30-26-30z\" fill=\"#c23a3a\"/><path d=\"M190 190c0-100 50-150 120-150s120 50 120 150c0 110-50 180-120 180s-120-70-120-180z\" fill=\"#f3cfae\"/><path d=\"M184 190c-14-120 50-170 128-170s140 54 124 170c-20-50-50-74-70-84-50 20-120 20-150 0-14 20-28 44-32 84z\" fill=\"#2c2a30\"/><circle cx=\"258\" cy=\"216\" r=\"36\" fill=\"#fff\"/><circle cx=\"362\" cy=\"216\" r=\"36\" fill=\"#fff\"/><path d=\"M294 216h32\" fill=\"none\"/><circle cx=\"262\" cy=\"222\" r=\"9\" fill=\"#1c2130\"/><circle cx=\"358\" cy=\"222\" r=\"9\" fill=\"#1c2130\"/><path d=\"M222 168l58-14M398 168l-58-14\" fill=\"none\"/><path d=\"M262 316q24-26 48-8t52-4\" fill=\"none\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "ha",
+   "type": "el",
+   "t0": 1.1,
+   "t1": 5.6,
+   "props": {
+    "label": "左手蓝电话",
+    "x": 230,
+    "y": 740,
+    "w": 620,
+    "h": 560,
+    "html": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g  stroke=\"#1c2130\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M70 480c-10-110 10-180 66-226l50 40c-26 50-30 110-20 190z\" fill=\"#3a4a72\"/><path d=\"M150 130c-30-10-56 4-60 32l-8 110c0 28 26 44 54 32l22-14-16-30 10-66 26-24z\" fill=\"#3f86d8\"/><path d=\"M96 200h50c14 0 18 18 6 24h-46M94 232h50c12 2 14 18 2 22h-46\" fill=\"#f3cfae\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "hb",
+   "type": "el",
+   "t0": 2.8,
+   "t1": 5.6,
+   "props": {
+    "label": "右手红电话",
+    "x": 230,
+    "y": 740,
+    "w": 620,
+    "h": 560,
+    "html": "<svg width=\"620\" height=\"560\" viewBox=\"0 0 620 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(620 0) scale(-1 1)\" stroke=\"#1c2130\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M70 480c-10-110 10-180 66-226l50 40c-26 50-30 110-20 190z\" fill=\"#3a4a72\"/><path d=\"M150 130c-30-10-56 4-60 32l-8 110c0 28 26 44 54 32l22-14-16-30 10-66 26-24z\" fill=\"#d8443f\"/><path d=\"M96 200h50c14 0 18 18 6 24h-46M94 232h50c12 2 14 18 2 22h-46\" fill=\"#f3cfae\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "sw",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 5.6,
+   "props": {
+    "label": "汗和着急线",
+    "x": 230,
+    "y": 660,
+    "w": 620,
+    "h": 300,
+    "html": "<svg width=\"620\" height=\"300\" viewBox=\"0 0 620 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#8fd4f5\" stroke=\"#1c2130\" stroke-width=\"5\"><path d=\"M130 90c-18 26-22 50 0 54s26-26 0-54zM470 70c18 26 26 54 4 58s-28-28-4-58zM180 20c-14 20-16 40 0 42s20-20 0-42zM520 150c14 18 18 38 2 42s-22-20-2-42z\"/></g><path d=\"M150 180l-46-22M470 190l48-16M240 10l-20-40M380 10l22-40\" stroke=\"#1c2130\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "pl",
+   "type": "el",
+   "t0": 0.45,
+   "t1": 5.6,
+   "props": {
+    "label": "桌牌",
+    "x": 370,
+    "y": 1215,
+    "w": 340,
+    "h": 110,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:#f6e6b8;box-shadow:inset 0 0 0 6px #1c2130\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "who",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 5.6,
+   "props": {
+    "label": "桌牌上的字",
+    "x": 370,
+    "y": 1215,
+    "w": 340,
+    "h": 110,
+    "text": "{{who}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28,
+    "color": "#1c2130",
+    "attach": "pl"
+   }
+  },
+  {
+   "id": "ca",
+   "type": "el",
+   "t0": 1.2,
+   "t1": 5.6,
+   "props": {
+    "label": "左边圆牌",
+    "x": 40,
+    "y": 820,
+    "w": 260,
+    "h": 260,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 30%,#4f86c8,#173a6a);box-shadow:inset 0 0 0 10px #f2efe4,inset 0 0 0 16px #173a6a,0 16px 30px rgba(20,30,60,.3)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 5.6,
+   "props": {
+    "label": "左边担心",
+    "x": 50,
+    "y": 890,
+    "w": 240,
+    "h": 120,
+    "text": "{{a}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff",
+    "attach": "ca"
+   }
+  },
+  {
+   "id": "cb",
+   "type": "el",
+   "t0": 2.9,
+   "t1": 5.6,
+   "props": {
+    "label": "右边圆牌",
+    "x": 780,
+    "y": 820,
+    "w": 260,
+    "h": 260,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 30%,#e0605a,#8a1c22);box-shadow:inset 0 0 0 10px #f2efe4,inset 0 0 0 16px #8a1c22,0 16px 30px rgba(20,30,60,.3)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5.6,
+   "props": {
+    "label": "右边担心",
+    "x": 790,
+    "y": 890,
+    "w": 240,
+    "h": 120,
+    "text": "{{b}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff",
+    "attach": "cb"
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5.6,
+   "props": {
+    "label": "上面标题",
+    "x": 90,
+    "y": 290,
+    "w": 900,
+    "h": 120,
+    "text": "{{t}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#6a3fa0",
+     "#c0385f"
+    ],
+    "ls": 3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:52:02.872Z",
+ "no": 336,
+ "updatedAt": "2026-12-29T03:52:02.891Z"
+}

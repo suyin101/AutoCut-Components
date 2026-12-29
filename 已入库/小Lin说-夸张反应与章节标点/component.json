@@ -1,0 +1,228 @@
+{
+ "id": "小Lin说-夸张反应与章节标点",
+ "format": 1,
+ "kind": "scene",
+ "name": "夸张反应与章节标点",
+ "category": "强调标记",
+ "duration": 2.9,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#1c1719",
+  "text": "#fffdf1",
+  "sub": "#c4c6cd",
+  "accent": "#ffdc50",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "人物作出反应后需要半拍强调，并马上交给下一段。",
+ "avoid": "保留人脸区域，避免在严肃论证或密集字幕处复用。",
+ "note": "在人物背后收出聚光，问号气泡弹出后补第二拍标点。反应结束短闪转场，人物覆盖层保持可替换。 参考：最亏钱的车为什么活了 30 年 00:05–00:07、法国公爵家发布会 03:12–03:16.5、《钱图》新书 00:19–00:21.5、Hyrox 背后的资本游戏 01:44–01:46。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 最亏钱的车为什么活了 30 年"
+ },
+ "slots": [
+  {
+   "key": "reaction",
+   "label": "气泡文字",
+   "value": "说我吗？",
+   "max": 6
+  },
+  {
+   "key": "symbol",
+   "label": "右侧反应符号",
+   "value": "？",
+   "max": 2
+  },
+  {
+   "key": "echo",
+   "label": "回声标点",
+   "value": "？？",
+   "max": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.9,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse 365px 620px at 50% 49%,#cbb889 0%,#c2aa79 67%,#343335 69%,#101116 91%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "actor",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.9,
+   "props": {
+    "label": "素材位置 · 人物抠像素材",
+    "x": 359,
+    "y": 596,
+    "w": 402,
+    "h": 782,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:transparent;border-radius:30px;border:2px dashed #d9c7a57d;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "beam",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.9,
+   "props": {
+    "label": "聚光顶端光束",
+    "x": 175,
+    "y": 208,
+    "w": 730,
+    "h": 715,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 730 715\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><path d=\"M343 0 H387 L730 715 H0Z\" fill=\"#fff2c0\" opacity=\".12\"/></svg>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "bubble",
+   "type": "el",
+   "t0": 0.36,
+   "t1": 2.28,
+   "props": {
+    "label": "反应漫画气泡",
+    "x": 92,
+    "y": 549,
+    "w": 370,
+    "h": 207,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 207\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><path d=\"M19 86C14 22 85 5 185 9C293 3 350 28 353 79C361 139 293 160 231 163L256 196L180 167C79 166 29 147 19 86Z\" fill=\"#fffdf2\" stroke=\"#201b18\" stroke-width=\"8\"/></svg>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "reaction",
+   "type": "tx",
+   "t0": 0.49,
+   "t1": 2.28,
+   "props": {
+    "label": "气泡文字",
+    "x": 108,
+    "y": 578,
+    "w": 329,
+    "h": 100,
+    "text": "{{reaction}}",
+    "size": 66,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "pop",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "bubble",
+    "rot": -9
+   }
+  },
+  {
+   "id": "symbol",
+   "type": "tx",
+   "t0": 0.66,
+   "t1": 2.28,
+   "props": {
+    "label": "右侧反应符号",
+    "x": 730,
+    "y": 488,
+    "w": 162,
+    "h": 190,
+    "text": "{{symbol}}",
+    "size": 141,
+    "color": "#1e1817",
+    "font": "deyi",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "stamp",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "rot": 16,
+    "stroke": {
+     "width": 5,
+     "color": "#f7e9c9"
+    }
+   }
+  },
+  {
+   "id": "echo",
+   "type": "tx",
+   "t0": 0.86,
+   "t1": 2.28,
+   "props": {
+    "label": "回声标点",
+    "x": 799,
+    "y": 687,
+    "w": 175,
+    "h": 91,
+    "text": "{{echo}}",
+    "size": 66,
+    "color": "#34221d",
+    "font": "deyi",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "pop",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "rot": 16,
+    "stroke": {
+     "width": 5,
+     "color": "#f7e9c9"
+    }
+   }
+  },
+  {
+   "id": "cut",
+   "type": "el",
+   "t0": 2.38,
+   "t1": 2.51,
+   "props": {
+    "label": "快速彩条断点",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#ffe846 0 14%,#25cec6 14% 28%,#54d74d 28% 42%,#e45eb6 42% 57%,#ee6254 57% 71%,#4c5ed0 71% 86%,#202028 86%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  }
+ ],
+ "no": 130,
+ "updatedAt": "2026-12-28T07:19:50.612Z",
+ "css": ""
+}

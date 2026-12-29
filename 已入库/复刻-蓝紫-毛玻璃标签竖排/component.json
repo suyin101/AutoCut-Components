@@ -1,0 +1,303 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:46.402Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "左侧叠放带蓝紫色调的毛玻璃窄签，右侧预留抠像。 原片 02:05.5–02:08.5。半透明标签在蓝紫底的左纵列逐条增加，右侧机器人实物仍占前景。",
+ "id": "复刻-蓝紫-毛玻璃标签竖排",
+ "name": "毛玻璃标签竖排（三张，依次浮现） · 原片复刻",
+ "category": "关键词条",
+ "duration": 5,
+ "when": "列举几个领域 / 场景 / 关键词（「主要集中在汽车、3C、物流」）：画面右边三张毛玻璃卡一张张浮出来，压在章节卡或素材上，后面的画面隐约透出来",
+ "avoid": "中文最多 3 个字，英文最多 12 个字母。最多 3 张，不用的整组删（卡 + 两行字）。放在画面比较空的一侧；整组左右拖",
+ "slots": [
+  {
+   "key": "c1",
+   "label": "第 1 张",
+   "value": "汽车",
+   "max": 3
+  },
+  {
+   "key": "e1",
+   "label": "第 1 张英文",
+   "value": "Car",
+   "max": 12
+  },
+  {
+   "key": "c2",
+   "label": "第 2 张",
+   "value": "3C",
+   "max": 3
+  },
+  {
+   "key": "e2",
+   "label": "第 2 张英文",
+   "value": "3C",
+   "max": 12
+  },
+  {
+   "key": "c3",
+   "label": "第 3 张",
+   "value": "物流",
+   "max": 3
+  },
+  {
+   "key": "e3",
+   "label": "第 3 张英文",
+   "value": "Logistics",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 59% 64%,#748bff,#3d52cb 63%,#6341cb);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 420,
+    "w": 400,
+    "h": 250,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#c9c5ff80,#a8aaff26);border-top:1.5px solid #ece9ff;border-radius:8px;box-shadow:0 0 16px #d8d4ff55;\"></div>",
+    "fx": "soft",
+    "label": "第 1 张玻璃卡",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "c1",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 460,
+    "w": 400,
+    "h": 120,
+    "text": "{{c1}}",
+    "shadow": false,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 100,
+    "ls": 14,
+    "fx": "up",
+    "label": "第 1 张中文"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 588,
+    "w": 400,
+    "h": 40,
+    "text": "{{e1}}",
+    "shadow": false,
+    "color": "{{c.sub}}",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 28,
+    "fx": "fade",
+    "label": "第 1 张英文"
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 720,
+    "w": 400,
+    "h": 250,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#c9c5ff80,#a8aaff26);border-top:1.5px solid #ece9ff;border-radius:8px;box-shadow:0 0 16px #d8d4ff55;\"></div>",
+    "fx": "soft",
+    "label": "第 2 张玻璃卡",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "c2",
+   "type": "tx",
+   "t0": 0.9500000000000001,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 760,
+    "w": 400,
+    "h": 120,
+    "text": "{{c2}}",
+    "shadow": false,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 100,
+    "ls": 14,
+    "fx": "up",
+    "label": "第 2 张中文"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 1.05,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 888,
+    "w": 400,
+    "h": 40,
+    "text": "{{e2}}",
+    "shadow": false,
+    "color": "{{c.sub}}",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 28,
+    "fx": "fade",
+    "label": "第 2 张英文"
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 1.4,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 1020,
+    "w": 400,
+    "h": 250,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#c9c5ff80,#a8aaff26);border-top:1.5px solid #ece9ff;border-radius:8px;box-shadow:0 0 16px #d8d4ff55;\"></div>",
+    "fx": "soft",
+    "label": "第 3 张玻璃卡",
+    "fxd": 0.32
+   }
+  },
+  {
+   "id": "c3",
+   "type": "tx",
+   "t0": 1.5499999999999998,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 1060,
+    "w": 400,
+    "h": 120,
+    "text": "{{c3}}",
+    "shadow": false,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 100,
+    "ls": 14,
+    "fx": "up",
+    "label": "第 3 张中文"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 1.65,
+   "t1": 5,
+   "props": {
+    "x": 151,
+    "y": 1188,
+    "w": 400,
+    "h": 40,
+    "text": "{{e3}}",
+    "shadow": false,
+    "color": "{{c.sub}}",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 28,
+    "fx": "fade",
+    "label": "第 3 张英文"
+   }
+  },
+  {
+   "id": "robot",
+   "type": "el",
+   "t0": 0.34,
+   "t1": 5,
+   "props": {
+    "label": "素材位置 · 右侧机器人抠像",
+    "x": 675,
+    "y": 551,
+    "w": 377,
+    "h": 1088,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#c7d2ff66;border:2px dashed #dfe8f5aa;border-radius:9px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.526Z",
+ "originComponent": {
+  "id": "蓝紫-毛玻璃标签竖排",
+  "no": 91
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 150
+}

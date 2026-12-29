@@ -1,0 +1,327 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "金句引用",
+ "css": "",
+ "id": "小Lin说-暗场原文标红",
+ "name": "暗场原文标红",
+ "styled": false,
+ "duration": 4.6,
+ "when": "念一段公告、研究或规定的原话，其中半句才是重点",
+ "avoid": "必须是真有出处的原话；一次最多三行",
+ "note": "原画面压暗，原文先整段出来，念到重点才标红。前两行里用方括号圈出要标红的字",
+ "palette": {
+  "main": "#c43a4c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "text",
+    "at": 0.2,
+    "trigger": "开始念原文"
+   },
+   {
+    "key": "mark",
+    "at": 1.3,
+    "trigger": "念到重点那半句"
+   }
+  ],
+  "requiredSlots": [
+   "src",
+   "l1",
+   "l2",
+   "l3"
+  ],
+  "minHold": 1.8,
+  "handoff": "念完淡出，回真人讲这句话意味着什么"
+ },
+ "slots": [
+  {
+   "key": "src",
+   "label": "出处",
+   "value": "来源 公司2025年年报",
+   "max": 14
+  },
+  {
+   "key": "l1",
+   "label": "第1行原文（重点加方括号）",
+   "value": "公司现有资金可能[不足以支撑]",
+   "max": 16
+  },
+  {
+   "key": "l2",
+   "label": "第2行原文（重点加方括号）",
+   "value": "[未来十二个月]的运营，持续",
+   "max": 16
+  },
+  {
+   "key": "l3",
+   "label": "第3行原文",
+   "value": "经营能力存疑。",
+   "max": 16
+  },
+  {
+   "key": "date",
+   "label": "日期",
+   "value": "2026年3月30日",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(10,12,14,.7)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "orn",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "花饰",
+    "x": 420,
+    "y": 556,
+    "w": 240,
+    "h": 44,
+    "html": "<svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"240\" height=\"40\" fill=\"none\" stroke=\"#c5c8cc\" stroke-opacity=\"0.6\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H94.0M146.0 34H240M60.0 34c10 0 10-8 18-8M180.0 34c-10 0-10-8-18-8M120.0 6v28M120.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M111.0 14l9-10 9 10\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "src",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "出处",
+    "x": 90,
+    "y": 620,
+    "w": 900,
+    "h": 56,
+    "text": "{{src}}",
+    "size": 38,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c9ccd0",
+    "ls": 2
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 1.3,
+   "props": {
+    "label": "原文第1行（标红前）",
+    "x": 60,
+    "y": 730,
+    "w": 960,
+    "h": 90,
+    "text": "{{l1}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.28,
+    "emColor": "rgba(0,0,0,0)",
+    "color": "#f2f3f4",
+    "ls": 2,
+    "emStyle": "chip",
+    "emInk": "#f2f3f4"
+   }
+  },
+  {
+   "id": "h1",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 4.6,
+   "props": {
+    "label": "原文第1行（标红后）",
+    "x": 60,
+    "y": 730,
+    "w": 960,
+    "h": 90,
+    "text": "{{l1}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "emColor": "#c43a4c",
+    "color": "#f2f3f4",
+    "ls": 2,
+    "emStyle": "chip",
+    "emInk": "#ffffff"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 0.32,
+   "t1": 1.3,
+   "props": {
+    "label": "原文第2行（标红前）",
+    "x": 60,
+    "y": 834,
+    "w": 960,
+    "h": 90,
+    "text": "{{l2}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.28,
+    "emColor": "rgba(0,0,0,0)",
+    "color": "#f2f3f4",
+    "ls": 2,
+    "emStyle": "chip",
+    "emInk": "#f2f3f4"
+   }
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 4.6,
+   "props": {
+    "label": "原文第2行（标红后）",
+    "x": 60,
+    "y": 834,
+    "w": 960,
+    "h": 90,
+    "text": "{{l2}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "emColor": "#c43a4c",
+    "color": "#f2f3f4",
+    "ls": 2,
+    "emStyle": "chip",
+    "emInk": "#ffffff"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "tx",
+   "t0": 0.44,
+   "t1": 4.6,
+   "props": {
+    "label": "原文第3行",
+    "x": 60,
+    "y": 938,
+    "w": 960,
+    "h": 90,
+    "text": "{{l3}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "emColor": "rgba(0,0,0,0)",
+    "color": "#f2f3f4",
+    "ls": 2,
+    "emStyle": "chip",
+    "emInk": "#f2f3f4"
+   }
+  },
+  {
+   "id": "rule",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 4.6,
+   "props": {
+    "label": "日期两侧细线",
+    "x": 195,
+    "y": 1100,
+    "w": 690,
+    "h": 4,
+    "html": "<div style=\"position:absolute;left:0;top:1px;width:170px;height:2px;background:rgba(255,255,255,.45)\"></div><div style=\"position:absolute;right:0;top:1px;width:170px;height:2px;background:rgba(255,255,255,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "date",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.6,
+   "props": {
+    "label": "日期",
+    "x": 340,
+    "y": 1074,
+    "w": 400,
+    "h": 56,
+    "text": "{{date}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c9ccd0",
+    "ls": 3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:15.920Z",
+ "no": 250,
+ "updatedAt": "2026-12-29T02:28:15.929Z"
+}

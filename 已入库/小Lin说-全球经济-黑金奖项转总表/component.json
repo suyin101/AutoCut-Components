@@ -1,0 +1,269 @@
+{
+ "id": "小Lin说-全球经济-黑金奖项转总表",
+ "name": "黑金奖项转总表",
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "章节标题",
+ "duration": 5.5,
+ "when": "年度榜单揭晓、分组排名或一组评选结果进入数据段时。",
+ "avoid": "普通章节过渡用简短标题，奖项视觉仅用于已有可回查排名或明确示意的段落。",
+ "note": "素材：填评选年份、奖项名称、统计口径；内置原创几何奖杯；下一镜需准备实际排行榜、表格或证据。触发：trophy（在讲者宣布揭晓时，先入奖杯）、awardName（奖项名称说出来时，金色大字完全进入）。交接：奖杯先到，奖名可读后留足揭晓时间，下一镜直接给排名表。",
+ "palette": {
+  "main": "#fcfbf3",
+  "accent": "#e8c17f",
+  "good": "#72cbd6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说《一口气了解 2026 全球经济》"
+ },
+ "slots": [
+  {
+   "key": "year",
+   "label": "评选年份",
+   "value": "2026",
+   "max": 6
+  },
+  {
+   "key": "awardName",
+   "label": "奖项名称",
+   "value": "经济增长最快",
+   "max": 6
+  },
+  {
+   "key": "criteria",
+   "label": "统计口径",
+   "value": "年度榜单 · 统计口径",
+   "max": 16
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.5,
+   "props": {
+    "label": "全幅底层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 50% 35%,#222938,#08080d 68%);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0
+   }
+  },
+  {
+   "id": "stars",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.5,
+   "props": {
+    "label": "暗底星光",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1080 1920\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><circle cx=\"357.4\" cy=\"1040.4\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"1050.1\" cy=\"949.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"954.9\" cy=\"1476.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"527.8\" cy=\"1239.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"273.2\" cy=\"812.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"543.0\" cy=\"1793.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"156.4\" cy=\"1771.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"505.0\" cy=\"595.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"938.8\" cy=\"649.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"122.0\" cy=\"1172.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"455.0\" cy=\"79.0\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"311.2\" cy=\"1375.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"210.6\" cy=\"1331.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"430.9\" cy=\"1415.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"577.2\" cy=\"38.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"987.9\" cy=\"1517.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"122.8\" cy=\"65.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"732.2\" cy=\"255.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"769.8\" cy=\"1048.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"722.0\" cy=\"1002.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"24.6\" cy=\"1648.3\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"881.1\" cy=\"1387.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"276.7\" cy=\"1052.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"1072.1\" cy=\"33.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"267.2\" cy=\"272.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"984.6\" cy=\"870.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"1079.0\" cy=\"596.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"612.6\" cy=\"641.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"413.3\" cy=\"1861.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"220.8\" cy=\"371.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"599.6\" cy=\"676.3\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"191.5\" cy=\"289.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"1019.4\" cy=\"1490.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"770.4\" cy=\"323.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"395.0\" cy=\"814.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"1005.6\" cy=\"644.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"217.3\" cy=\"111.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"448.2\" cy=\"1717.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"479.8\" cy=\"368.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"352.5\" cy=\"650.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"1047.2\" cy=\"1637.9\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"421.4\" cy=\"1045.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"1044.3\" cy=\"1427.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"1045.7\" cy=\"1114.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"106.3\" cy=\"574.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"139.2\" cy=\"1143.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"1000.9\" cy=\"1834.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"522.4\" cy=\"1902.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"1076.2\" cy=\"1437.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"813.2\" cy=\"1883.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"667.3\" cy=\"697.3\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"387.3\" cy=\"1236.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"1003.4\" cy=\"1378.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"172.1\" cy=\"1161.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"50.3\" cy=\"628.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"1046.3\" cy=\"1297.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"619.5\" cy=\"1633.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"788.8\" cy=\"1878.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"732.6\" cy=\"947.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"257.3\" cy=\"728.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"613.0\" cy=\"519.1\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"354.8\" cy=\"791.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"228.0\" cy=\"915.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"477.9\" cy=\"464.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"187.5\" cy=\"252.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"483.0\" cy=\"1200.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"899.7\" cy=\"1049.3\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"864.0\" cy=\"440.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"599.0\" cy=\"1120.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"532.2\" cy=\"112.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"740.9\" cy=\"1011.0\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"85.8\" cy=\"172.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"443.0\" cy=\"1598.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"417.9\" cy=\"1007.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"529.1\" cy=\"573.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"1007.6\" cy=\"591.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"1005.1\" cy=\"743.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"496.6\" cy=\"1397.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"202.9\" cy=\"1112.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"149.9\" cy=\"1.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"984.2\" cy=\"1279.8\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"843.8\" cy=\"1429.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"770.5\" cy=\"1650.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"60.0\" cy=\"296.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"427.6\" cy=\"870.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"651.9\" cy=\"1046.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"384.5\" cy=\"1131.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"428.3\" cy=\"1254.6\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"323.1\" cy=\"740.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"663.8\" cy=\"1587.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"999.5\" cy=\"705.1\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"608.5\" cy=\"1613.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"652.1\" cy=\"1467.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"330.8\" cy=\"1372.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"570.1\" cy=\"1611.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"957.1\" cy=\"952.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"780.4\" cy=\"23.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"330.7\" cy=\"1079.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"378.9\" cy=\"268.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"924.1\" cy=\"1209.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"664.8\" cy=\"1836.7\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"550.9\" cy=\"572.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"957.0\" cy=\"686.1\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"1070.7\" cy=\"1282.7\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"485.9\" cy=\"1784.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"132.1\" cy=\"668.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"315.6\" cy=\"1866.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"908.0\" cy=\"18.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"888.1\" cy=\"205.2\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"552.6\" cy=\"1112.9\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/><circle cx=\"481.8\" cy=\"1110.4\" r=\"2\" fill=\"#dbe8fb\" opacity=\"0.13\"/><circle cx=\"169.6\" cy=\"342.4\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.20500000000000002\"/><circle cx=\"84.2\" cy=\"730.0\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.28\"/><circle cx=\"533.2\" cy=\"17.8\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.355\"/><circle cx=\"356.1\" cy=\"970.5\" r=\"1.1\" fill=\"#dbe8fb\" opacity=\"0.43\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "planet",
+   "type": "el",
+   "t0": 0.02,
+   "t1": 5.5,
+   "props": {
+    "label": "背后地球局部",
+    "x": 49,
+    "y": 330,
+    "w": 979,
+    "h": 979,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 820\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><defs><radialGradient id=\"geoSea\" cx=\".71\" cy=\".23\" r=\".78\"><stop stop-color=\"#31566a\"/><stop offset=\".65\" stop-color=\"#0a233d\"/><stop offset=\"1\" stop-color=\"#060a12\"/></radialGradient><radialGradient id=\"geoShade\" cx=\".72\" cy=\".26\" r=\".76\"><stop offset=\".28\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\".87\" stop-color=\"#020307\" stop-opacity=\".62\"/><stop offset=\"1\" stop-color=\"#020307\" stop-opacity=\".96\"/></radialGradient><linearGradient id=\"geoRim\" x2=\"1\" y2=\".3\"><stop stop-color=\"#112034\" stop-opacity=\"0\"/><stop offset=\".69\" stop-color=\"#397a99\"/><stop offset=\"1\" stop-color=\"#9ce4f4\"/></linearGradient><clipPath id=\"geoClip\"><circle cx=\"410\" cy=\"410\" r=\"371\"/></clipPath><clipPath id=\"geoLand\"><path d=\"M199 166l39-42 75-26 66 7 49-21 69 14 47 33 69 7 82 32 4 41-34 14-50-10-29 40-45 4-19 50-36 17-34-43-38-13-45 26-26-12-16-47-70 18-61-32-30-35zM278 282l72-28 63 9 45 46 18 62-31 32-15 70-57 42-28-48-10-50-38-40-38-40zM584 358l36 8 51 32 31-14 29 37-34 47-55-15-28-44zM469 105l-30 21 9 32 33 16 15-13z\"/></clipPath></defs><circle cx=\"410\" cy=\"410\" r=\"377\" fill=\"none\" stroke=\"#4499ba\" stroke-opacity=\".22\" stroke-width=\"13\"/><g clip-path=\"url(#geoClip)\"><circle cx=\"410\" cy=\"410\" r=\"374\" fill=\"url(#geoSea)\"/><g fill=\"#829082\" opacity=\".6\"><path d=\"M199 166l39-42 75-26 66 7 49-21 69 14 47 33 69 7 82 32 4 41-34 14-50-10-29 40-45 4-19 50-36 17-34-43-38-13-45 26-26-12-16-47-70 18-61-32-30-35zM278 282l72-28 63 9 45 46 18 62-31 32-15 70-57 42-28-48-10-50-38-40-38-40zM584 358l36 8 51 32 31-14 29 37-34 47-55-15-28-44zM469 105l-30 21 9 32 33 16 15-13z\"/></g><g clip-path=\"url(#geoLand)\"><circle cx=\"240\" cy=\"128\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"433\" cy=\"255\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"626\" cy=\"382\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"354\" cy=\"169\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"547\" cy=\"296\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"275\" cy=\"423\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"468\" cy=\"210\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"661\" cy=\"337\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"389\" cy=\"464\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"582\" cy=\"251\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"310\" cy=\"378\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"503\" cy=\"165\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"696\" cy=\"292\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"424\" cy=\"419\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"617\" cy=\"206\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"345\" cy=\"333\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"538\" cy=\"460\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"266\" cy=\"247\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"459\" cy=\"374\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"652\" cy=\"161\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"380\" cy=\"288\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"573\" cy=\"415\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"301\" cy=\"202\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"494\" cy=\"329\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"687\" cy=\"456\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"415\" cy=\"243\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"608\" cy=\"370\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"336\" cy=\"157\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"529\" cy=\"284\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"257\" cy=\"411\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"450\" cy=\"198\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"643\" cy=\"325\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"371\" cy=\"452\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"564\" cy=\"239\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"292\" cy=\"366\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"485\" cy=\"153\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"678\" cy=\"280\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"406\" cy=\"407\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"599\" cy=\"194\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"327\" cy=\"321\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"520\" cy=\"448\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"248\" cy=\"235\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"441\" cy=\"362\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"634\" cy=\"149\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"362\" cy=\"276\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"555\" cy=\"403\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"283\" cy=\"190\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"476\" cy=\"317\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"669\" cy=\"444\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"397\" cy=\"231\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"590\" cy=\"358\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"318\" cy=\"145\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"511\" cy=\"272\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"704\" cy=\"399\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"432\" cy=\"186\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"625\" cy=\"313\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"353\" cy=\"440\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"546\" cy=\"227\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"274\" cy=\"354\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"467\" cy=\"141\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"660\" cy=\"268\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"388\" cy=\"395\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"581\" cy=\"182\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"309\" cy=\"309\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"502\" cy=\"436\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"695\" cy=\"223\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"423\" cy=\"350\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"616\" cy=\"137\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"344\" cy=\"264\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"537\" cy=\"391\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"265\" cy=\"178\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"458\" cy=\"305\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"651\" cy=\"432\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"379\" cy=\"219\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"572\" cy=\"346\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"300\" cy=\"133\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"493\" cy=\"260\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"686\" cy=\"387\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"414\" cy=\"174\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"607\" cy=\"301\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"335\" cy=\"428\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"528\" cy=\"215\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"256\" cy=\"342\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/><circle cx=\"449\" cy=\"129\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.72\"/><circle cx=\"642\" cy=\"256\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.22\"/><circle cx=\"370\" cy=\"383\" r=\"2.5\" fill=\"#edd4a0\" opacity=\"0.32\"/><circle cx=\"563\" cy=\"170\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.42000000000000004\"/><circle cx=\"291\" cy=\"297\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.52\"/><circle cx=\"484\" cy=\"424\" r=\"1.3\" fill=\"#edd4a0\" opacity=\"0.62\"/></g><g stroke=\"#f0eddf\" fill=\"none\" opacity=\".14\"><path d=\"M40 274Q430 422 800 225 M35 355Q410 401 780 323 M29 472Q430 564 782 463 M102 592Q480 625 753 546 M277 45Q168 410 316 774 M490 36Q627 418 489 790\"/></g><circle cx=\"410\" cy=\"410\" r=\"374\" fill=\"url(#geoShade)\"/></g><circle cx=\"410\" cy=\"410\" r=\"371\" fill=\"none\" stroke=\"url(#geoRim)\" stroke-width=\"3\"/></svg>",
+    "fx": "soft",
+    "fxd": 0.42,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "frame",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.5,
+   "props": {
+    "label": "黑金奖项线框",
+    "x": 60,
+    "y": 359,
+    "w": 960,
+    "h": 1200,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 959 1199\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"941\" height=\"1181\" rx=\"14\" fill=\"none\" stroke=\"#aa8147\" stroke-width=\"3\"/><rect x=\"26\" y=\"25\" width=\"907\" height=\"1149\" rx=\"10\" fill=\"none\" stroke=\"#b78f4d70\" stroke-width=\"2\"/><path d=\"M9 135L135 9m-85 0L9 50m941 84L815 9m90 0l45 45M9 1065l126 125m-88 0l-38-44m941-86l-133 130m88 0l45-46\" fill=\"none\" stroke=\"#af894eb2\" stroke-width=\"2\"/></svg>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "darkLabel",
+   "type": "el",
+   "t0": 0.34,
+   "t1": 5.5,
+   "props": {
+    "label": "标题用暗色渐层",
+    "x": 103,
+    "y": 688,
+    "w": 767,
+    "h": 531,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#08090edf 12%,#08090e00);\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "trophy",
+   "type": "el",
+   "t0": 0.32,
+   "t1": 5.5,
+   "props": {
+    "label": "原创金属奖杯",
+    "x": 663,
+    "y": 765,
+    "w": 324,
+    "h": 561,
+    "html": "<div style=\"width:100%;height:100%;filter:drop-shadow(0 0 21px #daa65166)\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 490\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><defs><linearGradient id=\"awardGold\" x1=\"0\" x2=\"1\"><stop stop-color=\"#8d541e\"/><stop offset=\".21\" stop-color=\"#ffdd85\"/><stop offset=\".50\" stop-color=\"#c78b3c\"/><stop offset=\".71\" stop-color=\"#fff0af\"/><stop offset=\"1\" stop-color=\"#8d551f\"/></linearGradient></defs><path d=\"M78 88H284L268 202c-6 49-45 87-87 98-44-12-80-49-91-98zM168 285h30v112h-30zM130 391h104l27 39H101zM78 92c-43-13-58 14-54 55 6 42 32 63 67 75l-6-29c-28-15-34-35-36-57-1-16 13-20 32-15zm203 0c43-13 58 14 54 55-6 42-32 63-67 75l6-29c28-15 34-35 36-57 1-16-13-20-32-15z\" fill=\"url(#awardGold)\"/><path d=\"M94 107h169l-8 15H100zM121 155c16 76 48 103 58 107-21-28-30-62-36-109z\" fill=\"#fff0bc\" opacity=\".52\"/><rect x=\"75\" y=\"430\" width=\"213\" height=\"38\" rx=\"4\" fill=\"#644526\"/><path d=\"M92 442h181v13H92z\" fill=\"#d4ab64\"/></svg></div>",
+    "fx": "up",
+    "fxd": 0.57,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "year",
+   "type": "tx",
+   "t0": 0.82,
+   "t1": 5.5,
+   "props": {
+    "label": "评选年份",
+    "x": 130,
+    "y": 749,
+    "w": 493,
+    "h": 88,
+    "text": "{{year}}",
+    "color": "{{c.accent}}",
+    "size": 61,
+    "font": "num",
+    "align": "left",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 9
+   }
+  },
+  {
+   "id": "awardName",
+   "type": "tx",
+   "t0": 1.05,
+   "t1": 5.5,
+   "props": {
+    "label": "奖项名称",
+    "x": 124,
+    "y": 867,
+    "w": 580,
+    "h": 147,
+    "text": "{{awardName}}",
+    "color": "{{c.main}}",
+    "size": 88,
+    "font": "serif",
+    "align": "left",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "rise",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0,
+    "metal": "gold"
+   }
+  },
+  {
+   "id": "titleRule",
+   "type": "el",
+   "t0": 1.35,
+   "t1": 5.5,
+   "props": {
+    "label": "奖项标题金线",
+    "x": 130,
+    "y": 1024,
+    "w": 496,
+    "h": 3,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"left\" style=\"width:100%;height:100%;background:#bb8d47\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "criteria",
+   "type": "tx",
+   "t0": 1.57,
+   "t1": 5.5,
+   "props": {
+    "label": "统计口径",
+    "x": 130,
+    "y": 1070,
+    "w": 550,
+    "h": 76,
+    "text": "{{criteria}}",
+    "color": "#c8b691",
+    "size": 38,
+    "font": "sans",
+    "align": "left",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  }
+ ],
+ "call": {
+  "materials": [
+   "填评选年份、奖项名称、统计口径",
+   "内置原创几何奖杯；下一镜需准备实际排行榜、表格或证据"
+  ],
+  "handoff": "奖杯先到，奖名可读后留足揭晓时间，下一镜直接给排名表。",
+  "minHold": 1.25,
+  "cues": [
+   {
+    "key": "trophy",
+    "at": 0.32,
+    "trigger": "在讲者宣布揭晓时，先入奖杯"
+   },
+   {
+    "key": "awardName",
+    "at": 1.05,
+    "trigger": "奖项名称说出来时，金色大字完全进入"
+   }
+  ],
+  "requiredSlots": [
+   "year",
+   "awardName",
+   "criteria"
+  ]
+ },
+ "no": 159,
+ "updatedAt": "2026-12-28T07:20:16.171Z"
+}

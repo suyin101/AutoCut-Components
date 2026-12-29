@@ -1,0 +1,412 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-高处那一块悄悄没了",
+ "name": "高处那一块悄悄没了",
+ "styled": false,
+ "duration": 5.6,
+ "when": "从高处不知不觉降下来：作业时间少了一截、陪伴时间没了一块",
+ "avoid": "两个数字必须真实；走势是示意，和真实曲线差很多时别用",
+ "note": "红色走势先铺开，最高处到最后之间用绿框框住少掉的那块，整张图轻轻侧过去，最后点一句",
+ "palette": {
+  "main": "#ff5f8e"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "ar",
+    "at": 0.3,
+    "trigger": "说这条走势"
+   },
+   {
+    "key": "v1",
+    "at": 1.5,
+    "trigger": "念高的数字"
+   },
+   {
+    "key": "v2",
+    "at": 2.1,
+    "trigger": "念低的数字"
+   },
+   {
+    "key": "w",
+    "at": 3.1,
+    "trigger": "说「就这么没了」"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "v1",
+   "v2",
+   "w"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，说原因"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "每天陪孩子的时间",
+   "max": 10
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Time Together",
+   "max": 30
+  },
+  {
+   "key": "v1",
+   "label": "高的数字",
+   "value": "90分钟",
+   "max": 4
+  },
+  {
+   "key": "v2",
+   "label": "低的数字",
+   "value": "40分钟",
+   "max": 4
+  },
+  {
+   "key": "w",
+   "label": "消失的说法",
+   "value": "神不知鬼不觉",
+   "max": 7
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5.6,
+   "props": {
+    "label": "标题",
+    "x": 70,
+    "y": 330,
+    "w": 800,
+    "h": 100,
+    "text": "{{title}}",
+    "size": 76,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#c9b0ff",
+     "#ff9ab8"
+    ],
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 2.45,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5.6,
+   "props": {
+    "label": "英文标题",
+    "x": 74,
+    "y": 426,
+    "w": 800,
+    "h": 40,
+    "text": "{{en}}",
+    "size": 26,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#a5a0ac",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 2.45,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ar",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5.6,
+   "props": {
+    "label": "红色走势",
+    "x": 70,
+    "y": 520,
+    "w": 940,
+    "h": 760,
+    "html": "<div style=\"position:absolute;left:0;right:0;top:100px;height:2px;background:rgba(255,255,255,.1)\"></div><div style=\"position:absolute;left:0;right:0;top:230px;height:2px;background:rgba(255,255,255,.1)\"></div><div style=\"position:absolute;left:0;right:0;top:360px;height:2px;background:rgba(255,255,255,.1)\"></div><div style=\"position:absolute;left:0;right:0;top:490px;height:2px;background:rgba(255,255,255,.1)\"></div><div style=\"position:absolute;left:0;right:0;top:620px;height:2px;background:rgba(255,255,255,.1)\"></div><div style=\"position:absolute;left:0;right:0;top:750px;height:2px;background:rgba(255,255,255,.1)\"></div><svg width=\"940\" height=\"760\" viewBox=\"0 0 940 760\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0.0 560.0L90.0 470.0L180.0 420.0L270.0 395.0L360.0 400.0L450.0 385.0L520.0 300.0L580.0 170.0L640.0 205.0L700.0 190.0L940.0 430.0L940.0 760L0.0 760Z\" fill=\"rgba(170,30,72,.62)\"/><path d=\"M0.0 560.0L90.0 470.0L180.0 420.0L270.0 395.0L360.0 400.0L450.0 385.0L520.0 300.0L580.0 170.0L640.0 205.0L700.0 190.0L940.0 430.0\" fill=\"none\" stroke=\"#ff5f8e\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 2.3,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "bx",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.6,
+   "props": {
+    "label": "消失的那一块",
+    "x": 760,
+    "y": 690,
+    "w": 250,
+    "h": 280,
+    "html": "<div style=\"position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(190,230,70,.5) 0 12px,rgba(150,200,40,.32) 12px 24px);border:4px dashed #e2ff7a;box-sizing:border-box;clip-path:none\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 0.7,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "v1",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 5.6,
+   "props": {
+    "label": "高的数字",
+    "x": 740,
+    "y": 600,
+    "w": 300,
+    "h": 84,
+    "text": "{{v1}}",
+    "size": 68,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ffd0dd"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 1.1,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "v2",
+   "type": "tx",
+   "t0": 2.1,
+   "t1": 5.6,
+   "props": {
+    "label": "低的数字",
+    "x": 740,
+    "y": 985,
+    "w": 300,
+    "h": 84,
+    "text": "{{v2}}",
+    "size": 68,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e2ff7a"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1700,
+    "at": 0.5,
+    "dur": 0.8,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 3,
+     "rz": 2,
+     "s": 1.04,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "w",
+   "type": "tx",
+   "t0": 3.1,
+   "t1": 5.6,
+   "props": {
+    "label": "消失的说法",
+    "x": 90,
+    "y": 1130,
+    "w": 840,
+    "h": 140,
+    "text": "{{w}}",
+    "size": 100,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e9ff9a",
+    "ls": 4
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:52:02.686Z",
+ "no": 334,
+ "updatedAt": "2026-12-29T03:52:02.711Z"
+}

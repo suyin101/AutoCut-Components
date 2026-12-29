@@ -1,0 +1,218 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:07.070Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "窄长酒红／深蓝金字栏，右栏出现时左栏转暗，随后恢复双栏。 原片 02:31–02:51。左右是狭长酒红与深蓝竖牌，金色竖字与下端人物插画区。右牌亮起时左牌一度压暗。",
+ "id": "复刻-绿芯-派系竖幅",
+ "name": "派系竖幅（两边各挂一条毛笔字竖幅） · 原片复刻",
+ "category": "对比",
+ "duration": 7,
+ "when": "讲两派 / 两方立场（「一边是华鹰派…一边是交易派」）：人物左右两边各挂下来一条竖幅，金色毛笔字写派名，底下放代表这派的插画；讲到哪派先挂哪条",
+ "avoid": "派名最多 3 个字，英文最多 10 个字符。插画（老鹰、握手的人…）放「覆盖素材」对准底部虚线框，放好后删掉「素材位置」。两条竖幅在人物两侧，人坐得偏就整组挪；要表达「否定某人」再叠一个 #19 打叉",
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边派名",
+   "value": "华鹰派",
+   "max": 3
+  },
+  {
+   "key": "ae",
+   "label": "左边英文",
+   "value": "\"Hawks\"",
+   "max": 10
+  },
+  {
+   "key": "b",
+   "label": "右边派名",
+   "value": "交易派",
+   "max": 3
+  },
+  {
+   "key": "be",
+   "label": "右边英文",
+   "value": "\"Dealers\"",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "ba",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "x": 60,
+    "y": 260,
+    "w": 250,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(90deg,#fff0 0 3px,#ffffff09 3px 4px),linear-gradient(#732336,#501b2c);border-radius:12px;border:2px solid #ad92625e;box-shadow:0 12px 34px #0007;\"></div>",
+    "fx": "left",
+    "label": "左竖幅（底部是插画位置）",
+    "fxd": 0.38
+   }
+  },
+  {
+   "id": "ae",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 7,
+   "props": {
+    "x": 60,
+    "y": 288,
+    "w": 250,
+    "h": 36,
+    "text": "{{ae}}",
+    "shadow": false,
+    "color": "#d6b46e",
+    "font": "bodoni",
+    "weight": 400,
+    "size": 24,
+    "ls": 2,
+    "fx": "fade",
+    "label": "左英文"
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 7,
+   "props": {
+    "x": 60,
+    "y": 330,
+    "w": 250,
+    "h": 520,
+    "text": "{{a}}",
+    "shadow": false,
+    "color": "#f3d58c",
+    "font": "brush",
+    "weight": 400,
+    "size": 150,
+    "vertical": true,
+    "metal": "gold",
+    "fx": "down",
+    "label": "左派名"
+   }
+  },
+  {
+   "id": "bb",
+   "type": "el",
+   "t0": 2,
+   "t1": 7,
+   "props": {
+    "x": 770,
+    "y": 260,
+    "w": 250,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(90deg,#fff0 0 3px,#ffffff09 3px 4px),linear-gradient(#21406d,#121c3e);border-radius:12px;border:2px solid #ad92625e;box-shadow:0 12px 34px #0007;\"></div>",
+    "fx": "right",
+    "label": "右竖幅（底部是插画位置）",
+    "fxd": 0.38
+   }
+  },
+  {
+   "id": "be",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 7,
+   "props": {
+    "x": 770,
+    "y": 288,
+    "w": 250,
+    "h": 36,
+    "text": "{{be}}",
+    "shadow": false,
+    "color": "#d6b46e",
+    "font": "bodoni",
+    "weight": 400,
+    "size": 24,
+    "ls": 2,
+    "fx": "fade",
+    "label": "右英文"
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2.3,
+   "t1": 7,
+   "props": {
+    "x": 770,
+    "y": 330,
+    "w": 250,
+    "h": 520,
+    "text": "{{b}}",
+    "shadow": false,
+    "color": "#f3d58c",
+    "font": "brush",
+    "weight": 400,
+    "size": 150,
+    "vertical": true,
+    "metal": "gold",
+    "fx": "down",
+    "label": "右派名"
+   }
+  },
+  {
+   "id": "inactive",
+   "type": "el",
+   "t0": 2.02,
+   "t1": 3.14,
+   "props": {
+    "label": "左牌暂时压暗",
+    "x": 60,
+    "y": 260,
+    "w": 250,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#101419a2;border-radius:12px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.004Z",
+ "originComponent": {
+  "id": "绿芯-派系竖幅",
+  "no": 81
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 140
+}

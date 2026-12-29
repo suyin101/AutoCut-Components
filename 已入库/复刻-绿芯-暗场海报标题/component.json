@@ -1,0 +1,203 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#1b1b1c",
+  "bg2": "#09090a",
+  "base": "#111112",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#76b900",
+  "shape2": "#c9a24a",
+  "shape3": "#2a2a2c",
+  "shape4": "#e0463c",
+  "panel": "linear-gradient(160deg,rgba(40,40,42,.94),rgba(16,16,17,.94))",
+  "panel2": "rgba(30,30,32,.9)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#5f9a12",
+  "chipB": "#c9a24a",
+  "highlight": "rgba(118,185,0,.45)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-08T02:10:53.870Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261207-英伟达，到底怎么回事？ #真财实学计划#零距离看.mp4"
+ },
+ "note": "照片保留可替换位置，大号铬银标题两拍落在遮暗照片上。 原片 00:36.5–00:38.5。人物照片有遮暗，大片金属风格主字先到，副题较小，沿用照片中部留白。",
+ "id": "复刻-绿芯-暗场海报标题",
+ "name": "暗场海报标题（金属双行大字 + 压暗照片） · 原片复刻",
+ "category": "开场钩子",
+ "duration": 4,
+ "when": "开场钩子之后亮出整期主题，或结尾点出结论（「英伟达 背后的斗争」「大而不能倒 Too Big To Fail」）：主角照片 / 国旗压暗铺底，金属质感两行大字像电影海报",
+ "avoid": "第一行最多 5 个字，第二行最多 6 个字（不要第二行就清空），英文最多 26 个字符。顶部免责小字讲股票、投资时建议留着，不需要就清空。照片 / 人物拼贴放「覆盖素材」铺满",
+ "slots": [
+  {
+   "key": "note",
+   "label": "顶部小字",
+   "value": "仅为公开信息整理，不构成投资建议",
+   "max": 20
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "The War Behind NVIDIA",
+   "max": 26
+  },
+  {
+   "key": "l1",
+   "label": "第一行",
+   "value": "英伟达",
+   "max": 5
+  },
+  {
+   "key": "l2",
+   "label": "第二行",
+   "value": "背后的斗争",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "poster",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "label": "素材位置 · 海报人物与背景照片",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#473942;border:2px dashed #dfe8f5aa;border-radius:0px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "shade",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#e4f1fc,#badcad);border:2px dashed #dfe8f5aa;border-radius:8px;\"><div style=\"position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 40%,rgba(0,0,0,.25),rgba(0,0,0,.7)),linear-gradient(180deg,rgba(0,0,0,.35),transparent 35%,transparent 70%,rgba(0,0,0,.6))\"></div><div  style=\"inset:auto;left:0px;top:0px;width:1080px;height:1920px;border-radius:0px\"></div></div>",
+    "fx": "fade",
+    "label": "素材位置 · 压暗（里面是素材位置）"
+   }
+  },
+  {
+   "id": "note",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 90,
+    "w": 1080,
+    "h": 40,
+    "text": "{{note}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.55)",
+    "font": "sans",
+    "weight": 400,
+    "size": 24,
+    "ls": 2,
+    "fx": "fade",
+    "label": "顶部小字"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 400,
+    "w": 1080,
+    "h": 44,
+    "text": "{{en}}",
+    "shadow": false,
+    "color": "rgba(225,228,234,.75)",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 30,
+    "fx": "fade",
+    "label": "英文"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 450,
+    "w": 1080,
+    "h": 220,
+    "text": "{{l1}}",
+    "shadow": false,
+    "color": "{{c.text}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 190,
+    "ls": 12,
+    "metal": "chrome",
+    "fx": "rise",
+    "label": "第一行",
+    "fxd": 0.43
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 4,
+   "props": {
+    "x": 0,
+    "y": 670,
+    "w": 1080,
+    "h": 140,
+    "text": "{{l2}}",
+    "shadow": false,
+    "color": "{{c.text}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 110,
+    "ls": 16,
+    "metal": "chrome",
+    "fx": "soft",
+    "label": "第二行",
+    "fxd": 0.43
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.048Z",
+ "originComponent": {
+  "id": "绿芯-暗场海报标题",
+  "no": 86
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 145
+}

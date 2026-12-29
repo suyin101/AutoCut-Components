@@ -1,0 +1,219 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "标题",
+ "css": "",
+ "id": "小Lin说-像素错位标题闪入资料",
+ "name": "像素错位标题闪入资料",
+ "duration": 4.5,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "从真人的个例跳转到报道或行业话题，标题只需极短一拍。",
+ "avoid": "带快速闪动的效果做一次即可，标题与资料要讲同一主题。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "note": "调用时按成片实际口播标锚点。glitch（念新概念时，黑底网点上红字左右错一拍后合拢）；document（口播开始援引例子或报道时，硬切证据图）。资料镜头继续原声，停留给观众认出处。",
+ "call": {
+  "materials": [
+   "一条非常短的主题语，下一镜的新闻或资料；标题使用原创像素底纹",
+   "新闻或资料页（documentFrame）从 document 到 组件结束，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "glitch",
+    "at": 0.75,
+    "trigger": "念新概念时，黑底网点上红字左右错一拍后合拢"
+   },
+   {
+    "key": "document",
+    "at": 2.97,
+    "trigger": "口播开始援引例子或报道时，硬切证据图"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "资料镜头继续原声，停留给观众认出处。",
+  "requiredSlots": [
+   "topic",
+   "outcome"
+  ]
+ },
+ "slots": [
+  {
+   "key": "topic",
+   "label": "主题",
+   "value": "主题",
+   "max": 5
+  },
+  {
+   "key": "outcome",
+   "label": "开始发酵",
+   "value": "开始发酵",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "dots",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 2.97,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "dots",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(circle,#5889f272 2px,transparent 4px),radial-gradient(at 52% 44%,#232a66,#090a15);background-size:33px 22px,100% 100%;\"></div>"
+   }
+  },
+  {
+   "id": "touch",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 2.97,
+   "props": {
+    "x": 100,
+    "y": 631,
+    "w": 880,
+    "h": 526,
+    "label": "touch",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 880 526\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 451L234 355l98-130 145-12 30 32-114 47-71 130L90 520Z\" fill=\"#7ea6c2\" fill-opacity=\".8\"/><path d=\"M880 8L693 83l-53 70-96 31-55-22 101-46 62-108Z\" fill=\"#b65b64\" fill-opacity=\".79\"/></svg>"
+   }
+  },
+  {
+   "id": "top0",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 1.04,
+   "props": {
+    "x": 135,
+    "y": 578,
+    "w": 760,
+    "h": 164,
+    "label": "top0",
+    "fx": "right",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{topic}}",
+    "size": 142,
+    "color": "#ef5369",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false,
+    "ls": 12
+   }
+  },
+  {
+   "id": "bottom0",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 1.04,
+   "props": {
+    "x": 158,
+    "y": 1098,
+    "w": 814,
+    "h": 165,
+    "label": "bottom0",
+    "fx": "left",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{outcome}}",
+    "size": 122,
+    "color": "#ef5369",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "top1",
+   "type": "tx",
+   "t0": 1.04,
+   "t1": 2.97,
+   "props": {
+    "x": 160,
+    "y": 578,
+    "w": 760,
+    "h": 164,
+    "label": "top1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{topic}}",
+    "size": 142,
+    "color": "#ea4548",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false,
+    "ls": 12
+   }
+  },
+  {
+   "id": "bottom1",
+   "type": "tx",
+   "t0": 1.04,
+   "t1": 2.97,
+   "props": {
+    "x": 133,
+    "y": 1098,
+    "w": 814,
+    "h": 165,
+    "label": "bottom1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{outcome}}",
+    "size": 122,
+    "color": "#ea4548",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "documentFrame",
+   "type": "el",
+   "t0": 2.97,
+   "t1": 4.5,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 新闻或资料页",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff22;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.259Z",
+ "no": 200,
+ "updatedAt": "2026-12-28T07:22:00.271Z"
+}

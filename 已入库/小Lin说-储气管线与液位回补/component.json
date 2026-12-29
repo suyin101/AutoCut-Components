@@ -1,0 +1,346 @@
+{
+ "id": "小Lin说-储气管线与液位回补",
+ "name": "储气管线与液位回补",
+ "kind": "scene",
+ "format": 1,
+ "category": "关系流程",
+ "duration": 7.1,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "when": "讲供给端沿管线进入储存设施，再比较短缺状态和回补状态。适合解释能源调度或库存补足。",
+ "avoid": "只有总量比较时用普通对比图。库存颜色和高度为示意，不表示实测量或具体时序。",
+ "palette": {
+  "main": "#e9ebed",
+  "accent": "#eadb9d",
+  "dark": "#232b35"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "note": "素材：需填写供给、需求、储存及各状态文字；内置原创配管和储气容器示意；如要讨论真实储气库，前后另配经过核对的实拍或资料。触发：pipeline（说到从供给通向需求时，在固定路线描出管线）、low（引出储气紧张或库存偏低，显示黄色低位）、refill（说到补库存或回补时，在同一液面添加第二颜色）。交接：两段状态仍在同一容器中，讲完因果再切回讲者或下一个数据。",
+ "call": {
+  "materials": [
+   "需填写供给、需求、储存及各状态文字",
+   "内置原创配管和储气容器示意；如要讨论真实储气库，前后另配经过核对的实拍或资料"
+  ],
+  "cues": [
+   {
+    "key": "pipeline",
+    "at": 0.61,
+    "trigger": "说到从供给通向需求时，在固定路线描出管线"
+   },
+   {
+    "key": "low",
+    "at": 2.04,
+    "trigger": "引出储气紧张或库存偏低，显示黄色低位"
+   },
+   {
+    "key": "refill",
+    "at": 4.2,
+    "trigger": "说到补库存或回补时，在同一液面添加第二颜色"
+   }
+  ],
+  "handoff": "两段状态仍在同一容器中，讲完因果再切回讲者或下一个数据。",
+  "minHold": 1.2,
+  "requiredSlots": [
+   "inlet",
+   "outlet",
+   "storage",
+   "low",
+   "refill",
+   "credit"
+  ]
+ },
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.1,
+   "props": {
+    "label": "全幅背景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#b19f7d14 0 1px,transparent 1px 33px),linear-gradient(140deg,#f4e8c3,#fff7e8 47%,#e1d6be);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "houses",
+   "type": "el",
+   "t0": 0.13,
+   "t1": 7.1,
+   "props": {
+    "label": "供给端、阀和用气端",
+    "x": 90,
+    "y": 435,
+    "w": 900,
+    "h": 285,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 875 280\" width=\"100%\" height=\"100%\"><path d=\"M10 188H862\" stroke=\"#aba293\" stroke-width=\"5\"/><path d=\"M17 126h174v56H17z\" fill=\"#b8ccd0\" stroke=\"#849ca3\" stroke-width=\"3\"/><path d=\"M30 126v-39h31v39m38 0v-68h26v68m37 0v-56h25v56\" fill=\"#b1c2c7\" stroke=\"#7f969e\" stroke-width=\"4\"/><path d=\"M690 144l71-61 66 61v42H690Z\" fill=\"#e6d0ac\" stroke=\"#a48261\" stroke-width=\"4\"/><path d=\"M676 146l84-72 81 72\" fill=\"none\" stroke=\"#bb8d65\" stroke-width=\"10\"/><path d=\"M742 186v-34h35v34\" fill=\"#caa986\"/><path d=\"M438 175v-52m-29 18h58m-49-16q17-22 38 0\" fill=\"none\" stroke=\"#6f8080\" stroke-width=\"6\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "pipe",
+   "type": "el",
+   "t0": 0.61,
+   "t1": 7.1,
+   "props": {
+    "label": "横向公共管线",
+    "x": 98,
+    "y": 589,
+    "w": 881,
+    "h": 135,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 881 135\" width=\"100%\" height=\"100%\"><path data-draw=\"0\" data-dur=\".64\" d=\"M12 31 L434 58 L859 84 M434 58V124\" fill=\"none\" stroke=\"#bc8261\" stroke-width=\"13\" stroke-linecap=\"round\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "drop",
+   "type": "el",
+   "t0": 0.86,
+   "t1": 7.1,
+   "props": {
+    "label": "储存容器外框",
+    "x": 354,
+    "y": 713,
+    "w": 363,
+    "h": 653,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 363 653\" width=\"100%\" height=\"100%\"><path d=\"M180 7c-38 26-135 181-161 277C-18 429 34 590 106 629q76 36 150 0c73-39 125-200 91-345C319 188 220 33 180 7Z\" fill=\"#faf4e4\" stroke=\"#7d867c\" stroke-width=\"5\"/><path d=\"M54 239q123 18 251 0M36 315q148 22 286 0M27 393q150 21 305 0M34 473q142 25 285 0\" stroke=\"#c5b8a0\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "lowFill",
+   "type": "el",
+   "t0": 2.04,
+   "t1": 7.1,
+   "props": {
+    "label": "首段金色低位",
+    "x": 381,
+    "y": 1172,
+    "w": 308,
+    "h": 169,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 169\" width=\"100%\" height=\"100%\"><path d=\"M3 3q148 14 301 0c-7 88-47 138-86 153q-63 21-129 0C50 141 9 90 3 3Z\" data-grow=\"0\" data-dur=\".43\" data-from=\"bottom\" fill=\"#dfa341\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "secondFill",
+   "type": "el",
+   "t0": 4.2,
+   "t1": 7.1,
+   "props": {
+    "label": "第二段淡红增量",
+    "x": 377,
+    "y": 1081,
+    "w": 316,
+    "h": 95,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 95\" width=\"100%\" height=\"100%\"><path d=\"M7 4q144 12 304 0v88q-159 12-308 0z\" data-grow=\"0\" data-dur=\".52\" data-from=\"bottom\" fill=\"#e5ab98\" opacity=\".89\"/></svg>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "inlet",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 7.1,
+   "props": {
+    "label": "供给端",
+    "x": 94,
+    "y": 405,
+    "w": 253,
+    "h": 68,
+    "text": "{{inlet}}",
+    "font": "sans",
+    "size": 44,
+    "color": "#5a665f",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "outlet",
+   "type": "tx",
+   "t0": 0.76,
+   "t1": 7.1,
+   "props": {
+    "label": "需求端",
+    "x": 724,
+    "y": 405,
+    "w": 253,
+    "h": 68,
+    "text": "{{outlet}}",
+    "font": "sans",
+    "size": 44,
+    "color": "#6f5d4c",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "storage",
+   "type": "tx",
+   "t0": 1.12,
+   "t1": 7.1,
+   "props": {
+    "label": "储存设施",
+    "x": 109,
+    "y": 946,
+    "w": 241,
+    "h": 104,
+    "text": "{{storage}}",
+    "font": "sans",
+    "size": 46,
+    "color": "#6f6756",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "low",
+   "type": "tx",
+   "t0": 2.28,
+   "t1": 7.1,
+   "props": {
+    "label": "首阶段",
+    "x": 719,
+    "y": 1189,
+    "w": 250,
+    "h": 89,
+    "text": "{{low}}",
+    "font": "sans",
+    "size": 43,
+    "color": "#885717",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "refill",
+   "type": "tx",
+   "t0": 4.45,
+   "t1": 7.1,
+   "props": {
+    "label": "补充状态",
+    "x": 710,
+    "y": 1027,
+    "w": 260,
+    "h": 90,
+    "text": "{{refill}}",
+    "font": "sans",
+    "size": 43,
+    "color": "#935345",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.38,
+   "t1": 7.1,
+   "props": {
+    "label": "图解说明",
+    "x": 85,
+    "y": 1445,
+    "w": 910,
+    "h": 89,
+    "text": "{{credit}}",
+    "font": "sans",
+    "size": 36,
+    "color": "#776a54",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false
+   }
+  }
+ ],
+ "slots": [
+  {
+   "key": "inlet",
+   "label": "供给端",
+   "value": "天然气供给",
+   "max": 7
+  },
+  {
+   "key": "outlet",
+   "label": "需求端",
+   "value": "用气需求",
+   "max": 7
+  },
+  {
+   "key": "storage",
+   "label": "储存设施",
+   "value": "地下储气库",
+   "max": 7
+  },
+  {
+   "key": "low",
+   "label": "首阶段",
+   "value": "库存偏低",
+   "max": 7
+  },
+  {
+   "key": "refill",
+   "label": "补充状态",
+   "value": "库存回补",
+   "max": 7
+  },
+  {
+   "key": "credit",
+   "label": "图解说明",
+   "value": "流程示意 · 颜色不代表实际容量",
+   "max": 22
+  }
+ ],
+ "no": 164,
+ "updatedAt": "2026-12-28T07:20:26.882Z"
+}

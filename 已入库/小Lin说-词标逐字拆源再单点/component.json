@@ -1,0 +1,332 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-词标逐字拆源再单点",
+ "name": "词标逐字拆源再单点",
+ "duration": 6.6,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "解释名称由哪几个词或机构组成，并从其中一个词转入背景。",
+ "avoid": "三段来源需可查；未确认的命名说法不使用。",
+ "note": "素材：词标短称、三段词源、要追讲的一段；可用圆形真人 pip (401,1046,278,278)，边长需一致。动作：one（念第一段词源时画出第一支线）；two（念第二段词源时补上第二支线）；three（念第三段词源时补齐结构）；spot（完整解释完后复提要追讲的第一段）。交接：保持高亮后切这一词源的实拍或历史档案。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "词标短称、三段词源、要追讲的一段；可用圆形真人 pip (401,1046,278,278)，边长需一致"
+  ],
+  "cues": [
+   {
+    "key": "one",
+    "at": 0.65,
+    "trigger": "念第一段词源时画出第一支线"
+   },
+   {
+    "key": "two",
+    "at": 1.37,
+    "trigger": "念第二段词源时补上第二支线"
+   },
+   {
+    "key": "three",
+    "at": 2.12,
+    "trigger": "念第三段词源时补齐结构"
+   },
+   {
+    "key": "spot",
+    "at": 4.33,
+    "trigger": "完整解释完后复提要追讲的第一段"
+   }
+  ],
+  "handoff": "保持高亮后切这一词源的实拍或历史档案。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "wordmark",
+   "root0",
+   "root1",
+   "root2"
+  ]
+ },
+ "slots": [
+  {
+   "key": "wordmark",
+   "label": "示例词标",
+   "value": "示例词标",
+   "max": 8
+  },
+  {
+   "key": "root0",
+   "label": "第一段来源",
+   "value": "第一段来源",
+   "max": 6
+  },
+  {
+   "key": "root1",
+   "label": "第二段来源",
+   "value": "第二段来源",
+   "max": 6
+  },
+  {
+   "key": "root2",
+   "label": "第三段来源",
+   "value": "第三段来源",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "paper",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "paper",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><mask id=\"paperWindow\"><rect x=\"96\" y=\"294\" width=\"888\" height=\"1265\" rx=\"33\" fill=\"white\"/><circle cx=\"540\" cy=\"1185\" r=\"139\" fill=\"black\"/></mask></defs><rect width=\"1080\" height=\"1920\" fill=\"#dee1ec\" mask=\"url(#paperWindow)\"/><rect x=\"99\" y=\"297\" width=\"882\" height=\"1259\" rx=\"32\" fill=\"none\" stroke=\"#a0aaca\" stroke-width=\"7\"/></svg>"
+   }
+  },
+  {
+   "id": "wordmark",
+   "type": "tx",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "wordmark",
+    "x": 158,
+    "y": 532,
+    "w": 764,
+    "h": 193,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{wordmark}}",
+    "size": 144,
+    "color": "#485271",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "leader0",
+   "type": "el",
+   "t0": 0.65,
+   "t1": 6.6,
+   "props": {
+    "label": "leader0",
+    "x": 232,
+    "y": 715,
+    "w": 93,
+    "h": 124,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 93 124\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.4\" d=\"M65 2V32L34 74V119\" fill=\"none\" stroke=\"#737b92\" stroke-width=\"4\"/></svg>"
+   }
+  },
+  {
+   "id": "root0",
+   "type": "tx",
+   "t0": 0.65,
+   "t1": 6.6,
+   "props": {
+    "label": "root0",
+    "x": 145,
+    "y": 846,
+    "w": 255,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{root0}}",
+    "size": 38,
+    "color": "#3c4662",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "leader1",
+   "type": "el",
+   "t0": 1.37,
+   "t1": 6.6,
+   "props": {
+    "label": "leader1",
+    "x": 497,
+    "y": 715,
+    "w": 93,
+    "h": 124,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 93 124\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.4\" d=\"M65 2V32L34 74V119\" fill=\"none\" stroke=\"#737b92\" stroke-width=\"4\"/></svg>"
+   }
+  },
+  {
+   "id": "root1",
+   "type": "tx",
+   "t0": 1.37,
+   "t1": 6.6,
+   "props": {
+    "label": "root1",
+    "x": 410,
+    "y": 846,
+    "w": 255,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{root1}}",
+    "size": 38,
+    "color": "#3c4662",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "leader2",
+   "type": "el",
+   "t0": 2.12,
+   "t1": 6.6,
+   "props": {
+    "label": "leader2",
+    "x": 762,
+    "y": 715,
+    "w": 93,
+    "h": 124,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 93 124\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.4\" d=\"M65 2V32L34 74V119\" fill=\"none\" stroke=\"#737b92\" stroke-width=\"4\"/></svg>"
+   }
+  },
+  {
+   "id": "root2",
+   "type": "tx",
+   "t0": 2.12,
+   "t1": 6.6,
+   "props": {
+    "label": "root2",
+    "x": 675,
+    "y": 846,
+    "w": 255,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{root2}}",
+    "size": 38,
+    "color": "#3c4662",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "dimmer",
+   "type": "el",
+   "t0": 4.33,
+   "t1": 6.6,
+   "props": {
+    "label": "dimmer",
+    "x": 103,
+    "y": 302,
+    "w": 874,
+    "h": 1249,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 874 1249\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#161a3699\" fill-rule=\"evenodd\" d=\"M0 0H874V1249H0Z M576 883a139 139 0 1 0-278 0a139 139 0 1 0 278 0Z\"/></svg>"
+   }
+  },
+  {
+   "id": "focusTab",
+   "type": "el",
+   "t0": 4.33,
+   "t1": 6.6,
+   "props": {
+    "label": "focusTab",
+    "x": 145,
+    "y": 844,
+    "w": 255,
+    "h": 80,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#ffefaa;border-radius:8px;\"></div>"
+   }
+  },
+  {
+   "id": "rootFocus",
+   "type": "tx",
+   "t0": 4.33,
+   "t1": 6.6,
+   "props": {
+    "label": "rootFocus",
+    "x": 145,
+    "y": 846,
+    "w": 255,
+    "h": 73,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{root0}}",
+    "size": 38,
+    "color": "#433619",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "host",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "素材位置 · 讲者",
+    "x": 401,
+    "y": 1046,
+    "w": 278,
+    "h": 278,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:139px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.743Z",
+ "no": 174,
+ "updatedAt": "2026-12-28T07:21:06.755Z"
+}

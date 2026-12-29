@@ -1,0 +1,289 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-二选一对立大字",
+ "name": "二选一对立大字",
+ "styled": false,
+ "duration": 4.4,
+ "when": "两条路只能选一条，或两方意见正好相反",
+ "avoid": "选项超过 2 个字不用；不是对立关系的用同题双卡",
+ "note": "整屏纸板，左青右蓝。原片下面是两个人对峙，这里换成两边各一个图标，图标要按内容换",
+ "palette": {
+  "main": "#6a74cc"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "两边各一个图标，按内容替换"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.15,
+    "trigger": "念到第一个选项"
+   },
+   {
+    "key": "b",
+    "at": 0.7,
+    "trigger": "念到第二个选项"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b"
+  ],
+  "minHold": 1.6,
+  "handoff": "说到选了哪个时切走"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边选项",
+   "value": "油车",
+   "max": 2
+  },
+  {
+   "key": "b",
+   "label": "右边选项",
+   "value": "电动",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "纸板底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#5d6592\"></div><div style=\"position:absolute;inset:0;opacity:.35;background:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 2px,transparent 2px 6px),repeating-linear-gradient(90deg,rgba(20,24,60,.2) 0 2px,transparent 2px 6px)\"></div><div style=\"position:absolute;left:42px;top:56px;right:42px;bottom:56px;border-radius:66px;background:#7f8fb8;box-shadow:0 14px 34px rgba(20,24,60,.5)\"></div><div style=\"position:absolute;left:60px;top:74px;right:60px;bottom:74px;border-radius:52px;background:radial-gradient(circle at 30% 20%,#e4e7e8,#d3d7d9 70%);box-shadow:inset 0 0 40px rgba(90,100,130,.22)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "左色圆",
+    "x": 60,
+    "y": 700,
+    "w": 440,
+    "h": 1000,
+    "html": "<div style=\"position:absolute;inset:0;overflow:hidden\"><div style=\"position:absolute;left:-470px;top:20px;width:900px;height:900px\"><div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 40%,#a4dcdf,#7cc9cc)\"></div></div></div>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "右色圆",
+    "x": 580,
+    "y": 700,
+    "w": 440,
+    "h": 1000,
+    "html": "<div style=\"position:absolute;inset:0;overflow:hidden\"><div style=\"position:absolute;left:10px;top:20px;width:900px;height:900px\"><div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 60% 40%,#b3baf0,#8d97de)\"></div></div></div>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "as",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 4.4,
+   "props": {
+    "label": "左边浅色错位边",
+    "x": 88,
+    "y": 389,
+    "w": 390,
+    "h": 210,
+    "text": "{{a}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "color": "#b9dedd",
+    "stroke": {
+     "color": "#b9dedd",
+     "width": 8
+    },
+    "ls": 4
+   }
+  },
+  {
+   "id": "bs",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 4.4,
+   "props": {
+    "label": "右边浅色错位边",
+    "x": 618,
+    "y": 389,
+    "w": 390,
+    "h": 210,
+    "text": "{{b}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "color": "#b6bce8",
+    "stroke": {
+     "color": "#b6bce8",
+     "width": 8
+    },
+    "ls": 4
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 4.4,
+   "props": {
+    "label": "左边选项",
+    "x": 80,
+    "y": 380,
+    "w": 390,
+    "h": 210,
+    "text": "{{a}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "grad": [
+     "#6cc0b6",
+     "#2f7f80"
+    ],
+    "ls": 4
+   }
+  },
+  {
+   "id": "or",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 4.4,
+   "props": {
+    "label": "中间 OR",
+    "x": 460,
+    "y": 425,
+    "w": 160,
+    "h": 120,
+    "text": "OR",
+    "size": 74,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#a9bfe6"
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 4.4,
+   "props": {
+    "label": "右边选项",
+    "x": 610,
+    "y": 380,
+    "w": 390,
+    "h": 210,
+    "text": "{{b}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "grad": [
+     "#6a74cc",
+     "#23265e"
+    ],
+    "ls": 4
+   }
+  },
+  {
+   "id": "i1",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 4.4,
+   "props": {
+    "label": "左边图标",
+    "x": 92,
+    "y": 900,
+    "w": 380,
+    "h": 480,
+    "html": "<svg width=\"380\" height=\"480\" viewBox=\"0 0 300 380\" fill=\"none\" stroke=\"#143f44\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"40\" y=\"40\" width=\"150\" height=\"290\" rx=\"16\" fill=\"#eef7f6\"/><rect x=\"66\" y=\"70\" width=\"98\" height=\"78\" rx=\"8\" fill=\"#58b5b4\"/><path d=\"M22 336H208\" /><path d=\"M190 180h22c16 0 22 10 22 26v66c0 34 44 34 44 0V132l-48-46\" /><path d=\"M248 104v40h30\"/><path d=\"M115 196c26 34 30 46 30 58a30 30 0 0 1-60 0c0-12 4-24 30-58z\" fill=\"#2f8d8c\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "i2",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 4.4,
+   "props": {
+    "label": "右边图标",
+    "x": 612,
+    "y": 900,
+    "w": 380,
+    "h": 480,
+    "html": "<svg width=\"380\" height=\"480\" viewBox=\"0 0 300 380\" fill=\"none\" stroke=\"#23265e\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"52\" y=\"70\" width=\"196\" height=\"270\" rx=\"26\" fill=\"#eef0fb\"/><rect x=\"112\" y=\"38\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#6872c4\"/><path d=\"M168 104L92 224h52l-14 88 80-124h-54z\" fill=\"#6872c4\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:17.004Z",
+ "no": 256,
+ "updatedAt": "2026-12-29T02:28:17.016Z"
+}

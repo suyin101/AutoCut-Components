@@ -1,0 +1,292 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "界面模拟",
+ "css": "",
+ "id": "小Lin说-操作结果定住再弹真人反应",
+ "name": "操作结果定住再弹真人反应",
+ "duration": 7.1,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "做软件演示或测试时先展示输入过程，答案能读后露出讲者反应。",
+ "avoid": "结果必须取自本次操作。读数未稳定时不能提前弹反应窗。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "note": "调用时按成片实际口播标锚点。input（说输入或提交操作时才起主屏录）；result（说出真实测试结果时切结果页，黄色条和数值落定）；reaction（结果停留一拍后，说出判断再弹右下真人窗）。保持结果可回看，再切下一次演示。",
+ "call": {
+  "materials": [
+   "软件操作、结果截图和一段短反应；醒目结果条文字与截图保持一致",
+   "输入过程（process）从 input 到 result，覆盖轨 fit:pip rect{ x:164,y:502,w:752,h:795 }，原声默认静音",
+   "结果录屏（screenResult）从 result 到 组件结束，覆盖轨 fit:pip rect{ x:164,y:502,w:752,h:795 }，原声默认静音",
+   "讲者反应（reactionWindow）从 reaction 到 组件结束，覆盖轨 fit:pip rect{ x:662,y:944,w:242,h:323 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "input",
+    "at": 0.46,
+    "trigger": "说输入或提交操作时才起主屏录"
+   },
+   {
+    "key": "result",
+    "at": 2.65,
+    "trigger": "说出真实测试结果时切结果页，黄色条和数值落定"
+   },
+   {
+    "key": "reaction",
+    "at": 4.92,
+    "trigger": "结果停留一拍后，说出判断再弹右下真人窗"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "保持结果可回看，再切下一次演示。",
+  "requiredSlots": [
+   "tag",
+   "result",
+   "score"
+  ]
+ },
+ "slots": [
+  {
+   "key": "tag",
+   "label": "演示结果",
+   "value": "演示结果",
+   "max": 9
+  },
+  {
+   "key": "result",
+   "label": "这一轮测到的结果",
+   "value": "这一轮测到的结果",
+   "max": 13
+  },
+  {
+   "key": "score",
+   "label": "98%",
+   "value": "98%",
+   "max": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "paper",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.1,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "paper",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#bddcec\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M164 502h752v795h-752Z\"/></svg>"
+   }
+  },
+  {
+   "id": "motif",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.1,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "motif",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(#31617b45 2px,transparent 3px);background-size:41px 38px;\"></div>"
+   }
+  },
+  {
+   "id": "process",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 2.65,
+   "props": {
+    "x": 164,
+    "y": 502,
+    "w": 752,
+    "h": 795,
+    "label": "素材位置 · 输入过程",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "screenResult",
+   "type": "el",
+   "t0": 2.65,
+   "t1": 7.1,
+   "props": {
+    "x": 164,
+    "y": 502,
+    "w": 752,
+    "h": 795,
+    "label": "素材位置 · 结果录屏",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "tagbase",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 7.1,
+   "props": {
+    "x": 314,
+    "y": 390,
+    "w": 452,
+    "h": 85,
+    "label": "tagbase",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#3c7c98;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "tag",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 7.1,
+   "props": {
+    "x": 326,
+    "y": 390,
+    "w": 428,
+    "h": 85,
+    "label": "tag",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{tag}}",
+    "size": 46,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "resultbase",
+   "type": "el",
+   "t0": 2.65,
+   "t1": 7.1,
+   "props": {
+    "x": 211,
+    "y": 749,
+    "w": 658,
+    "h": 105,
+    "label": "resultbase",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#e5e765;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "result",
+   "type": "tx",
+   "t0": 2.65,
+   "t1": 7.1,
+   "props": {
+    "x": 223,
+    "y": 749,
+    "w": 634,
+    "h": 105,
+    "label": "result",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{result}}",
+    "size": 46,
+    "color": "#27312a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "score",
+   "type": "tx",
+   "t0": 2.65,
+   "t1": 7.1,
+   "props": {
+    "x": 223,
+    "y": 886,
+    "w": 320,
+    "h": 128,
+    "label": "score",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{score}}",
+    "size": 94,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  },
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 4.92,
+   "t1": 7.1,
+   "props": {
+    "x": 164,
+    "y": 502,
+    "w": 752,
+    "h": 795,
+    "label": "dim",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#09182a54;\"></div>"
+   }
+  },
+  {
+   "id": "reactionWindow",
+   "type": "el",
+   "t0": 4.92,
+   "t1": 7.1,
+   "props": {
+    "x": 662,
+    "y": 944,
+    "w": 242,
+    "h": 323,
+    "label": "素材位置 · 讲者反应",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f4f5fc;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.163Z",
+ "no": 199,
+ "updatedAt": "2026-12-28T07:22:00.175Z"
+}

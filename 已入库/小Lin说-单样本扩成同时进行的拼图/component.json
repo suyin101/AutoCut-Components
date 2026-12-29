@@ -1,0 +1,215 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-单样本扩成同时进行的拼图",
+ "name": "单样本扩成同时进行的拼图",
+ "duration": 7.4,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "先让观众理解一次动作，再用多画面同时出现表达任务数量或样本多样性。",
+ "avoid": "小格只表达类别和规模，重要细节先在大画幅给足阅读。不同格子不能当作同一时刻的事实记录。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_机器人公司_20261225"
+ },
+ "note": "调用时按成片实际口播标锚点。single（讲第一个可理解的任务时让单样本占主区）；mosaic（说还有大量类似样本时单片变成四格同时运行）；caption（点明训练量或覆盖面，再补一句简短总结）。保持大格变小的对应位置，回讲者解释意义。",
+ "call": {
+  "materials": [
+   "一段看得清楚的代表操作和四段各不相同的授权样本。小窗可并置播放，轨道分别设置静音",
+   "代表操作（exampleFull）从 single 到 mosaic，覆盖轨 fit:pip rect{ x:100,y:524,w:880,h:768 }，原声默认静音",
+   "同一代表操作缩成左上格（sample0）从 mosaic 到 组件结束，覆盖轨 fit:pip rect{ x:100,y:524,w:428,h:367 }，原声默认静音",
+   "新增样本 1（sample1）从 mosaic 到 组件结束，覆盖轨 fit:pip rect{ x:552,y:524,w:428,h:367 }，原声默认静音",
+   "新增样本 2（sample2）从 mosaic 到 组件结束，覆盖轨 fit:pip rect{ x:100,y:915,w:428,h:367 }，原声默认静音",
+   "新增样本 3（sample3）从 mosaic 到 组件结束，覆盖轨 fit:pip rect{ x:552,y:915,w:428,h:367 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "single",
+    "at": 0.53,
+    "trigger": "讲第一个可理解的任务时让单样本占主区"
+   },
+   {
+    "key": "mosaic",
+    "at": 3.12,
+    "trigger": "说还有大量类似样本时单片变成四格同时运行"
+   },
+   {
+    "key": "caption",
+    "at": 5.47,
+    "trigger": "点明训练量或覆盖面，再补一句简短总结"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "保持大格变小的对应位置，回讲者解释意义。",
+  "requiredSlots": [
+   "annotation"
+  ]
+ },
+ "slots": [
+  {
+   "key": "annotation",
+   "label": "一组不同的任务样本",
+   "value": "一组不同的任务样本",
+   "max": 14
+  }
+ ],
+ "parts": [
+  {
+   "id": "darkMain",
+   "type": "el",
+   "t0": 0.53,
+   "t1": 3.12,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "darkMain",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#151823\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M100 524h880v768h-880Z\"/></svg>"
+   }
+  },
+  {
+   "id": "exampleFull",
+   "type": "el",
+   "t0": 0.53,
+   "t1": 3.12,
+   "props": {
+    "x": 100,
+    "y": 524,
+    "w": 880,
+    "h": 768,
+    "label": "素材位置 · 代表操作",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "darkGrid",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 7.4,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "darkGrid",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#141823\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M100 524h428v367h-428Z M552 524h428v367h-428Z M100 915h428v367h-428Z M552 915h428v367h-428Z\"/></svg>"
+   }
+  },
+  {
+   "id": "sample0",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 7.4,
+   "props": {
+    "x": 100,
+    "y": 524,
+    "w": 428,
+    "h": 367,
+    "label": "素材位置 · 同一代表操作缩成左上格",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "sample1",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 7.4,
+   "props": {
+    "x": 552,
+    "y": 524,
+    "w": 428,
+    "h": 367,
+    "label": "素材位置 · 新增样本 1",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "sample2",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 7.4,
+   "props": {
+    "x": 100,
+    "y": 915,
+    "w": 428,
+    "h": 367,
+    "label": "素材位置 · 新增样本 2",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "sample3",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 7.4,
+   "props": {
+    "x": 552,
+    "y": 915,
+    "w": 428,
+    "h": 367,
+    "label": "素材位置 · 新增样本 3",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "annotation",
+   "type": "tx",
+   "t0": 5.47,
+   "t1": 7.4,
+   "props": {
+    "x": 112,
+    "y": 1305,
+    "w": 856,
+    "h": 111,
+    "label": "annotation",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{annotation}}",
+    "size": 61,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.385Z",
+ "no": 212,
+ "updatedAt": "2026-12-28T07:22:01.397Z"
+}

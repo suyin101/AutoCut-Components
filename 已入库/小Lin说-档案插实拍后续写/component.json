@@ -1,0 +1,699 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-档案插实拍后续写",
+ "name": "档案插实拍后续写",
+ "duration": 8.4,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "解释逐项收费或流程进展，中间要插入使用场景，回来继续补同一张档案。",
+ "avoid": "每次回来的前后条目要一致，示例金额只作演示。",
+ "note": "素材：档案标题、已有条目和后补条目、对应现场视频；从 cut 到 back 放中央横向现场素材 (100,590,880,560)，静音。动作：initial（说已有的三项或三条记录，先把存量档案铺好）；cut（举例说明现场动作或为什么发生费用，切横向实拍）；back（说回账单或流程，恢复原来三条）；add（念新增条目，填入原面板的空位）。交接：新增条目停留可读后回讲者。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "档案标题、已有条目和后补条目、对应现场视频；从 cut 到 back 放中央横向现场素材 (100,590,880,560)，静音"
+  ],
+  "cues": [
+   {
+    "key": "initial",
+    "at": 0.42,
+    "trigger": "说已有的三项或三条记录，先把存量档案铺好"
+   },
+   {
+    "key": "cut",
+    "at": 2.2,
+    "trigger": "举例说明现场动作或为什么发生费用，切横向实拍"
+   },
+   {
+    "key": "back",
+    "at": 5,
+    "trigger": "说回账单或流程，恢复原来三条"
+   },
+   {
+    "key": "add",
+    "at": 6.19,
+    "trigger": "念新增条目，填入原面板的空位"
+   }
+  ],
+  "handoff": "新增条目停留可读后回讲者。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "archive",
+   "rowName0",
+   "cost0",
+   "rowName1",
+   "cost1",
+   "rowName2",
+   "cost2",
+   "rowName3",
+   "cost3"
+  ]
+ },
+ "slots": [
+  {
+   "key": "archive",
+   "label": "活动项目档案",
+   "value": "活动项目档案",
+   "max": 6
+  },
+  {
+   "key": "rowName0",
+   "label": "已记录项目一",
+   "value": "已记录项目一",
+   "max": 6
+  },
+  {
+   "key": "cost0",
+   "label": "¥120",
+   "value": "¥120",
+   "max": 6
+  },
+  {
+   "key": "rowName1",
+   "label": "已记录项目二",
+   "value": "已记录项目二",
+   "max": 6
+  },
+  {
+   "key": "cost1",
+   "label": "¥80",
+   "value": "¥80",
+   "max": 6
+  },
+  {
+   "key": "rowName2",
+   "label": "已记录项目三",
+   "value": "已记录项目三",
+   "max": 6
+  },
+  {
+   "key": "cost2",
+   "label": "¥100",
+   "value": "¥100",
+   "max": 6
+  },
+  {
+   "key": "rowName3",
+   "label": "现场新增一项",
+   "value": "现场新增一项",
+   "max": 6
+  },
+  {
+   "key": "cost3",
+   "label": "¥200",
+   "value": "¥200",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "sheet0",
+   "type": "el",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "sheet0",
+    "x": 91,
+    "y": 332,
+    "w": 898,
+    "h": 1190,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#e4cda5,#e4cda5 18px,#dbc19c 19px);border:11px double #96785c;border-radius:9px;\"></div>"
+   }
+  },
+  {
+   "id": "archive0",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "archive0",
+    "x": 133,
+    "y": 407,
+    "w": 815,
+    "h": 108,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{archive}}",
+    "size": 75,
+    "color": "#523e31",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row00",
+   "type": "el",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "row00",
+    "x": 155,
+    "y": 635,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#673b37;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords00",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "rowWords00",
+    "x": 169,
+    "y": 658,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName0}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price00",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "price00",
+    "x": 167,
+    "y": 732,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost0}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row01",
+   "type": "el",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "row01",
+    "x": 548,
+    "y": 635,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#524336;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords01",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "rowWords01",
+    "x": 562,
+    "y": 658,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName1}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price01",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "price01",
+    "x": 560,
+    "y": 732,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost1}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row02",
+   "type": "el",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "row02",
+    "x": 155,
+    "y": 895,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#3d5141;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords02",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "rowWords02",
+    "x": 169,
+    "y": 918,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName2}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price02",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 2.2,
+   "props": {
+    "label": "price02",
+    "x": 167,
+    "y": 992,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost2}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "cutMask",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 5,
+   "props": {
+    "label": "cutMask",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#0e0d10\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M100 590H980V1150H100Z\"/></svg>"
+   }
+  },
+  {
+   "id": "live",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 5,
+   "props": {
+    "label": "素材位置 · 现场画面",
+    "x": 100,
+    "y": 590,
+    "w": 880,
+    "h": 560,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "sheet1",
+   "type": "el",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "sheet1",
+    "x": 91,
+    "y": 332,
+    "w": 898,
+    "h": 1190,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#e4cda5,#e4cda5 18px,#dbc19c 19px);border:11px double #96785c;border-radius:9px;\"></div>"
+   }
+  },
+  {
+   "id": "archive1",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "archive1",
+    "x": 133,
+    "y": 407,
+    "w": 815,
+    "h": 108,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{archive}}",
+    "size": 75,
+    "color": "#523e31",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row10",
+   "type": "el",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "row10",
+    "x": 155,
+    "y": 635,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#673b37;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords10",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "rowWords10",
+    "x": 169,
+    "y": 658,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName0}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price10",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "price10",
+    "x": 167,
+    "y": 732,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost0}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row11",
+   "type": "el",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "row11",
+    "x": 548,
+    "y": 635,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#524336;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords11",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "rowWords11",
+    "x": 562,
+    "y": 658,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName1}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price11",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "price11",
+    "x": 560,
+    "y": 732,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost1}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row12",
+   "type": "el",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "row12",
+    "x": 155,
+    "y": 895,
+    "w": 380,
+    "h": 207,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#3d5141;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords12",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "rowWords12",
+    "x": 169,
+    "y": 918,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName2}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price12",
+   "type": "tx",
+   "t0": 5,
+   "t1": 8.4,
+   "props": {
+    "label": "price12",
+    "x": 167,
+    "y": 992,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost2}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "row13",
+   "type": "el",
+   "t0": 6.19,
+   "t1": 8.4,
+   "props": {
+    "label": "row13",
+    "x": 548,
+    "y": 895,
+    "w": 380,
+    "h": 207,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f9e8b9;border-radius:8px;background:#5a6340;\"></div>"
+   }
+  },
+  {
+   "id": "rowWords13",
+   "type": "tx",
+   "t0": 6.19,
+   "t1": 8.4,
+   "props": {
+    "label": "rowWords13",
+    "x": 562,
+    "y": 918,
+    "w": 352,
+    "h": 76,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{rowName3}}",
+    "size": 42,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "price13",
+   "type": "tx",
+   "t0": 6.19,
+   "t1": 8.4,
+   "props": {
+    "label": "price13",
+    "x": 560,
+    "y": 992,
+    "w": 356,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{cost3}}",
+    "size": 58,
+    "color": "#f4df80",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:07.096Z",
+ "no": 178,
+ "updatedAt": "2026-12-28T07:21:07.107Z"
+}

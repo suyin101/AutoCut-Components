@@ -1,0 +1,394 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-手机藏肩后接价格与销量",
+ "name": "手机藏肩后接价格与销量",
+ "duration": 7.5,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "介绍应用收费并接一句销量或用户选择，用讲者两肩分开证据和结论。",
+ "avoid": "金额、销量和统计周期要有出处；避免摄像机前后移动使左肩挡住手机。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "note": "调用时按成片实际口播标锚点。phone（念到应用名称时，把手机屏幕放到左肩外）；price（报价格时在屏幕上叠浅绿收费条）；sales（报实际销量或数量时，右肩外砸大数字）；apps（转到还有其他应用或规模时，数字换成图标组）。遮盖内容一起收起，回讲者。",
+ "call": {
+  "materials": [
+   "讲者中景、实际应用截图、收费项目与价格、同口径销量；右侧图标阵列采用示意",
+   "应用截图（device）从 phone 到 组件结束，覆盖轨 fit:pip rect{ x:95,y:454,w:350,h:624 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "phone",
+    "at": 0.7,
+    "trigger": "念到应用名称时，把手机屏幕放到左肩外"
+   },
+   {
+    "key": "price",
+    "at": 2.25,
+    "trigger": "报价格时在屏幕上叠浅绿收费条"
+   },
+   {
+    "key": "sales",
+    "at": 4.25,
+    "trigger": "报实际销量或数量时，右肩外砸大数字"
+   },
+   {
+    "key": "apps",
+    "at": 5.85,
+    "trigger": "转到还有其他应用或规模时，数字换成图标组"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "遮盖内容一起收起，回讲者。",
+  "requiredSlots": [
+   "price",
+   "quantity",
+   "caption",
+   "appsLabel"
+  ]
+ },
+ "slots": [
+  {
+   "key": "price",
+   "label": "每月 ¥10",
+   "value": "每月 ¥10",
+   "max": 6
+  },
+  {
+   "key": "quantity",
+   "label": "9万",
+   "value": "9万",
+   "max": 2
+  },
+  {
+   "key": "caption",
+   "label": "示例销量",
+   "value": "示例销量",
+   "max": 6
+  },
+  {
+   "key": "appsLabel",
+   "label": "同类应用",
+   "value": "同类应用",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "device",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 7.5,
+   "props": {
+    "x": 95,
+    "y": 454,
+    "w": 350,
+    "h": 624,
+    "label": "素材位置 · 应用截图",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:6px solid #fff5;border-radius:31px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "camera",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 7.5,
+   "props": {
+    "x": 221,
+    "y": 467,
+    "w": 98,
+    "h": 24,
+    "label": "camera",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#23242b;border-radius:21px;\"></div>"
+   }
+  },
+  {
+   "id": "pricebase",
+   "type": "el",
+   "t0": 2.25,
+   "t1": 7.5,
+   "props": {
+    "x": 107,
+    "y": 663,
+    "w": 323,
+    "h": 118,
+    "label": "pricebase",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#cfe4c8;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "price",
+   "type": "tx",
+   "t0": 2.25,
+   "t1": 7.5,
+   "props": {
+    "x": 119,
+    "y": 663,
+    "w": 299,
+    "h": 118,
+    "label": "price",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{price}}",
+    "size": 53,
+    "color": "#1b3e34",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "quantity",
+   "type": "tx",
+   "t0": 4.25,
+   "t1": 5.85,
+   "props": {
+    "x": 684,
+    "y": 479,
+    "w": 288,
+    "h": 176,
+    "label": "quantity",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{quantity}}",
+    "size": 126,
+    "color": "#fff58e",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  },
+  {
+   "id": "caption",
+   "type": "tx",
+   "t0": 4.25,
+   "t1": 5.85,
+   "props": {
+    "x": 680,
+    "y": 642,
+    "w": 301,
+    "h": 80,
+    "label": "caption",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{caption}}",
+    "size": 44,
+    "color": "#ffefa0",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  },
+  {
+   "id": "app0",
+   "type": "el",
+   "t0": 5.85,
+   "t1": 7.5,
+   "props": {
+    "x": 735,
+    "y": 517,
+    "w": 65,
+    "h": 65,
+    "label": "app0",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#81c4ed;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app1",
+   "type": "el",
+   "t0": 5.915,
+   "t1": 7.5,
+   "props": {
+    "x": 814,
+    "y": 517,
+    "w": 65,
+    "h": 65,
+    "label": "app1",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e58fac;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app2",
+   "type": "el",
+   "t0": 5.9799999999999995,
+   "t1": 7.5,
+   "props": {
+    "x": 893,
+    "y": 517,
+    "w": 65,
+    "h": 65,
+    "label": "app2",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#bbaeec;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app3",
+   "type": "el",
+   "t0": 6.045,
+   "t1": 7.5,
+   "props": {
+    "x": 735,
+    "y": 602,
+    "w": 65,
+    "h": 65,
+    "label": "app3",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e1bd62;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app4",
+   "type": "el",
+   "t0": 6.109999999999999,
+   "t1": 7.5,
+   "props": {
+    "x": 814,
+    "y": 602,
+    "w": 65,
+    "h": 65,
+    "label": "app4",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#66c4bc;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app5",
+   "type": "el",
+   "t0": 6.175,
+   "t1": 7.5,
+   "props": {
+    "x": 893,
+    "y": 602,
+    "w": 65,
+    "h": 65,
+    "label": "app5",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#6f97ea;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app6",
+   "type": "el",
+   "t0": 6.239999999999999,
+   "t1": 7.5,
+   "props": {
+    "x": 735,
+    "y": 687,
+    "w": 65,
+    "h": 65,
+    "label": "app6",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#98b872;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app7",
+   "type": "el",
+   "t0": 6.305,
+   "t1": 7.5,
+   "props": {
+    "x": 814,
+    "y": 687,
+    "w": 65,
+    "h": 65,
+    "label": "app7",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e5a47e;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "app8",
+   "type": "el",
+   "t0": 6.369999999999999,
+   "t1": 7.5,
+   "props": {
+    "x": 893,
+    "y": 687,
+    "w": 65,
+    "h": 65,
+    "label": "app8",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#b4c5ed;border:3px solid #fff9;border-radius:13px;\"></div>"
+   }
+  },
+  {
+   "id": "appsLabel",
+   "type": "tx",
+   "t0": 5.85,
+   "t1": 7.5,
+   "props": {
+    "x": 681,
+    "y": 800,
+    "w": 289,
+    "h": 74,
+    "label": "appsLabel",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{appsLabel}}",
+    "size": 45,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.447Z",
+ "no": 202,
+ "updatedAt": "2026-12-28T07:22:00.459Z"
+}

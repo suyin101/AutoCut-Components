@@ -1,0 +1,238 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-两段训练卡汇入同一模型",
+ "name": "两段训练卡汇入同一模型",
+ "duration": 7.4,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "解释前后两个阶段怎样作用在同一个对象上，适合流程与生产链。",
+ "avoid": "两块卡作用到同一个目标，不能拿来表示两家互相独立的方案。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_机器人公司_20261225"
+ },
+ "note": "调用时按成片实际口播标锚点。earlier（说第一段如何准备基础，在左边先立青色卡）；later（说第二段如何继续处理，紫色卡在旁边补上）；merge（说作用在同一个目标时，让两段经同一路线进入右侧线框）。目标落定后切具体结果或实拍。",
+ "call": {
+  "materials": [
+   "先后两个短标签、共用输出或目标名称；课件模型可换示意内容"
+  ],
+  "cues": [
+   {
+    "key": "earlier",
+    "at": 0.54,
+    "trigger": "说第一段如何准备基础，在左边先立青色卡"
+   },
+   {
+    "key": "later",
+    "at": 1.78,
+    "trigger": "说第二段如何继续处理，紫色卡在旁边补上"
+   },
+   {
+    "key": "merge",
+    "at": 3.42,
+    "trigger": "说作用在同一个目标时，让两段经同一路线进入右侧线框"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "目标落定后切具体结果或实拍。",
+  "requiredSlots": [
+   "stageA",
+   "stageB",
+   "modelLabel"
+  ]
+ },
+ "slots": [
+  {
+   "key": "stageA",
+   "label": "第一阶段",
+   "value": "第一阶段",
+   "max": 4
+  },
+  {
+   "key": "stageB",
+   "label": "第二阶段",
+   "value": "第二阶段",
+   "max": 4
+  },
+  {
+   "key": "modelLabel",
+   "label": "同一个模型",
+   "value": "同一个模型",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "background",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.4,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "background",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#fff,#f2f5f6);\"></div>"
+   }
+  },
+  {
+   "id": "stageAbase",
+   "type": "el",
+   "t0": 0.54,
+   "t1": 7.4,
+   "props": {
+    "x": 110,
+    "y": 744,
+    "w": 217,
+    "h": 154,
+    "label": "stageAbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#2d7b80;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "stageA",
+   "type": "tx",
+   "t0": 0.54,
+   "t1": 7.4,
+   "props": {
+    "x": 122,
+    "y": 744,
+    "w": 193,
+    "h": 154,
+    "label": "stageA",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{stageA}}",
+    "size": 42,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "stageBbase",
+   "type": "el",
+   "t0": 1.78,
+   "t1": 7.4,
+   "props": {
+    "x": 343,
+    "y": 744,
+    "w": 217,
+    "h": 154,
+    "label": "stageBbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#584579;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "stageB",
+   "type": "tx",
+   "t0": 1.78,
+   "t1": 7.4,
+   "props": {
+    "x": 355,
+    "y": 744,
+    "w": 193,
+    "h": 154,
+    "label": "stageB",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{stageB}}",
+    "size": 42,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "connector",
+   "type": "el",
+   "t0": 3.42,
+   "t1": 7.4,
+   "props": {
+    "x": 559,
+    "y": 785,
+    "w": 128,
+    "h": 69,
+    "label": "connector",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 128 69\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M4 33H123M97 12l26 21-26 21\" fill=\"none\" stroke=\"#74869f\" stroke-width=\"6\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "model",
+   "type": "el",
+   "t0": 3.42,
+   "t1": 7.4,
+   "props": {
+    "x": 672,
+    "y": 601,
+    "w": 310,
+    "h": 435,
+    "label": "model",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 310 435\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M148 9L301 399 12 346Z\" fill=\"#bdc4d140\" stroke=\"#9da8b5\" stroke-width=\"6\"/><path d=\"M148 9L137 280 12 346 301 399 137 280Z\" fill=\"none\" stroke=\"#9da8b5\" stroke-width=\"5\"/><path d=\"M107 135l96 21m-132 68 165 42m-193 35 230 66\" stroke=\"#b3bbc9\" stroke-width=\"3\" stroke-dasharray=\"6 8\"/></svg>"
+   }
+  },
+  {
+   "id": "modelLabel",
+   "type": "tx",
+   "t0": 3.42,
+   "t1": 7.4,
+   "props": {
+    "x": 645,
+    "y": 1071,
+    "w": 345,
+    "h": 86,
+    "label": "modelLabel",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{modelLabel}}",
+    "size": 50,
+    "color": "#425167",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.478Z",
+ "no": 213,
+ "updatedAt": "2026-12-28T07:22:01.491Z"
+}

@@ -1,0 +1,517 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-几家一起凑出一笔钱",
+ "name": "几家一起凑出一笔钱",
+ "styled": false,
+ "duration": 6,
+ "when": "一大笔钱（一件大事）是谁牵头、谁出力凑起来的",
+ "avoid": "正好一个牵头加三个帮手；名字最多 4 个字",
+ "note": "上面先报总数，左边是牵头的人，右边三块暗圆牌，念到谁谁变绿",
+ "palette": {
+  "main": "#8fd650"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "num",
+    "at": 0.4,
+    "trigger": "念总数"
+   },
+   {
+    "key": "lead",
+    "at": 0.9,
+    "trigger": "说谁牵头"
+   },
+   {
+    "key": "g1",
+    "at": 1.8,
+    "trigger": "念第一家"
+   },
+   {
+    "key": "g2",
+    "at": 2.7,
+    "trigger": "念第二家"
+   },
+   {
+    "key": "g3",
+    "at": 3.6,
+    "trigger": "念第三家"
+   }
+  ],
+  "requiredSlots": [
+   "num",
+   "unit",
+   "lead",
+   "ll",
+   "w1",
+   "s1",
+   "w2",
+   "s2",
+   "w3",
+   "s3"
+  ],
+  "minHold": 1.4,
+  "handoff": "三家都亮后切走"
+ },
+ "slots": [
+  {
+   "key": "cur",
+   "label": "钱的符号",
+   "value": "$",
+   "max": 1
+  },
+  {
+   "key": "num",
+   "label": "总数",
+   "value": "400",
+   "max": 4
+  },
+  {
+   "key": "unit",
+   "label": "单位",
+   "value": "亿",
+   "max": 1
+  },
+  {
+   "key": "lead",
+   "label": "牵头的人",
+   "value": "老爹",
+   "max": 4
+  },
+  {
+   "key": "ll",
+   "label": "牵头说明",
+   "value": "担保人",
+   "max": 6
+  },
+  {
+   "key": "w1",
+   "label": "第1家名字",
+   "value": "第一位",
+   "max": 4
+  },
+  {
+   "key": "s1",
+   "label": "第1家小字",
+   "value": "主权基金",
+   "max": 6
+  },
+  {
+   "key": "w2",
+   "label": "第2家名字",
+   "value": "第二位",
+   "max": 4
+  },
+  {
+   "key": "s2",
+   "label": "第2家小字",
+   "value": "投资公司",
+   "max": 6
+  },
+  {
+   "key": "w3",
+   "label": "第3家名字",
+   "value": "第三位",
+   "max": 4
+  },
+  {
+   "key": "s3",
+   "label": "第3家小字",
+   "value": "公共基金",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6,
+   "props": {
+    "label": "深红竖板",
+    "x": 90,
+    "y": 270,
+    "w": 900,
+    "h": 1100,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:linear-gradient(180deg,#3a0f14,#6b161f 55%,#2a0a0e);box-shadow:inset 0 0 0 2px rgba(240,190,170,.3),0 26px 60px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;left:300px;top:330px;height:700px;border-left:4px dotted rgba(240,200,180,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "num",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 6,
+   "props": {
+    "label": "总数",
+    "x": 130,
+    "y": 310,
+    "w": 820,
+    "h": 230,
+    "text": "{{cur}}{{num}}{{unit}}",
+    "size": 190,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.35,
+    "grad": [
+     "#fff6c0",
+     "#e6d06a"
+    ],
+    "attach": "p"
+   }
+  },
+  {
+   "id": "m",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "牵头的人圆牌",
+    "x": 125,
+    "y": 800,
+    "w": 250,
+    "h": 250,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#8a3fb0,#3a1256);box-shadow:inset 0 0 0 4px rgba(236,210,250,.7),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(236,210,250,.7);opacity:.6\"></div><svg width=\"250\" height=\"250\" viewBox=\"0 0 250 250\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"125\" cy=\"88\" r=\"34\" fill=\"#e9d6f4\" fill-opacity=\".85\"/><path d=\"M62 168c4-44 28-62 63-62s59 18 63 62z\" fill=\"#e9d6f4\" fill-opacity=\".85\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "lead",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "牵头的人",
+    "x": 115,
+    "y": 966,
+    "w": 270,
+    "h": 70,
+    "text": "{{lead}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff3ff",
+    "attach": "m"
+   }
+  },
+  {
+   "id": "ll",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "牵头说明",
+    "x": 115,
+    "y": 1060,
+    "w": 270,
+    "h": 50,
+    "text": "{{ll}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#e3b7a9"
+   }
+  },
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "第1家（暗）",
+    "x": 640,
+    "y": 590,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#3c3f3c,#1a1c1b);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 6,
+   "props": {
+    "label": "第1家（亮绿）",
+    "x": 640,
+    "y": 590,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#8fd650,#2f7a26);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "s1",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "第1家小字",
+    "x": 660,
+    "y": 652,
+    "w": 230,
+    "h": 40,
+    "text": "{{s1}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e3edd0"
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 6,
+   "props": {
+    "label": "第1家名字",
+    "x": 650,
+    "y": 696,
+    "w": 250,
+    "h": 90,
+    "text": "{{w1}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbfff0"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 1,
+   "t1": 6,
+   "props": {
+    "label": "第2家（暗）",
+    "x": 430,
+    "y": 850,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#3c3f3c,#1a1c1b);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 2.7,
+   "t1": 6,
+   "props": {
+    "label": "第2家（亮绿）",
+    "x": 430,
+    "y": 850,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#8fd650,#2f7a26);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "s2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 6,
+   "props": {
+    "label": "第2家小字",
+    "x": 450,
+    "y": 912,
+    "w": 230,
+    "h": 40,
+    "text": "{{s2}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e3edd0"
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 6,
+   "props": {
+    "label": "第2家名字",
+    "x": 440,
+    "y": 956,
+    "w": 250,
+    "h": 90,
+    "text": "{{w2}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbfff0"
+   }
+  },
+  {
+   "id": "d3",
+   "type": "el",
+   "t0": 1.1,
+   "t1": 6,
+   "props": {
+    "label": "第3家（暗）",
+    "x": 690,
+    "y": 990,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#3c3f3c,#1a1c1b);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 3.6,
+   "t1": 6,
+   "props": {
+    "label": "第3家（亮绿）",
+    "x": 690,
+    "y": 990,
+    "w": 270,
+    "h": 270,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#8fd650,#2f7a26);box-shadow:inset 0 0 0 4px rgba(230,245,190,.6),0 18px 38px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(230,245,190,.6);opacity:.6\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "s3",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 6,
+   "props": {
+    "label": "第3家小字",
+    "x": 710,
+    "y": 1052,
+    "w": 230,
+    "h": 40,
+    "text": "{{s3}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e3edd0"
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 6,
+   "props": {
+    "label": "第3家名字",
+    "x": 700,
+    "y": 1096,
+    "w": 250,
+    "h": 90,
+    "text": "{{w3}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbfff0"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:21.750Z",
+ "no": 307,
+ "updatedAt": "2026-12-29T03:00:21.769Z"
+}

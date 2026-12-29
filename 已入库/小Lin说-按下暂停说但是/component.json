@@ -1,0 +1,118 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-按下暂停说但是",
+ "name": "按下暂停说但是",
+ "styled": false,
+ "duration": 4,
+ "when": "前面一路说好话，到这里要转折：但是、等一下、先别急",
+ "avoid": "一条片子最多用两次；转折词最多 4 个字",
+ "note": "上一段的图变灰定住、斜着退到后面，左上角弹出圆形播放键，真人在中间小窗里接着说。底版中间留了窗口露出真人",
+ "palette": {
+  "main": "#f3f0dc"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "bg",
+    "at": 0,
+    "trigger": "说到转折词"
+   },
+   {
+    "key": "w",
+    "at": 0.35,
+    "trigger": "念出转折词"
+   }
+  ],
+  "requiredSlots": [
+   "w"
+  ],
+  "minHold": 1.6,
+  "handoff": "放大回真人全屏"
+ },
+ "slots": [
+  {
+   "key": "w",
+   "label": "转折词",
+   "value": "但是",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4,
+   "props": {
+    "label": "变灰定住的图（留真人窗口）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;overflow:hidden;clip-path:path(evenodd,'M0 0H1080V1920H0ZM240 620H840V1380H240Z')\"><div style=\"position:absolute;inset:0;background:#6f7175\"></div><div style=\"position:absolute;left:20px;top:380px;width:1000px;height:900px;transform:perspective(1500px) rotateY(24deg) scale(1.25)\"><div style=\"position:absolute;inset:0;background:#8d8f93\"></div><svg width=\"1000\" height=\"900\" viewBox=\"0 0 1000 900\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0 100H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 230H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 360H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 490H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 620H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 750H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0 880H1000\" stroke=\"#a2a4a8\" stroke-width=\"3\"/><path d=\"M0.0 752.8L29.4 705.1L58.8 742.3L88.2 703.1L117.6 728.6L147.1 711.9L176.5 663.4L205.9 698.1L235.3 666.8L264.7 668.7L294.1 661.1L323.5 650.9L352.9 659.3L382.4 616.9L411.8 649.0L441.2 633.2L470.6 636.9L500.0 615.6L529.4 600.0L558.8 565.4L588.2 585.7L617.6 592.1L647.1 576.3L676.5 528.8L705.9 571.0L735.3 533.0L764.7 538.2L794.1 514.9L823.5 524.4L852.9 497.4L882.4 121.9L911.8 105.7L941.2 84.2L970.6 93.5L1000.0 109.3L1000.0 900L0.0 900Z\" fill=\"rgba(110,112,118,.55)\"/><path d=\"M0.0 752.8L29.4 705.1L58.8 742.3L88.2 703.1L117.6 728.6L147.1 711.9L176.5 663.4L205.9 698.1L235.3 666.8L264.7 668.7L294.1 661.1L323.5 650.9L352.9 659.3L382.4 616.9L411.8 649.0L441.2 633.2L470.6 636.9L500.0 615.6L529.4 600.0L558.8 565.4L588.2 585.7L617.6 592.1L647.1 576.3L676.5 528.8L705.9 571.0L735.3 533.0L764.7 538.2L794.1 514.9L823.5 524.4L852.9 497.4L882.4 121.9L911.8 105.7L941.2 84.2L970.6 93.5L1000.0 109.3\" fill=\"none\" stroke=\"#5b5d62\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg></div><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),transparent 40%,rgba(0,0,0,.45))\"></div></div><div style=\"position:absolute;left:235px;top:615px;width:600px;height:760px;border:5px solid #f3f0dc;box-shadow:0 20px 50px rgba(0,0,0,.4)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "b",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 4,
+   "props": {
+    "label": "播放键",
+    "x": 110,
+    "y": 300,
+    "w": 190,
+    "h": 190,
+    "html": "<svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"95\" cy=\"95\" r=\"86\" fill=\"#55575b\" fill-opacity=\".75\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M72 54L138 95 72 136z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"8\" stroke-linejoin=\"round\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 4,
+   "props": {
+    "label": "转折词",
+    "x": 340,
+    "y": 290,
+    "w": 640,
+    "h": 210,
+    "text": "{{w}}",
+    "size": 150,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 6
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:28:50.723Z",
+ "no": 321,
+ "updatedAt": "2026-12-29T03:28:51.032Z"
+}

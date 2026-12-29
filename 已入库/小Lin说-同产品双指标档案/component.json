@@ -1,0 +1,431 @@
+{
+ "id": "小Lin说-同产品双指标档案",
+ "name": "同产品双指标档案",
+ "category": "数据数字",
+ "duration": 6.8,
+ "kind": "scene",
+ "format": 1,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#f6f5ee",
+  "ink": "#232f39",
+  "accent": "#f3e686",
+  "blue": "#86cdd6"
+ },
+ "when": "同一个产品、团队或案例先讲规模或销量，再转入成本、亏损或另一种反差指标。",
+ "avoid": "两张数字卡允许单位不同，但需各自写明。不要把数值直接相除，也不要用数值大小推断因果。",
+ "note": "素材：产品名、两项准确的指标、纯数字、各自单位和统计口径；内置通用产品剪影；展示特定机型或产品时可换成对应素材。动作：first（介绍对象后报第一个量，青色读数开始滚动）、second（口播转折或报第二量时，在同页下方揭示紫色读数）。交接：两张指标卡同时可读后回讲者，解释反差原因。第一组在第二组进场时保留。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "产品名、两项准确的指标、纯数字、各自单位和统计口径",
+   "内置通用产品剪影；展示特定机型或产品时可换成对应素材"
+  ],
+  "cues": [
+   {
+    "key": "first",
+    "at": 0.85,
+    "trigger": "介绍对象后报第一个量，青色读数开始滚动"
+   },
+   {
+    "key": "second",
+    "at": 3.12,
+    "trigger": "口播转折或报第二量时，在同页下方揭示紫色读数"
+   }
+  ],
+  "handoff": "两张指标卡同时可读后回讲者，解释反差原因。第一组在第二组进场时保留。",
+  "minHold": 1.15,
+  "requiredSlots": [
+   "title",
+   "number1",
+   "unit1",
+   "label1",
+   "label2",
+   "number2",
+   "unit2",
+   "credit"
+  ]
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "产品标题",
+   "value": "第一代产品",
+   "max": 8
+  },
+  {
+   "key": "number1",
+   "label": "首指标数字",
+   "value": "75",
+   "max": 5
+  },
+  {
+   "key": "unit1",
+   "label": "首指标单位",
+   "value": "万辆",
+   "max": 6
+  },
+  {
+   "key": "label1",
+   "label": "首指标名称",
+   "value": "累计销量",
+   "max": 7
+  },
+  {
+   "key": "label2",
+   "label": "第二指标名称",
+   "value": "累计亏损",
+   "max": 7
+  },
+  {
+   "key": "number2",
+   "label": "第二指标数字",
+   "value": "33",
+   "max": 5
+  },
+  {
+   "key": "unit2",
+   "label": "第二指标单位",
+   "value": "亿欧元",
+   "max": 6
+  },
+  {
+   "key": "credit",
+   "label": "统计口径与来源",
+   "value": "示例指标 · 口径见说明",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.8,
+   "props": {
+    "label": "全幅底面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:radial-gradient(ellipse at 37% 31%,#77849d,#26334e 74%);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "sheet",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.8,
+   "props": {
+    "label": "冷灰白产品档案纸",
+    "x": 130,
+    "y": 342,
+    "w": 820,
+    "h": 1128,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:39px;border:4px solid #d5e0fa;background:linear-gradient(155deg,#fff,#e6ebef);box-shadow:0 22px 59px #101a32be;\"></div>",
+    "fx": "soft",
+    "fxd": 0.42,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 6.8,
+   "props": {
+    "label": "产品标题",
+    "x": 181,
+    "y": 429,
+    "w": 718,
+    "h": 103,
+    "text": "{{title}}",
+    "size": 79,
+    "color": "#2c3a49",
+    "font": "deyi",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "object",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 6.8,
+   "props": {
+    "label": "产品剪影",
+    "x": 227,
+    "y": 648,
+    "w": 302,
+    "h": 165,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 306 167\" width=\"100%\" height=\"100%\"><path d=\"M24 109l11-47 42-15 33-30h77l58 36 40 14 13 44-9 21H34z\" fill=\"#70b7bc\" stroke=\"#4d7e87\" stroke-width=\"5\"/><path d=\"M96 48l24-24h65l44 29z\" fill=\"#dcebed\"/><circle cx=\"81\" cy=\"126\" r=\"25\" fill=\"#46546a\"/><circle cx=\"242\" cy=\"126\" r=\"25\" fill=\"#46546a\"/><circle cx=\"81\" cy=\"126\" r=\"11\" fill=\"#b9c6d2\"/><circle cx=\"242\" cy=\"126\" r=\"11\" fill=\"#b9c6d2\"/></svg>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "metric1",
+   "type": "el",
+   "t0": 0.85,
+   "t1": 6.8,
+   "props": {
+    "label": "绿色数值区域",
+    "x": 591,
+    "y": 601,
+    "w": 256,
+    "h": 205,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:13px;background:linear-gradient(145deg,#60b5ba,#347d83);\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "number1",
+   "type": "tx",
+   "t0": 0.94,
+   "t1": 6.8,
+   "props": {
+    "label": "首指标数字",
+    "x": 603,
+    "y": 608,
+    "w": 231,
+    "h": 113,
+    "text": "{{number1}}",
+    "size": 103,
+    "color": "{{c.main}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08,
+    "count": {
+     "at": 0,
+     "dur": 0.5,
+     "dec": 0
+    }
+   }
+  },
+  {
+   "id": "unit1",
+   "type": "tx",
+   "t0": 1,
+   "t1": 6.8,
+   "props": {
+    "label": "首指标单位",
+    "x": 610,
+    "y": 720,
+    "w": 217,
+    "h": 66,
+    "text": "{{unit1}}",
+    "size": 43,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "label1",
+   "type": "tx",
+   "t0": 0.83,
+   "t1": 6.8,
+   "props": {
+    "label": "首指标名称",
+    "x": 230,
+    "y": 570,
+    "w": 296,
+    "h": 72,
+    "text": "{{label1}}",
+    "size": 42,
+    "color": "#546776",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "separator",
+   "type": "el",
+   "t0": 2.71,
+   "t1": 6.8,
+   "props": {
+    "label": "档案里的同位分隔线",
+    "x": 210,
+    "y": 857,
+    "w": 652,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;background:#8797a4;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "costSymbol",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 6.8,
+   "props": {
+    "label": "第二指标图章",
+    "x": 271,
+    "y": 1023,
+    "w": 164,
+    "h": 164,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"100%\" height=\"100%\"><circle cx=\"82\" cy=\"82\" r=\"75\" fill=\"#e0d6ed\" stroke=\"#937db1\" stroke-width=\"6\"/><path d=\"M48 106h68M49 82h61m14-26c-49-32-84 4-75 48 5 30 37 40 70 22\" fill=\"none\" stroke=\"#8c6aa2\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "metric2",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 6.8,
+   "props": {
+    "label": "紫色数值区域",
+    "x": 591,
+    "y": 982,
+    "w": 256,
+    "h": 205,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;border-radius:13px;background:linear-gradient(138deg,#a686c3,#6f538f);\"></div>",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "label2",
+   "type": "tx",
+   "t0": 3.16,
+   "t1": 6.8,
+   "props": {
+    "label": "第二指标名称",
+    "x": 223,
+    "y": 943,
+    "w": 315,
+    "h": 74,
+    "text": "{{label2}}",
+    "size": 45,
+    "color": "#6b587f",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "number2",
+   "type": "tx",
+   "t0": 3.24,
+   "t1": 6.8,
+   "props": {
+    "label": "第二指标数字",
+    "x": 603,
+    "y": 988,
+    "w": 231,
+    "h": 113,
+    "text": "{{number2}}",
+    "size": 103,
+    "color": "{{c.main}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08,
+    "count": {
+     "at": 0,
+     "dur": 0.57,
+     "dec": 0
+    }
+   }
+  },
+  {
+   "id": "unit2",
+   "type": "tx",
+   "t0": 3.33,
+   "t1": 6.8,
+   "props": {
+    "label": "第二指标单位",
+    "x": 610,
+    "y": 1101,
+    "w": 217,
+    "h": 66,
+    "text": "{{unit2}}",
+    "size": 43,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.36,
+   "t1": 6.8,
+   "props": {
+    "label": "统计口径与来源",
+    "x": 167,
+    "y": 1306,
+    "w": 746,
+    "h": 78,
+    "text": "{{credit}}",
+    "size": 36,
+    "color": "#637083",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false,
+    "fx": "fade",
+    "fxd": 0.23,
+    "outro": 0.08
+   }
+  }
+ ],
+ "no": 168,
+ "updatedAt": "2026-12-28T07:20:33.168Z"
+}

@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-外文原文贴一条译文",
+ "name": "外文原文贴一条译文",
+ "styled": false,
+ "duration": 5.4,
+ "when": "引用外国报道、论文、文件里的一句话，观众看不懂原文，要当场翻译",
+ "avoid": "原文必须真实、有出处；译文两行、每行最多 11 个字；中文文件用「原文虚化只刷黑一句」",
+ "note": "原文页压暗，只有这一句是白的，下面贴一条黑底译文；念到关键词时关键词反白。关键词写在第二行，用方括号括起来",
+ "palette": {
+  "main": "#eef2b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "真实外文资料截图一张（正式使用建议替换）"
+  ],
+  "cues": [
+   {
+    "key": "f1",
+    "at": 0.5,
+    "trigger": "说到这份外文资料"
+   },
+   {
+    "key": "t1",
+    "at": 1.3,
+    "trigger": "开始念译文"
+   },
+   {
+    "key": "t3",
+    "at": 3,
+    "trigger": "强调关键词"
+   }
+  ],
+  "requiredSlots": [
+   "f1",
+   "f2",
+   "t1",
+   "t2"
+  ],
+  "minHold": 1.6,
+  "handoff": "切回真人解释这个词"
+ },
+ "slots": [
+  {
+   "key": "f1",
+   "label": "原文第一行",
+   "value": "Children need to be heard before",
+   "max": 36
+  },
+  {
+   "key": "f2",
+   "label": "原文第二行",
+   "value": "they can learn to listen to others.",
+   "max": 36
+  },
+  {
+   "key": "t1",
+   "label": "译文第一行",
+   "value": "孩子要先被听见",
+   "max": 11
+  },
+  {
+   "key": "t2",
+   "label": "译文第二行",
+   "value": "才能[学会]听别人说",
+   "max": 13
+  }
+ ],
+ "parts": [
+  {
+   "id": "page",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "外文原文页（换成真实截图）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#e9e9e6\"></div><div style=\"position:absolute;left:80px;top:70px;width:920px;height:464px;overflow:hidden;font:400 34px/58px 'Noto Serif SC',serif;color:#2c2d30;text-align:justify\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </div><div style=\"position:absolute;left:80px;top:1130px;width:920px;height:700px;overflow:hidden;font:400 34px/58px 'Noto Serif SC',serif;color:#2c2d30;text-align:justify\">ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </div><div style=\"position:absolute;inset:0;background:rgba(70,70,72,.55)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "box",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 5.4,
+   "props": {
+    "label": "原文白框",
+    "x": 56,
+    "y": 560,
+    "w": 968,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:#fff;box-shadow:0 0 34px rgba(255,255,255,.55)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "f1",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.4,
+   "props": {
+    "label": "原文第一行",
+    "x": 80,
+    "y": 572,
+    "w": 920,
+    "h": 82,
+    "text": "{{f1}}",
+    "size": 42,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "serif",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25,
+    "color": "#1c1d20",
+    "attach": "box"
+   }
+  },
+  {
+   "id": "f2",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.4,
+   "props": {
+    "label": "原文第二行",
+    "x": 80,
+    "y": 654,
+    "w": 920,
+    "h": 82,
+    "text": "{{f2}}",
+    "size": 42,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "serif",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25,
+    "color": "#1c1d20",
+    "attach": "box"
+   }
+  },
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 1.2,
+   "t1": 5.4,
+   "props": {
+    "label": "译文黑条",
+    "x": 96,
+    "y": 800,
+    "w": 888,
+    "h": 280,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:rgba(14,14,13,.95);box-shadow:0 16px 40px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5.4,
+   "props": {
+    "label": "译文第1行",
+    "x": 130,
+    "y": 832,
+    "w": 820,
+    "h": 108,
+    "text": "{{t1}}",
+    "size": 68,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#eef2b0",
+    "emColor": "#eef2b0",
+    "ls": 2,
+    "attach": "bar"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 1.55,
+   "t1": 3,
+   "props": {
+    "label": "译文第2行",
+    "x": 130,
+    "y": 940,
+    "w": 820,
+    "h": 108,
+    "text": "{{t2}}",
+    "size": 68,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#eef2b0",
+    "emColor": "#eef2b0",
+    "ls": 2,
+    "attach": "bar"
+   }
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 3,
+   "t1": 5.4,
+   "props": {
+    "label": "译文第二行（重点反白）",
+    "x": 130,
+    "y": 940,
+    "w": 820,
+    "h": 108,
+    "text": "{{t2}}",
+    "size": 68,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#eef2b0",
+    "emStyle": "chip",
+    "emColor": "#c9cdf2",
+    "emInk": "#17182a",
+    "ls": 2,
+    "attach": "bar"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.542Z",
+ "no": 278,
+ "updatedAt": "2026-12-29T02:40:11.553Z"
+}

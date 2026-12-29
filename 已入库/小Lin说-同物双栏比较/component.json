@@ -1,0 +1,387 @@
+{
+ "id": "小Lin说-同物双栏比较",
+ "format": 1,
+ "kind": "scene",
+ "name": "同物双栏比较",
+ "category": "对比",
+ "duration": 6.4,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#f1f6ff",
+  "text": "#fffdf1",
+  "sub": "#c3c4ee",
+  "accent": "#b6ffd5",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "在同一产品、时间和计价口径下并列比较两项数值。",
+ "avoid": "替换数字时同步调整柱高和差额，保持同一基准。",
+ "note": "先出现同款实物，左柱和右柱依次从共同基线长出，差距以斜色面强调。数值改动时同步调整价柱高度。 参考：免税到底免什么 00:03.5–00:11、免税到底免什么 05:45–05:50。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 免税到底免什么"
+ },
+ "slots": [
+  {
+   "key": "value0",
+   "label": "渠道价格 1",
+   "value": "¥3,395",
+   "max": 9
+  },
+  {
+   "key": "caption0",
+   "label": "渠道名称 1",
+   "value": "官方",
+   "max": 8
+  },
+  {
+   "key": "captionEn0",
+   "label": "渠道小字 1",
+   "value": "Official Price",
+   "max": 18
+  },
+  {
+   "key": "value1",
+   "label": "渠道价格 2",
+   "value": "¥1,669",
+   "max": 9
+  },
+  {
+   "key": "caption1",
+   "label": "渠道名称 2",
+   "value": "免税店",
+   "max": 8
+  },
+  {
+   "key": "captionEn1",
+   "label": "渠道小字 2",
+   "value": "Duty-Free Price",
+   "max": 18
+  },
+  {
+   "key": "delta",
+   "label": "价差结论",
+   "value": "相差 1,726 元",
+   "max": 13
+  }
+ ],
+ "parts": [
+  {
+   "id": "leftBg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.4,
+   "props": {
+    "label": "左侧蓝紫背景",
+    "x": 0,
+    "y": 0,
+    "w": 540,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(148deg,#171a66,#121840 65%,#282447);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "rightBg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.4,
+   "props": {
+    "label": "右侧森林绿背景",
+    "x": 540,
+    "y": 0,
+    "w": 540,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(148deg,#387846,#1d5b35 53%,#122c23);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "bottom",
+   "type": "el",
+   "t0": 0.33,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道名横带",
+    "x": 0,
+    "y": 1456,
+    "w": 1080,
+    "h": 173,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#a8a0ec38,#b2ffd36b);border-radius:0px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "object",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 6.4,
+   "props": {
+    "label": "素材位置 · 同款商品",
+    "x": 440,
+    "y": 1226,
+    "w": 200,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#66615b,#353936);border-radius:37px;border:2px dashed #e4e4cd;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "host",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6.4,
+   "props": {
+    "label": "素材位置 · 主持小窗",
+    "x": 417,
+    "y": 231,
+    "w": 246,
+    "h": 352,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(135deg,#71727a,#474d54);border-radius:31px;border:2px dashed #ede8d1;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "difference",
+   "type": "el",
+   "t0": 2.15,
+   "t1": 6.4,
+   "props": {
+    "label": "价差斜色面",
+    "x": 249,
+    "y": 575,
+    "w": 584,
+    "h": 348,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 584 348\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><path d=\"M0 0 L584 348 L0 348Z\" fill=\"#ecebff\" opacity=\".22\"/></svg>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "bar0",
+   "type": "el",
+   "t0": 0.58,
+   "t1": 6.4,
+   "props": {
+    "label": "分段价格柱 1",
+    "x": 133,
+    "y": 642,
+    "w": 175,
+    "h": 776,
+    "html": "<div data-grow=\"0\" data-dur=\".40\" data-from=\"bottom\" style=\"height:100%;width:100%;background:repeating-linear-gradient(0deg,#a8aceb 0 16px,transparent 16px 23px)\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "value0",
+   "type": "tx",
+   "t0": 0.8699999999999999,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道价格 1",
+    "x": 54,
+    "y": 493,
+    "w": 330,
+    "h": 130,
+    "text": "{{value0}}",
+    "size": 89,
+    "color": "{{c.main}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "rise",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "caption0",
+   "type": "tx",
+   "t0": 0.41,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道名称 1",
+    "x": 55,
+    "y": 1460,
+    "w": 330,
+    "h": 108,
+    "text": "{{caption0}}",
+    "size": 63,
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "captionEn0",
+   "type": "tx",
+   "t0": 0.49,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道小字 1",
+    "x": 55,
+    "y": 1560,
+    "w": 330,
+    "h": 44,
+    "text": "{{captionEn0}}",
+    "size": 28,
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar1",
+   "type": "el",
+   "t0": 1.57,
+   "t1": 6.4,
+   "props": {
+    "label": "分段价格柱 2",
+    "x": 742,
+    "y": 1037,
+    "w": 175,
+    "h": 381,
+    "html": "<div data-grow=\"0\" data-dur=\".40\" data-from=\"bottom\" style=\"height:100%;width:100%;background:repeating-linear-gradient(0deg,#91f0bd 0 16px,transparent 16px 23px)\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "value1",
+   "type": "tx",
+   "t0": 1.86,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道价格 2",
+    "x": 663,
+    "y": 888,
+    "w": 330,
+    "h": 130,
+    "text": "{{value1}}",
+    "size": 89,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "rise",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "caption1",
+   "type": "tx",
+   "t0": 0.59,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道名称 2",
+    "x": 664,
+    "y": 1460,
+    "w": 330,
+    "h": 108,
+    "text": "{{caption1}}",
+    "size": 63,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "captionEn1",
+   "type": "tx",
+   "t0": 0.6699999999999999,
+   "t1": 6.4,
+   "props": {
+    "label": "渠道小字 2",
+    "x": 664,
+    "y": 1560,
+    "w": 330,
+    "h": 44,
+    "text": "{{captionEn1}}",
+    "size": 28,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "delta",
+   "type": "tx",
+   "t0": 2.53,
+   "t1": 6.4,
+   "props": {
+    "label": "价差结论",
+    "x": 100,
+    "y": 1066,
+    "w": 880,
+    "h": 110,
+    "text": "{{delta}}",
+    "size": 59,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true
+   }
+  }
+ ],
+ "no": 123,
+ "updatedAt": "2026-12-28T07:19:50.378Z",
+ "css": ""
+}

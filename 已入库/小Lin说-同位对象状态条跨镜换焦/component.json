@@ -1,0 +1,285 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-同位对象状态条跨镜换焦",
+ "name": "同位对象状态条跨镜换焦",
+ "duration": 7.2,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "when": "并行讲三个同类对象，两三个证据镜头之间需要保持当前讲的是哪一个。",
+ "avoid": "状态条按对象命名；换对象时才换亮格，镜头内换景继续亮原对象。",
+ "note": "三个对象短称、不同对象的 B-roll、原讲者镜头；素材主图区竖屏留顶部和底部导航。dock：交代比较对象，挂底部三张固定标签；select：明确切到第二个对象时，将中间卡变黄；switch：念到第三个对象时，黄卡移交到右格。切回讲者时仍保持最后选中的格，解释完再撤。",
+ "call": {
+  "materials": [
+   "三个对象短称、不同对象的 B-roll、原讲者镜头；素材主图区竖屏留顶部和底部导航"
+  ],
+  "cues": [
+   {
+    "key": "dock",
+    "at": 0.46,
+    "trigger": "交代比较对象，挂底部三张固定标签"
+   },
+   {
+    "key": "select",
+    "at": 2.15,
+    "trigger": "明确切到第二个对象时，将中间卡变黄"
+   },
+   {
+    "key": "switch",
+    "at": 5.02,
+    "trigger": "念到第三个对象时，黄卡移交到右格"
+   }
+  ],
+  "handoff": "切回讲者时仍保持最后选中的格，解释完再撤。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "name0",
+   "name1",
+   "name2"
+  ]
+ },
+ "slots": [
+  {
+   "key": "name0",
+   "label": "对象一",
+   "value": "对象一",
+   "max": 5
+  },
+  {
+   "key": "name1",
+   "label": "对象二",
+   "value": "对象二",
+   "max": 5
+  },
+  {
+   "key": "name2",
+   "label": "对象三",
+   "value": "对象三",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "chip0",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "chip0",
+    "x": 119,
+    "y": 1204,
+    "w": 263,
+    "h": 123,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #d6dcf24d;border-radius:8px;background:#151824dd;\"></div>"
+   }
+  },
+  {
+   "id": "name0",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "name0",
+    "x": 119,
+    "y": 1217,
+    "w": 263,
+    "h": 99,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{name0}}",
+    "size": 45,
+    "color": "#a0acd0",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "chip1",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "chip1",
+    "x": 402,
+    "y": 1204,
+    "w": 263,
+    "h": 123,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #d6dcf24d;border-radius:8px;background:#151824dd;\"></div>"
+   }
+  },
+  {
+   "id": "name1",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "name1",
+    "x": 402,
+    "y": 1217,
+    "w": 263,
+    "h": 99,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{name1}}",
+    "size": 45,
+    "color": "#a0acd0",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "chip2",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "chip2",
+    "x": 685,
+    "y": 1204,
+    "w": 263,
+    "h": 123,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #d6dcf24d;border-radius:8px;background:#151824dd;\"></div>"
+   }
+  },
+  {
+   "id": "name2",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 7.2,
+   "props": {
+    "label": "name2",
+    "x": 685,
+    "y": 1217,
+    "w": 263,
+    "h": 99,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{name2}}",
+    "size": 45,
+    "color": "#a0acd0",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "lit1",
+   "type": "el",
+   "t0": 2.15,
+   "t1": 5.02,
+   "props": {
+    "label": "lit1",
+    "x": 402,
+    "y": 1204,
+    "w": 263,
+    "h": 123,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff3b0;border-radius:8px;background:linear-gradient(#fff4bc,#e8c75e);\"></div>"
+   }
+  },
+  {
+   "id": "focus1",
+   "type": "tx",
+   "t0": 2.15,
+   "t1": 5.02,
+   "props": {
+    "label": "focus1",
+    "x": 402,
+    "y": 1217,
+    "w": 263,
+    "h": 99,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{name1}}",
+    "size": 45,
+    "color": "#433615",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "lit2",
+   "type": "el",
+   "t0": 5.02,
+   "t1": 7.2,
+   "props": {
+    "label": "lit2",
+    "x": 685,
+    "y": 1204,
+    "w": 263,
+    "h": 123,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff3b0;border-radius:8px;background:linear-gradient(#fff4bc,#e8c75e);\"></div>"
+   }
+  },
+  {
+   "id": "focus2",
+   "type": "tx",
+   "t0": 5.02,
+   "t1": 7.2,
+   "props": {
+    "label": "focus2",
+    "x": 685,
+    "y": 1217,
+    "w": 263,
+    "h": 99,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{name2}}",
+    "size": 45,
+    "color": "#433615",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.278Z",
+ "no": 189,
+ "updatedAt": "2026-12-28T07:21:32.290Z"
+}

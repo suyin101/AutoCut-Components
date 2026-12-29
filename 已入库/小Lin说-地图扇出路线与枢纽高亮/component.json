@@ -1,0 +1,333 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-地图扇出路线与枢纽高亮",
+ "name": "地图扇出路线与枢纽高亮",
+ "duration": 7.2,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "when": "解释为什么某地是枢纽，用多条路线显示从同一节点向不同方向流动。",
+ "avoid": "地图边界、港口位置和流向以可核实资料为准。内置抽象轮廓仅供预览。",
+ "note": "地理底图、枢纽名、主要流向和三个目的地；换真实底图后校正弧线路径。hub：说到枢纽本身，地图上的节点由暗转亮；flow：说到外部通道时，从同一源点分批画出路线；caption：点明路线为什么汇聚，补短结论后退出地图。接路线、数据或现场实拍。",
+ "call": {
+  "materials": [
+   "地理底图、枢纽名、主要流向和三个目的地；换真实底图后校正弧线路径"
+  ],
+  "cues": [
+   {
+    "key": "hub",
+    "at": 0.83,
+    "trigger": "说到枢纽本身，地图上的节点由暗转亮"
+   },
+   {
+    "key": "flow",
+    "at": 2.58,
+    "trigger": "说到外部通道时，从同一源点分批画出路线"
+   },
+   {
+    "key": "caption",
+    "at": 4.83,
+    "trigger": "点明路线为什么汇聚，补短结论后退出地图"
+   }
+  ],
+  "handoff": "接路线、数据或现场实拍。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "hubName",
+   "destination0",
+   "destination1",
+   "destination2",
+   "conclusion"
+  ]
+ },
+ "slots": [
+  {
+   "key": "hubName",
+   "label": "流量枢纽",
+   "value": "流量枢纽",
+   "max": 6
+  },
+  {
+   "key": "destination0",
+   "label": "方向甲",
+   "value": "方向甲",
+   "max": 5
+  },
+  {
+   "key": "destination1",
+   "label": "方向乙",
+   "value": "方向乙",
+   "max": 5
+  },
+  {
+   "key": "destination2",
+   "label": "方向丙",
+   "value": "方向丙",
+   "max": 5
+  },
+  {
+   "key": "conclusion",
+   "label": "多条路线在这里汇聚",
+   "value": "多条路线在这里汇聚",
+   "max": 15
+  }
+ ],
+ "parts": [
+  {
+   "id": "back",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.2,
+   "props": {
+    "label": "back",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(at 40% 45%,#143953,#091927);\"></div>"
+   }
+  },
+  {
+   "id": "coast",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.2,
+   "props": {
+    "label": "coast",
+    "x": 115,
+    "y": 537,
+    "w": 856,
+    "h": 767,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 856 767\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 38l205-34 124 109 118 21 73 135-102 154-131 29-49 164-151-95-18-137L0 335Z\" fill=\"#693e4c\" stroke=\"#8e6571\" stroke-width=\"5\"/><path d=\"M415 409l103-144 80 53-19 102-62 75-54-13Z\" fill=\"#ad6c3d\" stroke=\"#d38344\" stroke-width=\"5\"/></svg>"
+   }
+  },
+  {
+   "id": "hubDot",
+   "type": "el",
+   "t0": 0.83,
+   "t1": 7.2,
+   "props": {
+    "label": "hubDot",
+    "x": 552,
+    "y": 873,
+    "w": 128,
+    "h": 128,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"64\" cy=\"64\" r=\"53\" fill=\"#f0b36533\" stroke=\"#e6a455\" stroke-width=\"3\"/><circle cx=\"64\" cy=\"64\" r=\"14\" fill=\"#ffe0a3\"/></svg>"
+   }
+  },
+  {
+   "id": "hubName",
+   "type": "tx",
+   "t0": 0.83,
+   "t1": 7.2,
+   "props": {
+    "label": "hubName",
+    "x": 256,
+    "y": 809,
+    "w": 332,
+    "h": 91,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{hubName}}",
+    "size": 49,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "route0",
+   "type": "el",
+   "t0": 2.58,
+   "t1": 7.2,
+   "props": {
+    "label": "route0",
+    "x": 616,
+    "y": 723,
+    "w": 368,
+    "h": 410,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 368 410\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 214Q156 90 360 50\" fill=\"none\" stroke=\"#adc5d5\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "route1",
+   "type": "el",
+   "t0": 2.79,
+   "t1": 7.2,
+   "props": {
+    "label": "route1",
+    "x": 616,
+    "y": 723,
+    "w": 368,
+    "h": 410,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 368 410\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 214Q192 148 360 167\" fill=\"none\" stroke=\"#f7c863\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "route2",
+   "type": "el",
+   "t0": 3,
+   "t1": 7.2,
+   "props": {
+    "label": "route2",
+    "x": 616,
+    "y": 723,
+    "w": 368,
+    "h": 410,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 368 410\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 214Q198 210 360 274\" fill=\"none\" stroke=\"#adc5d5\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "route3",
+   "type": "el",
+   "t0": 3.21,
+   "t1": 7.2,
+   "props": {
+    "label": "route3",
+    "x": 616,
+    "y": 723,
+    "w": 368,
+    "h": 410,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 368 410\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 214Q177 252 360 374\" fill=\"none\" stroke=\"#adc5d5\" stroke-width=\"5\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "destination0",
+   "type": "tx",
+   "t0": 2.82,
+   "t1": 7.2,
+   "props": {
+    "label": "destination0",
+    "x": 779,
+    "y": 644,
+    "w": 199,
+    "h": 53,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{destination0}}",
+    "size": 35,
+    "color": "#c4d9e9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "destination1",
+   "type": "tx",
+   "t0": 3.03,
+   "t1": 7.2,
+   "props": {
+    "label": "destination1",
+    "x": 779,
+    "y": 788,
+    "w": 199,
+    "h": 53,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{destination1}}",
+    "size": 35,
+    "color": "#c4d9e9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "destination2",
+   "type": "tx",
+   "t0": 3.2399999999999998,
+   "t1": 7.2,
+   "props": {
+    "label": "destination2",
+    "x": 779,
+    "y": 932,
+    "w": 199,
+    "h": 53,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{destination2}}",
+    "size": 35,
+    "color": "#c4d9e9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "conclusion",
+   "type": "tx",
+   "t0": 4.83,
+   "t1": 7.2,
+   "props": {
+    "label": "conclusion",
+    "x": 123,
+    "y": 1282,
+    "w": 834,
+    "h": 84,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{conclusion}}",
+    "size": 53,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.920Z",
+ "no": 196,
+ "updatedAt": "2026-12-28T07:21:32.932Z"
+}

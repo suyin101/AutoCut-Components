@@ -1,0 +1,162 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "花字",
+ "css": "",
+ "id": "小Lin说-头顶两个大字连换三次",
+ "name": "头顶两个大字连换三次",
+ "styled": false,
+ "duration": 4.6,
+ "when": "一个词换一两个字就变了意思：谐音、近音、层层递进的三个词",
+ "avoid": "正好三个词，每个两个字；念得要连着，中间别停太久",
+ "note": "毛笔白色大字悬在头顶，念到哪个词就原地换成哪个，最后一个停住。人物头顶不够空时先把画面往下挪",
+ "palette": {
+  "main": "#ffffff"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261015-小Lin的第二本书来啦 这本《钱图》祝你有前途"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念第一个词"
+   },
+   {
+    "key": "w2",
+    "at": 1.3,
+    "trigger": "念第二个词"
+   },
+   {
+    "key": "w3",
+    "at": 2.5,
+    "trigger": "念第三个词"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 1.6,
+  "handoff": "往上收走"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "管教",
+   "max": 2
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "关心",
+   "max": 2
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "关系",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第1个词",
+    "x": 40,
+    "y": 270,
+    "w": 1000,
+    "h": 360,
+    "text": "{{w1}}",
+    "size": 360,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "pop",
+    "fxd": 0.18,
+    "color": "#ffffff",
+    "stroke": {
+     "width": 5,
+     "color": "#ffffff"
+    }
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 2.5,
+   "props": {
+    "label": "第2个词",
+    "x": 40,
+    "y": 270,
+    "w": 1000,
+    "h": 360,
+    "text": "{{w2}}",
+    "size": 360,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.18,
+    "color": "#ffffff",
+    "stroke": {
+     "width": 5,
+     "color": "#ffffff"
+    }
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 4.6,
+   "props": {
+    "label": "第3个词",
+    "x": 40,
+    "y": 270,
+    "w": 1000,
+    "h": 360,
+    "text": "{{w3}}",
+    "size": 360,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.25,
+    "fx": "pop",
+    "fxd": 0.18,
+    "color": "#ffffff",
+    "stroke": {
+     "width": 5,
+     "color": "#ffffff"
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:28:53.263Z",
+ "no": 328,
+ "updatedAt": "2026-12-29T03:28:53.282Z"
+}

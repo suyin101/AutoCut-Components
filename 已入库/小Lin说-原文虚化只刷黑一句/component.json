@@ -1,0 +1,221 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-原文虚化只刷黑一句",
+ "name": "原文虚化只刷黑一句",
+ "styled": false,
+ "duration": 5,
+ "when": "引用一长段文件或报道，但观众只需要看其中一句",
+ "avoid": "必须是真有出处的原话；留下的那句最多两行、每行 17 个字",
+ "note": "整页文字虚掉，只有这一句是清楚的，跟着念的速度从左往右刷成黑底白字。有真实网页截图时，用截图换掉「虚化的原文页」",
+ "palette": {
+  "main": "#0c0d0e"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "真实网页或文件截图（可选）"
+  ],
+  "cues": [
+   {
+    "key": "page",
+    "at": 0.1,
+    "trigger": "说到这份文件或报道"
+   },
+   {
+    "key": "h1",
+    "at": 0.9,
+    "trigger": "开始念这一句"
+   },
+   {
+    "key": "h2",
+    "at": 1.65,
+    "trigger": "念到第二行"
+   }
+  ],
+  "requiredSlots": [
+   "src",
+   "l1",
+   "l2"
+  ],
+  "minHold": 1.6,
+  "handoff": "念完切回真人解释"
+ },
+ "slots": [
+  {
+   "key": "src",
+   "label": "出处",
+   "value": "来源：示例文件（换成真实出处）",
+   "max": 24
+  },
+  {
+   "key": "l1",
+   "label": "第一行原话",
+   "value": "另外，这种趋利心理也促使",
+   "max": 17
+  },
+  {
+   "key": "l2",
+   "label": "第二行原话",
+   "value": "部分跨境电商进口企业",
+   "max": 17
+  }
+ ],
+ "parts": [
+  {
+   "id": "page",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "虚化的原文页",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#fbfbfa\"></div><div style=\"position:absolute;inset:0;filter:blur(4.5px);opacity:.8\"><svg style=\"position:absolute;inset:0\" width=\"1080\" height=\"1920\" fill=\"none\" stroke=\"#2e3133\" stroke-width=\"3.6\"><defs><path id=\"ln0\" d=\"M18 13l9 14M18 9l-9 14M15 8l-9 14M14 3v15M53 6l9 14M61 7v23M49 6l-9 14M38 9h17M87 5v23M78 10h24M92 2v24M77 23h18M126 7l9 14M120 6v18M110 21h15M116 8v18M152 24h14M147 4h21M161 5v15M161 9l9 14M195 2v20M183 10h15M182 17h21M187 20h17M223 27h16M241 5v15M234 3v14M239 4v14M276 7v23M254 7h17M265 2v23M266 5v15M294 23h17M294 14h19M303 8l9 14M301 12l-9 14M336 8v23M331 9h16M341 14l-9 14M339 13l-9 14M362 4h22M372 7v20M378 8v23M374 6v16M399 10h21M413 7l9 14M399 26h14M400 16h21M435 12h19M448 8l-9 14M441 5v19M449 14l-9 14M473 14h18M470 22h24M473 5h18M477 2v15M510 7v16M520 2v24M511 8v20M512 18h23M599 2v23M578 5h24M580 16h19M599 5v21M624 14l-9 14M636 2v21M615 25h15M636 7v21M652 12h16M664 9l-9 14M674 5v21M652 15h24M699 9l-9 14M696 6v19M687 7h21M690 7v15M730 2v21M733 3v20M745 6v21M734 13l9 14M760 22h14M773 10l9 14M781 8v23M763 7h20M800 29h18M800 7h14M804 13l-9 14M808 11l-9 14M836 18h18M835 3h21M845 6l-9 14M832 27h19M880 8l9 14M877 7l9 14M879 8l9 14M875 7v14M917 14l9 14M915 7v17M907 29h24M912 9l-9 14M940 20h19M941 4v22M938 17h19M951 10l9 14\"/><path id=\"ln1\" d=\"M8 5h20M3 20h19M18 8l9 14M6 26h22M51 13l-9 14M41 19h22M58 7v16M52 14l9 14M96 3v18M78 19h18M87 9l9 14M84 14l-9 14M114 4h22M130 8v23M113 5h16M114 17h20M157 3v21M153 4v20M165 4v15M149 22h14M187 27h14M183 7h17M187 12h19M194 9l9 14M232 7l9 14M229 14l9 14M221 23h20M232 8l-9 14M269 9l-9 14M268 8l-9 14M269 11l-9 14M276 4v17M290 7h17M295 5h18M296 5v20M306 8l-9 14M342 6l-9 14M330 24h19M332 7v22M342 11l-9 14M368 2v14M376 14l9 14M363 8h15M363 29h16M408 6l-9 14M411 7l-9 14M413 5v20M410 12l-9 14M439 25h14M435 16h21M448 5v17M445 7l-9 14M476 29h24M491 6v17M484 11l9 14M476 7v16M513 4v22M518 12l-9 14M515 7v16M512 13h18M544 23h23M543 11h24M555 3v24M563 3v22M591 9l-9 14M599 2v15M588 9l9 14M593 6v14M627 6l-9 14M625 4v19M628 14l9 14M628 7l9 14M654 22h24M653 8h20M658 8v21M664 6l9 14M698 6v20M698 11l9 14M709 4v22M710 7v18M768 8l9 14M771 6l9 14M771 6l9 14M764 10h20M804 2v22M800 26h21M800 10h23M804 6l9 14M836 4h19M841 7l9 14M837 7v20M852 4v24M880 8v22M868 26h16M869 6h22M885 6v19M917 9l9 14M903 10h22M913 6l-9 14M904 11h20\"/><path id=\"ln2\" d=\"M43 8v15M49 14l-9 14M50 13l9 14M47 4v19M80 5h15M96 8v17M90 7v18M81 4v16M122 10l-9 14M133 4v23M113 13h15M120 12l9 14M158 8v14M148 9h24M156 10l9 14M162 11l9 14M184 24h19M188 4v21M196 10l9 14M198 10l9 14M237 3v15M232 2v19M231 12l-9 14M232 11l9 14M268 8l-9 14M260 17h18M255 19h14M265 10l-9 14M295 6v22M310 2v19M292 26h15M295 2v24M331 29h24M336 7v17M345 4v21M340 4v19M380 6v15M376 6l9 14M374 6l9 14M365 20h24M440 6h20M441 3v16M447 8l9 14M437 16h22M473 12h15M493 3v16M476 17h14M483 6l9 14M508 9h23M510 25h21M520 9l9 14M508 15h16M565 6v22M553 5v20M566 6v15M552 5v14M584 28h20M594 14l9 14M583 10h14M592 5v17M630 8l9 14M620 13h16M633 3v24M628 10l-9 14M650 9h16M650 14h18M665 14l-9 14M667 2v23M698 6l-9 14M695 7v15M695 2v22M705 5v16M735 4v20M726 12h21M737 7l9 14M727 7h15M771 7l9 14M764 15h21M760 21h15M761 8v17M796 23h20M809 10l9 14M814 7v15M803 3v20M842 4v23M853 4v21M835 2v16M840 8l-9 14M870 8v21M881 7l-9 14M866 8h15M882 8v15M921 3v24M908 7h20M915 5v23M907 15h23M943 22h22M940 13h17M950 7v21M942 15h17\"/><path id=\"ln3\" d=\"M8 6v16M22 4v22M4 22h22M13 9l-9 14M43 24h17M39 10h21M51 11l9 14M44 14h18M77 26h16M78 20h22M84 14l9 14M79 29h19M116 3h18M122 9l9 14M111 22h22M113 4h20M157 10l9 14M160 6l-9 14M149 17h14M150 15h15M184 19h16M192 6v19M187 28h14M197 8l9 14M228 13l9 14M240 7v23M230 5v21M231 12l-9 14M266 14l9 14M257 4v14M276 5v20M266 10l-9 14M300 6v20M293 25h15M301 14l9 14M303 9l-9 14M342 11l9 14M342 8l-9 14M341 12l-9 14M326 19h16M376 13l-9 14M372 7v18M364 8h15M379 8v22M419 3v14M401 5v19M411 5v16M407 3v18M444 9l9 14M452 2v16M449 14l-9 14M449 9l-9 14M475 6h18M486 11l9 14M477 4v21M475 3v17M511 25h17M514 7v17M521 10l9 14M530 6v15M544 8h24M544 7h24M552 13l-9 14M561 2v22M582 21h18M590 12l-9 14M580 27h17M579 11h22M650 22h21M663 6l9 14M651 5h22M662 11l9 14M698 14l-9 14M702 8l-9 14M699 9l9 14M702 10l-9 14M733 13l9 14M723 22h14M735 8l9 14M726 3h23M777 5v18M758 6h16M773 14l-9 14M769 6l9 14M806 14l9 14M807 7l-9 14M805 3v16M818 8v23M832 16h21M839 7v14M833 27h23M831 26h21M866 10h20M877 7l9 14M878 13l9 14M866 24h23M908 6v17M919 2v17M914 4v23M902 8h20M943 13h23M954 8l9 14M947 5v20M939 16h19\"/></defs><svg x=\"54\" y=\"60\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"124\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"188\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"252\" width=\"432\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"350\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"414\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"478\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"542\" width=\"792\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"640\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"704\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"768\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"832\" width=\"684\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"930\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"994\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"1058\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"1122\" width=\"756\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"1220\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"1284\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"1348\" width=\"792\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"1446\" width=\"972\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"1510\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"1574\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"1638\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"1702\" width=\"792\" height=\"34\"><use href=\"#ln3\"/></svg><svg x=\"54\" y=\"1800\" width=\"972\" height=\"34\"><use href=\"#ln0\"/></svg><svg x=\"54\" y=\"1864\" width=\"972\" height=\"34\"><use href=\"#ln1\"/></svg><svg x=\"54\" y=\"1928\" width=\"972\" height=\"34\"><use href=\"#ln2\"/></svg><svg x=\"54\" y=\"1992\" width=\"792\" height=\"34\"><use href=\"#ln3\"/></svg></svg></div><div style=\"position:absolute;left:0;right:0;top:744px;height:300px;background:#fbfbfa\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "src",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "label": "出处",
+    "x": 60,
+    "y": 756,
+    "w": 960,
+    "h": 46,
+    "text": "{{src}}",
+    "size": 28,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#8b9094"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "label": "第1行原文",
+    "x": 60,
+    "y": 828,
+    "w": 960,
+    "h": 84,
+    "text": "{{l1}}",
+    "size": 54,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#25282a"
+   }
+  },
+  {
+   "id": "h1",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 5,
+   "props": {
+    "label": "第1行刷黑",
+    "x": 45,
+    "y": 828,
+    "w": 960,
+    "h": 84,
+    "text": "[{{l1}}]",
+    "size": 54,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.6,
+    "color": "#ffffff",
+    "emStyle": "chip",
+    "emColor": "#0c0d0e",
+    "emInk": "#ffffff"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "label": "第2行原文",
+    "x": 60,
+    "y": 926,
+    "w": 960,
+    "h": 84,
+    "text": "{{l2}}",
+    "size": 54,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#25282a"
+   }
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 1.65,
+   "t1": 5,
+   "props": {
+    "label": "第2行刷黑",
+    "x": 45,
+    "y": 926,
+    "w": 960,
+    "h": 84,
+    "text": "[{{l2}}]",
+    "size": 54,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.6,
+    "color": "#ffffff",
+    "emStyle": "chip",
+    "emColor": "#0c0d0e",
+    "emInk": "#ffffff"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.810Z",
+ "no": 227,
+ "updatedAt": "2026-12-29T02:17:24.818Z"
+}

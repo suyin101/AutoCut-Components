@@ -1,0 +1,368 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-报价简报切入拒绝再改价",
+ "name": "报价简报切入拒绝再改价",
+ "duration": 8.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "when": "谈判口播中，一次报价被拒绝后，同一报价人在原简报上提出修正报价。",
+ "avoid": "两轮价格须用相同单位和口径；只有真实被拒绝才用叉标。",
+ "note": "报价方半身素材、拒绝方半身素材、原报价和调整后报价、单位；分别在左(94,654,382,530)、右同区(604,654,382,530)使用 pip；素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射；bidder（报价方）：offer → reject；pip rect(94,654,382,530)；decline（拒绝方）：reject → revise；pip rect(604,654,382,530)；bidderBack（同一报价方）：revise → 组件结束；pip rect(94,654,382,530)。offer：第一次报出条件时左边报价方配右侧黄金数字；reject：说对方拒绝时切拒绝方并打叉；revise：报修正条件时回到原报价方和同一数字位置。修正条件停留到能读清再解释结果。",
+ "call": {
+  "materials": [
+   "报价方半身素材、拒绝方半身素材、原报价和调整后报价、单位；分别在左(94,654,382,530)、右同区(604,654,382,530)使用 pip",
+   "素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射",
+   "bidder（报价方）：offer → reject；pip rect(94,654,382,530)",
+   "decline（拒绝方）：reject → revise；pip rect(604,654,382,530)",
+   "bidderBack（同一报价方）：revise → 组件结束；pip rect(94,654,382,530)"
+  ],
+  "cues": [
+   {
+    "key": "offer",
+    "at": 0.75,
+    "trigger": "第一次报出条件时左边报价方配右侧黄金数字"
+   },
+   {
+    "key": "reject",
+    "at": 3.12,
+    "trigger": "说对方拒绝时切拒绝方并打叉"
+   },
+   {
+    "key": "revise",
+    "at": 5.75,
+    "trigger": "报修正条件时回到原报价方和同一数字位置"
+   }
+  ],
+  "handoff": "修正条件停留到能读清再解释结果。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "phase0",
+   "value0",
+   "phase1",
+   "value1",
+   "phase2",
+   "value2"
+  ]
+ },
+ "slots": [
+  {
+   "key": "phase0",
+   "label": "初次报价",
+   "value": "初次报价",
+   "max": 10
+  },
+  {
+   "key": "value0",
+   "label": "¥19",
+   "value": "¥19",
+   "max": 4
+  },
+  {
+   "key": "phase1",
+   "label": "对方拒绝",
+   "value": "对方拒绝",
+   "max": 10
+  },
+  {
+   "key": "value1",
+   "label": "×",
+   "value": "×",
+   "max": 4
+  },
+  {
+   "key": "phase2",
+   "label": "修正报价",
+   "value": "修正报价",
+   "max": 10
+  },
+  {
+   "key": "value2",
+   "label": "¥22",
+   "value": "¥22",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "room",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.8,
+   "props": {
+    "label": "room",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" fill=\"#191512\" d=\"M0 0H1080V1920H0Z M94 654h382v530h-382Z M604 654h382v530h-382Z\"/></svg>"
+   }
+  },
+  {
+   "id": "bidder",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 3.12,
+   "props": {
+    "label": "素材位置 · 报价方",
+    "x": 94,
+    "y": 654,
+    "w": 382,
+    "h": 530,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #b9956a;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "decline",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 5.75,
+   "props": {
+    "label": "素材位置 · 拒绝方",
+    "x": 604,
+    "y": 654,
+    "w": 382,
+    "h": 530,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #b9956a;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "bidderBack",
+   "type": "el",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "素材位置 · 同一报价方",
+    "x": 94,
+    "y": 654,
+    "w": 382,
+    "h": 530,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #b9956a;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "fill0",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 3.12,
+   "props": {
+    "label": "fill0",
+    "x": 535,
+    "y": 703,
+    "w": 450,
+    "h": 332,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#37291e,#191512);border:2px solid #866b4e;\"></div>"
+   }
+  },
+  {
+   "id": "phase0",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 3.12,
+   "props": {
+    "label": "phase0",
+    "x": 535,
+    "y": 746,
+    "w": 450,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{phase0}}",
+    "size": 45,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "value0",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 3.12,
+   "props": {
+    "label": "value0",
+    "x": 535,
+    "y": 832,
+    "w": 450,
+    "h": 155,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{value0}}",
+    "size": 104,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "fill1",
+   "type": "el",
+   "t0": 3.12,
+   "t1": 5.75,
+   "props": {
+    "label": "fill1",
+    "x": 88,
+    "y": 703,
+    "w": 450,
+    "h": 332,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#37291e,#191512);border:2px solid #866b4e;\"></div>"
+   }
+  },
+  {
+   "id": "phase1",
+   "type": "tx",
+   "t0": 3.12,
+   "t1": 5.75,
+   "props": {
+    "label": "phase1",
+    "x": 88,
+    "y": 746,
+    "w": 450,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{phase1}}",
+    "size": 45,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "value1",
+   "type": "tx",
+   "t0": 3.12,
+   "t1": 5.75,
+   "props": {
+    "label": "value1",
+    "x": 88,
+    "y": 832,
+    "w": 450,
+    "h": 155,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{value1}}",
+    "size": 104,
+    "color": "#f76b63",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "fill2",
+   "type": "el",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "fill2",
+    "x": 535,
+    "y": 703,
+    "w": 450,
+    "h": 332,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#37291e,#191512);border:2px solid #866b4e;\"></div>"
+   }
+  },
+  {
+   "id": "phase2",
+   "type": "tx",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "phase2",
+    "x": 535,
+    "y": 746,
+    "w": 450,
+    "h": 67,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{phase2}}",
+    "size": 45,
+    "color": "#fff0c7",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "value2",
+   "type": "tx",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "value2",
+    "x": 535,
+    "y": 832,
+    "w": 450,
+    "h": 155,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{value2}}",
+    "size": 104,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.099Z",
+ "no": 187,
+ "updatedAt": "2026-12-28T07:21:32.111Z"
+}

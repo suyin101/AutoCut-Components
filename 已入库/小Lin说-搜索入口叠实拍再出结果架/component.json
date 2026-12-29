@@ -1,0 +1,442 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "界面模拟",
+ "css": "",
+ "id": "小Lin说-搜索入口叠实拍再出结果架",
+ "name": "搜索入口叠实拍再出结果架",
+ "duration": 7.3,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "when": "讲品牌、商品或资料怎么被搜到，让实拍先给情境，再用搜索条和结果架展示入口。",
+ "avoid": "结果图和搜索词需匹配可核验页面；不在讲者还没说查询对象时抢先展示。",
+ "note": "实际使用或交易场景横片，真实检索词、四张结果缩略图及短标签；实拍 pip (105,540,870,640)，缩略图位宽 180；素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射；context（横向实际场景）：组件开始 → cut；pip rect(105,540,870,640)；product0（搜索结果缩略图 1）：results → cut；pip rect(137,928,180,148)；product1（搜索结果缩略图 2）：按图层 2.9299999999999997 秒重映射 → cut；pip rect(347,928,180,148)；product2（搜索结果缩略图 3）：按图层 3.0599999999999996 秒重映射 → cut；pip rect(557,928,180,148)；product3（搜索结果缩略图 4）：按图层 3.19 秒重映射 → cut；pip rect(767,928,180,148)；detail（真实详情）：cut → 组件结束；全屏 cover。search：台词提到可搜的入口或搜索词时，在实拍上浮出条框；results：说搜到的东西时，下缘依次出四张结果缩略图；cut：开始说筛选或核验哪一条时撤检索界面，切真实详情。交给实际详情或实拍，避免暗示所有结果都是推荐。",
+ "call": {
+  "materials": [
+   "实际使用或交易场景横片，真实检索词、四张结果缩略图及短标签；实拍 pip (105,540,870,640)，缩略图位宽 180",
+   "素材轨按图层位写入，保留口播原声。以下框位均为 1080×1920 画布像素，时点按本次口播锚点重映射",
+   "context（横向实际场景）：组件开始 → cut；pip rect(105,540,870,640)",
+   "product0（搜索结果缩略图 1）：results → cut；pip rect(137,928,180,148)",
+   "product1（搜索结果缩略图 2）：按图层 2.9299999999999997 秒重映射 → cut；pip rect(347,928,180,148)",
+   "product2（搜索结果缩略图 3）：按图层 3.0599999999999996 秒重映射 → cut；pip rect(557,928,180,148)",
+   "product3（搜索结果缩略图 4）：按图层 3.19 秒重映射 → cut；pip rect(767,928,180,148)",
+   "detail（真实详情）：cut → 组件结束；全屏 cover"
+  ],
+  "cues": [
+   {
+    "key": "search",
+    "at": 1.15,
+    "trigger": "台词提到可搜的入口或搜索词时，在实拍上浮出条框"
+   },
+   {
+    "key": "results",
+    "at": 2.8,
+    "trigger": "说搜到的东西时，下缘依次出四张结果缩略图"
+   },
+   {
+    "key": "cut",
+    "at": 5.76,
+    "trigger": "开始说筛选或核验哪一条时撤检索界面，切真实详情"
+   }
+  ],
+  "handoff": "交给实际详情或实拍，避免暗示所有结果都是推荐。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "query",
+   "resultName0",
+   "resultName1",
+   "resultName2",
+   "resultName3"
+  ]
+ },
+ "slots": [
+  {
+   "key": "query",
+   "label": "实际检索关键词",
+   "value": "实际检索关键词",
+   "max": 13
+  },
+  {
+   "key": "resultName0",
+   "label": "结果甲",
+   "value": "结果甲",
+   "max": 5
+  },
+  {
+   "key": "resultName1",
+   "label": "结果乙",
+   "value": "结果乙",
+   "max": 5
+  },
+  {
+   "key": "resultName2",
+   "label": "结果丙",
+   "value": "结果丙",
+   "max": 5
+  },
+  {
+   "key": "resultName3",
+   "label": "结果丁",
+   "value": "结果丁",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "surround",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.76,
+   "props": {
+    "label": "surround",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" fill=\"#120f17\" d=\"M0 0H1080V1920H0Z M105 540h870v640h-870Z\"/></svg>"
+   }
+  },
+  {
+   "id": "context",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.76,
+   "props": {
+    "label": "素材位置 · 横向实际场景",
+    "x": 105,
+    "y": 540,
+    "w": 870,
+    "h": 640,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "searchBox",
+   "type": "el",
+   "t0": 1.15,
+   "t1": 5.76,
+   "props": {
+    "label": "searchBox",
+    "x": 135,
+    "y": 755,
+    "w": 810,
+    "h": 96,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff9e1;border-radius:48px;background:#3e372fb8;\"></div>"
+   }
+  },
+  {
+   "id": "query",
+   "type": "tx",
+   "t0": 1.15,
+   "t1": 5.76,
+   "props": {
+    "label": "query",
+    "x": 177,
+    "y": 759,
+    "w": 631,
+    "h": 88,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{query}}",
+    "size": 48,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "magnifier",
+   "type": "el",
+   "t0": 1.15,
+   "t1": 5.76,
+   "props": {
+    "label": "magnifier",
+    "x": 840,
+    "y": 774,
+    "w": 58,
+    "h": 56,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 58 56\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"22\" cy=\"21\" r=\"16\" fill=\"none\" stroke=\"#fff2e2\" stroke-width=\"5\"/><path d=\"M35 35L54 53\" stroke=\"#fff2e2\" stroke-width=\"5\"/></svg>"
+   }
+  },
+  {
+   "id": "resultTile0",
+   "type": "el",
+   "t0": 2.8,
+   "t1": 5.76,
+   "props": {
+    "label": "resultTile0",
+    "x": 130,
+    "y": 921,
+    "w": 194,
+    "h": 245,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f7dce7;border-radius:8px;background:#b2517855;\"></div>"
+   }
+  },
+  {
+   "id": "product0",
+   "type": "el",
+   "t0": 2.8,
+   "t1": 5.76,
+   "props": {
+    "label": "素材位置 · 搜索结果缩略图 1",
+    "x": 137,
+    "y": 928,
+    "w": 180,
+    "h": 148,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "resultName0",
+   "type": "tx",
+   "t0": 2.8,
+   "t1": 5.76,
+   "props": {
+    "label": "resultName0",
+    "x": 137,
+    "y": 1090,
+    "w": 180,
+    "h": 61,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{resultName0}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "resultTile1",
+   "type": "el",
+   "t0": 2.9299999999999997,
+   "t1": 5.76,
+   "props": {
+    "label": "resultTile1",
+    "x": 340,
+    "y": 921,
+    "w": 194,
+    "h": 245,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f7dce7;border-radius:8px;background:#b2517855;\"></div>"
+   }
+  },
+  {
+   "id": "product1",
+   "type": "el",
+   "t0": 2.9299999999999997,
+   "t1": 5.76,
+   "props": {
+    "label": "素材位置 · 搜索结果缩略图 2",
+    "x": 347,
+    "y": 928,
+    "w": 180,
+    "h": 148,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "resultName1",
+   "type": "tx",
+   "t0": 2.9299999999999997,
+   "t1": 5.76,
+   "props": {
+    "label": "resultName1",
+    "x": 347,
+    "y": 1090,
+    "w": 180,
+    "h": 61,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{resultName1}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "resultTile2",
+   "type": "el",
+   "t0": 3.0599999999999996,
+   "t1": 5.76,
+   "props": {
+    "label": "resultTile2",
+    "x": 550,
+    "y": 921,
+    "w": 194,
+    "h": 245,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f7dce7;border-radius:8px;background:#b2517855;\"></div>"
+   }
+  },
+  {
+   "id": "product2",
+   "type": "el",
+   "t0": 3.0599999999999996,
+   "t1": 5.76,
+   "props": {
+    "label": "素材位置 · 搜索结果缩略图 3",
+    "x": 557,
+    "y": 928,
+    "w": 180,
+    "h": 148,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "resultName2",
+   "type": "tx",
+   "t0": 3.0599999999999996,
+   "t1": 5.76,
+   "props": {
+    "label": "resultName2",
+    "x": 557,
+    "y": 1090,
+    "w": 180,
+    "h": 61,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{resultName2}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "resultTile3",
+   "type": "el",
+   "t0": 3.19,
+   "t1": 5.76,
+   "props": {
+    "label": "resultTile3",
+    "x": 760,
+    "y": 921,
+    "w": 194,
+    "h": 245,
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #f7dce7;border-radius:8px;background:#b2517855;\"></div>"
+   }
+  },
+  {
+   "id": "product3",
+   "type": "el",
+   "t0": 3.19,
+   "t1": 5.76,
+   "props": {
+    "label": "素材位置 · 搜索结果缩略图 4",
+    "x": 767,
+    "y": 928,
+    "w": 180,
+    "h": 148,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e0e8f495;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  },
+  {
+   "id": "resultName3",
+   "type": "tx",
+   "t0": 3.19,
+   "t1": 5.76,
+   "props": {
+    "label": "resultName3",
+    "x": 767,
+    "y": 1090,
+    "w": 180,
+    "h": 61,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{resultName3}}",
+    "size": 35,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true
+   }
+  },
+  {
+   "id": "detail",
+   "type": "el",
+   "t0": 5.76,
+   "t1": 7.3,
+   "props": {
+    "label": "素材位置 · 真实详情",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff24;border-radius:17px;background:#b4c7e417;\"></div>"
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.735Z",
+ "no": 194,
+ "updatedAt": "2026-12-28T07:21:32.747Z"
+}

@@ -1,0 +1,507 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关键词条",
+ "css": "",
+ "id": "小Lin说-三卡说到谁亮谁",
+ "name": "三卡说到谁亮谁",
+ "styled": false,
+ "duration": 5,
+ "when": "一件事由三样东西组成，要一样一样地说",
+ "avoid": "每个词最多 4 个字；三样之间有先后因果的用因果链",
+ "note": "说到第几个，第几张就亮黄；说下一个时它变暗留在原位，最后三张都在。图标是示意，按内容换",
+ "palette": {
+  "main": "#e6f05f"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念到第一个"
+   },
+   {
+    "key": "w2",
+    "at": 1.3,
+    "trigger": "念到第二个"
+   },
+   {
+    "key": "w3",
+    "at": 2.5,
+    "trigger": "念到第三个"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "e1",
+   "w2",
+   "e2",
+   "w3",
+   "e3"
+  ],
+  "minHold": 1,
+  "handoff": "三个说完一起淡出，或接着用底部三牌继续挂着"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "增值税",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Value-Added Tax",
+   "max": 18
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "消费税",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Consumption Tax",
+   "max": 18
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "关税",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "第3个英文",
+   "value": "Tariff",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "第1张暗卡",
+    "x": 66,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,#2f3131,#191a1a);box-shadow:inset 0 0 0 2px rgba(170,175,170,.28),0 14px 30px rgba(0,0,0,.42)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(190,195,190,.3)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"rgba(190,195,190,.5)\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 10h60v84l-10-7-10 7-10-7-10 7-10-7-10 7z\"/><path d=\"M34 32h32M34 48h32M34 64h20\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "第1个词（暗）",
+    "x": 66,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w1}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#9a9d9a",
+    "ls": 3,
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "第1个英文",
+    "x": 66,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e1}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7c807c",
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第1张亮卡",
+    "x": 66,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(155deg,#fbffb4,#e6f05f);box-shadow:0 0 34px rgba(238,250,120,.4),0 14px 30px rgba(0,0,0,.35)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(90,96,20,.55)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"#6d7420\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 10h60v84l-10-7-10 7-10-7-10 7-10-7-10 7z\"/><path d=\"M34 32h32M34 48h32M34 64h20\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "x1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第1个词（亮）",
+    "x": 66,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w1}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#4d5312",
+    "ls": 3,
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "y1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第1个英文（亮）",
+    "x": 66,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e1}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7b8130",
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 5,
+   "props": {
+    "label": "第2张暗卡",
+    "x": 388,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,#2f3131,#191a1a);box-shadow:inset 0 0 0 2px rgba(170,175,170,.28),0 14px 30px rgba(0,0,0,.42)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(190,195,190,.3)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"rgba(190,195,190,.5)\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M30 40h34v54H30zM38 40V24h18v16M42 24V12h10v12\"/><path d=\"M30 60h34\"/><circle cx=\"82\" cy=\"78\" r=\"16\"/><path d=\"M82 70v9l6 4\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5,
+   "props": {
+    "label": "第2个词（暗）",
+    "x": 388,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w2}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#9a9d9a",
+    "ls": 3,
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5,
+   "props": {
+    "label": "第2个英文",
+    "x": 388,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e2}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7c807c",
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 2.5,
+   "props": {
+    "label": "第2张亮卡",
+    "x": 388,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(155deg,#fbffb4,#e6f05f);box-shadow:0 0 34px rgba(238,250,120,.4),0 14px 30px rgba(0,0,0,.35)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(90,96,20,.55)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"#6d7420\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M30 40h34v54H30zM38 40V24h18v16M42 24V12h10v12\"/><path d=\"M30 60h34\"/><circle cx=\"82\" cy=\"78\" r=\"16\"/><path d=\"M82 70v9l6 4\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "x2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 2.5,
+   "props": {
+    "label": "第2个词（亮）",
+    "x": 388,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w2}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#4d5312",
+    "ls": 3,
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "y2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 2.5,
+   "props": {
+    "label": "第2个英文（亮）",
+    "x": 388,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e2}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7b8130",
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "d3",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3张暗卡",
+    "x": 710,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(165deg,#2f3131,#191a1a);box-shadow:inset 0 0 0 2px rgba(170,175,170,.28),0 14px 30px rgba(0,0,0,.42)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(190,195,190,.3)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"rgba(190,195,190,.5)\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 66h84l-12 26H24zM24 66V44h22v22M50 66V30h26v36M58 30V16h10v14\"/><path d=\"M57 42h12M57 53h12\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3个词（暗）",
+    "x": 710,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w3}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#9a9d9a",
+    "ls": 3,
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3个英文",
+    "x": 710,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e3}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7c807c",
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3张亮卡",
+    "x": 710,
+    "y": 996,
+    "w": 304,
+    "h": 396,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(155deg,#fbffb4,#e6f05f);box-shadow:0 0 34px rgba(238,250,120,.4),0 14px 30px rgba(0,0,0,.35)\"></div><svg style=\"position:absolute;inset:0\" width=\"304\" height=\"396\" fill=\"none\" stroke=\"rgba(90,96,20,.55)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M264 14H290V40M14 356V382H40M264 382H290V356\"/></svg><svg style=\"position:absolute;left:87px;top:210px\" width=\"130\" height=\"130\" viewBox=\"0 0 105 105\" fill=\"none\" stroke=\"#6d7420\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 66h84l-12 26H24zM24 66V44h22v22M50 66V30h26v36M58 30V16h10v14\"/><path d=\"M57 42h12M57 53h12\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "x3",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3个词（亮）",
+    "x": 710,
+    "y": 1044,
+    "w": 304,
+    "h": 92,
+    "text": "{{w3}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#4d5312",
+    "ls": 3,
+    "attach": "l3"
+   }
+  },
+  {
+   "id": "y3",
+   "type": "tx",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "第3个英文（亮）",
+    "x": 710,
+    "y": 1138,
+    "w": 304,
+    "h": 30,
+    "text": "{{e3}}",
+    "size": 21,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#7b8130",
+    "attach": "l3"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.487Z",
+ "no": 224,
+ "updatedAt": "2026-12-29T02:17:24.495Z"
+}

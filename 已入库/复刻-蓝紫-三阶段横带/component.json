@@ -1,0 +1,467 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:45.818Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "暗色背景与三条同位横带，青／蓝／紫阶段逐条亮起，带内数字保留。 原片 00:56.5–00:59。三道等宽暗带先存在，当前阶段换奶油黄并提亮，非当前保留大号淡字。后续段用同构图换高亮。",
+ "id": "复刻-蓝紫-三阶段横带",
+ "name": "三阶段横带（讲到哪段亮哪段） · 原片复刻",
+ "category": "章节标题",
+ "duration": 8,
+ "when": "讲「1.0 → 2.0 → 3.0」几个阶段时做转场：三条横带叠在一起，讲到哪个阶段哪条亮起、写出阶段名；结尾回顾时三条都亮（再给每层加同一组 cam 斜着转过去，就是原片结尾那种）",
+ "avoid": "阶段名最多 6 个字，英文最多 24 个字母。每条亮起的时间按口播拖「第 N 条亮起」那几层；只讲一个阶段就把后两条的亮起层删掉。两头的机器人放覆盖素材（抠好的 PNG），盖在亮带上的位置已留透明",
+ "slots": [
+  {
+   "key": "n1",
+   "label": "版本 1",
+   "value": "1.0",
+   "max": 4
+  },
+  {
+   "key": "t1",
+   "label": "阶段 1",
+   "value": "编程时代",
+   "max": 6
+  },
+  {
+   "key": "e1",
+   "label": "阶段 1 英文",
+   "value": "Programming Era",
+   "max": 24
+  },
+  {
+   "key": "n2",
+   "label": "版本 2",
+   "value": "2.0",
+   "max": 4
+  },
+  {
+   "key": "t2",
+   "label": "阶段 2",
+   "value": "模块化智能",
+   "max": 6
+  },
+  {
+   "key": "e2",
+   "label": "阶段 2 英文",
+   "value": "Modular Intelligence",
+   "max": 24
+  },
+  {
+   "key": "n3",
+   "label": "版本 3",
+   "value": "3.0",
+   "max": 4
+  },
+  {
+   "key": "t3",
+   "label": "阶段 3",
+   "value": "基础模型时代",
+   "max": 6
+  },
+  {
+   "key": "e3",
+   "label": "阶段 3 英文",
+   "value": "Era of Foundation Models",
+   "max": 24
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,#171a24,#08090f);\"></div>",
+    "fx": "fade",
+    "label": "暗底"
+   }
+  },
+  {
+   "id": "dim1",
+   "type": "el",
+   "t0": 0,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 560,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#2a2b30,#1d1e22);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)\"></div>",
+    "fx": "left",
+    "label": "第 1 条（暗）"
+   }
+  },
+  {
+   "id": "num1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 560,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n1}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.07)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 1 条大号版本号"
+   }
+  },
+  {
+   "id": "dim2",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 880,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#2a2b30,#1d1e22);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)\"></div>",
+    "fx": "left",
+    "label": "第 2 条（暗）"
+   }
+  },
+  {
+   "id": "num2",
+   "type": "tx",
+   "t0": 0.32,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 880,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n2}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.07)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 2 条大号版本号"
+   }
+  },
+  {
+   "id": "dim3",
+   "type": "el",
+   "t0": 0.24,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 1200,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#2a2b30,#1d1e22);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)\"></div>",
+    "fx": "left",
+    "label": "第 3 条（暗）"
+   }
+  },
+  {
+   "id": "num3",
+   "type": "tx",
+   "t0": 0.44,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 1200,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n3}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.07)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 3 条大号版本号"
+   }
+  },
+  {
+   "id": "lit1",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 3.2,
+   "props": {
+    "x": 0,
+    "y": 560,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#d5df84,#ebedaa);\"></div>",
+    "fx": "wipe",
+    "label": "第 1 条亮起（两头是素材位置）",
+    "fxd": 0.44
+   }
+  },
+  {
+   "id": "litnum1",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 3.2,
+   "props": {
+    "x": 0,
+    "y": 560,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n1}}",
+    "shadow": false,
+    "color": "rgba(0,0,0,.08)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 1 条亮起：淡版本号"
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 3.2,
+   "props": {
+    "x": 190,
+    "y": 630,
+    "w": 700,
+    "h": 120,
+    "text": "{{t1}}",
+    "shadow": false,
+    "color": "#1c2a10",
+    "font": "deyi",
+    "weight": 400,
+    "size": 96,
+    "ls": "{{s.titleLs}}",
+    "fx": "up",
+    "label": "第 1 条阶段名"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 1.25,
+   "t1": 3.2,
+   "props": {
+    "x": 190,
+    "y": 756,
+    "w": 700,
+    "h": 36,
+    "text": "{{e1}}",
+    "shadow": false,
+    "color": "rgba(28,42,16,.6)",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 24,
+    "fx": "fade",
+    "label": "第 1 条英文"
+   }
+  },
+  {
+   "id": "lit2",
+   "type": "el",
+   "t0": 3.2,
+   "t1": 5.6,
+   "props": {
+    "x": 0,
+    "y": 880,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#315ec3,#507ee9);\"></div>",
+    "fx": "wipe",
+    "label": "第 2 条亮起（两头是素材位置）",
+    "fxd": 0.44
+   }
+  },
+  {
+   "id": "litnum2",
+   "type": "tx",
+   "t0": 3.3000000000000003,
+   "t1": 5.6,
+   "props": {
+    "x": 0,
+    "y": 880,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n2}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.1)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 2 条亮起：淡版本号"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 3.5,
+   "t1": 5.6,
+   "props": {
+    "x": 190,
+    "y": 950,
+    "w": 700,
+    "h": 120,
+    "text": "{{t2}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "deyi",
+    "weight": 400,
+    "size": 96,
+    "ls": "{{s.titleLs}}",
+    "fx": "up",
+    "label": "第 2 条阶段名"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 3.6500000000000004,
+   "t1": 5.6,
+   "props": {
+    "x": 190,
+    "y": 1076,
+    "w": 700,
+    "h": 36,
+    "text": "{{e2}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.75)",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 24,
+    "fx": "fade",
+    "label": "第 2 条英文"
+   }
+  },
+  {
+   "id": "lit3",
+   "type": "el",
+   "t0": 5.6,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 1200,
+    "w": 1080,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(90deg,#653ac0,#a46bf4);\"></div>",
+    "fx": "wipe",
+    "label": "第 3 条亮起（两头是素材位置）",
+    "fxd": 0.44
+   }
+  },
+  {
+   "id": "litnum3",
+   "type": "tx",
+   "t0": 5.699999999999999,
+   "t1": 8,
+   "props": {
+    "x": 0,
+    "y": 1200,
+    "w": 1080,
+    "h": 300,
+    "text": "{{n3}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.1)",
+    "font": "num",
+    "weight": 700,
+    "size": 230,
+    "fx": "fade",
+    "label": "第 3 条亮起：淡版本号"
+   }
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 5.8999999999999995,
+   "t1": 8,
+   "props": {
+    "x": 190,
+    "y": 1270,
+    "w": 700,
+    "h": 120,
+    "text": "{{t3}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "deyi",
+    "weight": 400,
+    "size": 96,
+    "ls": "{{s.titleLs}}",
+    "fx": "up",
+    "label": "第 3 条阶段名"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 6.05,
+   "t1": 8,
+   "props": {
+    "x": 190,
+    "y": 1396,
+    "w": 700,
+    "h": 36,
+    "text": "{{e3}}",
+    "shadow": false,
+    "color": "rgba(255,255,255,.75)",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 24,
+    "fx": "fade",
+    "label": "第 3 条英文"
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.525Z",
+ "originComponent": {
+  "id": "蓝紫-三阶段横带",
+  "no": 88
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 147
+}

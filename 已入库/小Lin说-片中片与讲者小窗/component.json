@@ -1,0 +1,156 @@
+{
+ "id": "小Lin说-片中片与讲者小窗",
+ "format": 1,
+ "kind": "scene",
+ "name": "片中片与讲者小窗",
+ "category": "素材框",
+ "duration": 5.6,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#fffdf1",
+  "text": "#fffdf1",
+  "sub": "#c4c6cd",
+  "accent": "#ffe23d",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "资料或现场镜头需要占主画面，同时保留讲述者。",
+ "avoid": "先准备主素材和讲者裁切，保证口部与关键画面可见。",
+ "note": "主持主镜贯穿。中间横条快速交代两份现场资料，结束后回到同机位；字幕使用黄色强调。 参考：影视飓风奖金与金条 00:01–00:05.5、Hyrox 背后的资本游戏 00:35–00:55、510 万太空旅游 00:06–00:11.5。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 影视飓风奖金与金条"
+ },
+ "slots": [
+  {
+   "key": "origin",
+   "label": "插片文案",
+   "value": "奖金与挑战现场",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "top",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "暖色主镜示意底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 25% 12%,#e0b75d99,transparent 38%),linear-gradient(#6b5123aa,#66503a33 50%,#443122aa);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "speaker",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "素材位置 · 全幅讲者素材",
+    "x": 5,
+    "y": 5,
+    "w": 1070,
+    "h": 1910,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:transparent;border-radius:0px;border:2px dashed #fff0c38c;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "stripShadow",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 4.8,
+   "props": {
+    "label": "插片投影",
+    "x": 0,
+    "y": 578,
+    "w": 1080,
+    "h": 608,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#fff5e4;border-radius:0px;box-shadow:0 18px 34px #1d130e70\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.02
+   }
+  },
+  {
+   "id": "first",
+   "type": "el",
+   "t0": 0.53,
+   "t1": 2.33,
+   "props": {
+    "label": "素材位置 · 第一段现场插片",
+    "x": 0,
+    "y": 590,
+    "w": 1080,
+    "h": 584,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#768999,#ccc0a7);border-radius:0px;border:2px dashed #fff9e9;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "second",
+   "type": "el",
+   "t0": 2.33,
+   "t1": 4.8,
+   "props": {
+    "label": "素材位置 · 第二段现场插片",
+    "x": 0,
+    "y": 590,
+    "w": 1080,
+    "h": 584,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(150deg,#ad777d,#605976);border-radius:0px;border:2px dashed #fff1da;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "origin",
+   "type": "tx",
+   "t0": 0.71,
+   "t1": 4.8,
+   "props": {
+    "label": "插片文案",
+    "x": 80,
+    "y": 1196,
+    "w": 920,
+    "h": 122,
+    "text": "{{origin}}",
+    "size": 70,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true
+   }
+  }
+ ],
+ "no": 121,
+ "updatedAt": "2026-12-28T07:19:50.377Z",
+ "css": ""
+}

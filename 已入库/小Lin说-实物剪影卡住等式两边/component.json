@@ -1,0 +1,366 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-实物剪影卡住等式两边",
+ "name": "实物剪影卡住等式两边",
+ "duration": 7.3,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "解释两个量之间的目标关系，使用同一个实物做视觉中轴，短例子过后回同一等式。",
+ "avoid": "等号表示目标或已证实相等。仅意指匹配时，请把标题用词改成匹配或接近。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "note": "调用时按成片实际口播标锚点。equation（明确说出两端需要配合时，风机和等号在中央，左右分别亮短词）；example（说比如时暂收公式切到现场或举例素材）；return（结束例子、复提原关系时，回到原等式的位置和配色）。把公式保持到观众能抄下，再回真人。",
+ "call": {
+  "materials": [
+   "两侧文字、一句关系解释、同一物件的说明镜头；内置风机为原创通用示意",
+   "说明匹配关系的现场（exampleShot）从 example 到 return，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "equation",
+    "at": 0.55,
+    "trigger": "明确说出两端需要配合时，风机和等号在中央，左右分别亮短词"
+   },
+   {
+    "key": "example",
+    "at": 2.75,
+    "trigger": "说比如时暂收公式切到现场或举例素材"
+   },
+   {
+    "key": "return",
+    "at": 5.55,
+    "trigger": "结束例子、复提原关系时，回到原等式的位置和配色"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "把公式保持到观众能抄下，再回真人。",
+  "requiredSlots": [
+   "lhs",
+   "rhs",
+   "eq",
+   "caption"
+  ]
+ },
+ "slots": [
+  {
+   "key": "lhs",
+   "label": "供给",
+   "value": "供给",
+   "max": 2
+  },
+  {
+   "key": "rhs",
+   "label": "需求",
+   "value": "需求",
+   "max": 2
+  },
+  {
+   "key": "eq",
+   "label": "=",
+   "value": "=",
+   "max": 1
+  },
+  {
+   "key": "caption",
+   "label": "同一时段内相互匹配",
+   "value": "同一时段内相互匹配",
+   "max": 15
+  }
+ ],
+ "parts": [
+  {
+   "id": "panel0",
+   "type": "el",
+   "t0": 0.55,
+   "t1": 2.75,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "panel0",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(at 50% 44%,#14324b,#080d17 76%);\"></div>"
+   }
+  },
+  {
+   "id": "wind0",
+   "type": "el",
+   "t0": 0.55,
+   "t1": 2.75,
+   "props": {
+    "x": 231,
+    "y": 611,
+    "w": 618,
+    "h": 747,
+    "label": "wind0",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 618 747\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M304 143h15l18 593h-49Z\" fill=\"#d4e5eb\"/><path d=\"M310 146L295 17l17-17 18 142 168 83-2 18-179-75-168 164-16-10 160-155Z\" fill=\"#e3eef5\"/><circle cx=\"310\" cy=\"152\" r=\"22\" fill=\"#d8e9f3\" stroke=\"#7dabc6\" stroke-width=\"4\"/><path d=\"M289 663h46v28h-46Z\" fill=\"#e08b84\"/></svg>"
+   }
+  },
+  {
+   "id": "supply0",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 2.75,
+   "props": {
+    "x": 124,
+    "y": 533,
+    "w": 320,
+    "h": 153,
+    "label": "supply0",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{lhs}}",
+    "size": 122,
+    "color": "#a9e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "demand0",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 2.75,
+   "props": {
+    "x": 643,
+    "y": 533,
+    "w": 319,
+    "h": 153,
+    "label": "demand0",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{rhs}}",
+    "size": 122,
+    "color": "#a9e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "equal0",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 2.75,
+   "props": {
+    "x": 453,
+    "y": 536,
+    "w": 174,
+    "h": 147,
+    "label": "equal0",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{eq}}",
+    "size": 122,
+    "color": "#d1ebfc",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "foot0",
+   "type": "tx",
+   "t0": 0.8800000000000001,
+   "t1": 2.75,
+   "props": {
+    "x": 119,
+    "y": 1352,
+    "w": 842,
+    "h": 90,
+    "label": "foot0",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{caption}}",
+    "size": 55,
+    "color": "#bdd7e9",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "exampleShot",
+   "type": "el",
+   "t0": 2.75,
+   "t1": 5.55,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 说明匹配关系的现场",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "panel1",
+   "type": "el",
+   "t0": 5.55,
+   "t1": 7.3,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "panel1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(at 50% 44%,#14324b,#080d17 76%);\"></div>"
+   }
+  },
+  {
+   "id": "wind1",
+   "type": "el",
+   "t0": 5.55,
+   "t1": 7.3,
+   "props": {
+    "x": 231,
+    "y": 611,
+    "w": 618,
+    "h": 747,
+    "label": "wind1",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 618 747\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M304 143h15l18 593h-49Z\" fill=\"#d4e5eb\"/><path d=\"M310 146L295 17l17-17 18 142 168 83-2 18-179-75-168 164-16-10 160-155Z\" fill=\"#e3eef5\"/><circle cx=\"310\" cy=\"152\" r=\"22\" fill=\"#d8e9f3\" stroke=\"#7dabc6\" stroke-width=\"4\"/><path d=\"M289 663h46v28h-46Z\" fill=\"#e08b84\"/></svg>"
+   }
+  },
+  {
+   "id": "supply1",
+   "type": "tx",
+   "t0": 5.55,
+   "t1": 7.3,
+   "props": {
+    "x": 124,
+    "y": 533,
+    "w": 320,
+    "h": 153,
+    "label": "supply1",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{lhs}}",
+    "size": 122,
+    "color": "#a9e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "demand1",
+   "type": "tx",
+   "t0": 5.55,
+   "t1": 7.3,
+   "props": {
+    "x": 643,
+    "y": 533,
+    "w": 319,
+    "h": 153,
+    "label": "demand1",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{rhs}}",
+    "size": 122,
+    "color": "#a9e1ff",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "equal1",
+   "type": "tx",
+   "t0": 5.55,
+   "t1": 7.3,
+   "props": {
+    "x": 453,
+    "y": 536,
+    "w": 174,
+    "h": 147,
+    "label": "equal1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{eq}}",
+    "size": 122,
+    "color": "#d1ebfc",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "foot1",
+   "type": "tx",
+   "t0": 5.88,
+   "t1": 7.3,
+   "props": {
+    "x": 119,
+    "y": 1352,
+    "w": 842,
+    "h": 90,
+    "label": "foot1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{caption}}",
+    "size": 55,
+    "color": "#bdd7e9",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.966Z",
+ "no": 218,
+ "updatedAt": "2026-12-28T07:22:01.979Z"
+}

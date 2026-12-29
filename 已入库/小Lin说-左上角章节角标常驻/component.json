@@ -1,0 +1,179 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "章节标题",
+ "css": "",
+ "id": "小Lin说-左上角章节角标常驻",
+ "name": "左上角章节角标常驻",
+ "styled": false,
+ "duration": 8,
+ "when": "一段内容讲同一个对象（同一家公司、同一个方法、同一个阶段），中间画面会换好几次",
+ "avoid": "只讲一两句的不用；名字最多 4 个字",
+ "note": "从左边滑进来，挂在左上角，下面的画面随便换，这一段讲完才收。换下一段就换名字和小签再放一次",
+ "palette": {
+  "main": "#5b3a9c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "这一段的素材（用覆盖素材放在下面，可选）"
+  ],
+  "cues": [
+   {
+    "key": "name",
+    "at": 0.1,
+    "trigger": "第一次说到这个对象，画面切走时"
+   }
+  ],
+  "requiredSlots": [
+   "tag",
+   "name",
+   "en"
+  ],
+  "minHold": 4,
+  "handoff": "这一段讲完，往左滑走或直接换成下一个角标"
+ },
+ "slots": [
+  {
+   "key": "tag",
+   "label": "小签",
+   "value": "基础版",
+   "max": 3
+  },
+  {
+   "key": "name",
+   "label": "名字",
+   "value": "维珍银河",
+   "max": 4
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "Virgin Galactic",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "紫色斜角条",
+    "x": 0,
+    "y": 290,
+    "w": 440,
+    "h": 120,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(95deg,#251a4e,#5b3a9c 70%,#7a55c4);clip-path:polygon(0 0,100% 0,93% 100%,0 100%)\"></div><div style=\"position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,rgba(200,175,255,.2),#cbb2ff)\"></div><div style=\"position:absolute;left:0;width:410px;bottom:0;height:3px;background:linear-gradient(90deg,rgba(200,175,255,.1),rgba(203,178,255,.7))\"></div><svg style=\"position:absolute;left:38px;top:16px\" width=\"90\" height=\"90\"><circle cx=\"45\" cy=\"45\" r=\"25\" fill=\"#e9dcff\"/><circle cx=\"37\" cy=\"38\" r=\"25\" fill=\"#5b3a9c\" fill-opacity=\".45\"/><ellipse cx=\"45\" cy=\"47\" rx=\"43\" ry=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" transform=\"rotate(-20 45 45)\"/></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "tagb",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 8,
+   "props": {
+    "label": "上方小签底",
+    "x": 160,
+    "y": 236,
+    "w": 146,
+    "h": 60,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(120deg,#f1eaff,#c3aef0);box-shadow:0 4px 12px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "tag",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 8,
+   "props": {
+    "label": "上方小签字",
+    "x": 160,
+    "y": 236,
+    "w": 146,
+    "h": 60,
+    "text": "{{tag}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.25,
+    "color": "#3a2470",
+    "ls": 1,
+    "attach": "tagb"
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "角标名字",
+    "x": 148,
+    "y": 298,
+    "w": 260,
+    "h": 70,
+    "text": "{{name}}",
+    "size": 52,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35,
+    "color": "#ffffff",
+    "ls": 2,
+    "attach": "bar"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "角标英文",
+    "x": 150,
+    "y": 366,
+    "w": 250,
+    "h": 28,
+    "text": "{{en}}",
+    "size": 19,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.35,
+    "color": "#b9a5e6",
+    "attach": "bar"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.335Z",
+ "no": 235,
+ "updatedAt": "2026-12-29T02:17:25.342Z"
+}

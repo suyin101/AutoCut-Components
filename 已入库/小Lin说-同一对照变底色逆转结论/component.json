@@ -1,0 +1,357 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-同一对照变底色逆转结论",
+ "name": "同一对照变底色逆转结论",
+ "duration": 8.4,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "先讲一个看上去成立的正向判断，再在同一组对象上揭示代价和反方向。",
+ "avoid": "只有原口播确实转折时使用；左右对象和单位要一直不变。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "note": "调用时按成片实际口播标锚点。stage（陈述最初直觉，浅绿底搭左右两牌与中间讲者）；benefit（说到表面获益时描上方向弧线）；reverse（说到但是或代价时保持原卡位、换暗红地景和判断词）；settle（点出后果时保留两个对象并补结果短标签）。让观众确认变的是判断，再进入实例。",
+ "call": {
+  "materials": [
+   "左右同一对照的短称、两组判断、中央中景讲者可用 pip",
+   "中央讲者（host）从 stage 到 组件结束，覆盖轨 fit:pip rect{ x:315,y:632,w:450,h:573 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "stage",
+    "at": 0.5,
+    "trigger": "陈述最初直觉，浅绿底搭左右两牌与中间讲者"
+   },
+   {
+    "key": "benefit",
+    "at": 1.93,
+    "trigger": "说到表面获益时描上方向弧线"
+   },
+   {
+    "key": "reverse",
+    "at": 4.94,
+    "trigger": "说到但是或代价时保持原卡位、换暗红地景和判断词"
+   },
+   {
+    "key": "settle",
+    "at": 6.75,
+    "trigger": "点出后果时保留两个对象并补结果短标签"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "让观众确认变的是判断，再进入实例。",
+  "requiredSlots": [
+   "left",
+   "right",
+   "before",
+   "after",
+   "result"
+  ]
+ },
+ "slots": [
+  {
+   "key": "left",
+   "label": "行动",
+   "value": "行动",
+   "max": 3
+  },
+  {
+   "key": "right",
+   "label": "反应",
+   "value": "反应",
+   "max": 3
+  },
+  {
+   "key": "before",
+   "label": "表面的收益",
+   "value": "表面的收益",
+   "max": 12
+  },
+  {
+   "key": "after",
+   "label": "代价出现",
+   "value": "代价出现",
+   "max": 12
+  },
+  {
+   "key": "result",
+   "label": "再核对结果",
+   "value": "再核对结果",
+   "max": 9
+  }
+ ],
+ "parts": [
+  {
+   "id": "optimism",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 4.94,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "optimism",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#c9cc9d\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M315 632h450v573h-450Z\"/></svg>"
+   }
+  },
+  {
+   "id": "reversal",
+   "type": "el",
+   "t0": 4.94,
+   "t1": 8.4,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "reversal",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#53252c\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M315 632h450v573h-450Z\"/></svg>"
+   }
+  },
+  {
+   "id": "host",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8.4,
+   "props": {
+    "x": 315,
+    "y": 632,
+    "w": 450,
+    "h": 573,
+    "label": "素材位置 · 中央讲者",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff7cd;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "leftbase",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8.4,
+   "props": {
+    "x": 91,
+    "y": 748,
+    "w": 204,
+    "h": 322,
+    "label": "leftbase",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:linear-gradient(#67374a,#392640);box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "left",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 8.4,
+   "props": {
+    "x": 103,
+    "y": 748,
+    "w": 180,
+    "h": 322,
+    "label": "left",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{left}}",
+    "size": 48,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rightbase",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 8.4,
+   "props": {
+    "x": 786,
+    "y": 748,
+    "w": 204,
+    "h": 322,
+    "label": "rightbase",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:linear-gradient(#365b7c,#17293e);box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "right",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 8.4,
+   "props": {
+    "x": 798,
+    "y": 748,
+    "w": 180,
+    "h": 322,
+    "label": "right",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{right}}",
+    "size": 48,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "arc1",
+   "type": "el",
+   "t0": 1.93,
+   "t1": 4.94,
+   "props": {
+    "x": 201,
+    "y": 483,
+    "w": 675,
+    "h": 268,
+    "label": "arc1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 675 268\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M4 254Q325 -19 671 254\" fill=\"none\" stroke=\"#5a8054\" stroke-width=\"13\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "arc2",
+   "type": "el",
+   "t0": 4.94,
+   "t1": 8.4,
+   "props": {
+    "x": 201,
+    "y": 483,
+    "w": 675,
+    "h": 268,
+    "label": "arc2",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 675 268\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M671 254Q325 -19 4 254\" fill=\"none\" stroke=\"#f4a886\" stroke-width=\"13\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "before",
+   "type": "tx",
+   "t0": 1.93,
+   "t1": 4.94,
+   "props": {
+    "x": 155,
+    "y": 1279,
+    "w": 770,
+    "h": 98,
+    "label": "before",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{before}}",
+    "size": 60,
+    "color": "#283f34",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "after",
+   "type": "tx",
+   "t0": 4.94,
+   "t1": 8.4,
+   "props": {
+    "x": 155,
+    "y": 1279,
+    "w": 770,
+    "h": 98,
+    "label": "after",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{after}}",
+    "size": 60,
+    "color": "#ffe4d7",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "resultbase",
+   "type": "el",
+   "t0": 6.75,
+   "t1": 8.4,
+   "props": {
+    "x": 327,
+    "y": 1434,
+    "w": 426,
+    "h": 82,
+    "label": "resultbase",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#813d4b;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "result",
+   "type": "tx",
+   "t0": 6.75,
+   "t1": 8.4,
+   "props": {
+    "x": 339,
+    "y": 1434,
+    "w": 402,
+    "h": 82,
+    "label": "result",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{result}}",
+    "size": 43,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.635Z",
+ "no": 204,
+ "updatedAt": "2026-12-28T07:22:00.648Z"
+}

@@ -1,0 +1,230 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "金句引用",
+ "css": "",
+ "id": "小Lin说-胸前金字匾只亮一个字",
+ "name": "胸前金字匾只亮一个字",
+ "styled": false,
+ "duration": 4.6,
+ "when": "一句总结里最关键的是最后一个字，念完整句再单独点它（最关键的是这个「慌」字）",
+ "avoid": "关键字必须是最后一个；整句最多 7 个字",
+ "note": "整句金色毛笔字挂在胸前，点题时前面全变暗，最后一个字放大发亮",
+ "palette": {
+  "main": "#e8d567"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.1,
+    "trigger": "念这句话"
+   },
+   {
+    "key": "k2",
+    "at": 1.65,
+    "trigger": "单独点最后那个字"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "k",
+   "en"
+  ],
+  "minHold": 1.8,
+  "handoff": "解释完这个字淡出"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "前面的字",
+   "value": "利率走高借钱",
+   "max": 6
+  },
+  {
+   "key": "k",
+   "label": "最后一个字",
+   "value": "慌",
+   "max": 1
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "The Key Word Is Fear",
+   "max": 34
+  }
+ ],
+ "parts": [
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "黑色横匾",
+    "x": 80,
+    "y": 1080,
+    "w": 920,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(170deg,rgba(26,28,24,.95),rgba(10,11,9,.95));box-shadow:inset 0 0 0 3px rgba(226,214,140,.7),inset 0 0 60px rgba(180,150,50,.14),0 16px 36px rgba(0,0,0,.5)\"></div><svg style=\"position:absolute;inset:0\" width=\"920\" height=\"240\" fill=\"none\" stroke=\"rgba(226,214,140,.55)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M882 12H908V38M12 202V228H38M882 228H908V202\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.7,
+   "props": {
+    "label": "前面的字（金）",
+    "x": 110,
+    "y": 1106,
+    "w": 700,
+    "h": 150,
+    "text": "{{a}}",
+    "size": 112,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fff6c4",
+     "#cfae4e"
+    ],
+    "ls": 2,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 4.6,
+   "props": {
+    "label": "前面的字（变暗）",
+    "x": 110,
+    "y": 1106,
+    "w": 700,
+    "h": 150,
+    "text": "{{a}}",
+    "size": 112,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "grad": [
+     "#9a9a90",
+     "#63645c"
+    ],
+    "ls": 2,
+    "attach": "p"
+   }
+  },
+  {
+   "id": "k",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.7,
+   "props": {
+    "label": "最后一个字",
+    "x": 814,
+    "y": 1106,
+    "w": 160,
+    "h": 150,
+    "text": "{{k}}",
+    "size": 112,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.05,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fff6c4",
+     "#cfae4e"
+    ],
+    "attach": "p"
+   }
+  },
+  {
+   "id": "k2",
+   "type": "tx",
+   "t0": 1.65,
+   "t1": 4.6,
+   "props": {
+    "label": "最后一个字放大",
+    "x": 802,
+    "y": 1084,
+    "w": 190,
+    "h": 200,
+    "text": "{{k}}",
+    "size": 172,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "grad": [
+     "#fffde0",
+     "#f0d565"
+    ],
+    "attach": "p"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "英文",
+    "x": 120,
+    "y": 1264,
+    "w": 840,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#a59a6c",
+    "ls": 4,
+    "attach": "p"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.063Z",
+ "no": 272,
+ "updatedAt": "2026-12-29T02:40:11.072Z"
+}

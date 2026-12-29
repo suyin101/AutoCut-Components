@@ -1,0 +1,100 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-烫金花边黑牌报场景",
+ "name": "烫金花边黑牌报场景",
+ "styled": false,
+ "duration": 4,
+ "when": "交代现在在哪、在干什么：第二天早上、家长会现场、紧张准备中",
+ "avoid": "最多 8 个字；只写地点、时间或正在做的事，不写观点",
+ "note": "黑牌挂在画面顶上，换几个画面它都不动，把一小段串成一场戏。人物头顶太高时先把画面往下挪",
+ "palette": {
+  "main": "#b8832f"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260930-我去法国公爵家主持了一场发布会 #vlog#真财"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "p",
+    "at": 0.1,
+    "trigger": "场景一开始"
+   }
+  ],
+  "requiredSlots": [
+   "w"
+  ],
+  "minHold": 2,
+  "handoff": "这一场戏结束时一起收走"
+ },
+ "slots": [
+  {
+   "key": "w",
+   "label": "牌上的字",
+   "value": "家长会现场",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "花边黑牌",
+    "x": 130,
+    "y": 280,
+    "w": 820,
+    "h": 168,
+    "html": "<div style=\"position:absolute;inset:14px;background:linear-gradient(180deg,#2b2620,#0f0d0b 55%,#1d1914);box-shadow:0 16px 36px rgba(0,0,0,.55),inset 0 0 30px rgba(0,0,0,.7)\"></div><svg width=\"820\" height=\"168\" viewBox=\"0 0 820 168\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"gd_p\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#fbe3a2\"/><stop offset=\".5\" stop-color=\"#b8832f\"/><stop offset=\"1\" stop-color=\"#f4d58a\"/></linearGradient></defs><g fill=\"none\" stroke=\"url(#gd_p)\"><rect x=\"14\" y=\"14\" width=\"792\" height=\"140\" stroke-width=\"5\"/><rect x=\"26\" y=\"26\" width=\"768\" height=\"116\" stroke-width=\"1.6\" stroke-opacity=\".75\"/></g><g fill=\"url(#gd_p)\" fill-opacity=\".55\" stroke=\"url(#gd_p)\" stroke-width=\"4\"><g transform=\"translate(8 8) scale(1 1)\"><path d=\"M0 46V14Q0 0 14 0H60M8 40C10 22 20 10 42 8M10 10c14 2 22 10 24 24-14-2-22-10-24-24zM44 4c10-8 24-8 32 2-10 6-22 6-32-2zM4 48c-8 10-8 24 2 32 6-10 6-22-2-32z\"/></g><g transform=\"translate(812 8) scale(-1 1)\"><path d=\"M0 46V14Q0 0 14 0H60M8 40C10 22 20 10 42 8M10 10c14 2 22 10 24 24-14-2-22-10-24-24zM44 4c10-8 24-8 32 2-10 6-22 6-32-2zM4 48c-8 10-8 24 2 32 6-10 6-22-2-32z\"/></g><g transform=\"translate(8 160) scale(1 -1)\"><path d=\"M0 46V14Q0 0 14 0H60M8 40C10 22 20 10 42 8M10 10c14 2 22 10 24 24-14-2-22-10-24-24zM44 4c10-8 24-8 32 2-10 6-22 6-32-2zM4 48c-8 10-8 24 2 32 6-10 6-22-2-32z\"/></g><g transform=\"translate(812 160) scale(-1 -1)\"><path d=\"M0 46V14Q0 0 14 0H60M8 40C10 22 20 10 42 8M10 10c14 2 22 10 24 24-14-2-22-10-24-24zM44 4c10-8 24-8 32 2-10 6-22 6-32-2zM4 48c-8 10-8 24 2 32 6-10 6-22-2-32z\"/></g><path d=\"M346.0 16q32 -16 64 -20q32 4 64 20q-32 8-64 2q-32 6-64 -2z\"/><path d=\"M346.0 152q32 16 64 20q32 -4 64 -20q-32 -8-64 -2q-32 -6-64 2z\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "w",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 4,
+   "props": {
+    "label": "牌上的字",
+    "x": 170,
+    "y": 280,
+    "w": 740,
+    "h": 168,
+    "text": "{{w}}",
+    "size": 68,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.35,
+    "grad": [
+     "#fff3cf",
+     "#c9a35c"
+    ],
+    "ls": 12,
+    "attach": "p"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:28:49.944Z",
+ "no": 320,
+ "updatedAt": "2026-12-29T03:28:50.400Z"
+}

@@ -1,0 +1,257 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "金句引用",
+ "css": "",
+ "styled": false,
+ "palette": {
+  "bg1": "#1c3252",
+  "bg2": "#0a1322",
+  "base": "#0a0b0e",
+  "texture": "dots",
+  "textureColor": "rgba(150,180,220,.10)",
+  "panel": "rgba(14,22,38,.86)",
+  "panel2": "rgba(30,31,36,.92)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#e4cfae",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2f6fd0",
+  "chipB": "#1a8fb0",
+  "highlight": "rgba(214,238,143,.85)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "name": "引语回到真人 · 原片复刻",
+ "duration": 7,
+ "when": "引用两句原话后立即接主持人评论。",
+ "avoid": "不用于转述或无出处的引语。每行最多十字。",
+ "note": "大卡与回真人小卡共用文字插槽，在同一切点切换布局。 原片 01:50.5–01:58.5。先用原访谈承载逐行引语，切回主持时引语换到右下，内容跨切保留。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117.mp4"
+ },
+ "slots": [
+  {
+   "key": "speaker",
+   "label": "出处",
+   "value": "产品经理 · 访谈示例",
+   "max": 10
+  },
+  {
+   "key": "first",
+   "label": "原话上句",
+   "value": "测试比预计更久",
+   "max": 10
+  },
+  {
+   "key": "second",
+   "label": "原话下句",
+   "value": "还需要两周时间",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.2,
+   "props": {
+    "label": "原话卡",
+    "x": 80,
+    "y": 620,
+    "w": 900,
+    "h": 470,
+    "fx": "soft",
+    "fxd": 0.32,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(110deg,#222224e8,#141419d9);border-left:5px solid #e4cfae;box-shadow:0 12px 36px #0005;\"></div>"
+   }
+  },
+  {
+   "id": "speaker",
+   "type": "tx",
+   "t0": 0.12,
+   "t1": 4.2,
+   "props": {
+    "label": "出处",
+    "x": 100,
+    "y": 648,
+    "w": 860,
+    "h": 131,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{speaker}}",
+    "attach": "panel",
+    "font": "deyi",
+    "weight": 700,
+    "size": 40,
+    "color": "{{c.accent}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "first",
+   "type": "tx",
+   "t0": 0.42,
+   "t1": 4.2,
+   "props": {
+    "label": "原话上句",
+    "x": 100,
+    "y": 786,
+    "w": 860,
+    "h": 131,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{first}}",
+    "attach": "panel",
+    "font": "deyi",
+    "weight": 700,
+    "size": 62,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "second",
+   "type": "tx",
+   "t0": 2.28,
+   "t1": 4.2,
+   "props": {
+    "label": "原话下句",
+    "x": 100,
+    "y": 925,
+    "w": 860,
+    "h": 131,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{second}}",
+    "attach": "panel",
+    "font": "deyi",
+    "weight": 700,
+    "size": 62,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "panelmini",
+   "type": "el",
+   "t0": 4.2,
+   "t1": 7,
+   "props": {
+    "label": "胸前小卡",
+    "x": 130,
+    "y": 954,
+    "w": 780,
+    "h": 324,
+    "fx": "none",
+    "fxd": 0.01,
+    "outro": 0.001,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(110deg,#302a29e8,#141419e8);border-left:4px solid #b19a79;\"></div>"
+   }
+  },
+  {
+   "id": "speakermini",
+   "type": "tx",
+   "t0": 4.2,
+   "t1": 7,
+   "props": {
+    "label": "出处",
+    "x": 150,
+    "y": 973,
+    "w": 740,
+    "h": 90,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{speaker}}",
+    "attach": "panelmini",
+    "font": "deyi",
+    "weight": 700,
+    "size": 32,
+    "color": "{{c.accent}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "firstmini",
+   "type": "tx",
+   "t0": 4.22,
+   "t1": 7,
+   "props": {
+    "label": "原话上句",
+    "x": 150,
+    "y": 1069,
+    "w": 740,
+    "h": 90,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{first}}",
+    "attach": "panelmini",
+    "font": "deyi",
+    "weight": 700,
+    "size": 44,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "secondmini",
+   "type": "tx",
+   "t0": 4.24,
+   "t1": 7,
+   "props": {
+    "label": "原话下句",
+    "x": 150,
+    "y": 1164,
+    "w": 740,
+    "h": 90,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.001,
+    "text": "{{second}}",
+    "attach": "panelmini",
+    "font": "deyi",
+    "weight": 700,
+    "size": 44,
+    "color": "{{c.main}}",
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "id": "复刻-双片-引语回到真人",
+ "createdAt": "2026-12-28T07:19:25.410Z",
+ "updatedAt": "2026-12-28T07:20:06.935Z",
+ "originComponent": {
+  "id": "双片-引语回到真人",
+  "no": null
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 132
+}

@@ -1,0 +1,254 @@
+{
+ "id": "小Lin说-大数字揭示",
+ "format": 1,
+ "kind": "scene",
+ "name": "大数字揭示",
+ "category": "数据数字",
+ "duration": 4.8,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#e9f2ff",
+  "text": "#fffdf1",
+  "sub": "#a8cde9",
+  "accent": "#fff3dc",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "开头要让观众记住一个规模、跌幅或票价。",
+ "avoid": "数值、单位和解释口径分别填写。",
+ "note": "先入航程票根，再点亮金额区。保留上下冷暖分区、倾斜姿态和独立单位层。 参考：510 万太空旅游 00:02–00:05、510 万太空旅游 05:45–05:55、最大现金收购案 00:35–00:45、最大现金收购案 12:05–12:20、Hyrox 背后的资本游戏 05:05–05:15。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 510 万太空旅游"
+ },
+ "slots": [
+  {
+   "key": "subject",
+   "label": "航程标题",
+   "value": "地球  ›  太空",
+   "max": 10
+  },
+  {
+   "key": "context",
+   "label": "票根说明",
+   "value": "单次体验 · 示例",
+   "max": 13
+  },
+  {
+   "key": "amount",
+   "label": "关键数值",
+   "value": "5,100,000",
+   "max": 10
+  },
+  {
+   "key": "unit",
+   "label": "计量单位",
+   "value": "元",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 30% 46%,#15243b 1%,#080b14 46%,#030407 73%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "planet",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "地球边缘示意",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;overflow:hidden;\"><div style=\"position:absolute;left:-545px;top:660px;width:1010px;height:1010px;border-radius:50%;background:radial-gradient(ellipse at 81% 29%,#1b4b72,#153052 31%,#060912 60%);box-shadow:8px 0 66px #4b8edc95\"></div></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "ticket",
+   "type": "el",
+   "t0": 0.15,
+   "t1": 4.8,
+   "props": {
+    "label": "倾斜票根",
+    "x": 212,
+    "y": 283,
+    "w": 650,
+    "h": 953,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(169deg,#0e2d54,#285f9b 45%,#a16b4c 77%,#ef9760);border-radius:28px;transform:rotate(-8deg) skewY(4deg);border:2px solid #d7e6ff9c;box-shadow:0 0 45px #70a6f47d\"></div>",
+    "fx": "right",
+    "fxd": 0.38,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "subject",
+   "type": "tx",
+   "t0": 0.47,
+   "t1": 4.8,
+   "props": {
+    "label": "航程标题",
+    "x": 258,
+    "y": 392,
+    "w": 568,
+    "h": 111,
+    "text": "{{subject}}",
+    "size": 63,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "ticket",
+    "rot": -5
+   }
+  },
+  {
+   "id": "dots",
+   "type": "el",
+   "t0": 0.58,
+   "t1": 4.8,
+   "props": {
+    "label": "票根虚线",
+    "x": 287,
+    "y": 565,
+    "w": 523,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(90deg,#fff8 0 9px,transparent 9px 20px);border-radius:0px;transform:rotate(-5deg)\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "context",
+   "type": "tx",
+   "t0": 0.63,
+   "t1": 4.8,
+   "props": {
+    "label": "票根说明",
+    "x": 264,
+    "y": 626,
+    "w": 567,
+    "h": 116,
+    "text": "{{context}}",
+    "size": 40,
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "ticket",
+    "rot": -5
+   }
+  },
+  {
+   "id": "glow",
+   "type": "el",
+   "t0": 0.88,
+   "t1": 4.8,
+   "props": {
+    "label": "橙色金额窗",
+    "x": 247,
+    "y": 975,
+    "w": 596,
+    "h": 168,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(110deg,#ffae6529,#ffac58d9,#f48745b0);border-radius:11px;transform:rotate(-5deg);box-shadow:0 0 32px #fb8d50a6\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "amount",
+   "type": "tx",
+   "t0": 1.02,
+   "t1": 4.8,
+   "props": {
+    "label": "关键数值",
+    "x": 265,
+    "y": 982,
+    "w": 479,
+    "h": 126,
+    "text": "{{amount}}",
+    "size": 90,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "rise",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true,
+    "attach": "glow",
+    "rot": -5
+   }
+  },
+  {
+   "id": "unit",
+   "type": "tx",
+   "t0": 1.19,
+   "t1": 4.8,
+   "props": {
+    "label": "计量单位",
+    "x": 756,
+    "y": 992,
+    "w": 63,
+    "h": 118,
+    "text": "{{unit}}",
+    "size": 43,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false,
+    "attach": "glow",
+    "rot": -5
+   }
+  }
+ ],
+ "no": 122,
+ "updatedAt": "2026-12-28T07:19:50.612Z",
+ "css": ""
+}

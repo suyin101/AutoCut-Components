@@ -1,0 +1,398 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:46.196Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "用亮蓝按钮列布局，右侧素材窗独立；沿口播逐条点亮。 原片 00:42–00:43.5。蓝绿游戏界面里三个蓝色按钮纵向出现，前字更亮，右边同步保持讲者小窗。",
+ "id": "复刻-蓝紫-游戏按钮清单",
+ "name": "游戏按钮清单（「不」字按钮逐个弹出 + 人物小窗） · 原片复刻",
+ "category": "关键词条",
+ "duration": 5,
+ "when": "一口气列出几个「不……」「没……」（「不自主、不智能、不等于不赚钱」）：左边游戏界面那种按钮一个个弹出来，右边人物缩进游戏手机框里继续讲。适合轻松、吐槽的语气",
+ "avoid": "每个词最多 2 个字（按钮宽度有限），最多 4 个，不用的按钮整组删（按钮底 + 两个字）。背景放一张游戏界面截图 / 卡通插画到覆盖素材铺满；人物放覆盖素材，缩到右边手机框里（框里是透明的）。自带外观，换风格不变色",
+ "slots": [
+  {
+   "key": "pre",
+   "label": "按钮字",
+   "value": "不",
+   "max": 1
+  },
+  {
+   "key": "w1",
+   "label": "第 1 个",
+   "value": "自主",
+   "max": 2
+  },
+  {
+   "key": "w2",
+   "label": "第 2 个",
+   "value": "智能",
+   "max": 2
+  },
+  {
+   "key": "w3",
+   "label": "第 3 个",
+   "value": "等于",
+   "max": 2
+  },
+  {
+   "key": "w4",
+   "label": "第 4 个",
+   "value": "赚钱",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "sceneBase",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "画面底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 79% 73%,#268da0cc,transparent 56%),linear-gradient(140deg,#164882,#126a80 56%,#47763a);\"></div>",
+    "fx": "none",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "phone",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "x": 620,
+    "y": 620,
+    "w": 400,
+    "h": 800,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#e4f1fc,#badcad);border:2px dashed #dfe8f5aa;border-radius:8px;\"><div style=\"position:absolute;inset:0;border-radius:44px;border:14px solid #3a7cf0;box-shadow:0 0 0 6px #9fe4ff,0 18px 40px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;right:40px;top:-2px;display:flex;gap:8px\"><i style=\"width:20px;height:20px;border-radius:50%;background:#ff6a9a\"></i><i style=\"width:20px;height:20px;border-radius:50%;background:#ffd34a\"></i><i style=\"width:20px;height:20px;border-radius:50%;background:#5ae08a\"></i></div><div style=\"position:absolute;right:-12px;bottom:-12px;width:48px;height:48px;border-radius:50%;background:#ffd34a;box-shadow:0 0 0 5px #3a7cf0\"></div><div  style=\"inset:auto;left:14px;top:14px;width:372px;height:772px;border-radius:30px\"></div></div>",
+    "fx": "pop",
+    "label": "素材位置 · 游戏手机框（里面是人物素材位置）"
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 720,
+    "w": 520,
+    "h": 150,
+    "html": "<div style=\"position:absolute;left:0;top:6px;width:132px;height:132px;border-radius:26px;background:linear-gradient(180deg,#8ff3ff,#22b6f0 55%,#0f86d8);box-shadow:inset 0 -8px 0 rgba(0,40,120,.35),inset 0 4px 0 rgba(255,255,255,.7),0 8px 0 #0a4f9a\"></div><div style=\"position:absolute;left:146px;top:16px;right:0;height:112px;border-radius:24px;background:linear-gradient(180deg,#2d5fd8,#1b3aa6);border:4px solid #6fd8ff;box-shadow:0 6px 0 #0d2a78\"></div><div style=\"position:absolute;right:-10px;bottom:6px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c9fbff,#28b8ee)\"></div>",
+    "fx": "pop",
+    "label": "第 1 个按钮",
+    "fxd": 0.29
+   }
+  },
+  {
+   "id": "p1",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 726,
+    "w": 132,
+    "h": 132,
+    "text": "{{pre}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 80,
+    "stroke": {
+     "color": "#0b4fa0",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 1 个按钮字"
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5,
+   "props": {
+    "x": 206,
+    "y": 736,
+    "w": 360,
+    "h": 112,
+    "text": "{{w1}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 78,
+    "ls": 6,
+    "stroke": {
+     "color": "#0b2a78",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 1 个词"
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 0.6499999999999999,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 900,
+    "w": 520,
+    "h": 150,
+    "html": "<div style=\"position:absolute;left:0;top:6px;width:132px;height:132px;border-radius:26px;background:linear-gradient(180deg,#8ff3ff,#22b6f0 55%,#0f86d8);box-shadow:inset 0 -8px 0 rgba(0,40,120,.35),inset 0 4px 0 rgba(255,255,255,.7),0 8px 0 #0a4f9a\"></div><div style=\"position:absolute;left:146px;top:16px;right:0;height:112px;border-radius:24px;background:linear-gradient(180deg,#2d5fd8,#1b3aa6);border:4px solid #6fd8ff;box-shadow:0 6px 0 #0d2a78\"></div><div style=\"position:absolute;right:-10px;bottom:6px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c9fbff,#28b8ee)\"></div>",
+    "fx": "pop",
+    "label": "第 2 个按钮",
+    "fxd": 0.29
+   }
+  },
+  {
+   "id": "p2",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 906,
+    "w": 132,
+    "h": 132,
+    "text": "{{pre}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 80,
+    "stroke": {
+     "color": "#0b4fa0",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 2 个按钮字"
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 5,
+   "props": {
+    "x": 206,
+    "y": 916,
+    "w": 360,
+    "h": 112,
+    "text": "{{w2}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 78,
+    "ls": 6,
+    "stroke": {
+     "color": "#0b2a78",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 2 个词"
+   }
+  },
+  {
+   "id": "b3",
+   "type": "el",
+   "t0": 1,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 1080,
+    "w": 520,
+    "h": 150,
+    "html": "<div style=\"position:absolute;left:0;top:6px;width:132px;height:132px;border-radius:26px;background:linear-gradient(180deg,#8ff3ff,#22b6f0 55%,#0f86d8);box-shadow:inset 0 -8px 0 rgba(0,40,120,.35),inset 0 4px 0 rgba(255,255,255,.7),0 8px 0 #0a4f9a\"></div><div style=\"position:absolute;left:146px;top:16px;right:0;height:112px;border-radius:24px;background:linear-gradient(180deg,#2d5fd8,#1b3aa6);border:4px solid #6fd8ff;box-shadow:0 6px 0 #0d2a78\"></div><div style=\"position:absolute;right:-10px;bottom:6px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c9fbff,#28b8ee)\"></div>",
+    "fx": "pop",
+    "label": "第 3 个按钮",
+    "fxd": 0.29
+   }
+  },
+  {
+   "id": "p3",
+   "type": "tx",
+   "t0": 1.0499999999999998,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 1086,
+    "w": 132,
+    "h": 132,
+    "text": "{{pre}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 80,
+    "stroke": {
+     "color": "#0b4fa0",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 3 个按钮字"
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 5,
+   "props": {
+    "x": 206,
+    "y": 1096,
+    "w": 360,
+    "h": 112,
+    "text": "{{w3}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 78,
+    "ls": 6,
+    "stroke": {
+     "color": "#0b2a78",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 3 个词"
+   }
+  },
+  {
+   "id": "b4",
+   "type": "el",
+   "t0": 1.3499999999999999,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 1260,
+    "w": 520,
+    "h": 150,
+    "html": "<div style=\"position:absolute;left:0;top:6px;width:132px;height:132px;border-radius:26px;background:linear-gradient(180deg,#8ff3ff,#22b6f0 55%,#0f86d8);box-shadow:inset 0 -8px 0 rgba(0,40,120,.35),inset 0 4px 0 rgba(255,255,255,.7),0 8px 0 #0a4f9a\"></div><div style=\"position:absolute;left:146px;top:16px;right:0;height:112px;border-radius:24px;background:linear-gradient(180deg,#2d5fd8,#1b3aa6);border:4px solid #6fd8ff;box-shadow:0 6px 0 #0d2a78\"></div><div style=\"position:absolute;right:-10px;bottom:6px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c9fbff,#28b8ee)\"></div>",
+    "fx": "pop",
+    "label": "第 4 个按钮",
+    "fxd": 0.29
+   }
+  },
+  {
+   "id": "p4",
+   "type": "tx",
+   "t0": 1.4,
+   "t1": 5,
+   "props": {
+    "x": 60,
+    "y": 1266,
+    "w": 132,
+    "h": 132,
+    "text": "{{pre}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 80,
+    "stroke": {
+     "color": "#0b4fa0",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 4 个按钮字"
+   }
+  },
+  {
+   "id": "w4",
+   "type": "tx",
+   "t0": 1.4499999999999997,
+   "t1": 5,
+   "props": {
+    "x": 206,
+    "y": 1276,
+    "w": 360,
+    "h": 112,
+    "text": "{{w4}}",
+    "shadow": false,
+    "color": "#ffffff",
+    "font": "sans",
+    "weight": 900,
+    "size": 78,
+    "ls": 6,
+    "stroke": {
+     "color": "#0b2a78",
+     "width": 8
+    },
+    "fx": "pop",
+    "label": "第 4 个词"
+   }
+  },
+  {
+   "id": "presenter",
+   "type": "el",
+   "t0": 0.45,
+   "t1": 5,
+   "props": {
+    "label": "素材位置 · 右侧讲者小窗",
+    "x": 673,
+    "y": 688,
+    "w": 257,
+    "h": 437,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#acdafa77;border:2px dashed #dfe8f5aa;border-radius:24px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.084Z",
+ "originComponent": {
+  "id": "蓝紫-游戏按钮清单",
+  "no": 90
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 149
+}

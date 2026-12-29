@@ -1,0 +1,253 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-双例证压出同一上位名称",
+ "name": "双例证压出同一上位名称",
+ "duration": 7.2,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "两个不同做法刚讲完，需要给它们共同的上位概念。",
+ "avoid": "两张牌分别对应真实做法，包住它们的总称只有一个，避免过早揭示。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "note": "调用时按成片实际口播标锚点。examples（回扣两个已讲案例时右侧并列两张黄卡）；merge（第一次报共同概念时，两卡下方压红色总称）；hold（补一句这两种做法为什么可归在一起，保留全组并给短解释）。让上位词停一拍后回口播。",
+ "call": {
+  "materials": [
+   "两个已讲过的案例短称、上位名称、横版证据或左侧讲者画面",
+   "左侧讲者（host）从 模板 0.3 秒，随锚点重映射 到 组件结束，覆盖轨 fit:pip rect{ x:77,y:655,w:322,h:553 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "examples",
+    "at": 0.66,
+    "trigger": "回扣两个已讲案例时右侧并列两张黄卡"
+   },
+   {
+    "key": "merge",
+    "at": 3.24,
+    "trigger": "第一次报共同概念时，两卡下方压红色总称"
+   },
+   {
+    "key": "hold",
+    "at": 5.33,
+    "trigger": "补一句这两种做法为什么可归在一起，保留全组并给短解释"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "让上位词停一拍后回口播。",
+  "requiredSlots": [
+   "caseA",
+   "caseB",
+   "category",
+   "meaning"
+  ]
+ },
+ "slots": [
+  {
+   "key": "caseA",
+   "label": "做法一",
+   "value": "做法一",
+   "max": 4
+  },
+  {
+   "key": "caseB",
+   "label": "做法二",
+   "value": "做法二",
+   "max": 4
+  },
+  {
+   "key": "category",
+   "label": "共同概念",
+   "value": "共同概念",
+   "max": 5
+  },
+  {
+   "key": "meaning",
+   "label": "两条路径的共通机制",
+   "value": "两条路径的共通机制",
+   "max": 13
+  }
+ ],
+ "parts": [
+  {
+   "id": "cover",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.2,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "cover",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#141316\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M77 655h322v553h-322Z\"/></svg>"
+   }
+  },
+  {
+   "id": "host",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 7.2,
+   "props": {
+    "x": 77,
+    "y": 655,
+    "w": 322,
+    "h": 553,
+    "label": "素材位置 · 左侧讲者",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "caseAbase",
+   "type": "el",
+   "t0": 0.66,
+   "t1": 7.2,
+   "props": {
+    "x": 431,
+    "y": 701,
+    "w": 265,
+    "h": 269,
+    "label": "caseAbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#efe0a4;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "caseA",
+   "type": "tx",
+   "t0": 0.66,
+   "t1": 7.2,
+   "props": {
+    "x": 443,
+    "y": 701,
+    "w": 241,
+    "h": 269,
+    "label": "caseA",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{caseA}}",
+    "size": 55,
+    "color": "#4a321d",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "caseBbase",
+   "type": "el",
+   "t0": 0.66,
+   "t1": 7.2,
+   "props": {
+    "x": 707,
+    "y": 701,
+    "w": 265,
+    "h": 269,
+    "label": "caseBbase",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#efe0a4;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "caseB",
+   "type": "tx",
+   "t0": 0.66,
+   "t1": 7.2,
+   "props": {
+    "x": 719,
+    "y": 701,
+    "w": 241,
+    "h": 269,
+    "label": "caseB",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{caseB}}",
+    "size": 55,
+    "color": "#4a321d",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "category",
+   "type": "tx",
+   "t0": 3.24,
+   "t1": 7.2,
+   "props": {
+    "x": 420,
+    "y": 1002,
+    "w": 560,
+    "h": 161,
+    "label": "category",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{category}}",
+    "size": 104,
+    "color": "#cf6a60",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "meaning",
+   "type": "tx",
+   "t0": 5.33,
+   "t1": 7.2,
+   "props": {
+    "x": 326,
+    "y": 1241,
+    "w": 654,
+    "h": 88,
+    "label": "meaning",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{meaning}}",
+    "size": 50,
+    "color": "#dfc3a4",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.009Z",
+ "no": 208,
+ "updatedAt": "2026-12-28T07:22:01.021Z"
+}

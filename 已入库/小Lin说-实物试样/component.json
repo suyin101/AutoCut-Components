@@ -1,0 +1,216 @@
+{
+ "id": "小Lin说-实物试样",
+ "format": 1,
+ "kind": "scene",
+ "name": "实物试样",
+ "category": "图片展示",
+ "duration": 6.2,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#ffdc50",
+  "text": "#fffdf1",
+  "sub": "#59301c",
+  "accent": "#ffdf62",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "对比同一实物的两个样品，再给最终选定件。",
+ "avoid": "选用同尺度和近似角度的素材。",
+ "note": "两张试样按同一尺寸换样。把素材覆盖到卡面内部，桌面和纸边独立可换。最终样品留在同一位置。 参考：影视飓风奖金与金条 00:08–00:32、《钱图》新书 00:13–00:24.5。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 影视飓风奖金与金条"
+ },
+ "slots": [
+  {
+   "key": "version0",
+   "label": "试样名称 1",
+   "value": "初版样品",
+   "max": 9
+  },
+  {
+   "key": "version1",
+   "label": "试样名称 2",
+   "value": "调整后样品",
+   "max": 9
+  },
+  {
+   "key": "choice",
+   "label": "试样结论",
+   "value": "最后选用这一张",
+   "max": 11
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.2,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(172deg,#ffffff03 0 2px,#49260b26 2px 4px,transparent 4px 19px),linear-gradient(155deg,#ad7951,#573d2c 68%,#41291c);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "sample0Paper",
+   "type": "el",
+   "t0": 0.14,
+   "t1": 2.55,
+   "props": {
+    "label": "试样纸边 1",
+    "x": 188,
+    "y": 392,
+    "w": 702,
+    "h": 866,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(38deg,#8e342c 0 7px,#f9d27a 7px 13px,#fff1c6 13px 21px);border-radius:42px;border:8px solid #fff5d5;box-shadow:20px 26px 45px #24130da0\"></div>",
+    "fx": "soft",
+    "fxd": 0.29,
+    "outro": 0.01
+   }
+  },
+  {
+   "id": "sample0",
+   "type": "el",
+   "t0": 0.17,
+   "t1": 2.55,
+   "props": {
+    "label": "素材位置 · 试样素材",
+    "x": 226,
+    "y": 430,
+    "w": 626,
+    "h": 790,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#f3e9ca,#d8ccb5);border-radius:21px;border:2px dashed #765749;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "version0",
+   "type": "tx",
+   "t0": 0.24000000000000002,
+   "t1": 2.55,
+   "props": {
+    "label": "试样名称 1",
+    "x": 142,
+    "y": 1320,
+    "w": 796,
+    "h": 96,
+    "text": "{{version0}}",
+    "size": 58,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true
+   }
+  },
+  {
+   "id": "sample1Paper",
+   "type": "el",
+   "t0": 2.55,
+   "t1": 6.2,
+   "props": {
+    "label": "试样纸边 2",
+    "x": 188,
+    "y": 392,
+    "w": 702,
+    "h": 866,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(38deg,#8e342c 0 7px,#f9d27a 7px 13px,#fff1c6 13px 21px);border-radius:42px;border:8px solid #fff5d5;box-shadow:20px 26px 45px #24130da0\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.01
+   }
+  },
+  {
+   "id": "sample1",
+   "type": "el",
+   "t0": 2.5799999999999996,
+   "t1": 6.2,
+   "props": {
+    "label": "素材位置 · 试样素材",
+    "x": 226,
+    "y": 430,
+    "w": 626,
+    "h": 790,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(130deg,#fffdf0,#e9ecdf);border-radius:21px;border:2px dashed #765749;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "version1",
+   "type": "tx",
+   "t0": 2.65,
+   "t1": 6.2,
+   "props": {
+    "label": "试样名称 2",
+    "x": 142,
+    "y": 1320,
+    "w": 796,
+    "h": 96,
+    "text": "{{version1}}",
+    "size": 58,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true
+   }
+  },
+  {
+   "id": "choice",
+   "type": "tx",
+   "t0": 4.15,
+   "t1": 6.2,
+   "props": {
+    "label": "试样结论",
+    "x": 154,
+    "y": 1435,
+    "w": 772,
+    "h": 82,
+    "text": "{{choice}}",
+    "size": 47,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": true
+   }
+  }
+ ],
+ "no": 120,
+ "updatedAt": "2026-12-28T07:19:50.611Z",
+ "css": ""
+}

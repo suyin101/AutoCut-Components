@@ -1,0 +1,438 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-一件事两头不同结果",
+ "name": "一件事两头不同结果",
+ "styled": false,
+ "duration": 6.4,
+ "when": "这么做眼前是好了，但后面会一步一步变糟",
+ "avoid": "主牌 4 个字以内；坏结果正好三步、每步最多 8 个字",
+ "note": "主牌在中间，往上是眼前的好处，往下三张牌一步一步讲后果，最后一张是红的",
+ "palette": {
+  "main": "#7da84a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "word",
+    "at": 0.1,
+    "trigger": "说到这件事"
+   },
+   {
+    "key": "gw",
+    "at": 1.1,
+    "trigger": "说眼前的好处"
+   },
+   {
+    "key": "t1",
+    "at": 2.4,
+    "trigger": "说「但是以后」"
+   },
+   {
+    "key": "t2",
+    "at": 3.4,
+    "trigger": "说第二步"
+   },
+   {
+    "key": "t3",
+    "at": 4.4,
+    "trigger": "说最后的结果"
+   }
+  ],
+  "requiredSlots": [
+   "word",
+   "gs",
+   "gw",
+   "t1",
+   "t2",
+   "t3"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，切回真人"
+ },
+ "slots": [
+  {
+   "key": "word",
+   "label": "中间的大字",
+   "value": "通货膨胀",
+   "max": 4
+  },
+  {
+   "key": "gs",
+   "label": "好结果小字",
+   "value": "眼前看起来",
+   "max": 9
+  },
+  {
+   "key": "gw",
+   "label": "好结果",
+   "value": "改善",
+   "max": 4
+  },
+  {
+   "key": "t1",
+   "label": "第1个后果",
+   "value": "以后更不值钱",
+   "max": 8
+  },
+  {
+   "key": "t2",
+   "label": "第2个后果",
+   "value": "大家都想卖掉",
+   "max": 8
+  },
+  {
+   "key": "t3",
+   "label": "第3个后果",
+   "value": "借钱成本上升",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.4,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "m",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6.4,
+   "props": {
+    "label": "中间的主牌",
+    "x": 290,
+    "y": 560,
+    "w": 500,
+    "h": 230,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#6b1f33,#3a0f1c);box-shadow:inset 0 0 0 2.5px rgba(240,240,200,.5),0 14px 32px rgba(0,0,0,.5)\"></div><svg style=\"position:absolute;inset:0\" width=\"500\" height=\"230\" fill=\"none\" stroke=\"rgba(240,226,190,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M462 12H488V38M12 192V218H38M462 218H488V192\"/></svg>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.4,
+   "props": {
+    "label": "中间的大字",
+    "x": 290,
+    "y": 575,
+    "w": 500,
+    "h": 200,
+    "text": "{{word}}",
+    "size": 118,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ],
+    "attach": "m"
+   }
+  },
+  {
+   "id": "u",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 6.4,
+   "props": {
+    "label": "往上箭头",
+    "x": 500,
+    "y": 480,
+    "w": 80,
+    "h": 70,
+    "html": "<svg width=\"80\" height=\"70\" viewBox=\"0 0 80 70\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#e9edc0\" stroke-width=\"9\" fill=\"none\"><path d=\"M14 34L40 10 66 34M14 60L40 36 66 60\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g",
+   "type": "el",
+   "t0": 1.1,
+   "t1": 6.4,
+   "props": {
+    "label": "绿色好结果牌",
+    "x": 310,
+    "y": 270,
+    "w": 460,
+    "h": 200,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#7da84a,#38601f);box-shadow:inset 0 0 0 2.5px rgba(240,240,200,.5),0 14px 32px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "gs",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 6.4,
+   "props": {
+    "label": "好结果小字",
+    "x": 310,
+    "y": 292,
+    "w": 460,
+    "h": 50,
+    "text": "{{gs}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#e6f2c4",
+    "attach": "g"
+   }
+  },
+  {
+   "id": "gw",
+   "type": "tx",
+   "t0": 1.1,
+   "t1": 6.4,
+   "props": {
+    "label": "好结果",
+    "x": 310,
+    "y": 338,
+    "w": 460,
+    "h": 116,
+    "text": "{{gw}}",
+    "size": 90,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "grad": [
+     "#fdffe2",
+     "#dbe57a"
+    ],
+    "attach": "g"
+   }
+  },
+  {
+   "id": "v1",
+   "type": "el",
+   "t0": 2.1999999999999997,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个往下箭头",
+    "x": 500,
+    "y": 796,
+    "w": 80,
+    "h": 70,
+    "html": "<svg width=\"80\" height=\"70\" viewBox=\"0 0 80 70\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#e9edc0\" stroke-width=\"9\" fill=\"none\"><path d=\"M14 10L40 34 66 10M14 36L40 60 66 36\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "k1",
+   "type": "el",
+   "t0": 2.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第1张后果牌",
+    "x": 250,
+    "y": 870,
+    "w": 580,
+    "h": 100,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#4a5aa0,#222b58);box-shadow:inset 0 0 0 2.5px rgba(240,240,200,.5),0 14px 32px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 2.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第1个后果",
+    "x": 250,
+    "y": 870,
+    "w": 580,
+    "h": 100,
+    "text": "{{t1}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f2e2",
+    "ls": 2,
+    "attach": "k1"
+   }
+  },
+  {
+   "id": "v2",
+   "type": "el",
+   "t0": 3.1999999999999997,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个往下箭头",
+    "x": 500,
+    "y": 966,
+    "w": 80,
+    "h": 70,
+    "html": "<svg width=\"80\" height=\"70\" viewBox=\"0 0 80 70\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#e9edc0\" stroke-width=\"9\" fill=\"none\"><path d=\"M14 10L40 34 66 10M14 36L40 60 66 36\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "k2",
+   "type": "el",
+   "t0": 3.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第2张后果牌",
+    "x": 250,
+    "y": 1040,
+    "w": 580,
+    "h": 100,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#5a3590,#2a1648);box-shadow:inset 0 0 0 2.5px rgba(240,240,200,.5),0 14px 32px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 3.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第2个后果",
+    "x": 250,
+    "y": 1040,
+    "w": 580,
+    "h": 100,
+    "text": "{{t2}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f2e2",
+    "ls": 2,
+    "attach": "k2"
+   }
+  },
+  {
+   "id": "v3",
+   "type": "el",
+   "t0": 4.2,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个往下箭头",
+    "x": 500,
+    "y": 1136,
+    "w": 80,
+    "h": 70,
+    "html": "<svg width=\"80\" height=\"70\" viewBox=\"0 0 80 70\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#e9edc0\" stroke-width=\"9\" fill=\"none\"><path d=\"M14 10L40 34 66 10M14 36L40 60 66 36\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "k3",
+   "type": "el",
+   "t0": 4.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第3张后果牌",
+    "x": 250,
+    "y": 1210,
+    "w": 580,
+    "h": 100,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#a83244,#4e1220);box-shadow:inset 0 0 0 2.5px rgba(240,240,200,.5),0 14px 32px rgba(0,0,0,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 4.4,
+   "t1": 6.4,
+   "props": {
+    "label": "第3个后果",
+    "x": 250,
+    "y": 1210,
+    "w": 580,
+    "h": 100,
+    "text": "{{t3}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#f3f2e2",
+    "ls": 2,
+    "attach": "k3"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:22.077Z",
+ "no": 309,
+ "updatedAt": "2026-12-29T03:00:22.097Z"
+}

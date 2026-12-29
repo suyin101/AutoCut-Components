@@ -1,0 +1,238 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "金句引用",
+ "css": "",
+ "id": "小Lin说-胸前引语条",
+ "name": "胸前引语条",
+ "styled": false,
+ "duration": 4.6,
+ "when": "转述一个人的原话，说完马上要回到真人评价这句话",
+ "avoid": "原话超过 4 短行就拆成两次；编的话不能用",
+ "note": "一行一行跟着念出来，每行往右缩进一点，像台阶。左边是说话人抠像的位置，默认放剪影，有照片时把剪影那层换掉",
+ "palette": {
+  "main": "#f8f7b0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "说话人抠像一张（可选，没有就用剪影）"
+  ],
+  "cues": [
+   {
+    "key": "q1",
+    "at": 0.1,
+    "trigger": "念到引语第一句"
+   },
+   {
+    "key": "q2",
+    "at": 0.75,
+    "trigger": "念到第二句"
+   },
+   {
+    "key": "q3",
+    "at": 1.45,
+    "trigger": "念到第三句"
+   }
+  ],
+  "requiredSlots": [
+   "q1",
+   "q2"
+  ],
+  "minHold": 1.2,
+  "handoff": "引语留着，真人在后面评价，评价完一起淡出"
+ },
+ "slots": [
+  {
+   "key": "q1",
+   "label": "引语第1行",
+   "value": "是因为AI和智能体，",
+   "max": 10
+  },
+  {
+   "key": "q2",
+   "label": "引语第2行",
+   "value": "需求远超预期，",
+   "max": 10
+  },
+  {
+   "key": "q3",
+   "label": "引语第3行",
+   "value": "还得几个月才能",
+   "max": 10
+  },
+  {
+   "key": "q4",
+   "label": "引语第4行",
+   "value": "缓过来。",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "深色底条",
+    "x": 70,
+    "y": 1035,
+    "w": 900,
+    "h": 335,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(100deg,rgba(26,31,84,.95),rgba(18,20,28,.93) 45%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 16px 36px rgba(0,0,0,.4)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "person",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "人物占位（换成说话人抠像）",
+    "x": 106,
+    "y": 935,
+    "w": 330,
+    "h": 440,
+    "html": "<svg width=\"330\" height=\"440\" viewBox=\"0 0 330 440\" style=\"position:absolute;inset:0\"><defs><linearGradient id=\"qg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#8d97b5\"/><stop offset=\"1\" stop-color=\"#39415e\"/></linearGradient></defs><path d=\"M165 18c-46 0-72 34-72 82 0 34 14 66 36 84v30c0 14-14 24-34 32C48 264 14 288 6 342L0 440H330L324 342C316 288 282 264 235 246c-20-8-34-18-34-32v-30c22-18 36-50 36-84 0-48-26-82-72-82z\" fill=\"url(#qg)\"/><path d=\"M129 214l36 44 36-44 14 24-34 50-16-20-16 20-34-50z\" fill=\"#e8ecf6\"/><path d=\"M155 268h20l8 26-8 146h-20l-8-146z\" fill=\"#232a44\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "mark",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "引号",
+    "x": 866,
+    "y": 1063,
+    "w": 66,
+    "h": 50,
+    "html": "<svg width=\"66\" height=\"50\" fill=\"#b9bcc6\"><path d=\"M4 0h24v24C28 40 18 48 6 50l-2-8c8-2 12-8 12-16H4zM38 0h24v24c0 16-10 24-22 26l-2-8c8-2 12-8 12-16H38z\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "q1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "引语第1行",
+    "x": 470,
+    "y": 1123,
+    "w": 470,
+    "h": 54,
+    "text": "{{q1}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 1,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "q2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 4.6,
+   "props": {
+    "label": "引语第2行",
+    "x": 504,
+    "y": 1181,
+    "w": 470,
+    "h": 54,
+    "text": "{{q2}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 1,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "q3",
+   "type": "tx",
+   "t0": 1.45,
+   "t1": 4.6,
+   "props": {
+    "label": "引语第3行",
+    "x": 538,
+    "y": 1239,
+    "w": 470,
+    "h": 54,
+    "text": "{{q3}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 1,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "tx",
+   "t0": 1.8,
+   "t1": 4.6,
+   "props": {
+    "label": "引语第4行",
+    "x": 538,
+    "y": 1291,
+    "w": 470,
+    "h": 54,
+    "text": "{{q4}}",
+    "size": 44,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 1,
+    "attach": "card"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:14.726Z",
+ "no": 244,
+ "updatedAt": "2026-12-29T02:28:14.741Z"
+}

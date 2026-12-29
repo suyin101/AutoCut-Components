@@ -1,0 +1,118 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-地点定位条",
+ "name": "地点定位条",
+ "styled": false,
+ "duration": 4,
+ "when": "到了一个地方、说的是哪座城市哪个学校",
+ "avoid": "最多 10 个字；只写地点",
+ "note": "蓝色定位针先落下来，浅蓝长条再从针那里拉开。放在胸口，人往前走它不动",
+ "palette": {
+  "main": "#3b86dc"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "pin",
+    "at": 0.1,
+    "trigger": "到地方了"
+   },
+   {
+    "key": "bar",
+    "at": 0.45,
+    "trigger": "念出地名"
+   }
+  ],
+  "requiredSlots": [
+   "w"
+  ],
+  "minHold": 2,
+  "handoff": "说正事时收走"
+ },
+ "slots": [
+  {
+   "key": "w",
+   "label": "地点",
+   "value": "杭州·某小学门口",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "bar",
+   "type": "el",
+   "t0": 0.45,
+   "t1": 4,
+   "props": {
+    "label": "浅蓝长条",
+    "x": 150,
+    "y": 1190,
+    "w": 800,
+    "h": 122,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:16px;background:linear-gradient(100deg,#fff,#dcecfb 60%,#b9d8f5);box-shadow:0 14px 30px rgba(20,50,90,.35),inset 0 0 0 3px #fff\"></div><div style=\"position:absolute;right:18px;bottom:0;width:160px;height:100px\"><svg width=\"160\" height=\"100\" viewBox=\"0 0 160 100\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect x=\"6\" y=\"44\" width=\"44\" height=\"56\" rx=\"3\" fill=\"#4d8fd6\"/><rect x=\"13\" y=\"54\" width=\"30\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"13\" y=\"67\" width=\"30\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"13\" y=\"80\" width=\"30\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"54\" y=\"16\" width=\"56\" height=\"84\" rx=\"3\" fill=\"#2f6cb8\"/><rect x=\"61\" y=\"26\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"61\" y=\"39\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"61\" y=\"52\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"61\" y=\"65\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"61\" y=\"78\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"61\" y=\"91\" width=\"42\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"114\" y=\"52\" width=\"40\" height=\"48\" rx=\"3\" fill=\"#5a9ee2\"/><rect x=\"121\" y=\"62\" width=\"26\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"121\" y=\"75\" width=\"26\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/><rect x=\"121\" y=\"88\" width=\"26\" height=\"5\" fill=\"#d9ecff\" fill-opacity=\".8\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "w",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 4,
+   "props": {
+    "label": "地点",
+    "x": 242,
+    "y": 1190,
+    "w": 524,
+    "h": 122,
+    "text": "{{w}}",
+    "size": 52,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.35,
+    "color": "#1f3f6e",
+    "ls": 1
+   }
+  },
+  {
+   "id": "pin",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4,
+   "props": {
+    "label": "定位针",
+    "x": 112,
+    "y": 1140,
+    "w": 110,
+    "h": 134,
+    "html": "<svg width=\"110\" height=\"134\" viewBox=\"0 0 110 134\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M55 128C20 86 8 70 8 48a47 47 0 0 1 94 0c0 22-12 38-47 80z\" fill=\"#3b86dc\" stroke=\"#fff\" stroke-width=\"6\"/><circle cx=\"55\" cy=\"48\" r=\"18\" fill=\"#fff\"/></svg><div style=\"position:absolute;left:22px;top:128px;width:66px;height:12px;border-radius:50%;background:rgba(20,40,80,.3)\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:28:52.437Z",
+ "no": 325,
+ "updatedAt": "2026-12-29T03:28:52.453Z"
+}

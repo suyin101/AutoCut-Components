@@ -1,0 +1,508 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-一直是负的终于转正",
+ "name": "一直是负的终于转正",
+ "styled": false,
+ "duration": 5.2,
+ "when": "很长时间都不行，最近终于好起来了",
+ "avoid": "柱子是示意：前面大多是负的、最后七根是正的；情况相反的别用",
+ "note": "前面一片黄柱往下掉，说到最近时前面全变灰，只剩最后几根蓝柱站在线上面",
+ "palette": {
+  "main": "#1d50d6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "n",
+    "at": 0.6,
+    "trigger": "说到以前一直不好"
+   },
+   {
+    "key": "p",
+    "at": 1.5,
+    "trigger": "柱子走到最近"
+   },
+   {
+    "key": "b",
+    "at": 2.7,
+    "trigger": "说「终于变好了」"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "a",
+   "b",
+   "x"
+  ],
+  "minHold": 1.8,
+  "handoff": "停住，切回真人讲为什么变好"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "每月收入变化",
+   "max": 11
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Month By Month",
+   "max": 36
+  },
+  {
+   "key": "a",
+   "label": "负的那段的话",
+   "value": "连着跌了两年",
+   "max": 8
+  },
+  {
+   "key": "b",
+   "label": "转正的话",
+   "value": "终于涨回来",
+   "max": 6
+  },
+  {
+   "key": "x",
+   "label": "转正时间",
+   "value": "2026年",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.2,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,13,14,.8)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "白色面板",
+    "x": 80,
+    "y": 390,
+    "w": 920,
+    "h": 930,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 3px #f1f3da\"></div><div style=\"position:absolute;left:60px;right:60px;top:510px;height:3px;background:#b9bdc4\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "标题",
+    "x": 120,
+    "y": 440,
+    "w": 840,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#8a3fa0",
+     "#b0285f"
+    ],
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.2,
+   "props": {
+    "label": "英文标题",
+    "x": 120,
+    "y": 528,
+    "w": 840,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9a4ae"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 2.6,
+   "props": {
+    "label": "负的柱子（黄）",
+    "x": 150,
+    "y": 600,
+    "w": 780,
+    "h": 620,
+    "html": "<svg width=\"780\" height=\"620\" viewBox=\"0 0 780 620\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect x=\"20.0\" y=\"300\" width=\"17\" height=\"68\" fill=\"#f0ae3c\"/><rect x=\"44.4\" y=\"300\" width=\"17\" height=\"85\" fill=\"#f0ae3c\"/><rect x=\"68.8\" y=\"300\" width=\"17\" height=\"124\" fill=\"#f0ae3c\"/><rect x=\"93.19999999999999\" y=\"300\" width=\"17\" height=\"40\" fill=\"#f0ae3c\"/><rect x=\"117.6\" y=\"300\" width=\"17\" height=\"46\" fill=\"#f0ae3c\"/><rect x=\"142.0\" y=\"300\" width=\"17\" height=\"39\" fill=\"#f0ae3c\"/><rect x=\"166.39999999999998\" y=\"300\" width=\"17\" height=\"59\" fill=\"#f0ae3c\"/><rect x=\"190.79999999999998\" y=\"300\" width=\"17\" height=\"34\" fill=\"#f0ae3c\"/><rect x=\"215.2\" y=\"300\" width=\"17\" height=\"68\" fill=\"#f0ae3c\"/><rect x=\"239.6\" y=\"300\" width=\"17\" height=\"148\" fill=\"#f0ae3c\"/><rect x=\"264.0\" y=\"300\" width=\"17\" height=\"254\" fill=\"#f0ae3c\"/><rect x=\"288.4\" y=\"300\" width=\"17\" height=\"188\" fill=\"#f0ae3c\"/><rect x=\"312.79999999999995\" y=\"300\" width=\"17\" height=\"117\" fill=\"#f0ae3c\"/><rect x=\"337.2\" y=\"300\" width=\"17\" height=\"123\" fill=\"#f0ae3c\"/><rect x=\"361.59999999999997\" y=\"300\" width=\"17\" height=\"187\" fill=\"#f0ae3c\"/><rect x=\"386.0\" y=\"300\" width=\"17\" height=\"105\" fill=\"#f0ae3c\"/><rect x=\"410.4\" y=\"300\" width=\"17\" height=\"49\" fill=\"#f0ae3c\"/><rect x=\"434.79999999999995\" y=\"300\" width=\"17\" height=\"122\" fill=\"#f0ae3c\"/><rect x=\"459.2\" y=\"300\" width=\"17\" height=\"94\" fill=\"#f0ae3c\"/><rect x=\"483.59999999999997\" y=\"300\" width=\"17\" height=\"32\" fill=\"#f0ae3c\"/><rect x=\"508.0\" y=\"300\" width=\"17\" height=\"26\" fill=\"#f0ae3c\"/><rect x=\"532.4\" y=\"300\" width=\"17\" height=\"29\" fill=\"#f0ae3c\"/><rect x=\"556.8\" y=\"300\" width=\"17\" height=\"136\" fill=\"#f0ae3c\"/><rect x=\"581.1999999999999\" y=\"300\" width=\"17\" height=\"31\" fill=\"#f0ae3c\"/></svg>",
+    "outro": 0.3,
+    "fx": "wipe",
+    "fxd": 0.9
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ng",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 5.2,
+   "props": {
+    "label": "负的柱子（灰）",
+    "x": 150,
+    "y": 600,
+    "w": 780,
+    "h": 620,
+    "html": "<svg width=\"780\" height=\"620\" viewBox=\"0 0 780 620\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect x=\"20.0\" y=\"300\" width=\"17\" height=\"68\" fill=\"#dcdfe2\"/><rect x=\"44.4\" y=\"300\" width=\"17\" height=\"85\" fill=\"#dcdfe2\"/><rect x=\"68.8\" y=\"300\" width=\"17\" height=\"124\" fill=\"#dcdfe2\"/><rect x=\"93.19999999999999\" y=\"300\" width=\"17\" height=\"40\" fill=\"#dcdfe2\"/><rect x=\"117.6\" y=\"300\" width=\"17\" height=\"46\" fill=\"#dcdfe2\"/><rect x=\"142.0\" y=\"300\" width=\"17\" height=\"39\" fill=\"#dcdfe2\"/><rect x=\"166.39999999999998\" y=\"300\" width=\"17\" height=\"59\" fill=\"#dcdfe2\"/><rect x=\"190.79999999999998\" y=\"300\" width=\"17\" height=\"34\" fill=\"#dcdfe2\"/><rect x=\"215.2\" y=\"300\" width=\"17\" height=\"68\" fill=\"#dcdfe2\"/><rect x=\"239.6\" y=\"300\" width=\"17\" height=\"148\" fill=\"#dcdfe2\"/><rect x=\"264.0\" y=\"300\" width=\"17\" height=\"254\" fill=\"#dcdfe2\"/><rect x=\"288.4\" y=\"300\" width=\"17\" height=\"188\" fill=\"#dcdfe2\"/><rect x=\"312.79999999999995\" y=\"300\" width=\"17\" height=\"117\" fill=\"#dcdfe2\"/><rect x=\"337.2\" y=\"300\" width=\"17\" height=\"123\" fill=\"#dcdfe2\"/><rect x=\"361.59999999999997\" y=\"300\" width=\"17\" height=\"187\" fill=\"#dcdfe2\"/><rect x=\"386.0\" y=\"300\" width=\"17\" height=\"105\" fill=\"#dcdfe2\"/><rect x=\"410.4\" y=\"300\" width=\"17\" height=\"49\" fill=\"#dcdfe2\"/><rect x=\"434.79999999999995\" y=\"300\" width=\"17\" height=\"122\" fill=\"#dcdfe2\"/><rect x=\"459.2\" y=\"300\" width=\"17\" height=\"94\" fill=\"#dcdfe2\"/><rect x=\"483.59999999999997\" y=\"300\" width=\"17\" height=\"32\" fill=\"#dcdfe2\"/><rect x=\"508.0\" y=\"300\" width=\"17\" height=\"26\" fill=\"#dcdfe2\"/><rect x=\"532.4\" y=\"300\" width=\"17\" height=\"29\" fill=\"#dcdfe2\"/><rect x=\"556.8\" y=\"300\" width=\"17\" height=\"136\" fill=\"#dcdfe2\"/><rect x=\"581.1999999999999\" y=\"300\" width=\"17\" height=\"31\" fill=\"#dcdfe2\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5.2,
+   "props": {
+    "label": "转正的蓝柱",
+    "x": 150,
+    "y": 600,
+    "w": 780,
+    "h": 620,
+    "html": "<svg width=\"780\" height=\"620\" viewBox=\"0 0 780 620\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect x=\"605.5999999999999\" y=\"195\" width=\"18\" height=\"105\" fill=\"url(#pb_p)\"/><rect x=\"630.0\" y=\"120\" width=\"18\" height=\"180\" fill=\"url(#pb_p)\"/><rect x=\"654.4\" y=\"150\" width=\"18\" height=\"150\" fill=\"url(#pb_p)\"/><rect x=\"678.8\" y=\"85\" width=\"18\" height=\"215\" fill=\"url(#pb_p)\"/><rect x=\"703.1999999999999\" y=\"105\" width=\"18\" height=\"195\" fill=\"url(#pb_p)\"/><rect x=\"727.5999999999999\" y=\"75\" width=\"18\" height=\"225\" fill=\"url(#pb_p)\"/><rect x=\"752.0\" y=\"162\" width=\"18\" height=\"138\" fill=\"url(#pb_p)\"/><defs><linearGradient id=\"pb_p\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#1d50d6\"/><stop offset=\"1\" stop-color=\"#4aa3f2\"/></linearGradient></defs></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 1,
+   "t1": 5.2,
+   "props": {
+    "label": "负的那段的话",
+    "x": 170,
+    "y": 1165,
+    "w": 460,
+    "h": 80,
+    "text": "{{a}}",
+    "size": 50,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9adb3"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 5.2,
+   "props": {
+    "label": "转正的话",
+    "x": 480,
+    "y": 560,
+    "w": 450,
+    "h": 100,
+    "text": "{{b}}",
+    "size": 70,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#1d50d6"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "x",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 5.2,
+   "props": {
+    "label": "转正时间",
+    "x": 690,
+    "y": 908,
+    "w": 250,
+    "h": 50,
+    "text": "{{x}}",
+    "size": 34,
+    "align": "right",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#1d50d6"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:00:19.699Z",
+ "no": 290,
+ "updatedAt": "2026-12-29T03:00:19.720Z"
+}

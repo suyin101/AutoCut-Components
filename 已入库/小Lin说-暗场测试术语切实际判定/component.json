@@ -1,0 +1,240 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "提示说明",
+ "css": "",
+ "id": "小Lin说-暗场测试术语切实际判定",
+ "name": "暗场测试术语切实际判定",
+ "duration": 7.3,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "实测前先给一句术语和判定要求，随后用实拍让观众自己看是否达到。",
+ "avoid": "判定标准写可观察动作；使用现场实测或清楚标记复现，不能凭短卡替代测试。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_机器人公司_20261225"
+ },
+ "note": "调用时按成片实际口播标锚点。term（说清楚测试术语时，暗场右侧挂紫蓝色卡）；demo（念实际怎么判定时，切回明亮俯拍并把短结果卡缩到另一侧）；criterion（说观众要观察哪个动作时才补底部判定要求）。撤提示，接实测过程或回讲者追问。",
+ "call": {
+  "materials": [
+   "现场实测、主讲角窗可选、术语短名和判定短句",
+   "测试前现场（setup）从 组件开始 到 demo，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音",
+   "亮场演示（perform）从 demo 到 组件结束，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "term",
+    "at": 0.85,
+    "trigger": "说清楚测试术语时，暗场右侧挂紫蓝色卡"
+   },
+   {
+    "key": "demo",
+    "at": 3.28,
+    "trigger": "念实际怎么判定时，切回明亮俯拍并把短结果卡缩到另一侧"
+   },
+   {
+    "key": "criterion",
+    "at": 5.15,
+    "trigger": "说观众要观察哪个动作时才补底部判定要求"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "撤提示，接实测过程或回讲者追问。",
+  "requiredSlots": [
+   "term",
+   "result",
+   "criterion"
+  ]
+ },
+ "slots": [
+  {
+   "key": "term",
+   "label": "首次直接测",
+   "value": "首次直接测",
+   "max": 6
+  },
+  {
+   "key": "result",
+   "label": "实际测试",
+   "value": "实际测试",
+   "max": 5
+  },
+  {
+   "key": "criterion",
+   "label": "看这个动作是否一次完成",
+   "value": "看这个动作是否一次完成",
+   "max": 16
+  }
+ ],
+ "parts": [
+  {
+   "id": "setup",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.28,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 测试前现场",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0.85,
+   "t1": 3.28,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "dim",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#111620a8;\"></div>"
+   }
+  },
+  {
+   "id": "termbase",
+   "type": "el",
+   "t0": 0.85,
+   "t1": 3.28,
+   "props": {
+    "x": 651,
+    "y": 713,
+    "w": 322,
+    "h": 169,
+    "label": "termbase",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:5px double #8b87c8;border-radius:13px;background:linear-gradient(#524a9f,#2b315b);box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "term",
+   "type": "tx",
+   "t0": 0.85,
+   "t1": 3.28,
+   "props": {
+    "x": 663,
+    "y": 713,
+    "w": 298,
+    "h": 169,
+    "label": "term",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{term}}",
+    "size": 49,
+    "color": "#e5edac",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "perform",
+   "type": "el",
+   "t0": 3.28,
+   "t1": 7.3,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 亮场演示",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "resultbase",
+   "type": "el",
+   "t0": 3.28,
+   "t1": 7.3,
+   "props": {
+    "x": 685,
+    "y": 651,
+    "w": 271,
+    "h": 128,
+    "label": "resultbase",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#388286;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "result",
+   "type": "tx",
+   "t0": 3.28,
+   "t1": 7.3,
+   "props": {
+    "x": 697,
+    "y": 651,
+    "w": 247,
+    "h": 128,
+    "label": "result",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{result}}",
+    "size": 44,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "criterion",
+   "type": "tx",
+   "t0": 5.15,
+   "t1": 7.3,
+   "props": {
+    "x": 107,
+    "y": 1284,
+    "w": 866,
+    "h": 99,
+    "label": "criterion",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{criterion}}",
+    "size": 53,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.574Z",
+ "no": 214,
+ "updatedAt": "2026-12-28T07:22:01.587Z"
+}

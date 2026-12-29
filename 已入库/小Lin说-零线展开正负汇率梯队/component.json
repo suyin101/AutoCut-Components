@@ -1,0 +1,508 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-零线展开正负汇率梯队",
+ "name": "零线展开正负汇率梯队",
+ "duration": 8.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "when": "以同一个零基准解释谁涨谁跌，再单独读一个重点对象的幅度。",
+ "avoid": "需统一相对基准、期间和货币口径。示例柱高用于说明，发布前改成按真实幅度比例。",
+ "note": "基准短称、六个对象及幅度、重点对象标签；按统一尺度调整正负柱高。zero：说清楚以什么作为 0 基准，先只亮零线和基点；rank：说其他对象相对基准的变化，展开跨零线的柱组；spot：念重点对象及幅度时，只点亮目标柱并读数。灰柱仍在，留一拍让观众比较正负方向。",
+ "call": {
+  "materials": [
+   "基准短称、六个对象及幅度、重点对象标签；按统一尺度调整正负柱高"
+  ],
+  "cues": [
+   {
+    "key": "zero",
+    "at": 0.55,
+    "trigger": "说清楚以什么作为 0 基准，先只亮零线和基点"
+   },
+   {
+    "key": "rank",
+    "at": 2.65,
+    "trigger": "说其他对象相对基准的变化，展开跨零线的柱组"
+   },
+   {
+    "key": "spot",
+    "at": 5.75,
+    "trigger": "念重点对象及幅度时，只点亮目标柱并读数"
+   }
+  ],
+  "handoff": "灰柱仍在，留一拍让观众比较正负方向。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "pivot",
+   "pivotMarker",
+   "currency0",
+   "currency1",
+   "currency2",
+   "currency3",
+   "currency4",
+   "currency5",
+   "result"
+  ]
+ },
+ "slots": [
+  {
+   "key": "pivot",
+   "label": "基准 0%",
+   "value": "基准 0%",
+   "max": 5
+  },
+  {
+   "key": "pivotMarker",
+   "label": "0%",
+   "value": "0%",
+   "max": 3
+  },
+  {
+   "key": "currency0",
+   "label": "甲",
+   "value": "甲",
+   "max": 2
+  },
+  {
+   "key": "currency1",
+   "label": "乙",
+   "value": "乙",
+   "max": 2
+  },
+  {
+   "key": "currency2",
+   "label": "丙",
+   "value": "丙",
+   "max": 2
+  },
+  {
+   "key": "currency3",
+   "label": "丁",
+   "value": "丁",
+   "max": 2
+  },
+  {
+   "key": "currency4",
+   "label": "戊",
+   "value": "戊",
+   "max": 2
+  },
+  {
+   "key": "currency5",
+   "label": "己",
+   "value": "己",
+   "max": 2
+  },
+  {
+   "key": "result",
+   "label": "+4.4%",
+   "value": "+4.4%",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "back",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.8,
+   "props": {
+    "label": "back",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 54% 52%,#313343,#101118 74%);\"></div>"
+   }
+  },
+  {
+   "id": "zeroLine",
+   "type": "el",
+   "t0": 0.55,
+   "t1": 2.65,
+   "props": {
+    "label": "zeroLine",
+    "x": 107,
+    "y": 860,
+    "w": 866,
+    "h": 117,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 866 117\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 111H860\" fill=\"none\" stroke=\"#e8c77b\" stroke-width=\"4\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "slantedZero",
+   "type": "el",
+   "t0": 2.65,
+   "t1": 8.8,
+   "props": {
+    "label": "slantedZero",
+    "x": 107,
+    "y": 860,
+    "w": 866,
+    "h": 117,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 866 117\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 111L860 7\" fill=\"none\" stroke=\"#e8c77b\" stroke-width=\"4\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "pivot",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 2.65,
+   "props": {
+    "label": "pivot",
+    "x": 114,
+    "y": 835,
+    "w": 320,
+    "h": 90,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{pivot}}",
+    "size": 60,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "pivotMarker",
+   "type": "tx",
+   "t0": 2.65,
+   "t1": 8.8,
+   "props": {
+    "label": "pivotMarker",
+    "x": 91,
+    "y": 875,
+    "w": 132,
+    "h": 77,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{pivotMarker}}",
+    "size": 42,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar0",
+   "type": "el",
+   "t0": 2.65,
+   "t1": 8.8,
+   "props": {
+    "label": "bar0",
+    "x": 129,
+    "y": 969,
+    "w": 82,
+    "h": 142,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency0",
+   "type": "tx",
+   "t0": 2.65,
+   "t1": 8.8,
+   "props": {
+    "label": "currency0",
+    "x": 111,
+    "y": 1137,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency0}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar1",
+   "type": "el",
+   "t0": 2.77,
+   "t1": 8.8,
+   "props": {
+    "label": "bar1",
+    "x": 271,
+    "y": 952,
+    "w": 82,
+    "h": 151,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency1",
+   "type": "tx",
+   "t0": 2.77,
+   "t1": 8.8,
+   "props": {
+    "label": "currency1",
+    "x": 253,
+    "y": 1134,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency1}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar2",
+   "type": "el",
+   "t0": 2.8899999999999997,
+   "t1": 8.8,
+   "props": {
+    "label": "bar2",
+    "x": 413,
+    "y": 935,
+    "w": 82,
+    "h": 163,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency2",
+   "type": "tx",
+   "t0": 2.8899999999999997,
+   "t1": 8.8,
+   "props": {
+    "label": "currency2",
+    "x": 395,
+    "y": 1131,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency2}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar3",
+   "type": "el",
+   "t0": 3.01,
+   "t1": 8.8,
+   "props": {
+    "label": "bar3",
+    "x": 555,
+    "y": 918,
+    "w": 82,
+    "h": 177,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency3",
+   "type": "tx",
+   "t0": 3.01,
+   "t1": 8.8,
+   "props": {
+    "label": "currency3",
+    "x": 537,
+    "y": 1128,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency3}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar4",
+   "type": "el",
+   "t0": 3.13,
+   "t1": 8.8,
+   "props": {
+    "label": "bar4",
+    "x": 697,
+    "y": 857,
+    "w": 82,
+    "h": 44,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency4",
+   "type": "tx",
+   "t0": 3.13,
+   "t1": 8.8,
+   "props": {
+    "label": "currency4",
+    "x": 679,
+    "y": 1125,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency4}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "bar5",
+   "type": "el",
+   "t0": 3.25,
+   "t1": 8.8,
+   "props": {
+    "label": "bar5",
+    "x": 839,
+    "y": 624,
+    "w": 82,
+    "h": 260,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#bdc9e4,#56647e);border:2px solid #d5dcec55;border-radius:5px;\"></div>"
+   }
+  },
+  {
+   "id": "currency5",
+   "type": "tx",
+   "t0": 3.25,
+   "t1": 8.8,
+   "props": {
+    "label": "currency5",
+    "x": 821,
+    "y": 1122,
+    "w": 118,
+    "h": 64,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{currency5}}",
+    "size": 45,
+    "color": "#cad3e5",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "highlight",
+   "type": "el",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "highlight",
+    "x": 839,
+    "y": 624,
+    "w": 82,
+    "h": 260,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#fff0ba,#e9a339);border-radius:5px;box-shadow:0 0 40px #f1c76b83;\"></div>"
+   }
+  },
+  {
+   "id": "result",
+   "type": "tx",
+   "t0": 5.75,
+   "t1": 8.8,
+   "props": {
+    "label": "result",
+    "x": 627,
+    "y": 517,
+    "w": 345,
+    "h": 105,
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{result}}",
+    "size": 76,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:32.830Z",
+ "no": 195,
+ "updatedAt": "2026-12-28T07:21:32.842Z"
+}

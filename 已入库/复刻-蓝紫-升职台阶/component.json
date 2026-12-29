@@ -1,0 +1,266 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "bg1": "#4f78ef",
+  "bg2": "#7a48e3",
+  "base": "#141416",
+  "texture": "dots",
+  "textureColor": "rgba(255,255,255,.07)",
+  "shape1": "#2fb3c1",
+  "shape2": "#4d66e8",
+  "shape3": "#8048e0",
+  "shape4": "#e7eea6",
+  "panel": "linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08))",
+  "panel2": "rgba(255,255,255,.1)",
+  "line": "#a3bac8",
+  "main": "#fdfbf5",
+  "accent": "#83ad39",
+  "good": "#3d8449",
+  "bad": "#e35250",
+  "chipA": "#2fb3c1",
+  "chipB": "#a06bff",
+  "highlight": "rgba(231,238,166,.5)",
+  "text": "#fdfbf5",
+  "sub": "#c1d7fb",
+  "en": "#cfdce9"
+ },
+ "css": "",
+ "createdAt": "2026-12-09T08:39:40.509Z",
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A.mp4"
+ },
+ "note": "以蓝紫亮面支撑从近到远的台阶和向上箭头。前景预留抠像。 原片 00:23–00:27。蓝紫光面上三四级台阶从大到小通向中央上方，发光箭头接续，角色站在台阶前。",
+ "id": "复刻-蓝紫-升职台阶",
+ "name": "升职台阶（发光台阶 + 向上箭头） · 原片复刻",
+ "category": "时间线",
+ "duration": 5,
+ "when": "开讲「分成几个阶段」之前点题（「我总结机器人的职场晋升，可以粗略分成这么三个阶段」）：渐变底上大标题，台阶一级级亮起来，顶上弹出向上箭头",
+ "avoid": "标题每行最多 4 个字，英文最多 26 个字母。台阶是示意，阶段名用后面的「三阶段横带」或「版本号章节卡」讲。抠好的主角图（机器人 / 人物）放覆盖素材，放在台阶左下角会被台阶盖住，要露出来就把台阶层往右挪",
+ "slots": [
+  {
+   "key": "l1",
+   "label": "标题第一行",
+   "value": "机器人",
+   "max": 4
+  },
+  {
+   "key": "l2",
+   "label": "标题第二行",
+   "value": "升职记",
+   "max": 4
+  },
+  {
+   "key": "en",
+   "label": "英文",
+   "value": "ROBOT'S PROMOTION STORY",
+   "max": 26
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 59% 64%,#748bff,#3d52cb 63%,#6341cb);\"></div>",
+    "fx": "fade",
+    "label": "渐变底"
+   }
+  },
+  {
+   "id": "orn",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "x": 400,
+    "y": 250,
+    "w": 280,
+    "h": 24,
+    "html": "<svg width=\"280\" height=\"24\" style=\"position:absolute;inset:0\"><path d=\"M0 12H120M160 12H280\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"2\"/><path d=\"M140 2 148 12 140 22 132 12Z\" fill=\"rgba(255,255,255,.8)\"/></svg>",
+    "fx": "fade",
+    "label": "顶部小装饰"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5,
+   "props": {
+    "x": 90,
+    "y": 300,
+    "w": 900,
+    "h": 190,
+    "text": "{{l1}}",
+    "shadow": false,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 170,
+    "ls": "{{s.titleLs}}",
+    "fx": "up",
+    "label": "标题第一行"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "x": 90,
+    "y": 490,
+    "w": 900,
+    "h": 190,
+    "text": "{{l2}}",
+    "shadow": false,
+    "color": "{{c.main}}",
+    "font": "deyi",
+    "weight": 400,
+    "size": 170,
+    "ls": "{{s.titleLs}}",
+    "fx": "up",
+    "label": "标题第二行"
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5,
+   "props": {
+    "x": 90,
+    "y": 700,
+    "w": 900,
+    "h": 40,
+    "text": "{{en}}",
+    "shadow": false,
+    "color": "{{c.en}}",
+    "font": "num",
+    "weight": 400,
+    "ls": 4,
+    "size": 30,
+    "fx": "fade",
+    "label": "英文"
+   }
+  },
+  {
+   "id": "step1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 5,
+   "props": {
+    "x": 150,
+    "y": 1500,
+    "w": 780,
+    "h": 92,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,rgba(231,239,255,0.74),rgba(152,161,255,.19));border-radius:5px;box-shadow:0 0 27px #a7afff83;\"></div>",
+    "fx": "up",
+    "label": "第 1 级台阶",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "step2",
+   "type": "el",
+   "t0": 0.98,
+   "t1": 5,
+   "props": {
+    "x": 210,
+    "y": 1390,
+    "w": 660,
+    "h": 92,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,rgba(231,239,255,0.54),rgba(152,161,255,.19));border-radius:5px;box-shadow:0 0 27px #a7afff83;\"></div>",
+    "fx": "up",
+    "label": "第 2 级台阶",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "step3",
+   "type": "el",
+   "t0": 1.26,
+   "t1": 5,
+   "props": {
+    "x": 270,
+    "y": 1280,
+    "w": 540,
+    "h": 92,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,rgba(231,239,255,0.38),rgba(152,161,255,.19));border-radius:5px;box-shadow:0 0 27px #a7afff83;\"></div>",
+    "fx": "up",
+    "label": "第 3 级台阶",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "step4",
+   "type": "el",
+   "t0": 1.54,
+   "t1": 5,
+   "props": {
+    "x": 330,
+    "y": 1170,
+    "w": 420,
+    "h": 92,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(180deg,rgba(231,239,255,0.25),rgba(152,161,255,.19));border-radius:5px;box-shadow:0 0 27px #a7afff83;\"></div>",
+    "fx": "up",
+    "label": "第 4 级台阶",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "arrow",
+   "type": "el",
+   "t0": 1.95,
+   "t1": 5,
+   "props": {
+    "x": 440,
+    "y": 900,
+    "w": 200,
+    "h": 250,
+    "html": "<svg width=\"200\" height=\"250\" style=\"position:absolute;inset:0;overflow:visible;filter:drop-shadow(0 0 22px rgba(255,255,255,.7))\"><path d=\"M100 0 196 110H140V250H60V110H4Z\" fill=\"rgba(255,255,255,.88)\"/></svg>",
+    "fx": "pop",
+    "label": "向上箭头"
+   }
+  },
+  {
+   "id": "actor",
+   "type": "el",
+   "t0": 1.18,
+   "t1": 5,
+   "props": {
+    "label": "素材位置 · 台阶前景抠像",
+    "x": 331,
+    "y": 1186,
+    "w": 438,
+    "h": 649,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#28346360;border:2px dashed #dfe8f5aa;border-radius:25px;\"></div>",
+    "fx": "fade",
+    "fxd": 0.33,
+    "outro": 0.16
+   }
+  }
+ ],
+ "updatedAt": "2026-12-28T07:20:07.057Z",
+ "originComponent": {
+  "id": "蓝紫-升职台阶",
+  "no": 87
+ },
+ "tags": [
+  "原片复刻"
+ ],
+ "no": 146
+}

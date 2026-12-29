@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关键词条",
+ "css": "",
+ "id": "小Lin说-胸前单词卡",
+ "name": "胸前单词卡",
+ "styled": false,
+ "duration": 2.2,
+ "when": "说到这一段最关键的一个词或专有名词，要观众记住它",
+ "avoid": "同一段只放一个；词超过 5 个字不用",
+ "note": "卡片整块柔和浮起，停住不动；下方小字补一句解释",
+ "palette": {
+  "main": "#fbf9b8"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "算力县城"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "word",
+    "at": 0.1,
+    "trigger": "念到这个词"
+   }
+  ],
+  "requiredSlots": [
+   "word"
+  ],
+  "minHold": 0.9,
+  "handoff": "这句说完卡片淡出，回到真人"
+ },
+ "slots": [
+  {
+   "key": "en",
+   "label": "上方英文",
+   "value": "Environment",
+   "max": 18
+  },
+  {
+   "key": "word",
+   "label": "重点词",
+   "value": "环境",
+   "max": 5
+  },
+  {
+   "key": "sub",
+   "label": "下方小字",
+   "value": "被改过",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 2.2,
+   "props": {
+    "label": "玻璃底板",
+    "x": 260,
+    "y": 1200,
+    "w": 560,
+    "h": 336,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:16px;background:linear-gradient(105deg,rgba(52,122,106,.93),rgba(62,96,140,.92) 55%,rgba(66,72,150,.93));box-shadow:inset 0 0 0 2px rgba(214,230,150,.75),0 14px 34px rgba(0,0,0,.35)\"></div><svg style=\"position:absolute;inset:0\" width=\"560\" height=\"336\" fill=\"none\" stroke=\"rgba(235,245,215,.5)\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M190 40H262M298 40H370M262 40c8 0 10-9 18-9s10 9 18 9c-8 0-10 9-18 9s-10-9-18-9zM280 24v6\"/><path d=\"M22 276V314H60M30 276c0 18 12 30 30 30M538 276V314H500M530 276c0 18-12 30-30 30\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.2,
+   "props": {
+    "label": "英文小字",
+    "x": 260,
+    "y": 1264,
+    "w": 560,
+    "h": 40,
+    "text": "{{en}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "sans",
+    "weight": 600,
+    "ls": 3,
+    "color": "#dfe9ee",
+    "attach": "card",
+    "fx": "soft",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.2,
+   "props": {
+    "label": "重点词",
+    "x": 260,
+    "y": 1306,
+    "w": 560,
+    "h": 136,
+    "text": "{{word}}",
+    "size": 118,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "deyi",
+    "weight": 400,
+    "ls": 16,
+    "lh": 1.1,
+    "color": "#fbf9b8",
+    "grad": [
+     "#fffef0",
+     "#fbf9b8",
+     "#eef08c"
+    ],
+    "gradAngle": 100,
+    "attach": "card",
+    "fx": "soft",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "sub",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.2,
+   "props": {
+    "label": "解释小字",
+    "x": 260,
+    "y": 1452,
+    "w": 560,
+    "h": 46,
+    "text": "{{sub}}",
+    "size": 34,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "outro": 0.2,
+    "font": "deyi",
+    "weight": 400,
+    "ls": 4,
+    "color": "#dfe9ee",
+    "attach": "card",
+    "fx": "soft",
+    "fxd": 0.3
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:28:18.786Z",
+ "no": 265,
+ "updatedAt": "2026-12-29T02:28:18.797Z"
+}

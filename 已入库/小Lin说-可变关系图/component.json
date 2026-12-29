@@ -1,0 +1,327 @@
+{
+ "id": "小Lin说-可变关系图",
+ "format": 1,
+ "kind": "scene",
+ "name": "可变关系图",
+ "category": "关系流程",
+ "duration": 7,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#edf2f7",
+  "text": "#fffdf1",
+  "sub": "#c4c6cd",
+  "accent": "#aae276",
+  "good": "#a9e28f",
+  "bad": "#ff6d75",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "主体之间的股权、投票或资金关系要逐项讲清。",
+ "avoid": "线和方向要有确切依据，关系值可按口播修改。",
+ "note": "同一圆盘先显示两类比例，再让小扇区变绿、大扇区转红，最后压暗多数扇区留下投票权结论。 参考：最大现金收购案 02:40–03:12、最大现金收购案 07:50–08:20、最大现金收购案 12:40–13:33、Hyrox 背后的资本游戏 05:45–05:55。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 最大现金收购案"
+ },
+ "slots": [
+  {
+   "key": "topName",
+   "label": "比例标题",
+   "value": "股权与表决权",
+   "max": 10
+  },
+  {
+   "key": "share1",
+   "label": "A 类比例",
+   "value": "6%",
+   "max": 6
+  },
+  {
+   "key": "share2",
+   "label": "B 类比例",
+   "value": "94%",
+   "max": 6
+  },
+  {
+   "key": "rightName",
+   "label": "肯定权限",
+   "value": "有投票权",
+   "max": 6
+  },
+  {
+   "key": "leftName",
+   "label": "否定权限",
+   "value": "无投票权",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 7,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(-18deg,#ffffff04 0 2px,transparent 2px 100px),radial-gradient(ellipse at 45% 37%,#202b3c,#090c15 69%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "initial",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.47,
+   "props": {
+    "label": "同位表决权饼图",
+    "x": 253,
+    "y": 510,
+    "w": 570,
+    "h": 570,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#8fc4fa 0 6%,#28507e 6% 100%);border-radius:300px;border:2px solid #73879c55;box-shadow:0 20px 37px #0007\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "positive",
+   "type": "el",
+   "t0": 1.47,
+   "t1": 2.61,
+   "props": {
+    "label": "同位表决权饼图",
+    "x": 253,
+    "y": 510,
+    "w": 570,
+    "h": 570,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#a1d456 0 6%,#40414b 6% 100%);border-radius:300px;border:2px solid #73879c55;box-shadow:0 20px 37px #0007\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "negative",
+   "type": "el",
+   "t0": 2.61,
+   "t1": 4.78,
+   "props": {
+    "label": "同位表决权饼图",
+    "x": 253,
+    "y": 510,
+    "w": 570,
+    "h": 570,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#a1d456 0 6%,#96323e 6% 100%);border-radius:300px;border:2px solid #73879c55;box-shadow:0 20px 37px #0007\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "summary",
+   "type": "el",
+   "t0": 4.78,
+   "t1": 7,
+   "props": {
+    "label": "同位表决权饼图",
+    "x": 253,
+    "y": 510,
+    "w": 570,
+    "h": 570,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:conic-gradient(#a1d456 0 6%,#282b36 6% 100%);border-radius:300px;border:2px solid #73879c55;box-shadow:0 20px 37px #0007\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0
+   }
+  },
+  {
+   "id": "person",
+   "type": "el",
+   "t0": 0.15,
+   "t1": 7,
+   "props": {
+    "label": "素材位置 · 讲者小窗",
+    "x": 800,
+    "y": 1126,
+    "w": 176,
+    "h": 176,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#a3a9b3;border-radius:98px;border:2px dashed #cdd5e1;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "topName",
+   "type": "tx",
+   "t0": 0.05,
+   "t1": 7,
+   "props": {
+    "label": "比例标题",
+    "x": 97,
+    "y": 330,
+    "w": 888,
+    "h": 110,
+    "text": "{{topName}}",
+    "size": 68,
+    "color": "{{c.main}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "share1",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 7,
+   "props": {
+    "label": "A 类比例",
+    "x": 705,
+    "y": 473,
+    "w": 238,
+    "h": 112,
+    "text": "{{share1}}",
+    "size": 72,
+    "color": "{{c.accent}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "share2",
+   "type": "tx",
+   "t0": 0.86,
+   "t1": 4.8,
+   "props": {
+    "label": "B 类比例",
+    "x": 92,
+    "y": 858,
+    "w": 205,
+    "h": 112,
+    "text": "{{share2}}",
+    "size": 67,
+    "color": "{{c.main}}",
+    "font": "num",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "green",
+   "type": "el",
+   "t0": 1.55,
+   "t1": 7,
+   "props": {
+    "label": "绿色投票标记底",
+    "x": 686,
+    "y": 621,
+    "w": 288,
+    "h": 84,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(100deg,#244a32,#426636);border-radius:9px;border:2px solid #9ed074\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "rightName",
+   "type": "tx",
+   "t0": 1.68,
+   "t1": 7,
+   "props": {
+    "label": "肯定权限",
+    "x": 700,
+    "y": 624,
+    "w": 260,
+    "h": 77,
+    "text": "{{rightName}}",
+    "size": 39,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "red",
+   "type": "el",
+   "t0": 2.64,
+   "t1": 4.8,
+   "props": {
+    "label": "红色投票标记底",
+    "x": 93,
+    "y": 754,
+    "w": 258,
+    "h": 84,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(100deg,#5b1e29,#922f38);border-radius:9px;border:2px solid #eb7378\"></div>",
+    "fx": "pop",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "leftName",
+   "type": "tx",
+   "t0": 2.76,
+   "t1": 4.8,
+   "props": {
+    "label": "否定权限",
+    "x": 97,
+    "y": 755,
+    "w": 250,
+    "h": 78,
+    "text": "{{leftName}}",
+    "size": 39,
+    "color": "{{c.bad}}",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  }
+ ],
+ "no": 126,
+ "updatedAt": "2026-12-28T07:19:50.380Z",
+ "css": ""
+}

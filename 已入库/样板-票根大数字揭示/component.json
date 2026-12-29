@@ -1,0 +1,1187 @@
+{
+ "avoid": "标题两边各限 4 字，关键数值建议 10 字符以内，避免把长段落塞进信息格。",
+ "canvas": {
+  "h": 1920,
+  "w": 1080
+ },
+ "category": "数据数字",
+ "css": ".sp-bg {\n  position: absolute; inset: 0;\n  background:\n    radial-gradient(ellipse 85% 50% at 56% 20%, rgba(22, 56, 114, 0.32) 0%, rgba(9, 18, 38, 0.14) 44%, transparent 72%),\n    radial-gradient(ellipse 70% 45% at 24% 66%, rgba(28, 72, 132, 0.22) 0%, transparent 68%),\n    radial-gradient(ellipse 110% 110% at 50% 50%, #050810 0%, #010206 72%, #000002 100%);\n}\n.sp-vignette {\n  position: absolute; inset: 0;\n  background: radial-gradient(ellipse 76% 70% at 50% 45%, transparent 44%, rgba(0, 0, 0, 0.78) 100%);\n}\n.sp-bloom-core {\n  position: absolute; inset: 0;\n  background:\n    radial-gradient(ellipse 76% 56% at 47% 54%, rgba(255, 248, 230, 0.46) 0%, rgba(255, 198, 128, 0.24) 38%, rgba(240, 125, 62, 0.08) 68%, transparent 100%);\n  mix-blend-mode: screen;\n}\n.sp-bloom-flare {\n  position: absolute; left: 2%; right: 6%; top: 50%; height: 22px; margin-top: -11px;\n  background: linear-gradient(90deg, transparent 0%, rgba(255, 240, 206, 0.38) 20%, rgba(255, 253, 244, 0.72) 50%, rgba(255, 212, 152, 0.30) 80%, transparent 100%);\n  filter: blur(11px);\n  mix-blend-mode: screen;\n}\n.sp-card-shadow {\n  position: absolute; inset: 0;\n  border-radius: 26px;\n  background: transparent;\n  box-shadow:\n    0 58px 128px rgba(0, 0, 0, 0.84),\n    0 20px 50px rgba(0, 0, 0, 0.58),\n    0 -14px 68px rgba(46, 112, 206, 0.22),\n    0 46px 96px rgba(232, 122, 58, 0.26);\n}",
+ "duration": 4.8,
+ "format": 1,
+ "kind": "scene",
+ "name": "票根大数字揭示（样板）",
+ "note": "质感升级样板：物理撕票锯齿缺口 + 胶片纸质微噪点 + 单侧受光地球大气层 + 3D统一透视缓推（cam）+ 中英双语登机牌网格 + 金额区光学柔光Bloom与条形码。适合开场/关键节点砸出震撼金额、票价、估值、收购价等核心数字。",
+ "palette": {
+  "accent": "#ffffff",
+  "bad": "#e07a47",
+  "good": "#8cc4ff",
+  "line": "#d8e7ff",
+  "main": "#f4f8ff",
+  "panel": "#1e4d88",
+  "panel2": "#dc763d",
+  "sub": "#16243a",
+  "text": "#ffffff"
+ },
+ "parts": [
+  {
+   "id": "bg",
+   "props": {
+    "fx": "none",
+    "fxd": 0.3,
+    "h": 1920,
+    "html": "<div class=\"sp-bg\"></div><svg viewBox=\"0 0 1080 1920\" style=\"position:absolute;inset:0;width:100%;height:100%\"><g fill=\"#dcebff\"><circle cx=\"118\" cy=\"142\" r=\"1.4\" opacity=\".52\"/><circle cx=\"294\" cy=\"96\" r=\"1.1\" opacity=\".36\"/><circle cx=\"886\" cy=\"128\" r=\"1.6\" opacity=\".58\"/><circle cx=\"964\" cy=\"312\" r=\"1.2\" opacity=\".4\"/><circle cx=\"88\" cy=\"486\" r=\"1.5\" opacity=\".45\"/><circle cx=\"988\" cy=\"642\" r=\"1.3\" opacity=\".34\"/><circle cx=\"1014\" cy=\"1084\" r=\"1.6\" opacity=\".46\"/><circle cx=\"928\" cy=\"1482\" r=\"1.2\" opacity=\".38\"/><circle cx=\"842\" cy=\"1712\" r=\"1.1\" opacity=\".3\"/><circle cx=\"152\" cy=\"268\" r=\"1\" opacity=\".28\"/><circle cx=\"742\" cy=\"76\" r=\"1.2\" opacity=\".38\"/></g></svg><div class=\"sp-vignette\"></div>",
+    "label": "深空底景与微星点",
+    "outro": 0.25,
+    "w": 1080,
+    "x": 0,
+    "y": 0
+   },
+   "t0": 0,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "id": "earth",
+   "motionKeys": [
+    {
+     "a": 0.9,
+     "e": "power2.inOut",
+     "r": 0,
+     "s": 1,
+     "t": 0,
+     "x": 0,
+     "y": 16
+    },
+    {
+     "a": 1,
+     "e": "power2.inOut",
+     "r": 1.5,
+     "s": 1.05,
+     "t": 4.8,
+     "x": -14,
+     "y": -18
+    }
+   ],
+   "props": {
+    "fx": "fade",
+    "fxd": 0.55,
+    "h": 1920,
+    "html": "<svg viewBox=\"0 0 1080 1920\" style=\"position:absolute;inset:0;width:100%;height:100%;overflow:visible\"><defs><radialGradient id=\"eg-body\" cx=\"28%\" cy=\"22%\" r=\"74%\"><stop offset=\"0%\" stop-color=\"#3b78ad\"/><stop offset=\"22%\" stop-color=\"#1d4c77\"/><stop offset=\"48%\" stop-color=\"#0b223d\"/><stop offset=\"72%\" stop-color=\"#040b16\"/><stop offset=\"100%\" stop-color=\"#000103\"/></radialGradient><radialGradient id=\"eg-limb\" cx=\"30%\" cy=\"28%\" r=\"58%\"><stop offset=\"0%\" stop-color=\"rgba(130,204,255,0.48)\"/><stop offset=\"48%\" stop-color=\"rgba(74,156,240,0.22)\"/><stop offset=\"100%\" stop-color=\"rgba(40,104,196,0)\"/></radialGradient><linearGradient id=\"eg-sunmask\" x1=\"12%\" y1=\"14%\" x2=\"72%\" y2=\"78%\"><stop offset=\"0%\" stop-color=\"#ffffff\" stop-opacity=\"1\"/><stop offset=\"48%\" stop-color=\"#ffffff\" stop-opacity=\"0.55\"/><stop offset=\"76%\" stop-color=\"#ffffff\" stop-opacity=\"0.06\"/><stop offset=\"100%\" stop-color=\"#ffffff\" stop-opacity=\"0\"/></linearGradient><mask id=\"eg-m\"><rect x=\"-200\" y=\"800\" width=\"1300\" height=\"1200\" fill=\"url(#eg-sunmask)\"/></mask><radialGradient id=\"eg-warm\" cx=\"58%\" cy=\"18%\" r=\"44%\"><stop offset=\"0%\" stop-color=\"rgba(244,142,84,0.28)\"/><stop offset=\"50%\" stop-color=\"rgba(220,114,56,0.08)\"/><stop offset=\"100%\" stop-color=\"rgba(220,114,56,0)\"/></radialGradient><filter id=\"eg-clouds\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.008 0.016\" numOctaves=\"4\" seed=\"17\" result=\"noise\"/><feColorMatrix type=\"matrix\" values=\"1 0 0 0 0.75  0 1 0 0 0.87  0 0 1 0 0.98  0 0 0 1.45 -0.60\" in=\"noise\" result=\"cl\"/><feGaussianBlur stdDeviation=\"2.2\" in=\"cl\"/></filter><filter id=\"eg-soft\"><feGaussianBlur stdDeviation=\"16\"/></filter><clipPath id=\"eg-clip\"><circle cx=\"440\" cy=\"1475\" r=\"535\"/></clipPath></defs><g mask=\"url(#eg-m)\"><circle cx=\"440\" cy=\"1475\" r=\"552\" fill=\"url(#eg-limb)\" filter=\"url(#eg-soft)\"/></g><circle cx=\"440\" cy=\"1475\" r=\"535\" fill=\"url(#eg-body)\"/><g clip-path=\"url(#eg-clip)\"><ellipse cx=\"265\" cy=\"1260\" rx=\"290\" ry=\"155\" fill=\"#1e536e\" opacity=\"0.52\" transform=\"rotate(-22 265 1260)\"/><ellipse cx=\"520\" cy=\"1430\" rx=\"230\" ry=\"160\" fill=\"#12364f\" opacity=\"0.38\" transform=\"rotate(20 520 1430)\"/><g mask=\"url(#eg-m)\"><rect x=\"-120\" y=\"920\" width=\"1100\" height=\"1060\" filter=\"url(#eg-clouds)\" opacity=\"0.58\"/><circle cx=\"440\" cy=\"1475\" r=\"534\" fill=\"none\" stroke=\"rgba(162,218,255,0.55)\" stroke-width=\"5\" filter=\"url(#eg-soft)\"/></g><circle cx=\"440\" cy=\"1475\" r=\"535\" fill=\"url(#eg-warm)\"/><circle cx=\"575\" cy=\"1665\" r=\"560\" fill=\"rgba(1,3,8,0.82)\"/></g></svg>",
+    "label": "单侧受光地球大气层",
+    "outro": 0.25,
+    "w": 1080,
+    "x": 0,
+    "y": 0
+   },
+   "t0": 0,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": 0.38,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "ticket_shadow",
+   "props": {
+    "fx": "soft",
+    "fxd": 0.55,
+    "h": 1030,
+    "html": "<div class=\"sp-card-shadow\"></div>",
+    "label": "票根空间阴影",
+    "outro": 0.25,
+    "w": 740,
+    "x": 170,
+    "y": 250
+   },
+   "t0": 0.12,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": 0.38,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "ticket_body",
+   "props": {
+    "fx": "soft",
+    "fxd": 0.55,
+    "h": 1030,
+    "html": "<svg viewBox=\"0 0 740 1030\" style=\"position:absolute;inset:0;width:100%;height:100%;overflow:visible\"><defs><linearGradient id=\"tk-grad\" x1=\"16%\" y1=\"0%\" x2=\"84%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#133468\"/><stop offset=\"22%\" stop-color=\"#2960a3\"/><stop offset=\"46%\" stop-color=\"#5a7ba2\"/><stop offset=\"68%\" stop-color=\"#9c664e\"/><stop offset=\"86%\" stop-color=\"#cd6836\"/><stop offset=\"100%\" stop-color=\"#e58446\"/></linearGradient><linearGradient id=\"tk-topband\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"rgba(145,198,255,0.09)\"/><stop offset=\"100%\" stop-color=\"rgba(255,255,255,0.02)\"/></linearGradient><linearGradient id=\"tk-sheen\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"85%\"><stop offset=\"0%\" stop-color=\"rgba(255,255,255,0.14)\"/><stop offset=\"30%\" stop-color=\"rgba(255,255,255,0.03)\"/><stop offset=\"58%\" stop-color=\"rgba(255,255,255,0)\"/><stop offset=\"100%\" stop-color=\"rgba(255,220,180,0.08)\"/></linearGradient><linearGradient id=\"tk-edge\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"rgba(208,232,255,0.52)\"/><stop offset=\"50%\" stop-color=\"rgba(255,255,255,0.16)\"/><stop offset=\"100%\" stop-color=\"rgba(255,214,175,0.48)\"/></linearGradient><filter id=\"tk-grain\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.78\" numOctaves=\"3\" stitchTiles=\"stitch\"/><feColorMatrix type=\"saturate\" values=\"0\"/></filter><path id=\"tk-shape\" d=\"M 26 0 L 714 0 Q 740 0 740 26 L 740 713 A 22 22 0 0 0 740 757 L 740 1004 Q 740 1030 714 1030 L 26 1030 Q 0 1030 0 1004 L 0 757 A 22 22 0 0 0 0 713 L 0 26 Q 0 0 26 0 Z\"/><clipPath id=\"tk-clip\"><use href=\"#tk-shape\"/></clipPath></defs><g clip-path=\"url(#tk-clip)\"><use href=\"#tk-shape\" fill=\"url(#tk-grad)\"/><rect x=\"0\" y=\"0\" width=\"740\" height=\"255\" fill=\"url(#tk-topband)\"/><polygon points=\"0,0 540,0 160,1030 0,1030\" fill=\"url(#tk-sheen)\"/><line x1=\"0\" y1=\"255\" x2=\"740\" y2=\"255\" stroke=\"rgba(232,244,255,0.34)\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"735\" width=\"740\" height=\"295\" fill=\"rgba(255,148,74,0.08)\"/><rect x=\"0\" y=\"0\" width=\"740\" height=\"1030\" filter=\"url(#tk-grain)\" opacity=\"0.085\" style=\"mix-blend-mode:overlay\"/></g><use href=\"#tk-shape\" fill=\"none\" stroke=\"url(#tk-edge)\" stroke-width=\"1.8\"/></svg>",
+    "label": "票根实体底板",
+    "outro": 0.25,
+    "w": 740,
+    "x": 170,
+    "y": 250
+   },
+   "t0": 0.12,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": 0.2,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "header_icon",
+   "props": {
+    "attach": "ticket_body",
+    "fx": "pop",
+    "fxd": 0.35,
+    "h": 86,
+    "html": "<svg viewBox=\"0 0 96 86\" style=\"position:absolute;inset:0;width:100%;height:100%\"><g transform=\"translate(48 43) rotate(38)\" fill=\"rgba(238,246,255,0.92)\"><path d=\"M 0 -30 C 11 -18 14 -2 12 16 L -12 16 C -14 -2 -11 -18 0 -30 Z\"/><path d=\"M -12 2 L -24 18 L -11 16 Z\" opacity=\"0.84\"/><path d=\"M 12 2 L 24 18 L 11 16 Z\" opacity=\"0.84\"/><circle cx=\"0\" cy=\"-6\" r=\"4.8\" fill=\"#21518d\"/><path d=\"M -6 18 L 0 28 L 6 18 Z\" fill=\"#a8d4ff\" opacity=\"0.8\"/></g></svg>",
+    "label": "航程图标",
+    "outro": 0.25,
+    "w": 96,
+    "x": 492,
+    "y": 318
+   },
+   "t0": 0.3,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": 0.22,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "from_zh",
+   "props": {
+    "align": "center",
+    "attach": "ticket_body",
+    "color": "{{c.main}}",
+    "font": "sans",
+    "fx": "rise",
+    "fxd": 0.35,
+    "h": 96,
+    "label": "起点中文",
+    "ls": 4,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 78,
+    "text": "{{from_zh}}",
+    "valign": "middle",
+    "w": 240,
+    "weight": 900,
+    "x": 205,
+    "y": 312
+   },
+   "style": {
+    "textShadow": "0 3px 18px rgba(8,20,44,0.38)"
+   },
+   "t0": 0.28,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": 0.18,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "to_zh",
+   "props": {
+    "align": "center",
+    "attach": "ticket_body",
+    "color": "{{c.main}}",
+    "font": "sans",
+    "fx": "rise",
+    "fxd": 0.35,
+    "h": 96,
+    "label": "终点中文",
+    "ls": 4,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 78,
+    "text": "{{to_zh}}",
+    "valign": "middle",
+    "w": 240,
+    "weight": 900,
+    "x": 635,
+    "y": 312
+   },
+   "style": {
+    "textShadow": "0 3px 18px rgba(8,20,44,0.38)"
+   },
+   "t0": 0.32,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": 0.14,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "from_en",
+   "props": {
+    "align": "center",
+    "attach": "ticket_body",
+    "color": "rgba(218,236,255,0.78)",
+    "font": "num",
+    "fx": "fade",
+    "fxd": 0.28,
+    "h": 36,
+    "label": "起点英文",
+    "ls": 5,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 24,
+    "text": "{{from_en}}",
+    "valign": "middle",
+    "w": 240,
+    "weight": 500,
+    "x": 205,
+    "y": 414
+   },
+   "t0": 0.36,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": 0.12,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "to_en",
+   "props": {
+    "align": "center",
+    "attach": "ticket_body",
+    "color": "rgba(218,236,255,0.78)",
+    "font": "num",
+    "fx": "fade",
+    "fxd": 0.28,
+    "h": 36,
+    "label": "终点英文",
+    "ls": 5,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 24,
+    "text": "{{to_en}}",
+    "valign": "middle",
+    "w": 240,
+    "weight": 500,
+    "x": 635,
+    "y": 414
+   },
+   "t0": 0.38,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": 0.04,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta1_label",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "fx": "fade",
+    "fxd": 0.25,
+    "h": 38,
+    "label": "信息1标签",
+    "ls": 2,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 28,
+    "text": "{{meta1_label}}",
+    "valign": "middle",
+    "w": 340,
+    "weight": 700,
+    "x": 232,
+    "y": 568
+   },
+   "t0": 0.46,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": 0.02,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta1_val",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.text}}",
+    "font": "sans",
+    "fx": "soft",
+    "fxd": 0.32,
+    "h": 58,
+    "label": "信息1内容",
+    "ls": 1,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 40,
+    "text": "{{meta1_val}}",
+    "valign": "middle",
+    "w": 365,
+    "weight": 700,
+    "x": 232,
+    "y": 614
+   },
+   "style": {
+    "textShadow": "0 2px 12px rgba(10,18,32,0.28)"
+   },
+   "t0": 0.48,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.02,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta2_label",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "fx": "fade",
+    "fxd": 0.25,
+    "h": 38,
+    "label": "信息2标签",
+    "ls": 2,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 28,
+    "text": "{{meta2_label}}",
+    "valign": "middle",
+    "w": 235,
+    "weight": 700,
+    "x": 626,
+    "y": 568
+   },
+   "t0": 0.52,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.04,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta2_val",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.text}}",
+    "font": "sans",
+    "fx": "soft",
+    "fxd": 0.32,
+    "h": 58,
+    "label": "信息2内容",
+    "ls": 1,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 40,
+    "text": "{{meta2_val}}",
+    "valign": "middle",
+    "w": 235,
+    "weight": 700,
+    "x": 626,
+    "y": 614
+   },
+   "style": {
+    "textShadow": "0 2px 12px rgba(10,18,32,0.28)"
+   },
+   "t0": 0.54,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.08,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta3_label",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "fx": "fade",
+    "fxd": 0.25,
+    "h": 38,
+    "label": "信息3标签",
+    "ls": 2,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 28,
+    "text": "{{meta3_label}}",
+    "valign": "middle",
+    "w": 340,
+    "weight": 700,
+    "x": 232,
+    "y": 742
+   },
+   "t0": 0.58,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.1,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta3_val",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.text}}",
+    "font": "sans",
+    "fx": "soft",
+    "fxd": 0.32,
+    "h": 58,
+    "label": "信息3内容",
+    "ls": 1,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 40,
+    "text": "{{meta3_val}}",
+    "valign": "middle",
+    "w": 350,
+    "weight": 700,
+    "x": 232,
+    "y": 788
+   },
+   "style": {
+    "textShadow": "0 2px 12px rgba(10,18,32,0.28)"
+   },
+   "t0": 0.6,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.14,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta4_label",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.sub}}",
+    "font": "sans",
+    "fx": "fade",
+    "fxd": 0.25,
+    "h": 38,
+    "label": "信息4标签",
+    "ls": 2,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 28,
+    "text": "{{meta4_label}}",
+    "valign": "middle",
+    "w": 235,
+    "weight": 700,
+    "x": 626,
+    "y": 742
+   },
+   "t0": 0.64,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.16,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "meta4_val",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.text}}",
+    "font": "sans",
+    "fx": "soft",
+    "fxd": 0.32,
+    "h": 58,
+    "label": "信息4内容",
+    "ls": 1,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 40,
+    "text": "{{meta4_val}}",
+    "valign": "middle",
+    "w": 235,
+    "weight": 700,
+    "x": 626,
+    "y": 788
+   },
+   "style": {
+    "textShadow": "0 2px 12px rgba(10,18,32,0.28)"
+   },
+   "t0": 0.66,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.12,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "perf_line",
+   "props": {
+    "attach": "ticket_body",
+    "fx": "none",
+    "fxd": 0.1,
+    "h": 6,
+    "html": "<div data-grow=\"0\" data-dur=\"0.5\" data-from=\"left\" style=\"position:absolute;left:0;right:0;top:1px;height:3px;background:repeating-linear-gradient(90deg,rgba(255,244,232,0.72) 0 11px,transparent 11px 22px);\"></div>",
+    "label": "撕票虚线",
+    "outro": 0.25,
+    "w": 676,
+    "x": 202,
+    "y": 982
+   },
+   "t0": 0.62,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": -0.3,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "barcode",
+   "props": {
+    "attach": "ticket_body",
+    "fx": "fade",
+    "fxd": 0.35,
+    "h": 194,
+    "html": "<svg viewBox=\"0 0 72 194\" style=\"position:absolute;inset:0;width:100%;height:100%\"><g fill=\"#701f08\" opacity=\"0.68\"><rect x=\"0\" y=\"0\" width=\"72\" height=\"6\"/><rect x=\"0\" y=\"10\" width=\"72\" height=\"2.5\"/><rect x=\"0\" y=\"16\" width=\"72\" height=\"9\"/><rect x=\"0\" y=\"29\" width=\"72\" height=\"3\"/><rect x=\"0\" y=\"36\" width=\"72\" height=\"5\"/><rect x=\"0\" y=\"46\" width=\"72\" height=\"2\"/><rect x=\"0\" y=\"52\" width=\"72\" height=\"10\"/><rect x=\"0\" y=\"66\" width=\"72\" height=\"3\"/><rect x=\"0\" y=\"73\" width=\"72\" height=\"6\"/><rect x=\"0\" y=\"83\" width=\"72\" height=\"2.5\"/><rect x=\"0\" y=\"90\" width=\"72\" height=\"4.5\"/><rect x=\"0\" y=\"99\" width=\"72\" height=\"11\"/><rect x=\"0\" y=\"114\" width=\"72\" height=\"2.5\"/><rect x=\"0\" y=\"121\" width=\"72\" height=\"7\"/><rect x=\"0\" y=\"132\" width=\"72\" height=\"3\"/><rect x=\"0\" y=\"140\" width=\"72\" height=\"9\"/><rect x=\"0\" y=\"153\" width=\"72\" height=\"2.5\"/><rect x=\"0\" y=\"160\" width=\"72\" height=\"5.5\"/><rect x=\"0\" y=\"170\" width=\"72\" height=\"3\"/><rect x=\"0\" y=\"178\" width=\"72\" height=\"10\"/><rect x=\"0\" y=\"190\" width=\"72\" height=\"4\"/></g></svg>",
+    "label": "票根条形码",
+    "outro": 0.25,
+    "w": 72,
+    "x": 804,
+    "y": 1044
+   },
+   "t0": 0.8,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": -0.42,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "price_bloom",
+   "props": {
+    "attach": "ticket_body",
+    "fx": "soft",
+    "fxd": 0.55,
+    "h": 210,
+    "html": "<div class=\"sp-bloom-core\"></div><div class=\"sp-bloom-flare\"></div>",
+    "label": "金额区光学柔光",
+    "outro": 0.25,
+    "w": 600,
+    "x": 184,
+    "y": 1052
+   },
+   "t0": 0.92,
+   "t1": 4.8,
+   "type": "el"
+  },
+  {
+   "cam": {
+    "at": -0.34,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "price_label",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "rgba(255,244,230,0.88)",
+    "font": "sans",
+    "fx": "fade",
+    "fxd": 0.25,
+    "h": 42,
+    "label": "金额标签",
+    "ls": 2,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 30,
+    "text": "{{price_label}}",
+    "valign": "middle",
+    "w": 240,
+    "weight": 700,
+    "x": 232,
+    "y": 1022
+   },
+   "t0": 0.84,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.46,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "currency",
+   "props": {
+    "align": "right",
+    "attach": "ticket_body",
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "fx": "rise",
+    "fxd": 0.32,
+    "h": 90,
+    "label": "货币符号",
+    "outro": 0.25,
+    "shadow": false,
+    "size": 56,
+    "text": "{{currency}}",
+    "valign": "middle",
+    "w": 52,
+    "weight": 900,
+    "x": 210,
+    "y": 1120
+   },
+   "style": {
+    "textShadow": "0 0 16px rgba(255,248,225,0.92), 0 0 38px rgba(255,178,102,0.75), 0 4px 16px rgba(125,40,8,0.5)"
+   },
+   "t0": 0.96,
+   "t1": 4.8,
+   "type": "tx"
+  },
+  {
+   "cam": {
+    "at": -0.48,
+    "cx": 540,
+    "cy": 765,
+    "dur": 4.3,
+    "from": {
+     "rx": 6,
+     "ry": -8,
+     "rz": 7.2,
+     "s": 0.94,
+     "x": 0,
+     "y": 34
+    },
+    "p": 1500,
+    "to": {
+     "rx": 1.5,
+     "ry": -2.5,
+     "rz": 5.2,
+     "s": 1.03,
+     "x": 0,
+     "y": -12
+    }
+   },
+   "id": "amount",
+   "props": {
+    "align": "left",
+    "attach": "ticket_body",
+    "color": "{{c.accent}}",
+    "font": "num",
+    "fx": "rise",
+    "fxd": 0.36,
+    "h": 146,
+    "label": "关键数值",
+    "ls": 1.5,
+    "outro": 0.25,
+    "shadow": false,
+    "size": 112,
+    "text": "{{amount}}",
+    "valign": "middle",
+    "w": 516,
+    "weight": 700,
+    "x": 270,
+    "y": 1082
+   },
+   "style": {
+    "textShadow": "0 0 22px rgba(255,250,235,0.96), 0 0 50px rgba(255,174,94,0.85), 0 6px 24px rgba(118,36,6,0.55)"
+   },
+   "t0": 0.98,
+   "t1": 4.8,
+   "type": "tx"
+  }
+ ],
+ "slots": [
+  {
+   "key": "from_zh",
+   "label": "起点中文",
+   "max": 4,
+   "value": "地球"
+  },
+  {
+   "key": "to_zh",
+   "label": "终点中文",
+   "max": 4,
+   "value": "太空"
+  },
+  {
+   "key": "from_en",
+   "label": "起点英文",
+   "max": 12,
+   "value": "EARTH"
+  },
+  {
+   "key": "to_en",
+   "label": "终点英文",
+   "max": 12,
+   "value": "SPACE"
+  },
+  {
+   "key": "meta1_label",
+   "label": "信息1标签",
+   "max": 6,
+   "value": "旅客"
+  },
+  {
+   "key": "meta1_val",
+   "label": "信息1内容",
+   "max": 10,
+   "value": "Tim（潘天鸿）"
+  },
+  {
+   "key": "meta2_label",
+   "label": "信息2标签",
+   "max": 6,
+   "value": "出发日期"
+  },
+  {
+   "key": "meta2_val",
+   "label": "信息2内容",
+   "max": 8,
+   "value": "待定"
+  },
+  {
+   "key": "meta3_label",
+   "label": "信息3标签",
+   "max": 8,
+   "value": "太空体验时长"
+  },
+  {
+   "key": "meta3_val",
+   "label": "信息3内容",
+   "max": 8,
+   "value": "约数分钟"
+  },
+  {
+   "key": "meta4_label",
+   "label": "信息4标签",
+   "max": 6,
+   "value": "人数"
+  },
+  {
+   "key": "meta4_val",
+   "label": "信息4内容",
+   "max": 6,
+   "value": "1人"
+  },
+  {
+   "key": "price_label",
+   "label": "金额标签",
+   "max": 6,
+   "value": "票价："
+  },
+  {
+   "key": "currency",
+   "label": "货币符号",
+   "max": 2,
+   "value": "¥"
+  },
+  {
+   "key": "amount",
+   "label": "关键数值",
+   "max": 12,
+   "value": "5,100,000"
+  }
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 510 万太空旅游（质感升级样板）"
+ },
+ "styled": false,
+ "tags": [
+  "小Lin说",
+  "样板"
+ ],
+ "when": "开场或关键转折点，需要用高质感编辑部票根/账单视觉砸出一个震撼大数字（票价、估值、收购价、成本等）。",
+ "id": "样板-票根大数字揭示",
+ "no": 154
+}

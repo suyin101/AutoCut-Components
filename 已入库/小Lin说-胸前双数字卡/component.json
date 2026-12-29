@@ -1,0 +1,364 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-胸前双数字卡",
+ "name": "胸前双数字卡",
+ "styled": false,
+ "duration": 4.8,
+ "when": "同一件事有两个数要一起记：先付多少、后拿回多少；以前多少、现在多少",
+ "avoid": "两个数单位不同、没有关系的分开讲；数字最多 5 位",
+ "note": "说到哪个数出哪张，两张都在时停住。下面小字写清楚这个数是相对什么算的",
+ "palette": {
+  "main": "#5b3565"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "n1",
+    "at": 0.1,
+    "trigger": "念到第一个数"
+   },
+   {
+    "key": "n2",
+    "at": 1,
+    "trigger": "念到第二个数"
+   }
+  ],
+  "requiredSlots": [
+   "a1",
+   "e1",
+   "n1",
+   "u1",
+   "s1",
+   "a2",
+   "e2",
+   "n2",
+   "u2",
+   "s2"
+  ],
+  "minHold": 1.4,
+  "handoff": "两个数比较完一起淡出"
+ },
+ "slots": [
+  {
+   "key": "a1",
+   "label": "第1个标题",
+   "value": "国外增值税",
+   "max": 6
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Foreign VAT",
+   "max": 22
+  },
+  {
+   "key": "n1",
+   "label": "第1个数字",
+   "value": "20",
+   "max": 5
+  },
+  {
+   "key": "u1",
+   "label": "第1个单位",
+   "value": "%",
+   "max": 2
+  },
+  {
+   "key": "s1",
+   "label": "第1行说明",
+   "value": "相对于未税价格",
+   "max": 10
+  },
+  {
+   "key": "a2",
+   "label": "第2个标题",
+   "value": "退税到手",
+   "max": 6
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Tax Refund Received",
+   "max": 22
+  },
+  {
+   "key": "n2",
+   "label": "第2个数字",
+   "value": "10-12",
+   "max": 5
+  },
+  {
+   "key": "u2",
+   "label": "第2个单位",
+   "value": "%",
+   "max": 2
+  },
+  {
+   "key": "s2",
+   "label": "第2行说明",
+   "value": "相对于含税购买价格",
+   "max": 10
+  }
+ ],
+ "parts": [
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1张黑卡",
+    "x": 132,
+    "y": 962,
+    "w": 398,
+    "h": 436,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:#121413;box-shadow:inset 0 0 0 3px rgba(222,230,196,.6),0 16px 34px rgba(0,0,0,.45)\"></div><div style=\"position:absolute;left:139px;top:14px;width:120px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#b9bda8\" stroke-opacity=\"0.8\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H34.0M86.0 34H120M0.0 34c10 0 10-8 18-8M120.0 34c-10 0-10-8-18-8M60.0 6v28M60.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M51.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:14px;right:14px;top:146px;height:1.5px;background:rgba(222,230,196,.25)\"></div><div style=\"position:absolute;left:36px;right:36px;top:172px;height:182px;border-radius:8px;background:linear-gradient(160deg,#5b3565,#3b2246);box-shadow:inset 0 0 0 1.5px rgba(220,180,235,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1个标题",
+    "x": 132,
+    "y": 1020,
+    "w": 398,
+    "h": 56,
+    "text": "{{a1}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#f3f4ec",
+    "ls": 2,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "第1个英文",
+    "x": 132,
+    "y": 1072,
+    "w": 398,
+    "h": 28,
+    "text": "{{e1}}",
+    "size": 19,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#a9ada2",
+    "ls": 1,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.30000000000000004,
+   "t1": 4.8,
+   "props": {
+    "label": "第1个数字",
+    "x": 162,
+    "y": 1134,
+    "w": 338,
+    "h": 182,
+    "text": "{{n1}}{{{u1}}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "color": "#f8f9da",
+    "smallScale": 0.55,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "s1",
+   "type": "tx",
+   "t0": 0.30000000000000004,
+   "t1": 4.8,
+   "props": {
+    "label": "第1行说明",
+    "x": 132,
+    "y": 1332,
+    "w": 398,
+    "h": 42,
+    "text": "{{s1}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c3c6b8",
+    "ls": 1,
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2张黑卡",
+    "x": 550,
+    "y": 962,
+    "w": 398,
+    "h": 436,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:#121413;box-shadow:inset 0 0 0 3px rgba(222,230,196,.6),0 16px 34px rgba(0,0,0,.45)\"></div><div style=\"position:absolute;left:139px;top:14px;width:120px;height:40px\"><svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#b9bda8\" stroke-opacity=\"0.8\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H34.0M86.0 34H120M0.0 34c10 0 10-8 18-8M120.0 34c-10 0-10-8-18-8M60.0 6v28M60.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M51.0 14l9-10 9 10\"/></svg></div><div style=\"position:absolute;left:14px;right:14px;top:146px;height:1.5px;background:rgba(222,230,196,.25)\"></div><div style=\"position:absolute;left:36px;right:36px;top:172px;height:182px;border-radius:8px;background:linear-gradient(160deg,#5b3565,#3b2246);box-shadow:inset 0 0 0 1.5px rgba(220,180,235,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2个标题",
+    "x": 550,
+    "y": 1020,
+    "w": 398,
+    "h": 56,
+    "text": "{{a2}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#f3f4ec",
+    "ls": 2,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.8,
+   "props": {
+    "label": "第2个英文",
+    "x": 550,
+    "y": 1072,
+    "w": 398,
+    "h": 28,
+    "text": "{{e2}}",
+    "size": 19,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#a9ada2",
+    "ls": 1,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 4.8,
+   "props": {
+    "label": "第2个数字",
+    "x": 580,
+    "y": 1134,
+    "w": 338,
+    "h": 182,
+    "text": "{{n2}}{{{u2}}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.25,
+    "color": "#f8f9da",
+    "smallScale": 0.55,
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "s2",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 4.8,
+   "props": {
+    "label": "第2行说明",
+    "x": 550,
+    "y": 1332,
+    "w": 398,
+    "h": 42,
+    "text": "{{s2}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c3c6b8",
+    "ls": 1,
+    "attach": "c2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.618Z",
+ "no": 225,
+ "updatedAt": "2026-12-29T02:17:24.626Z"
+}

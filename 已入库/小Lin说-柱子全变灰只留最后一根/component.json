@@ -1,0 +1,1081 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-柱子全变灰只留最后一根",
+ "name": "柱子全变灰只留最后一根",
+ "styled": false,
+ "duration": 5.4,
+ "when": "历年数据摆出来，只想让观众看最新这一年",
+ "avoid": "必须有六个真实数字；想比较两家的用双面积增长图",
+ "note": "六根柱子先一起长出来，说到最新数字时前五根变灰，只有最后一根是紫色并弹出数字。改数字，柱子高度自动跟着变，「满格」填比最大数再大一点",
+ "palette": {
+  "main": "#8a22d6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "b1",
+    "at": 0.6,
+    "trigger": "说到历年数据"
+   },
+   {
+    "key": "num",
+    "at": 2,
+    "trigger": "念出最新的数字"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "top",
+   "v1",
+   "g1",
+   "v2",
+   "g2",
+   "v3",
+   "g3",
+   "v4",
+   "g4",
+   "v5",
+   "g5",
+   "v6",
+   "g6",
+   "unit"
+  ],
+  "minHold": 1.8,
+  "handoff": "可以推近最后一根，再切走"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "平均涨薪幅度",
+   "max": 10
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Average Wage Increase",
+   "max": 34
+  },
+  {
+   "key": "top",
+   "label": "满格对应的数",
+   "value": "6",
+   "max": 6
+  },
+  {
+   "key": "v1",
+   "label": "第1根数值",
+   "value": "2.1",
+   "max": 5
+  },
+  {
+   "key": "g1",
+   "label": "第1根时间",
+   "value": "2021",
+   "max": 5
+  },
+  {
+   "key": "v2",
+   "label": "第2根数值",
+   "value": "2.2",
+   "max": 5
+  },
+  {
+   "key": "g2",
+   "label": "第2根时间",
+   "value": "2022",
+   "max": 5
+  },
+  {
+   "key": "v3",
+   "label": "第3根数值",
+   "value": "3.6",
+   "max": 5
+  },
+  {
+   "key": "g3",
+   "label": "第3根时间",
+   "value": "2023",
+   "max": 5
+  },
+  {
+   "key": "v4",
+   "label": "第4根数值",
+   "value": "5.1",
+   "max": 5
+  },
+  {
+   "key": "g4",
+   "label": "第4根时间",
+   "value": "2024",
+   "max": 5
+  },
+  {
+   "key": "v5",
+   "label": "第5根数值",
+   "value": "5.25",
+   "max": 5
+  },
+  {
+   "key": "g5",
+   "label": "第5根时间",
+   "value": "2025",
+   "max": 5
+  },
+  {
+   "key": "v6",
+   "label": "第6根数值",
+   "value": "5.01",
+   "max": 5
+  },
+  {
+   "key": "g6",
+   "label": "第6根时间",
+   "value": "2026",
+   "max": 5
+  },
+  {
+   "key": "unit",
+   "label": "单位",
+   "value": "%",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "dim",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "压暗层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,13,14,.8)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "白色面板",
+    "x": 80,
+    "y": 410,
+    "w": 920,
+    "h": 900,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 3px #f1f3da\"></div><div style=\"position:absolute;left:60px;right:60px;top:230px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:338px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:446px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:554px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:662px;height:2px;background:#f0f1f3\"></div><div style=\"position:absolute;left:60px;right:60px;top:770px;height:3px;background:#c9ccd2\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "标题",
+    "x": 120,
+    "y": 460,
+    "w": 840,
+    "h": 90,
+    "text": "{{title}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#8a3fa0",
+     "#b0285f"
+    ],
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "英文标题",
+    "x": 120,
+    "y": 548,
+    "w": 840,
+    "h": 34,
+    "text": "{{en}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a9a4ae"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 2,
+   "props": {
+    "label": "第1根蓝柱",
+    "x": 152,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v1}}/{{top}});background:linear-gradient(180deg,#2f63e0,#5fb4f4);\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "q1",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.4,
+   "props": {
+    "label": "第1根变灰",
+    "x": 152,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v1}}/{{top}});background:#e3e6e8;box-shadow:inset 0 0 0 2px #c3c8cc\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第1根时间",
+    "x": 130,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g1}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 0.6799999999999999,
+   "t1": 2,
+   "props": {
+    "label": "第2根蓝柱",
+    "x": 286,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v2}}/{{top}});background:linear-gradient(180deg,#2f63e0,#5fb4f4);\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "q2",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.4,
+   "props": {
+    "label": "第2根变灰",
+    "x": 286,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v2}}/{{top}});background:#e3e6e8;box-shadow:inset 0 0 0 2px #c3c8cc\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m2",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第2根时间",
+    "x": 264,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g2}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b3",
+   "type": "el",
+   "t0": 0.76,
+   "t1": 2,
+   "props": {
+    "label": "第3根蓝柱",
+    "x": 420,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v3}}/{{top}});background:linear-gradient(180deg,#2f63e0,#5fb4f4);\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "q3",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.4,
+   "props": {
+    "label": "第3根变灰",
+    "x": 420,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v3}}/{{top}});background:#e3e6e8;box-shadow:inset 0 0 0 2px #c3c8cc\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m3",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第3根时间",
+    "x": 398,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g3}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b4",
+   "type": "el",
+   "t0": 0.84,
+   "t1": 2,
+   "props": {
+    "label": "第4根蓝柱",
+    "x": 554,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v4}}/{{top}});background:linear-gradient(180deg,#2f63e0,#5fb4f4);\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "q4",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.4,
+   "props": {
+    "label": "第4根变灰",
+    "x": 554,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v4}}/{{top}});background:#e3e6e8;box-shadow:inset 0 0 0 2px #c3c8cc\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m4",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第4根时间",
+    "x": 532,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g4}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "type": "el",
+   "t0": 0.9199999999999999,
+   "t1": 2,
+   "props": {
+    "label": "第5根蓝柱",
+    "x": 688,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v5}}/{{top}});background:linear-gradient(180deg,#2f63e0,#5fb4f4);\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "q5",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 5.4,
+   "props": {
+    "label": "第5根变灰",
+    "x": 688,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v5}}/{{top}});background:#e3e6e8;box-shadow:inset 0 0 0 2px #c3c8cc\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m5",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第5根时间",
+    "x": 666,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g5}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b6",
+   "type": "el",
+   "t0": 1,
+   "t1": 5.4,
+   "props": {
+    "label": "最后一根紫柱",
+    "x": 822,
+    "y": 660,
+    "w": 92,
+    "h": 520,
+    "html": "<div data-grow=\"0\" style=\"position:absolute;left:0;right:0;bottom:0;height:calc(520px*{{v6}}/{{top}});background:linear-gradient(180deg,#c42be8,#5a35dd);\"></div><div style=\"position:absolute;left:-80px;right:-80px;bottom:calc(520px*{{v6}}/{{top}} + 12px);text-align:center;font:900 60px 'Noto Sans SC';color:#8a22d6;white-space:nowrap;opacity:0\"></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "m6",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "第6根时间",
+    "x": 800,
+    "y": 1192,
+    "w": 136,
+    "h": 46,
+    "text": "{{g6}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#7a7f86"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.3,
+    "from": {
+     "ry": 24,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.92,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "num",
+   "type": "el",
+   "t0": 2,
+   "t1": 5.4,
+   "props": {
+    "label": "最后一根的数字",
+    "x": 718,
+    "y": 570,
+    "w": 300,
+    "h": 610,
+    "html": "<div style=\"position:absolute;left:0;right:0;bottom:calc(520px*{{v6}}/{{top}} + 10px);text-align:center;font:900 62px 'Noto Sans SC';color:#8a22d6;white-space:nowrap\">{{v6}}{{unit}}</div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 860,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 8,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.128Z",
+ "no": 273,
+ "updatedAt": "2026-12-29T02:40:11.137Z"
+}

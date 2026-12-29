@@ -1,0 +1,419 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-招式牌逐张收顶",
+ "name": "招式牌逐张收顶",
+ "styled": false,
+ "duration": 6.6,
+ "when": "一招不行再换一招：几个办法一个一个讲，前面讲过的要留着",
+ "avoid": "办法要逐条并排比较的用步骤清单；每招的名字 2 到 4 个字",
+ "note": "先亮「第一招」，说到具体办法时翻成办法的名字；讲下一招时它缩到左上角，新牌从右边进来。要第三招就再放一次",
+ "palette": {
+  "main": "#37a451"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "n1",
+    "at": 0.1,
+    "trigger": "说「第一招」"
+   },
+   {
+    "key": "c1",
+    "at": 1.2,
+    "trigger": "念到第一招是什么"
+   },
+   {
+    "key": "n2",
+    "at": 2.7,
+    "trigger": "说「第二招」"
+   },
+   {
+    "key": "c2",
+    "at": 3.9,
+    "trigger": "念到第二招是什么"
+   }
+  ],
+  "requiredSlots": [
+   "n1",
+   "c1",
+   "n2",
+   "c2"
+  ],
+  "minHold": 1.2,
+  "handoff": "切到讲这一招的画面，下次回来继续加牌"
+ },
+ "slots": [
+  {
+   "key": "n1",
+   "label": "第一张牌面",
+   "value": "第一招",
+   "max": 3
+  },
+  {
+   "key": "c1",
+   "label": "第一招内容",
+   "value": "多试几款",
+   "max": 4
+  },
+  {
+   "key": "n2",
+   "label": "第二张牌面",
+   "value": "第二招",
+   "max": 3
+  },
+  {
+   "key": "c2",
+   "label": "第二招内容",
+   "value": "出海",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "纸板底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#5d6592\"></div><div style=\"position:absolute;inset:0;opacity:.35;background:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 2px,transparent 2px 6px),repeating-linear-gradient(90deg,rgba(20,24,60,.2) 0 2px,transparent 2px 6px)\"></div><div style=\"position:absolute;left:42px;top:56px;right:42px;bottom:56px;border-radius:66px;background:#7f8fb8;box-shadow:0 14px 34px rgba(20,24,60,.5)\"></div><div style=\"position:absolute;left:60px;top:74px;right:60px;bottom:74px;border-radius:52px;background:radial-gradient(circle at 30% 20%,#e4e7e8,#d3d7d9 70%);box-shadow:inset 0 0 40px rgba(90,100,130,.22)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 2.6,
+   "props": {
+    "label": "蓝色大牌",
+    "x": 262,
+    "y": 300,
+    "w": 650,
+    "h": 1085,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:44px;background:linear-gradient(160deg,#7fb6da,#3f7fb4);box-shadow:0 20px 40px rgba(20,24,50,.45)\"></div><div style=\"position:absolute;inset:22px;border-radius:28px;background:linear-gradient(170deg,#eaf7fd,#c6e6f5)\"></div><svg width=\"650\" height=\"620\" style=\"position:absolute;left:0;top:250px\"><defs><pattern id=\"ds21\" width=\"13\" height=\"13\" patternUnits=\"userSpaceOnUse\"><circle cx=\"6\" cy=\"6\" r=\"3\" fill=\"#2f80bd\"/></pattern></defs><polygon points=\"325,15 369,128 480,11 438,183 558,160 492,260 650,310 481,357 581,476 431,429 449,551 365,478 325,650 288,465 163,624 219,429 91,461 188,351 -18,310 160,260 38,124 208,179 200,66 285,144\" fill=\"#58aee0\"/><circle cx=\"325\" cy=\"310\" r=\"190\" fill=\"url(#ds21)\" opacity=\".6\"/></svg><svg style=\"position:absolute;left:70px;top:300px;transform:rotate(-28deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:300px;transform:rotate(24deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:70px;top:740px;transform:rotate(20deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:740px;transform:rotate(-22deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><div style=\"position:absolute;left:290px;top:44px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #3f7fb4;opacity:.4\"></div><div style=\"position:absolute;left:290px;top:970px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #3f7fb4;opacity:.4\"></div>",
+    "outro": 0,
+    "fx": "right",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "n1s",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.2,
+   "props": {
+    "label": "第一招牌面黄边",
+    "x": 270,
+    "y": 334,
+    "w": 650,
+    "h": 1033,
+    "text": "{{n1}}",
+    "size": 300,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "right",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#f6e75a",
+    "stroke": {
+     "color": "#f6e75a",
+     "width": 20
+    }
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.2,
+   "props": {
+    "label": "第一招牌面",
+    "x": 262,
+    "y": 326,
+    "w": 650,
+    "h": 1033,
+    "text": "{{n1}}",
+    "size": 300,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "right",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#1c4f86",
+    "stroke": {
+     "color": "#1c4f86",
+     "width": 5
+    }
+   }
+  },
+  {
+   "id": "c1s",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 2.6,
+   "props": {
+    "label": "第一招内容黄边",
+    "x": 270,
+    "y": 334,
+    "w": 650,
+    "h": 1033,
+    "text": "{{c1}}",
+    "size": 250,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "pop",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#f6e75a",
+    "stroke": {
+     "color": "#f6e75a",
+     "width": 20
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "type": "tx",
+   "t0": 1.2,
+   "t1": 2.6,
+   "props": {
+    "label": "第一招内容",
+    "x": 262,
+    "y": 326,
+    "w": 650,
+    "h": 1033,
+    "text": "{{c1}}",
+    "size": 250,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "pop",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#1c4f86",
+    "stroke": {
+     "color": "#1c4f86",
+     "width": 5
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 6.6,
+   "props": {
+    "label": "收到顶上的小牌",
+    "x": 68,
+    "y": 190,
+    "w": 182,
+    "h": 304,
+    "html": "<div style=\"position:absolute;left:0;top:0;width:650px;height:1085px;transform:scale(.28);transform-origin:0 0\"><div style=\"position:absolute;inset:0;border-radius:44px;background:linear-gradient(160deg,#7fb6da,#3f7fb4);box-shadow:0 20px 40px rgba(20,24,50,.45)\"></div><div style=\"position:absolute;inset:22px;border-radius:28px;background:linear-gradient(170deg,#eaf7fd,#c6e6f5)\"></div><svg width=\"650\" height=\"620\" style=\"position:absolute;left:0;top:250px\"><defs><pattern id=\"ds21\" width=\"13\" height=\"13\" patternUnits=\"userSpaceOnUse\"><circle cx=\"6\" cy=\"6\" r=\"3\" fill=\"#2f80bd\"/></pattern></defs><polygon points=\"325,15 369,128 480,11 438,183 558,160 492,260 650,310 481,357 581,476 431,429 449,551 365,478 325,650 288,465 163,624 219,429 91,461 188,351 -18,310 160,260 38,124 208,179 200,66 285,144\" fill=\"#58aee0\"/><circle cx=\"325\" cy=\"310\" r=\"190\" fill=\"url(#ds21)\" opacity=\".6\"/></svg><svg style=\"position:absolute;left:70px;top:300px;transform:rotate(-28deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:300px;transform:rotate(24deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:70px;top:740px;transform:rotate(20deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:740px;transform:rotate(-22deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><div style=\"position:absolute;left:290px;top:44px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #3f7fb4;opacity:.4\"></div><div style=\"position:absolute;left:290px;top:970px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #3f7fb4;opacity:.4\"></div></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "s1t",
+   "type": "tx",
+   "t0": 2.6,
+   "t1": 6.6,
+   "props": {
+    "label": "小牌上的字",
+    "x": 68,
+    "y": 204,
+    "w": 182,
+    "h": 276,
+    "text": "{{c1}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "vertical": true,
+    "color": "#1c4f86",
+    "stroke": {
+     "color": "#1c4f86",
+     "width": 2
+    }
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 2.7,
+   "t1": 6.6,
+   "props": {
+    "label": "绿色大牌",
+    "x": 262,
+    "y": 300,
+    "w": 650,
+    "h": 1085,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:44px;background:linear-gradient(160deg,#8cc97a,#37a451);box-shadow:0 20px 40px rgba(20,24,50,.45)\"></div><div style=\"position:absolute;inset:22px;border-radius:28px;background:linear-gradient(170deg,#fbffd8,#dff3b0)\"></div><svg width=\"650\" height=\"620\" style=\"position:absolute;left:0;top:250px\"><defs><pattern id=\"ds22\" width=\"13\" height=\"13\" patternUnits=\"userSpaceOnUse\"><circle cx=\"6\" cy=\"6\" r=\"3\" fill=\"#1f8c45\"/></pattern></defs><polygon points=\"325,-70 363,152 450,67 453,166 555,161 465,268 635,310 474,355 613,497 431,429 495,640 365,476 325,652 279,503 168,614 199,451 52,486 188,351 -7,310 166,262 85,154 220,193 161,-9 283,132\" fill=\"#45bd62\"/><circle cx=\"325\" cy=\"310\" r=\"190\" fill=\"url(#ds22)\" opacity=\".6\"/></svg><svg style=\"position:absolute;left:70px;top:300px;transform:rotate(-28deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:300px;transform:rotate(24deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:70px;top:740px;transform:rotate(20deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><svg style=\"position:absolute;left:520px;top:740px;transform:rotate(-22deg) scale(1)\" width=\"60\" height=\"110\"><path d=\"M38 0L6 62h20L16 110 56 42H34z\" fill=\"#f7e04a\" stroke=\"#d9b91f\" stroke-width=\"3\"/></svg><div style=\"position:absolute;left:290px;top:44px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #37a451;opacity:.4\"></div><div style=\"position:absolute;left:290px;top:970px;width:70px;height:70px;border-radius:50%;box-sizing:border-box;border:14px solid #37a451;opacity:.4\"></div>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "n2s",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 3.9,
+   "props": {
+    "label": "第二招牌面黄边",
+    "x": 270,
+    "y": 334,
+    "w": 650,
+    "h": 1033,
+    "text": "{{n2}}",
+    "size": 300,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "right",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#f6e75a",
+    "stroke": {
+     "color": "#f6e75a",
+     "width": 20
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 3.9,
+   "props": {
+    "label": "第二招牌面",
+    "x": 262,
+    "y": 326,
+    "w": 650,
+    "h": 1033,
+    "text": "{{n2}}",
+    "size": 300,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "right",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#0f5a37",
+    "stroke": {
+     "color": "#0f5a37",
+     "width": 5
+    }
+   }
+  },
+  {
+   "id": "c2s",
+   "type": "tx",
+   "t0": 3.9,
+   "t1": 6.6,
+   "props": {
+    "label": "第二招内容黄边",
+    "x": 270,
+    "y": 334,
+    "w": 650,
+    "h": 1033,
+    "text": "{{c2}}",
+    "size": 250,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "pop",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#f6e75a",
+    "stroke": {
+     "color": "#f6e75a",
+     "width": 20
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "type": "tx",
+   "t0": 3.9,
+   "t1": 6.6,
+   "props": {
+    "label": "第二招内容",
+    "x": 262,
+    "y": 326,
+    "w": 650,
+    "h": 1033,
+    "text": "{{c2}}",
+    "size": 250,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0,
+    "fx": "pop",
+    "fxd": 0.35,
+    "vertical": true,
+    "color": "#0f5a37",
+    "stroke": {
+     "color": "#0f5a37",
+     "width": 5
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.953Z",
+ "no": 229,
+ "updatedAt": "2026-12-29T02:17:24.960Z"
+}

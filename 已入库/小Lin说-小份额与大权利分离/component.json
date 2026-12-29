@@ -1,0 +1,334 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-小份额与大权利分离",
+ "name": "小份额与大权利分离",
+ "duration": 7.6,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "讲持股比例与表决权、参与比例与授权等不同口径。",
+ "avoid": "两个份额须合计 100%；按真实份额换扇区角度，百分比文字与角度一起核对。",
+ "note": "素材：A/B 份额、两组对应的权利与披露出处；扇区角度用分布图层调整。动作：share（报份额比例，先给两组完整分布）；rightA（说少量那组实际拥有什么权利）；rightB（说另一组有没有同一种权利）。交接：双标牌可同读后接后果或控制关系。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "A/B 份额、两组对应的权利与披露出处；扇区角度用分布图层调整"
+  ],
+  "cues": [
+   {
+    "key": "share",
+    "at": 1,
+    "trigger": "报份额比例，先给两组完整分布"
+   },
+   {
+    "key": "rightA",
+    "at": 3,
+    "trigger": "说少量那组实际拥有什么权利"
+   },
+   {
+    "key": "rightB",
+    "at": 5,
+    "trigger": "说另一组有没有同一种权利"
+   }
+  ],
+  "handoff": "双标牌可同读后接后果或控制关系。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "title",
+   "shareA",
+   "shareB",
+   "labelA",
+   "labelB"
+  ]
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "份额与表决权",
+   "value": "份额与表决权",
+   "max": 6
+  },
+  {
+   "key": "shareA",
+   "label": "A 类 6%",
+   "value": "A 类 6%",
+   "max": 6
+  },
+  {
+   "key": "shareB",
+   "label": "B 类 94%",
+   "value": "B 类 94%",
+   "max": 7
+  },
+  {
+   "key": "labelA",
+   "label": "有表决权",
+   "value": "有表决权",
+   "max": 6
+  },
+  {
+   "key": "labelB",
+   "label": "无表决权",
+   "value": "无表决权",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.6,
+   "props": {
+    "label": "bg",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 50% 48%,#29384c,#0a111a 76%);\"></div>"
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 7.6,
+   "props": {
+    "label": "title",
+    "x": 92,
+    "y": 470,
+    "w": 896,
+    "h": 95,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{title}}",
+    "size": 59,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "distribution",
+   "type": "el",
+   "t0": 1,
+   "t1": 3,
+   "props": {
+    "label": "distribution",
+    "x": 326,
+    "y": 660,
+    "w": 428,
+    "h": 428,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;background:conic-gradient(#82c2e7 0deg 21.6deg,#41678d 21.6deg);border:2px solid #ffffff31;box-shadow:0 20px 44px #070c15;\"></div>"
+   }
+  },
+  {
+   "id": "favored",
+   "type": "el",
+   "t0": 3,
+   "t1": 5,
+   "props": {
+    "label": "favored",
+    "x": 326,
+    "y": 660,
+    "w": 428,
+    "h": 428,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;background:conic-gradient(#b6dd78 0deg 21.6deg,#374451 21.6deg);border:2px solid #ffffff31;box-shadow:0 20px 44px #070c15;\"></div>"
+   }
+  },
+  {
+   "id": "without",
+   "type": "el",
+   "t0": 5,
+   "t1": 5.62,
+   "props": {
+    "label": "without",
+    "x": 326,
+    "y": 660,
+    "w": 428,
+    "h": 428,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;background:conic-gradient(#b6dd78 0deg 21.6deg,#9b3a44 21.6deg);border:2px solid #ffffff31;box-shadow:0 20px 44px #070c15;\"></div>"
+   }
+  },
+  {
+   "id": "resolved",
+   "type": "el",
+   "t0": 5.62,
+   "t1": 7.6,
+   "props": {
+    "label": "resolved",
+    "x": 326,
+    "y": 660,
+    "w": 428,
+    "h": 428,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border-radius:50%;background:conic-gradient(#b6dd78 0deg 21.6deg,#353840 21.6deg);border:2px solid #ffffff31;box-shadow:0 20px 44px #070c15;\"></div>"
+   }
+  },
+  {
+   "id": "shareA",
+   "type": "tx",
+   "t0": 1,
+   "t1": 7.6,
+   "props": {
+    "label": "shareA",
+    "x": 754,
+    "y": 616,
+    "w": 244,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{shareA}}",
+    "size": 42,
+    "color": "#bce39a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "shareB",
+   "type": "tx",
+   "t0": 1,
+   "t1": 7.6,
+   "props": {
+    "label": "shareB",
+    "x": 62,
+    "y": 1048,
+    "w": 254,
+    "h": 74,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{shareB}}",
+    "size": 45,
+    "color": "#ccd9ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rightABase",
+   "type": "el",
+   "t0": 3,
+   "t1": 7.6,
+   "props": {
+    "label": "rightABase",
+    "x": 758,
+    "y": 703,
+    "w": 243,
+    "h": 82,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#1d4229;border:2px solid #699376;border-radius:10px;\"></div>"
+   }
+  },
+  {
+   "id": "labelA",
+   "type": "tx",
+   "t0": 3,
+   "t1": 7.6,
+   "props": {
+    "label": "labelA",
+    "x": 758,
+    "y": 703,
+    "w": 243,
+    "h": 82,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{labelA}}",
+    "size": 38,
+    "color": "#bce39a",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "rightBBase",
+   "type": "el",
+   "t0": 5,
+   "t1": 7.6,
+   "props": {
+    "label": "rightBBase",
+    "x": 70,
+    "y": 947,
+    "w": 243,
+    "h": 82,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#4d2831;border:2px solid #a96967;border-radius:10px;\"></div>"
+   }
+  },
+  {
+   "id": "labelB",
+   "type": "tx",
+   "t0": 5,
+   "t1": 7.6,
+   "props": {
+    "label": "labelB",
+    "x": 70,
+    "y": 947,
+    "w": 243,
+    "h": 82,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{labelB}}",
+    "size": 38,
+    "color": "#f4aaaa",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.395Z",
+ "no": 170,
+ "updatedAt": "2026-12-28T07:21:06.406Z"
+}

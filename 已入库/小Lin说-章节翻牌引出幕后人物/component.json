@@ -1,0 +1,486 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-章节翻牌引出幕后人物",
+ "name": "章节翻牌引出幕后人物",
+ "duration": 8.6,
+ "styled": false,
+ "palette": {
+  "main": "#f7f5ec",
+  "ink": "#182131",
+  "accent": "#f4df80",
+  "red": "#ff7565"
+ },
+ "when": "讲一个新手段或决策，先铺前情，再翻牌揭晓动作，最后才交代主导者。",
+ "avoid": "只在确有揭晓结构时用；人物素材需有合适授权及身份出处。",
+ "note": "素材：前面三段短称、新招序号和答案、人物姓名与身份、对应人物剪影/抠图；人物素材 pip 放右下(638,951,389,500)，在 person 锚点开始。动作：silhouette（口播预告关键人物但未说身份）；card（报新招或提问时让红边牌入场）；flip（念出具体手段时牌面翻转）；person（说出姓名时揭示人像和身份）。交接：停留给观众看清人物身份，接相关实拍或解释。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "前面三段短称、新招序号和答案、人物姓名与身份、对应人物剪影/抠图；人物素材 pip 放右下(638,951,389,500)，在 person 锚点开始"
+  ],
+  "cues": [
+   {
+    "key": "silhouette",
+    "at": 0.7,
+    "trigger": "口播预告关键人物但未说身份"
+   },
+   {
+    "key": "card",
+    "at": 2.15,
+    "trigger": "报新招或提问时让红边牌入场"
+   },
+   {
+    "key": "flip",
+    "at": 4.55,
+    "trigger": "念出具体手段时牌面翻转"
+   },
+   {
+    "key": "person",
+    "at": 6.3,
+    "trigger": "说出姓名时揭示人像和身份"
+   }
+  ],
+  "handoff": "停留给观众看清人物身份，接相关实拍或解释。",
+  "minHold": 0.8,
+  "requiredSlots": [
+   "old0",
+   "old1",
+   "old2",
+   "question",
+   "answer",
+   "person",
+   "role"
+  ]
+ },
+ "slots": [
+  {
+   "key": "old0",
+   "label": "第一招",
+   "value": "第一招",
+   "max": 6
+  },
+  {
+   "key": "old1",
+   "label": "第二招",
+   "value": "第二招",
+   "max": 6
+  },
+  {
+   "key": "old2",
+   "label": "第三招",
+   "value": "第三招",
+   "max": 6
+  },
+  {
+   "key": "question",
+   "label": "第四招",
+   "value": "第四招",
+   "max": 6
+  },
+  {
+   "key": "answer",
+   "label": "关键手段",
+   "value": "关键手段",
+   "max": 6
+  },
+  {
+   "key": "person",
+   "label": "决策者姓名",
+   "value": "决策者姓名",
+   "max": 6
+  },
+  {
+   "key": "role",
+   "label": "身份或职责",
+   "value": "身份或职责",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.3,
+   "props": {
+    "label": "bg",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 54% 49%,#dccfd8,#5d6683);\"></div>"
+   }
+  },
+  {
+   "id": "revealBackground",
+   "type": "el",
+   "t0": 6.3,
+   "t1": 8.6,
+   "props": {
+    "label": "revealBackground",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#51495e\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M638 951H1027V1451H638Z\"/></svg>"
+   }
+  },
+  {
+   "id": "board",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "board",
+    "x": 83,
+    "y": 281,
+    "w": 914,
+    "h": 1305,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:7px solid #9da7c4;border-radius:31px;box-shadow:inset 0 0 110px #f6d8c255;\"></div>"
+   }
+  },
+  {
+   "id": "prevCard0",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "prevCard0",
+    "x": 153,
+    "y": 360,
+    "w": 235,
+    "h": 243,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#c8dfef;border:5px double #58617b;border-radius:16px;\"></div>"
+   }
+  },
+  {
+   "id": "old0",
+   "type": "tx",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "old0",
+    "x": 159,
+    "y": 409,
+    "w": 223,
+    "h": 119,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{old0}}",
+    "size": 53,
+    "color": "#3b4567",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "prevCard1",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "prevCard1",
+    "x": 409,
+    "y": 360,
+    "w": 235,
+    "h": 243,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#deedb9;border:5px double #58617b;border-radius:16px;\"></div>"
+   }
+  },
+  {
+   "id": "old1",
+   "type": "tx",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "old1",
+    "x": 415,
+    "y": 409,
+    "w": 223,
+    "h": 119,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{old1}}",
+    "size": 53,
+    "color": "#3b4567",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "prevCard2",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "prevCard2",
+    "x": 665,
+    "y": 360,
+    "w": 235,
+    "h": 243,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#d7bfed;border:5px double #58617b;border-radius:16px;\"></div>"
+   }
+  },
+  {
+   "id": "old2",
+   "type": "tx",
+   "t0": 0,
+   "t1": 8.6,
+   "props": {
+    "label": "old2",
+    "x": 671,
+    "y": 409,
+    "w": 223,
+    "h": 119,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{old2}}",
+    "size": 53,
+    "color": "#3b4567",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "outline",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 6.3,
+   "props": {
+    "label": "outline",
+    "x": 625,
+    "y": 891,
+    "w": 397,
+    "h": 641,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 397 641\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M55 639V288q18-49 66-66l37-13v-37c-49-29-51-133-21-155 23-20 82-22 108-1 35 29 32 121-23 154l3 39 37 11q53 21 74 71l59 348Z\" fill=\"#1c1824\"/></svg>"
+   }
+  },
+  {
+   "id": "faceCard",
+   "type": "el",
+   "t0": 2.15,
+   "t1": 4.55,
+   "props": {
+    "label": "faceCard",
+    "x": 263,
+    "y": 643,
+    "w": 550,
+    "h": 562,
+    "fx": "right",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#fff1d7;border:9px solid #ab523e;border-radius:19px;box-shadow:0 21px 54px #4123209b;\"></div>"
+   }
+  },
+  {
+   "id": "question",
+   "type": "tx",
+   "t0": 2.15,
+   "t1": 4.55,
+   "props": {
+    "label": "question",
+    "x": 286,
+    "y": 816,
+    "w": 506,
+    "h": 184,
+    "fx": "right",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{question}}",
+    "size": 119,
+    "color": "#792a1f",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "edge",
+   "type": "el",
+   "t0": 4.55,
+   "t1": 4.7,
+   "props": {
+    "label": "edge",
+    "x": 523,
+    "y": 643,
+    "w": 35,
+    "h": 562,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#a45335;border:3px solid #ffe1a3;\"></div>"
+   }
+  },
+  {
+   "id": "burst",
+   "type": "el",
+   "t0": 4.7,
+   "t1": 8.6,
+   "props": {
+    "label": "burst",
+    "x": 263,
+    "y": 643,
+    "w": 550,
+    "h": 562,
+    "fx": "pop",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 550 562\" xmlns=\"http://www.w3.org/2000/svg\"><g data-grow=\"0\" data-from=\"center\" data-dur=\".33\"><rect x=\"5\" y=\"5\" width=\"540\" height=\"552\" rx=\"18\" fill=\"#f3c47f\" stroke=\"#ad4832\" stroke-width=\"9\"/><path d=\"M17 21L284 232 133 26 319 220 528 20 354 248 536 159 340 294 527 486 319 340 429 524 282 363 88 540 236 340 26 445 207 300 33 217 226 246Z\" fill=\"#e36b40\" opacity=\".76\"/></g></svg>"
+   }
+  },
+  {
+   "id": "answer",
+   "type": "tx",
+   "t0": 4.7,
+   "t1": 8.6,
+   "props": {
+    "label": "answer",
+    "x": 275,
+    "y": 821,
+    "w": 525,
+    "h": 172,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{answer}}",
+    "size": 105,
+    "color": "#761c13",
+    "font": "serif",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "personImage",
+   "type": "el",
+   "t0": 6.3,
+   "t1": 8.6,
+   "props": {
+    "label": "素材位置 · 人物抠图",
+    "x": 638,
+    "y": 951,
+    "w": 389,
+    "h": 500,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #e5eaf18e;border-radius:18px;background:linear-gradient(135deg,#c5d4e61a,#6f889817);\"></div>"
+   }
+  },
+  {
+   "id": "byline",
+   "type": "el",
+   "t0": 6.3,
+   "t1": 8.6,
+   "props": {
+    "label": "byline",
+    "x": 269,
+    "y": 1190,
+    "w": 362,
+    "h": 170,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#171421e8;border:3px solid #bd9d61;border-radius:10px;\"></div>"
+   }
+  },
+  {
+   "id": "person",
+   "type": "tx",
+   "t0": 6.3,
+   "t1": 8.6,
+   "props": {
+    "label": "person",
+    "x": 281,
+    "y": 1204,
+    "w": 338,
+    "h": 73,
+    "fx": "fade",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{person}}",
+    "size": 48,
+    "color": "#f7f5ec",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  },
+  {
+   "id": "role",
+   "type": "tx",
+   "t0": 6.45,
+   "t1": 8.6,
+   "props": {
+    "label": "role",
+    "x": 281,
+    "y": 1285,
+    "w": 338,
+    "h": 55,
+    "fx": "none",
+    "fxd": 0.26,
+    "outro": 0.06,
+    "text": "{{role}}",
+    "size": 34,
+    "color": "#e0bc79",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 700,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:06.832Z",
+ "no": 175,
+ "updatedAt": "2026-12-28T07:21:06.843Z"
+}

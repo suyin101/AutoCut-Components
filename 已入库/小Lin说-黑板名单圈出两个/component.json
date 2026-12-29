@@ -1,0 +1,596 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-黑板名单圈出两个",
+ "name": "黑板名单圈出两个",
+ "styled": false,
+ "duration": 5.6,
+ "when": "亮出一整份名单，再点名其中最意外的两个（你看，连保险、酒店都来了）",
+ "avoid": "名单没有出处的不用；每个名字最多 4 个字",
+ "note": "名单整块出来，念到哪个就给哪个画框。被圈的固定是第 8、第 9 个，把要点名的填在这两格",
+ "palette": {
+  "main": "#e3e4e4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "panel",
+    "at": 0.1,
+    "trigger": "说到这份名单"
+   },
+   {
+    "key": "f1",
+    "at": 2.2,
+    "trigger": "念到第一个意外的名字"
+   },
+   {
+    "key": "f2",
+    "at": 3,
+    "trigger": "念到第二个"
+   }
+  ],
+  "requiredSlots": [
+   "k",
+   "ke",
+   "top",
+   "g",
+   "ge",
+   "n1",
+   "n2",
+   "n3",
+   "n4",
+   "n5",
+   "n6",
+   "n7",
+   "n8",
+   "n9"
+  ],
+  "minHold": 1.4,
+  "handoff": "点名完切回真人吐槽"
+ },
+ "slots": [
+  {
+   "key": "k",
+   "label": "上面小标题",
+   "value": "头号赞助商",
+   "max": 10
+  },
+  {
+   "key": "ke",
+   "label": "小标题英文",
+   "value": "TITLE PARTNER",
+   "max": 22
+  },
+  {
+   "key": "top",
+   "label": "最大的名字",
+   "value": "脱毛仪",
+   "max": 5
+  },
+  {
+   "key": "g",
+   "label": "下面小标题",
+   "value": "其他赞助商",
+   "max": 10
+  },
+  {
+   "key": "ge",
+   "label": "下面英文",
+   "value": "OTHER PARTNERS",
+   "max": 22
+  },
+  {
+   "key": "n1",
+   "label": "第1个名字",
+   "value": "运动器材",
+   "max": 4
+  },
+  {
+   "key": "n2",
+   "label": "第2个名字",
+   "value": "护肤品",
+   "max": 4
+  },
+  {
+   "key": "n3",
+   "label": "第3个名字",
+   "value": "打车",
+   "max": 4
+  },
+  {
+   "key": "n4",
+   "label": "第4个名字",
+   "value": "越野车",
+   "max": 4
+  },
+  {
+   "key": "n5",
+   "label": "第5个名字",
+   "value": "健身馆",
+   "max": 4
+  },
+  {
+   "key": "n6",
+   "label": "第6个名字",
+   "value": "蛋白粉",
+   "max": 4
+  },
+  {
+   "key": "n7",
+   "label": "第7个名字",
+   "value": "牙膏",
+   "max": 4
+  },
+  {
+   "key": "n8",
+   "label": "第8个名字",
+   "value": "保险",
+   "max": 4
+  },
+  {
+   "key": "n9",
+   "label": "第9个名字",
+   "value": "酒店",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.6,
+   "props": {
+    "label": "压暗照片墙",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#121314\"></div><div style=\"position:absolute;inset:0;opacity:.6;background:radial-gradient(circle,rgba(255,255,255,.14) 1.4px,transparent 2px) 0 0/12px 12px\"></div><div style=\"position:absolute;left:-60px;top:180px;width:300px;height:460px;background:#6a6c6e;opacity:.42;transform:rotate(-6deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(116deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div><div style=\"position:absolute;left:860px;top:340px;width:320px;height:440px;background:#6a6c6e;opacity:.42;transform:rotate(7deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(189deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div><div style=\"position:absolute;left:-90px;top:820px;width:320px;height:470px;background:#6a6c6e;opacity:.42;transform:rotate(5deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(192deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div><div style=\"position:absolute;left:870px;top:980px;width:330px;height:420px;background:#6a6c6e;opacity:.42;transform:rotate(-8deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(64deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div><div style=\"position:absolute;left:30px;top:1440px;width:390px;height:300px;background:#6a6c6e;opacity:.42;transform:rotate(3deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(98deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div><div style=\"position:absolute;left:520px;top:1400px;width:560px;height:330px;background:#6a6c6e;opacity:.42;transform:rotate(-7deg)\"><div style=\"position:absolute;inset:16px;background:linear-gradient(360deg,#3a3c3e,#1c1d1f 60%,#2d2f31)\"></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "panel",
+   "type": "el",
+   "t0": 0.05,
+   "t1": 5.6,
+   "props": {
+    "label": "白框黑板",
+    "x": 84,
+    "y": 112,
+    "w": 912,
+    "h": 1260,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 85% 8%,#2b2c2e,#070708 38%);box-shadow:inset 0 0 0 22px #e3e4e4,0 24px 60px rgba(0,0,0,.7)\"></div><div style=\"position:absolute;left:64px;right:64px;top:392px;height:2px;background:rgba(255,255,255,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "k",
+   "type": "tx",
+   "t0": 0.05,
+   "t1": 5.6,
+   "props": {
+    "label": "上面小标题",
+    "x": 144,
+    "y": 164,
+    "w": 792,
+    "h": 62,
+    "text": "{{k}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#f1f1f1",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "kl",
+   "type": "el",
+   "t0": 0.05,
+   "t1": 5.6,
+   "props": {
+    "label": "小标题下划线",
+    "x": 380,
+    "y": 234,
+    "w": 320,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;background:#cfd0d0\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "ke",
+   "type": "tx",
+   "t0": 0.05,
+   "t1": 5.6,
+   "props": {
+    "label": "小标题英文",
+    "x": 144,
+    "y": 244,
+    "w": 792,
+    "h": 36,
+    "text": "{{ke}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#b9babb",
+    "ls": 6,
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "top",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 5.6,
+   "props": {
+    "label": "最大的名字",
+    "x": 144,
+    "y": 308,
+    "w": 792,
+    "h": 160,
+    "text": "{{top}}",
+    "size": 118,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "ls": 4,
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "g",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 5.6,
+   "props": {
+    "label": "下面小标题",
+    "x": 144,
+    "y": 542,
+    "w": 792,
+    "h": 60,
+    "text": "{{g}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#f1f1f1",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "ge",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 5.6,
+   "props": {
+    "label": "下面英文",
+    "x": 144,
+    "y": 604,
+    "w": 792,
+    "h": 34,
+    "text": "{{ge}}",
+    "size": 22,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#b9babb",
+    "ls": 5,
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 5.6,
+   "props": {
+    "label": "第1个名字",
+    "x": 136,
+    "y": 682,
+    "w": 264,
+    "h": 150,
+    "text": "{{n1}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 5.6,
+   "props": {
+    "label": "第2个名字",
+    "x": 408,
+    "y": 682,
+    "w": 264,
+    "h": 150,
+    "text": "{{n2}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n3",
+   "type": "tx",
+   "t0": 0.5,
+   "t1": 5.6,
+   "props": {
+    "label": "第3个名字",
+    "x": 680,
+    "y": 682,
+    "w": 264,
+    "h": 150,
+    "text": "{{n3}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n4",
+   "type": "tx",
+   "t0": 0.55,
+   "t1": 5.6,
+   "props": {
+    "label": "第4个名字",
+    "x": 136,
+    "y": 894,
+    "w": 264,
+    "h": 150,
+    "text": "{{n4}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n5",
+   "type": "tx",
+   "t0": 0.6000000000000001,
+   "t1": 5.6,
+   "props": {
+    "label": "第5个名字",
+    "x": 408,
+    "y": 894,
+    "w": 264,
+    "h": 150,
+    "text": "{{n5}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n6",
+   "type": "tx",
+   "t0": 0.65,
+   "t1": 5.6,
+   "props": {
+    "label": "第6个名字",
+    "x": 680,
+    "y": 894,
+    "w": 264,
+    "h": 150,
+    "text": "{{n6}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n7",
+   "type": "tx",
+   "t0": 0.7000000000000001,
+   "t1": 5.6,
+   "props": {
+    "label": "第7个名字",
+    "x": 136,
+    "y": 1106,
+    "w": 264,
+    "h": 150,
+    "text": "{{n7}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n8",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 5.6,
+   "props": {
+    "label": "第8个名字",
+    "x": 408,
+    "y": 1106,
+    "w": 264,
+    "h": 150,
+    "text": "{{n8}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "n9",
+   "type": "tx",
+   "t0": 0.8,
+   "t1": 5.6,
+   "props": {
+    "label": "第9个名字",
+    "x": 680,
+    "y": 1106,
+    "w": 264,
+    "h": 150,
+    "text": "{{n9}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 800,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffffff",
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "f1",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 5.6,
+   "props": {
+    "label": "圈住第8个",
+    "x": 414,
+    "y": 1112,
+    "w": 252,
+    "h": 138,
+    "html": "<svg width=\"252\" height=\"138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"><path data-draw=\"0\" data-dur=\"0.35\" d=\"M4 4H248V134H4Z\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1,
+    "attach": "panel"
+   }
+  },
+  {
+   "id": "f2",
+   "type": "el",
+   "t0": 3,
+   "t1": 5.6,
+   "props": {
+    "label": "圈住第9个",
+    "x": 686,
+    "y": 1112,
+    "w": 252,
+    "h": 138,
+    "html": "<svg width=\"252\" height=\"138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"><path data-draw=\"0\" data-dur=\"0.35\" d=\"M4 4H248V134H4Z\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1,
+    "attach": "panel"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.265Z",
+ "no": 234,
+ "updatedAt": "2026-12-29T02:17:25.272Z"
+}

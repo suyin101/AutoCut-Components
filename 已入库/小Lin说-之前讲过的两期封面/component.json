@@ -1,0 +1,247 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-之前讲过的两期封面",
+ "name": "之前讲过的两期封面",
+ "styled": false,
+ "duration": 4.8,
+ "when": "「这个我之前专门讲过两期」：带出往期内容",
+ "avoid": "正好两期；写真实发过的标题",
+ "note": "真人在中间小窗，两张往期封面从左右滑到头顶。封面是用字排的，想用真封面，把图片素材盖在上面就行；底版中间留了窗口露出真人",
+ "palette": {
+  "main": "#ffe85a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "可选素材：两张往期封面"
+  ],
+  "cues": [
+   {
+    "key": "c1",
+    "at": 0.3,
+    "trigger": "说「之前讲过」"
+   },
+   {
+    "key": "c2",
+    "at": 0.75,
+    "trigger": "说「两期」"
+   }
+  ],
+  "requiredSlots": [
+   "a1",
+   "b1",
+   "a2",
+   "b2"
+  ],
+  "minHold": 1.6,
+  "handoff": "收走，接着往下讲"
+ },
+ "slots": [
+  {
+   "key": "a1",
+   "label": "第1期大字",
+   "value": "手机管不住",
+   "max": 5
+  },
+  {
+   "key": "b1",
+   "label": "第1期第二行",
+   "value": "家长怎么办",
+   "max": 6
+  },
+  {
+   "key": "a2",
+   "label": "第2期大字",
+   "value": "一写就磨蹭",
+   "max": 5
+  },
+  {
+   "key": "b2",
+   "label": "第2期第二行",
+   "value": "问题在哪儿",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "暗底（留真人窗口）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM290 760H790V1360H290Z')\"><div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div></div><div style=\"position:absolute;left:286px;top:756px;width:500px;height:600px;border:4px solid #cfc89a\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 4.8,
+   "props": {
+    "label": "第1期封面",
+    "x": 50,
+    "y": 360,
+    "w": 470,
+    "h": 290,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(120deg,#1f3f8a,#8a1f34);box-shadow:0 20px 44px rgba(0,0,0,.6)\"></div><svg width=\"470\" height=\"290\" viewBox=\"0 0 470 290\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#fff\" fill-opacity=\".28\"><path d=\"M0 0H190L60 290H0zM300 0H380L250 290H170z\"/></g></svg><div style=\"position:absolute;inset:0;border:5px solid #f6f4e4\"></div><div style=\"position:absolute;right:16px;bottom:16px;width:64px;height:44px;border-radius:10px;background:rgba(0,0,0,.55)\"></div><svg width=\"470\" height=\"290\" viewBox=\"0 0 470 290\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M413 240l24 14-24 14z\" fill=\"#fff\"/></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.8,
+   "props": {
+    "label": "第1期大字",
+    "x": 60,
+    "y": 392,
+    "w": 450,
+    "h": 116,
+    "text": "{{a1}}",
+    "size": 80,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.4,
+    "color": "#ffe85a",
+    "stroke": {
+     "width": 8,
+     "color": "#1a1014"
+    },
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "b1",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 4.8,
+   "props": {
+    "label": "第1期第二行",
+    "x": 60,
+    "y": 506,
+    "w": 450,
+    "h": 90,
+    "text": "{{b1}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.4,
+    "color": "#ffffff",
+    "stroke": {
+     "width": 6,
+     "color": "#1a1014"
+    },
+    "attach": "c1"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 0.75,
+   "t1": 4.8,
+   "props": {
+    "label": "第2期封面",
+    "x": 560,
+    "y": 360,
+    "w": 470,
+    "h": 290,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(120deg,#5a2a8c,#b5651f);box-shadow:0 20px 44px rgba(0,0,0,.6)\"></div><svg width=\"470\" height=\"290\" viewBox=\"0 0 470 290\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#ffe08a\" fill-opacity=\".28\"><path d=\"M0 0H190L60 290H0zM300 0H380L250 290H170z\"/></g></svg><div style=\"position:absolute;inset:0;border:5px solid #f6f4e4\"></div><div style=\"position:absolute;right:16px;bottom:16px;width:64px;height:44px;border-radius:10px;background:rgba(0,0,0,.55)\"></div><svg width=\"470\" height=\"290\" viewBox=\"0 0 470 290\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M413 240l24 14-24 14z\" fill=\"#fff\"/></svg>",
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 4.8,
+   "props": {
+    "label": "第2期大字",
+    "x": 570,
+    "y": 392,
+    "w": 450,
+    "h": 116,
+    "text": "{{a2}}",
+    "size": 80,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.4,
+    "color": "#ffe85a",
+    "stroke": {
+     "width": 8,
+     "color": "#1a1014"
+    },
+    "attach": "c2"
+   }
+  },
+  {
+   "id": "b2",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 4.8,
+   "props": {
+    "label": "第2期第二行",
+    "x": 570,
+    "y": 506,
+    "w": 450,
+    "h": 90,
+    "text": "{{b2}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "right",
+    "fxd": 0.4,
+    "color": "#ffffff",
+    "stroke": {
+     "width": 6,
+     "color": "#1a1014"
+    },
+    "attach": "c2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:28:52.151Z",
+ "no": 322,
+ "updatedAt": "2026-12-29T03:28:52.167Z"
+}

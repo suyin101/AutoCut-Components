@@ -1,0 +1,276 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-原话重复逐行长大再换词",
+ "name": "原话重复逐行长大再换词",
+ "duration": 6.5,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "一段公开发言重复强调同个词，接讲者评价时用原位置换词来表达语境变化。",
+ "avoid": "原词要来自真实重复发言。后半换词为讲者评价，语义和出处要分清。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "note": "调用时按成片实际口播标锚点。repeat1（听到第一次重复时在词列上方落第一行）；repeat2（第二次重复时在其下加大一档）；repeat3（第三次重复时加入最大一行）；switch（评论者明确说出另一个词，原词列从上到下换成冷色新词）。换完后切相关现实场景继续说明。",
+ "call": {
+  "materials": [
+   "演讲的可用片段、讲者反应、一个原话短词和一个评价短词",
+   "发言画面（speaker）从 组件开始 到 组件结束，覆盖轨 fit:pip rect{ x:180,y:590,w:506,h:586 }，原声默认静音",
+   "讲者评价窗（commenter）从 模板 2.5 秒，随锚点重映射 到 组件结束，覆盖轨 fit:pip rect{ x:696,y:590,w:280,h:586 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "repeat1",
+    "at": 0.62,
+    "trigger": "听到第一次重复时在词列上方落第一行"
+   },
+   {
+    "key": "repeat2",
+    "at": 1.19,
+    "trigger": "第二次重复时在其下加大一档"
+   },
+   {
+    "key": "repeat3",
+    "at": 1.77,
+    "trigger": "第三次重复时加入最大一行"
+   },
+   {
+    "key": "switch",
+    "at": 4.19,
+    "trigger": "评论者明确说出另一个词，原词列从上到下换成冷色新词"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "换完后切相关现实场景继续说明。",
+  "requiredSlots": [
+   "repeated",
+   "evaluation"
+  ]
+ },
+ "slots": [
+  {
+   "key": "repeated",
+   "label": "增长",
+   "value": "增长",
+   "max": 3
+  },
+  {
+   "key": "evaluation",
+   "label": "代价",
+   "value": "代价",
+   "max": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "blueflag",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.5,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "blueflag",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#181d66\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M180 590h506v586h-506Z M696 590h280v586h-280Z\"/></svg>"
+   }
+  },
+  {
+   "id": "speaker",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.5,
+   "props": {
+    "x": 180,
+    "y": 590,
+    "w": 506,
+    "h": 586,
+    "label": "素材位置 · 发言画面",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #ffffff14;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "commenter",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 6.5,
+   "props": {
+    "x": 696,
+    "y": 590,
+    "w": 280,
+    "h": 586,
+    "label": "素材位置 · 讲者评价窗",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "spoken0",
+   "type": "tx",
+   "t0": 0.62,
+   "t1": 4.19,
+   "props": {
+    "x": 42,
+    "y": 720,
+    "w": 137,
+    "h": 95,
+    "label": "spoken0",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{repeated}}",
+    "size": 40,
+    "color": "#f0e88b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "reframed0",
+   "type": "tx",
+   "t0": 4.19,
+   "t1": 6.5,
+   "props": {
+    "x": 42,
+    "y": 720,
+    "w": 137,
+    "h": 95,
+    "label": "reframed0",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{evaluation}}",
+    "size": 40,
+    "color": "#88d5f8",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "spoken1",
+   "type": "tx",
+   "t0": 1.19,
+   "t1": 4.41,
+   "props": {
+    "x": 42,
+    "y": 825,
+    "w": 137,
+    "h": 95,
+    "label": "spoken1",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{repeated}}",
+    "size": 51,
+    "color": "#f0e88b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "reframed1",
+   "type": "tx",
+   "t0": 4.41,
+   "t1": 6.5,
+   "props": {
+    "x": 42,
+    "y": 825,
+    "w": 137,
+    "h": 95,
+    "label": "reframed1",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{evaluation}}",
+    "size": 51,
+    "color": "#88d5f8",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "spoken2",
+   "type": "tx",
+   "t0": 1.77,
+   "t1": 4.64,
+   "props": {
+    "x": 42,
+    "y": 930,
+    "w": 137,
+    "h": 95,
+    "label": "spoken2",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{repeated}}",
+    "size": 63,
+    "color": "#f0e88b",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "reframed2",
+   "type": "tx",
+   "t0": 4.64,
+   "t1": 6.5,
+   "props": {
+    "x": 42,
+    "y": 930,
+    "w": 137,
+    "h": 95,
+    "label": "reframed2",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{evaluation}}",
+    "size": 63,
+    "color": "#88d5f8",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.543Z",
+ "no": 203,
+ "updatedAt": "2026-12-28T07:22:00.555Z"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "小Lin说-证据页聚焦",
+ "format": 1,
+ "kind": "scene",
+ "name": "证据页聚焦",
+ "category": "素材标注",
+ "duration": 6.2,
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "palette": {
+  "main": "#101a28",
+  "text": "#fffdf1",
+  "sub": "#616876",
+  "accent": "#274477",
+  "good": "#a9e28f",
+  "bad": "#f07f7a",
+  "panel": "#1e2940",
+  "panel2": "#303c55",
+  "line": "#dde1eb"
+ },
+ "when": "给公告、报道或政策资料中的一处原文留阅读时间。",
+ "avoid": "把强调层移动到实际原文处，保留可辨认的来源信息。",
+ "note": "先展示公告整页和出处，再划出正文证据。正文截图、强调线、文字摘要和讲者窗相互独立。 参考：最大现金收购案 07:10–07:20、最大现金收购案 11:30–11:40、免税到底免什么 04:05–04:30、最亏钱的车为什么活了 30 年 03:30–03:35、最亏钱的车为什么活了 30 年 04:55–05:00、510 万太空旅游 05:40–06:05。",
+ "tags": [
+  "小Lin说"
+ ],
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 最大现金收购案"
+ },
+ "slots": [
+  {
+   "key": "sourceLabel",
+   "label": "刊头出处",
+   "value": "新闻公告",
+   "max": 12
+  },
+  {
+   "key": "takeaway",
+   "label": "公告重点",
+   "value": "关键条件看划线处",
+   "max": 13
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.2,
+   "props": {
+    "label": "全幅底景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(140deg,#102035,#090d15 75%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "paper",
+   "type": "el",
+   "t0": 0.14,
+   "t1": 6.2,
+   "props": {
+    "label": "公告白纸",
+    "x": 62,
+    "y": 404,
+    "w": 956,
+    "h": 926,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#23334f0c 0 1px,transparent 1px 4px),linear-gradient(#f4f4f2,#d7d8d9);border-radius:9px;box-shadow:0 25px 45px #0009\"></div>",
+    "fx": "soft",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "masthead",
+   "type": "el",
+   "t0": 0.34,
+   "t1": 6.2,
+   "props": {
+    "label": "公告蓝色刊头",
+    "x": 62,
+    "y": 405,
+    "w": 956,
+    "h": 120,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(100deg,#172b52,#3a6596 72%,#f4f4f2 72%);border-radius:0px;\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "sourceLabel",
+   "type": "tx",
+   "t0": 0.48,
+   "t1": 6.2,
+   "props": {
+    "label": "刊头出处",
+    "x": 109,
+    "y": 421,
+    "w": 630,
+    "h": 88,
+    "text": "{{sourceLabel}}",
+    "size": 55,
+    "color": "#f5f7ff",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "document",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 6.2,
+   "props": {
+    "label": "素材位置 · 公告原文",
+    "x": 103,
+    "y": 551,
+    "w": 875,
+    "h": 605,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:repeating-linear-gradient(0deg,#67738b29 0 2px,transparent 2px 34px),#eceeef;border-radius:4px;border:2px dashed #5a697f;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "strike",
+   "type": "el",
+   "t0": 1.11,
+   "t1": 6.2,
+   "props": {
+    "label": "关键原句强调",
+    "x": 181,
+    "y": 841,
+    "w": 646,
+    "h": 20,
+    "html": "<div data-grow=\"0\" data-dur=\".40\" data-from=\"left\" style=\"height:100%;width:100%;background:#eab95a88\"></div>",
+    "fx": "none",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  },
+  {
+   "id": "takeaway",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 6.2,
+   "props": {
+    "label": "公告重点",
+    "x": 283,
+    "y": 1194,
+    "w": 673,
+    "h": 86,
+    "text": "{{takeaway}}",
+    "size": 49,
+    "color": "{{c.accent}}",
+    "font": "sans",
+    "align": "left",
+    "valign": "middle",
+    "weight": 700,
+    "fx": "fade",
+    "fxd": 0.22,
+    "outro": 0.15,
+    "shadow": false
+   }
+  },
+  {
+   "id": "reader",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 6.2,
+   "props": {
+    "label": "素材位置 · 讲者小窗",
+    "x": 83,
+    "y": 1092,
+    "w": 179,
+    "h": 179,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#778098;border-radius:92px;border:2px dashed #f3f5f7;\"></div>",
+    "fx": "fade",
+    "fxd": 0.29,
+    "outro": 0.16
+   }
+  }
+ ],
+ "no": 127,
+ "updatedAt": "2026-12-28T07:19:50.380Z",
+ "css": ""
+}

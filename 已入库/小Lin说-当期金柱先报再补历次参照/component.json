@@ -1,0 +1,493 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-当期金柱先报再补历次参照",
+ "name": "当期金柱先报再补历次参照",
+ "duration": 8.3,
+ "styled": false,
+ "palette": {
+  "main": "#f6f7f9",
+  "ink": "#172034",
+  "accent": "#f6d77b"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说 20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "when": "先强调最新值，然后补过去三次可比样本，让观众知道今天处于什么水平。",
+ "avoid": "统一统计口径和单位；示例柱高与文案要一起换成实际数据。",
+ "note": "当期及三个历史期标签与数值；按同一比例调整柱高、同一零线对齐，百分号单位保留。current：第一次报本期值，最右金柱先从零线出现；pastA：转折到曾经同类情况，开始补历史期冷色柱；pastB：说剩余两个历史值时补齐中间两柱；compare：给结论时四柱共读，在下方补统一口径。等观众读完一次比较后回真人。",
+ "call": {
+  "materials": [
+   "当期及三个历史期标签与数值；按同一比例调整柱高、同一零线对齐，百分号单位保留"
+  ],
+  "cues": [
+   {
+    "key": "current",
+    "at": 0.85,
+    "trigger": "第一次报本期值，最右金柱先从零线出现"
+   },
+   {
+    "key": "pastA",
+    "at": 2.95,
+    "trigger": "转折到曾经同类情况，开始补历史期冷色柱"
+   },
+   {
+    "key": "pastB",
+    "at": 4.15,
+    "trigger": "说剩余两个历史值时补齐中间两柱"
+   },
+   {
+    "key": "compare",
+    "at": 6.15,
+    "trigger": "给结论时四柱共读，在下方补统一口径"
+   }
+  ],
+  "handoff": "等观众读完一次比较后回真人。",
+  "minHold": 0.9,
+  "requiredSlots": [
+   "title",
+   "val0",
+   "period0",
+   "val1",
+   "period1",
+   "val2",
+   "period2",
+   "val3",
+   "period3",
+   "scope"
+  ]
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "同口径历史比较",
+   "value": "同口径历史比较",
+   "max": 12
+  },
+  {
+   "key": "val0",
+   "label": "7.9%",
+   "value": "7.9%",
+   "max": 4
+  },
+  {
+   "key": "period0",
+   "label": "历史甲",
+   "value": "历史甲",
+   "max": 4
+  },
+  {
+   "key": "val1",
+   "label": "8.3%",
+   "value": "8.3%",
+   "max": 4
+  },
+  {
+   "key": "period1",
+   "label": "历史乙",
+   "value": "历史乙",
+   "max": 4
+  },
+  {
+   "key": "val2",
+   "label": "7.1%",
+   "value": "7.1%",
+   "max": 4
+  },
+  {
+   "key": "period2",
+   "label": "历史丙",
+   "value": "历史丙",
+   "max": 4
+  },
+  {
+   "key": "val3",
+   "label": "12.8%",
+   "value": "12.8%",
+   "max": 5
+  },
+  {
+   "key": "period3",
+   "label": "本期",
+   "value": "本期",
+   "max": 4
+  },
+  {
+   "key": "scope",
+   "label": "同口径 · 示例数据",
+   "value": "同口径 · 示例数据",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "back",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.3,
+   "props": {
+    "label": "back",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 60% 46%,#263d4e,#101c27 74%);\"></div>"
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 8.3,
+   "props": {
+    "label": "title",
+    "x": 112,
+    "y": 449,
+    "w": 856,
+    "h": 116,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{title}}",
+    "size": 68,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "zero",
+   "type": "el",
+   "t0": 0.85,
+   "t1": 8.3,
+   "props": {
+    "label": "zero",
+    "x": 94,
+    "y": 1080,
+    "w": 895,
+    "h": 12,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 895 12\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 6H891\" fill=\"none\" stroke=\"#8b9aa8\" stroke-width=\"3\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "column0",
+   "type": "el",
+   "t0": 2.95,
+   "t1": 8.3,
+   "props": {
+    "label": "column0",
+    "x": 126,
+    "y": 881,
+    "w": 142,
+    "h": 205,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 142 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"142\" height=\"205\" fill=\"#afcbdf\" data-grow=\"0\" data-dur=\".5\" data-from=\"bottom\"/></svg>"
+   }
+  },
+  {
+   "id": "val0",
+   "type": "tx",
+   "t0": 2.95,
+   "t1": 8.3,
+   "props": {
+    "label": "val0",
+    "x": 102,
+    "y": 794,
+    "w": 190,
+    "h": 80,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{val0}}",
+    "size": 54,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "period0",
+   "type": "tx",
+   "t0": 2.95,
+   "t1": 8.3,
+   "props": {
+    "label": "period0",
+    "x": 104,
+    "y": 1103,
+    "w": 186,
+    "h": 68,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{period0}}",
+    "size": 40,
+    "color": "#c6d3df",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "column1",
+   "type": "el",
+   "t0": 4.15,
+   "t1": 8.3,
+   "props": {
+    "label": "column1",
+    "x": 336,
+    "y": 871,
+    "w": 142,
+    "h": 215,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 142 215\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"142\" height=\"215\" fill=\"#afcbdf\" data-grow=\"0\" data-dur=\".5\" data-from=\"bottom\"/></svg>"
+   }
+  },
+  {
+   "id": "val1",
+   "type": "tx",
+   "t0": 4.15,
+   "t1": 8.3,
+   "props": {
+    "label": "val1",
+    "x": 312,
+    "y": 784,
+    "w": 190,
+    "h": 80,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{val1}}",
+    "size": 54,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "period1",
+   "type": "tx",
+   "t0": 4.15,
+   "t1": 8.3,
+   "props": {
+    "label": "period1",
+    "x": 314,
+    "y": 1103,
+    "w": 186,
+    "h": 68,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{period1}}",
+    "size": 40,
+    "color": "#c6d3df",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "column2",
+   "type": "el",
+   "t0": 4.4,
+   "t1": 8.3,
+   "props": {
+    "label": "column2",
+    "x": 546,
+    "y": 905,
+    "w": 142,
+    "h": 181,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 142 181\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"142\" height=\"181\" fill=\"#afcbdf\" data-grow=\"0\" data-dur=\".5\" data-from=\"bottom\"/></svg>"
+   }
+  },
+  {
+   "id": "val2",
+   "type": "tx",
+   "t0": 4.4,
+   "t1": 8.3,
+   "props": {
+    "label": "val2",
+    "x": 522,
+    "y": 818,
+    "w": 190,
+    "h": 80,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{val2}}",
+    "size": 54,
+    "color": "#f6f7f9",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "period2",
+   "type": "tx",
+   "t0": 4.4,
+   "t1": 8.3,
+   "props": {
+    "label": "period2",
+    "x": 524,
+    "y": 1103,
+    "w": 186,
+    "h": 68,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{period2}}",
+    "size": 40,
+    "color": "#c6d3df",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "column3",
+   "type": "el",
+   "t0": 0.85,
+   "t1": 8.3,
+   "props": {
+    "label": "column3",
+    "x": 756,
+    "y": 756,
+    "w": 142,
+    "h": 330,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 142 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"142\" height=\"330\" fill=\"#eabc59\" data-grow=\"0\" data-dur=\".5\" data-from=\"bottom\"/></svg>"
+   }
+  },
+  {
+   "id": "val3",
+   "type": "tx",
+   "t0": 0.85,
+   "t1": 8.3,
+   "props": {
+    "label": "val3",
+    "x": 732,
+    "y": 669,
+    "w": 190,
+    "h": 80,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{val3}}",
+    "size": 54,
+    "color": "#f6d77b",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "period3",
+   "type": "tx",
+   "t0": 0.85,
+   "t1": 8.3,
+   "props": {
+    "label": "period3",
+    "x": 734,
+    "y": 1103,
+    "w": 186,
+    "h": 68,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{period3}}",
+    "size": 40,
+    "color": "#c6d3df",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  },
+  {
+   "id": "referenceLevel",
+   "type": "el",
+   "t0": 6.15,
+   "t1": 8.3,
+   "props": {
+    "label": "referenceLevel",
+    "x": 96,
+    "y": 873,
+    "w": 897,
+    "h": 18,
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 897 18\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 8H890\" fill=\"none\" stroke=\"#d0dae388\" stroke-width=\"3\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\".43\"/></svg>"
+   }
+  },
+  {
+   "id": "scope",
+   "type": "tx",
+   "t0": 6.15,
+   "t1": 8.3,
+   "props": {
+    "label": "scope",
+    "x": 128,
+    "y": 1258,
+    "w": 824,
+    "h": 78,
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.06,
+    "text": "{{scope}}",
+    "size": 44,
+    "color": "#e9cc87",
+    "font": "sans",
+    "weight": 800,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:21:33.102Z",
+ "no": 198,
+ "updatedAt": "2026-12-28T07:21:33.114Z"
+}

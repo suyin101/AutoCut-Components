@@ -1,0 +1,792 @@
+{
+ "id": "小Lin说-全球经济-总表选行聚焦",
+ "name": "总表选行聚焦",
+ "format": 1,
+ "kind": "scene",
+ "styled": false,
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "duration": 5.8,
+ "when": "已有同一份总表，口播转到一个地区、部门或项目，需要显出完整行。",
+ "avoid": "没有同口径表格时不作为事实证据。原片横屏，本组件以竖屏四列重排。",
+ "note": "素材：填四个列头、当前行及相邻对照行；输入同口径数据和出处；示例数字不参与事实判断。触发：focus（语音点到具体地区或对象时，周围行压暗）、value（口播报出该行关键值时加强其颜色和字号）。交接：先读整表、再读亮行；可带着当前行进入下一句解释。",
+ "palette": {
+  "main": "#fcfbf3",
+  "accent": "#e8c17f",
+  "good": "#72cbd6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说《一口气了解 2026 全球经济》"
+ },
+ "slots": [
+  {
+   "key": "head0",
+   "label": "列头 1",
+   "value": "地区",
+   "max": 5
+  },
+  {
+   "key": "head1",
+   "label": "列头 2",
+   "value": "前期",
+   "max": 5
+  },
+  {
+   "key": "head2",
+   "label": "列头 3",
+   "value": "预计",
+   "max": 5
+  },
+  {
+   "key": "head3",
+   "label": "列头 4",
+   "value": "增幅",
+   "max": 5
+  },
+  {
+   "key": "cell0_0",
+   "label": "第 1 行第 1 列",
+   "value": "地区甲",
+   "max": 7
+  },
+  {
+   "key": "cell0_1",
+   "label": "第 1 行第 2 列",
+   "value": "1.4",
+   "max": 6
+  },
+  {
+   "key": "cell0_2",
+   "label": "第 1 行第 3 列",
+   "value": "1.6",
+   "max": 6
+  },
+  {
+   "key": "cell0_3",
+   "label": "第 1 行第 4 列",
+   "value": "+0.2",
+   "max": 6
+  },
+  {
+   "key": "cell1_0",
+   "label": "第 2 行第 1 列",
+   "value": "地区乙",
+   "max": 7
+  },
+  {
+   "key": "cell1_1",
+   "label": "第 2 行第 2 列",
+   "value": "1.2",
+   "max": 6
+  },
+  {
+   "key": "cell1_2",
+   "label": "第 2 行第 3 列",
+   "value": "0.7",
+   "max": 6
+  },
+  {
+   "key": "cell1_3",
+   "label": "第 2 行第 4 列",
+   "value": "−0.5",
+   "max": 6
+  },
+  {
+   "key": "cell2_0",
+   "label": "第 3 行第 1 列",
+   "value": "地区丙",
+   "max": 7
+  },
+  {
+   "key": "cell2_1",
+   "label": "第 3 行第 2 列",
+   "value": "2.1",
+   "max": 6
+  },
+  {
+   "key": "cell2_2",
+   "label": "第 3 行第 3 列",
+   "value": "2.3",
+   "max": 6
+  },
+  {
+   "key": "cell2_3",
+   "label": "第 3 行第 4 列",
+   "value": "+0.2",
+   "max": 6
+  },
+  {
+   "key": "credit",
+   "label": "数据出处",
+   "value": "示意数据",
+   "max": 22
+  }
+ ],
+ "parts": [
+  {
+   "id": "base",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.8,
+   "props": {
+    "label": "全幅底层",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:radial-gradient(ellipse at 50% 38%,#4c4c4d,#202126 76%);\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0
+   }
+  },
+  {
+   "id": "sheet",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.8,
+   "props": {
+    "label": "纸白总表",
+    "x": 53,
+    "y": 520,
+    "w": 974,
+    "h": 771,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(155deg,#fffdfa,#e1e6e4);border:2px solid #ffffffb0;box-shadow:0 24px 50px #0008;\"></div>",
+    "fx": "soft",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "header",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5.8,
+   "props": {
+    "label": "浅绿列头底",
+    "x": 669,
+    "y": 554,
+    "w": 193,
+    "h": 91,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#dce1a3;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "head0",
+   "type": "tx",
+   "t0": 0.13,
+   "t1": 5.8,
+   "props": {
+    "label": "列头 1",
+    "x": 95,
+    "y": 560,
+    "w": 210,
+    "h": 75,
+    "text": "{{head0}}",
+    "color": "#36414b",
+    "size": 39,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "head1",
+   "type": "tx",
+   "t0": 0.13,
+   "t1": 5.8,
+   "props": {
+    "label": "列头 2",
+    "x": 366,
+    "y": 560,
+    "w": 184,
+    "h": 75,
+    "text": "{{head1}}",
+    "color": "#36414b",
+    "size": 39,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "head2",
+   "type": "tx",
+   "t0": 0.13,
+   "t1": 5.8,
+   "props": {
+    "label": "列头 3",
+    "x": 574,
+    "y": 560,
+    "w": 184,
+    "h": 75,
+    "text": "{{head2}}",
+    "color": "#36414b",
+    "size": 39,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "head3",
+   "type": "tx",
+   "t0": 0.13,
+   "t1": 5.8,
+   "props": {
+    "label": "列头 4",
+    "x": 790,
+    "y": 560,
+    "w": 186,
+    "h": 75,
+    "text": "{{head3}}",
+    "color": "#36414b",
+    "size": 39,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "line0",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 5.8,
+   "props": {
+    "label": "表格分隔线 1",
+    "x": 83,
+    "y": 689,
+    "w": 914,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#6f818635;\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "cell0_0",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 1 行第 1 列",
+    "x": 95,
+    "y": 702,
+    "w": 210,
+    "h": 96,
+    "text": "{{cell0_0}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell0_1",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 1 行第 2 列",
+    "x": 366,
+    "y": 702,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell0_1}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell0_2",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 1 行第 3 列",
+    "x": 574,
+    "y": 702,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell0_2}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell0_3",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 1 行第 4 列",
+    "x": 790,
+    "y": 702,
+    "w": 186,
+    "h": 96,
+    "text": "{{cell0_3}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "line1",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 5.8,
+   "props": {
+    "label": "表格分隔线 2",
+    "x": 83,
+    "y": 863,
+    "w": 914,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#6f818635;\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "cell1_0",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 2 行第 1 列",
+    "x": 95,
+    "y": 876,
+    "w": 210,
+    "h": 96,
+    "text": "{{cell1_0}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell1_1",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 2 行第 2 列",
+    "x": 366,
+    "y": 876,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell1_1}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell1_2",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 2 行第 3 列",
+    "x": 574,
+    "y": 876,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell1_2}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell1_3",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 2 行第 4 列",
+    "x": 790,
+    "y": 876,
+    "w": 186,
+    "h": 96,
+    "text": "{{cell1_3}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "line2",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 5.8,
+   "props": {
+    "label": "表格分隔线 3",
+    "x": 83,
+    "y": 1037,
+    "w": 914,
+    "h": 3,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#6f818635;\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "cell2_0",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 3 行第 1 列",
+    "x": 95,
+    "y": 1050,
+    "w": 210,
+    "h": 96,
+    "text": "{{cell2_0}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell2_1",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 3 行第 2 列",
+    "x": 366,
+    "y": 1050,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell2_1}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell2_2",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 3 行第 3 列",
+    "x": 574,
+    "y": 1050,
+    "w": 184,
+    "h": 96,
+    "text": "{{cell2_2}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "cell2_3",
+   "type": "tx",
+   "t0": 0.27,
+   "t1": 5.8,
+   "props": {
+    "label": "第 3 行第 4 列",
+    "x": 790,
+    "y": 1050,
+    "w": 186,
+    "h": 96,
+    "text": "{{cell2_3}}",
+    "color": "#34394b",
+    "size": 49,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "upperShade",
+   "type": "el",
+   "t0": 1,
+   "t1": 5.8,
+   "props": {
+    "label": "焦点以上压暗",
+    "x": 53,
+    "y": 519,
+    "w": 974,
+    "h": 349,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#161925c2;\"></div>",
+    "fx": "fade",
+    "fxd": 0.3,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "lowerShade",
+   "type": "el",
+   "t0": 1,
+   "t1": 5.8,
+   "props": {
+    "label": "焦点以下压暗",
+    "x": 53,
+    "y": 998,
+    "w": 974,
+    "h": 294,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#151824c2;\"></div>",
+    "fx": "fade",
+    "fxd": 0.3,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "rowRule",
+   "type": "el",
+   "t0": 1.04,
+   "t1": 5.8,
+   "props": {
+    "label": "焦点行细亮线",
+    "x": 53,
+    "y": 869,
+    "w": 974,
+    "h": 4,
+    "html": "<div data-grow=\"0\" data-dur=\".42\" data-from=\"left\" style=\"width:100%;height:100%;background:#ebffd1\"></div>",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "valueField",
+   "type": "el",
+   "t0": 1.65,
+   "t1": 5.8,
+   "props": {
+    "label": "关键数浅绿底",
+    "x": 588,
+    "y": 877,
+    "w": 154,
+    "h": 91,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:#e6ebaa;\"></div>",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.08
+   }
+  },
+  {
+   "id": "valueKey",
+   "type": "tx",
+   "t0": 1.65,
+   "t1": 5.8,
+   "props": {
+    "label": "当前关键数",
+    "x": 574,
+    "y": 865,
+    "w": 184,
+    "h": 114,
+    "text": "{{cell1_2}}",
+    "color": "#ba3d34",
+    "size": 75,
+    "font": "num",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "rise",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  },
+  {
+   "id": "credit",
+   "type": "tx",
+   "t0": 0.39,
+   "t1": 5.8,
+   "props": {
+    "label": "数据出处",
+    "x": 70,
+    "y": 1333,
+    "w": 940,
+    "h": 59,
+    "text": "{{credit}}",
+    "color": "#dadde3",
+    "size": 31,
+    "font": "sans",
+    "align": "center",
+    "weight": 700,
+    "valign": "middle",
+    "fx": "fade",
+    "fxd": 0.24,
+    "outro": 0.08,
+    "shadow": false,
+    "ls": 0
+   }
+  }
+ ],
+ "call": {
+  "materials": [
+   "填四个列头、当前行及相邻对照行",
+   "输入同口径数据和出处；示例数字不参与事实判断"
+  ],
+  "handoff": "先读整表、再读亮行；可带着当前行进入下一句解释。",
+  "minHold": 1.4,
+  "cues": [
+   {
+    "key": "focus",
+    "at": 1,
+    "trigger": "语音点到具体地区或对象时，周围行压暗"
+   },
+   {
+    "key": "value",
+    "at": 1.65,
+    "trigger": "口播报出该行关键值时加强其颜色和字号"
+   }
+  ],
+  "requiredSlots": [
+   "head0",
+   "head1",
+   "head2",
+   "head3",
+   "cell0_0",
+   "cell0_1",
+   "cell0_2",
+   "cell0_3",
+   "cell1_0",
+   "cell1_1",
+   "cell1_2",
+   "cell1_3",
+   "cell2_0",
+   "cell2_1",
+   "cell2_2",
+   "cell2_3",
+   "credit"
+  ]
+ },
+ "no": 156,
+ "updatedAt": "2026-12-28T07:20:16.110Z"
+}

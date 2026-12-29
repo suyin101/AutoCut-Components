@@ -1,0 +1,207 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-问号小牌翻出数字",
+ "name": "问号小牌翻出数字",
+ "styled": false,
+ "duration": 4.4,
+ "when": "先让观众猜一个数，停一下再报答案（你猜多少？其实只有……）",
+ "avoid": "数字不意外的不用；数字最多 2 位",
+ "note": "人的一侧挂一张小牌，先是问号，说出答案那一刻问号换成数字。不挡脸，说完就收",
+ "palette": {
+  "main": "#e4ee86"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "ask",
+    "at": 0.1,
+    "trigger": "抛出问题，或说到这一项的名字"
+   },
+   {
+    "key": "num",
+    "at": 1.9,
+    "trigger": "念出答案的数字"
+   }
+  ],
+  "requiredSlots": [
+   "num",
+   "unit",
+   "top",
+   "name"
+  ],
+  "minHold": 1.4,
+  "handoff": "数字念完整张牌淡出"
+ },
+ "slots": [
+  {
+   "key": "num",
+   "label": "数字",
+   "value": "1",
+   "max": 2
+  },
+  {
+   "key": "unit",
+   "label": "单位",
+   "value": "%",
+   "max": 2
+  },
+  {
+   "key": "top",
+   "label": "上面小字",
+   "value": "护肤品",
+   "max": 6
+  },
+  {
+   "key": "name",
+   "label": "这一项的名字",
+   "value": "进口关税",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "深色小牌",
+    "x": 84,
+    "y": 900,
+    "w": 366,
+    "h": 470,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(170deg,rgba(18,19,19,.9),rgba(44,46,46,.84));box-shadow:inset 0 0 0 3px rgba(226,232,200,.6),0 16px 34px rgba(0,0,0,.45)\"></div><svg style=\"position:absolute;inset:0\" width=\"366\" height=\"470\" fill=\"none\" stroke=\"rgba(226,232,200,.6)\" stroke-width=\"1.6\"><path d=\"M14 40V14H40M326 14H352V40M14 430V456H40M326 456H352V430\"/></svg><div style=\"position:absolute;left:34px;right:34px;top:306px;height:122px;border-radius:8px;background:rgba(20,21,21,.75);box-shadow:inset 0 0 0 1.5px rgba(226,232,200,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "ask",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.9,
+   "props": {
+    "label": "问号",
+    "x": 104,
+    "y": 934,
+    "w": 326,
+    "h": 260,
+    "text": "?{{{unit}}}",
+    "size": 196,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0,
+    "fx": "left",
+    "fxd": 0.3,
+    "grad": [
+     "#fbffd0",
+     "#e4ee86"
+    ],
+    "smallScale": 0.32,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "num",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.4,
+   "props": {
+    "label": "揭晓的数字",
+    "x": 104,
+    "y": 934,
+    "w": 326,
+    "h": 260,
+    "text": "{{num}}{{{unit}}}",
+    "size": 196,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.26,
+    "grad": [
+     "#fbffd0",
+     "#e4ee86"
+    ],
+    "smallScale": 0.32,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "top",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "名字上面小字",
+    "x": 118,
+    "y": 1214,
+    "w": 298,
+    "h": 32,
+    "text": "{{top}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#c9cdbd",
+    "ls": 2,
+    "attach": "card"
+   }
+  },
+  {
+   "id": "name",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "名字",
+    "x": 118,
+    "y": 1246,
+    "w": 298,
+    "h": 70,
+    "text": "{{name}}",
+    "size": 54,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#f7f8ee",
+    "ls": 3,
+    "attach": "card"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:24.280Z",
+ "no": 223,
+ "updatedAt": "2026-12-29T02:17:24.294Z"
+}

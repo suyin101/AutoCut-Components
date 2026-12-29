@@ -1,0 +1,512 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-三牌常驻当进度条",
+ "name": "三牌常驻当进度条",
+ "styled": false,
+ "duration": 8,
+ "when": "三个对象前面都介绍过了，现在逐个下结论，每个要说好几句",
+ "avoid": "第一次介绍的用三卡说到谁亮谁；名字最多 4 个字",
+ "note": "三块小牌一直挂着，讲到谁谁变金色，观众随时知道讲到第几个。后面画面可以随便换，时间按实际口播拉长",
+ "palette": {
+  "main": "#e8d43f"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "每个对象的素材（可选）"
+  ],
+  "cues": [
+   {
+    "key": "all",
+    "at": 0.1,
+    "trigger": "说到这三个"
+   },
+   {
+    "key": "w1",
+    "at": 1,
+    "trigger": "开始讲第一个"
+   },
+   {
+    "key": "w2",
+    "at": 3.4,
+    "trigger": "开始讲第二个"
+   },
+   {
+    "key": "w3",
+    "at": 5.8,
+    "trigger": "开始讲第三个"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "e1",
+   "w2",
+   "e2",
+   "w3",
+   "e3"
+  ],
+  "minHold": 2,
+  "handoff": "三个都讲完一起淡出"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个名字",
+   "value": "维珍银河",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "第1个英文",
+   "value": "Virgin Galactic",
+   "max": 18
+  },
+  {
+   "key": "w2",
+   "label": "第2个名字",
+   "value": "蓝色起源",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "第2个英文",
+   "value": "Blue Origin",
+   "max": 18
+  },
+  {
+   "key": "w3",
+   "label": "第3个名字",
+   "value": "公理太空",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "第3个英文",
+   "value": "Axiom Space",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "d1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "第1块暗牌",
+    "x": 66,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#26282a,#0f1011);box-shadow:inset 0 0 0 2px rgba(190,195,200,.22),0 10px 24px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(190,195,200,.28)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#6b6f73\" stroke=\"#6b6f73\" stroke-width=\"4\"><path d=\"M50 4L64 40l-6 22H42l-6-22zM36 44L20 66l18-6M64 44l16 22-18-6M44 70l6 18 6-18\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "第1个名字（暗）",
+    "x": 66,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w1}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#83878b",
+    "ls": 3,
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 8,
+   "props": {
+    "label": "第1个英文（暗）",
+    "x": 66,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e1}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5f6367",
+    "attach": "d1"
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 1,
+   "t1": 3.4,
+   "props": {
+    "label": "第1块亮牌",
+    "x": 66,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(140deg,#fbf4a2,#e8d43f 60%,#d9c02c);box-shadow:0 0 30px rgba(245,225,90,.4),inset 0 0 0 2px rgba(255,252,210,.8)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(100,85,10,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#7a6a12\" stroke=\"#7a6a12\" stroke-width=\"4\"><path d=\"M50 4L64 40l-6 22H42l-6-22zM36 44L20 66l18-6M64 44l16 22-18-6M44 70l6 18 6-18\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "x1",
+   "type": "tx",
+   "t0": 1,
+   "t1": 3.4,
+   "props": {
+    "label": "第1个名字（亮）",
+    "x": 66,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w1}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#5a4d08",
+    "ls": 3,
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "y1",
+   "type": "tx",
+   "t0": 1,
+   "t1": 3.4,
+   "props": {
+    "label": "第1个英文（亮）",
+    "x": 66,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e1}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#8a7a20",
+    "attach": "l1"
+   }
+  },
+  {
+   "id": "d2",
+   "type": "el",
+   "t0": 0.18,
+   "t1": 8,
+   "props": {
+    "label": "第2块暗牌",
+    "x": 386,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#26282a,#0f1011);box-shadow:inset 0 0 0 2px rgba(190,195,200,.22),0 10px 24px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(190,195,200,.28)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#6b6f73\" stroke=\"#6b6f73\" stroke-width=\"4\"><path d=\"M10 78C30 30 60 12 92 10 84 44 54 66 24 68M10 78l42-38\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 0.18,
+   "t1": 8,
+   "props": {
+    "label": "第2个名字（暗）",
+    "x": 386,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w2}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#83878b",
+    "ls": 3,
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 0.18,
+   "t1": 8,
+   "props": {
+    "label": "第2个英文（暗）",
+    "x": 386,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e2}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5f6367",
+    "attach": "d2"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 3.4,
+   "t1": 5.8,
+   "props": {
+    "label": "第2块亮牌",
+    "x": 386,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(140deg,#fbf4a2,#e8d43f 60%,#d9c02c);box-shadow:0 0 30px rgba(245,225,90,.4),inset 0 0 0 2px rgba(255,252,210,.8)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(100,85,10,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#7a6a12\" stroke=\"#7a6a12\" stroke-width=\"4\"><path d=\"M10 78C30 30 60 12 92 10 84 44 54 66 24 68M10 78l42-38\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "x2",
+   "type": "tx",
+   "t0": 3.4,
+   "t1": 5.8,
+   "props": {
+    "label": "第2个名字（亮）",
+    "x": 386,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w2}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#5a4d08",
+    "ls": 3,
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "y2",
+   "type": "tx",
+   "t0": 3.4,
+   "t1": 5.8,
+   "props": {
+    "label": "第2个英文（亮）",
+    "x": 386,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e2}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#8a7a20",
+    "attach": "l2"
+   }
+  },
+  {
+   "id": "d3",
+   "type": "el",
+   "t0": 0.26,
+   "t1": 8,
+   "props": {
+    "label": "第3块暗牌",
+    "x": 706,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#26282a,#0f1011);box-shadow:inset 0 0 0 2px rgba(190,195,200,.22),0 10px 24px rgba(0,0,0,.4)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(190,195,200,.28)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#6b6f73\" stroke=\"#6b6f73\" stroke-width=\"4\"><circle cx=\"50\" cy=\"46\" r=\"26\"/><ellipse cx=\"50\" cy=\"46\" rx=\"46\" ry=\"13\" transform=\"rotate(-18 50 46)\" fill=\"none\"/></svg>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 0.26,
+   "t1": 8,
+   "props": {
+    "label": "第3个名字（暗）",
+    "x": 706,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w3}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#83878b",
+    "ls": 3,
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 0.26,
+   "t1": 8,
+   "props": {
+    "label": "第3个英文（暗）",
+    "x": 706,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e3}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5f6367",
+    "attach": "d3"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 5.8,
+   "t1": 8,
+   "props": {
+    "label": "第3块亮牌",
+    "x": 706,
+    "y": 1110,
+    "w": 308,
+    "h": 198,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(140deg,#fbf4a2,#e8d43f 60%,#d9c02c);box-shadow:0 0 30px rgba(245,225,90,.4),inset 0 0 0 2px rgba(255,252,210,.8)\"></div><svg style=\"position:absolute;inset:0\" width=\"308\" height=\"198\" fill=\"none\" stroke=\"rgba(100,85,10,.5)\" stroke-width=\"1.6\"><path d=\"M12 38V12H38M270 12H296V38M12 160V186H38M270 186H296V160\"/></svg><svg style=\"position:absolute;left:119px;top:16px\" width=\"70\" height=\"66\" viewBox=\"0 0 100 94\" fill=\"#7a6a12\" stroke=\"#7a6a12\" stroke-width=\"4\"><circle cx=\"50\" cy=\"46\" r=\"26\"/><ellipse cx=\"50\" cy=\"46\" rx=\"46\" ry=\"13\" transform=\"rotate(-18 50 46)\" fill=\"none\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "x3",
+   "type": "tx",
+   "t0": 5.8,
+   "t1": 8,
+   "props": {
+    "label": "第3个名字（亮）",
+    "x": 706,
+    "y": 1196,
+    "w": 308,
+    "h": 62,
+    "text": "{{w3}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#5a4d08",
+    "ls": 3,
+    "attach": "l3"
+   }
+  },
+  {
+   "id": "y3",
+   "type": "tx",
+   "t0": 5.8,
+   "t1": 8,
+   "props": {
+    "label": "第3个英文（亮）",
+    "x": 706,
+    "y": 1260,
+    "w": 308,
+    "h": 26,
+    "text": "{{e3}}",
+    "size": 18,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 600,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#8a7a20",
+    "attach": "l3"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.663Z",
+ "no": 240,
+ "updatedAt": "2026-12-29T02:17:25.670Z"
+}

@@ -1,0 +1,285 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-十二格里只亮三格",
+ "name": "十二格里只亮三格",
+ "styled": false,
+ "duration": 5,
+ "when": "一年十二个月里只有这几个月……；十二个里只有三个",
+ "avoid": "正好十二格亮三格；亮第几格填 1 到 12；不是说天气时，太阳图案不合适就别用",
+ "note": "先出一屏暗格子，说到哪个月，哪一格亮成蓝色。填数字就能换亮的位置",
+ "palette": {
+  "main": "#2f8df5"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "g",
+    "at": 0.3,
+    "trigger": "说到一整年"
+   },
+   {
+    "key": "l1",
+    "at": 1.5,
+    "trigger": "念第一个月"
+   },
+   {
+    "key": "l2",
+    "at": 1.85,
+    "trigger": "念第二个月"
+   },
+   {
+    "key": "l3",
+    "at": 2.2,
+    "trigger": "念第三个月"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "en",
+   "u",
+   "k1",
+   "v1",
+   "k2",
+   "v2",
+   "k3",
+   "v3"
+  ],
+  "minHold": 1.6,
+  "handoff": "停住，说结论"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "全年平均气温",
+   "max": 11
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Average By Month",
+   "max": 34
+  },
+  {
+   "key": "u",
+   "label": "格子单位",
+   "value": "月",
+   "max": 1
+  },
+  {
+   "key": "vu",
+   "label": "数值单位",
+   "value": "°",
+   "max": 2
+  },
+  {
+   "key": "k1",
+   "label": "亮第几格（1，填 1~12）",
+   "value": "6",
+   "max": 2
+  },
+  {
+   "key": "v1",
+   "label": "第1个亮格的数值",
+   "value": "19",
+   "max": 4
+  },
+  {
+   "key": "k2",
+   "label": "亮第几格（2，填 1~12）",
+   "value": "7",
+   "max": 2
+  },
+  {
+   "key": "v2",
+   "label": "第2个亮格的数值",
+   "value": "21",
+   "max": 4
+  },
+  {
+   "key": "k3",
+   "label": "亮第几格（3，填 1~12）",
+   "value": "8",
+   "max": 2
+  },
+  {
+   "key": "v3",
+   "label": "第3个亮格的数值",
+   "value": "20",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "天蓝渐变底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#35506b,#2f8fae 38%,#4fb0b8 66%,#2f5a34 78%,#1c3518)\"></div><div style=\"position:absolute;left:70px;top:270px;width:940px;height:1130px;border-radius:26px;background:rgba(120,205,225,.22);border:3px solid rgba(225,245,250,.65);box-sizing:border-box\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5,
+   "props": {
+    "label": "标题",
+    "x": 110,
+    "y": 300,
+    "w": 860,
+    "h": 100,
+    "text": "{{title}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#bfe6f2"
+    ],
+    "ls": 3
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.15,
+   "t1": 5,
+   "props": {
+    "label": "英文标题",
+    "x": 110,
+    "y": 398,
+    "w": 860,
+    "h": 38,
+    "text": "{{en}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#d3ecf2"
+   }
+  },
+  {
+   "id": "g",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "label": "十二个暗格子",
+    "x": 150,
+    "y": 470,
+    "w": 790,
+    "h": 860,
+    "html": "<div style=\"position:absolute;left:0px;top:0px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:270px;top:0px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:540px;top:0px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:0px;top:215px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:270px;top:215px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:540px;top:215px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:0px;top:430px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:270px;top:430px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:540px;top:430px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:0px;top:645px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:270px;top:645px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div><div style=\"position:absolute;left:540px;top:645px;width:240px;height:190px;border-radius:26px;background:rgba(30,72,92,.5)\"><div style=\"position:absolute;left:70px;top:82px;width:100px;height:72px\"><svg width=\"100\" height=\"72\" viewBox=\"0 0 100 72\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M22 58a20 20 0 0 1 4-39 28 28 0 0 1 54 6 18 18 0 0 1-2 35z\" fill=\"none\" stroke=\"#dcebf2\" stroke-opacity=\".5\" stroke-width=\"5\"/></svg></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "gl",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "label": "格子编号",
+    "x": 150,
+    "y": 470,
+    "w": 790,
+    "h": 860,
+    "html": "<div style=\"position:absolute;left:0px;top:16px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">1{{u}}</div><div style=\"position:absolute;left:270px;top:16px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">2{{u}}</div><div style=\"position:absolute;left:540px;top:16px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">3{{u}}</div><div style=\"position:absolute;left:0px;top:231px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">4{{u}}</div><div style=\"position:absolute;left:270px;top:231px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">5{{u}}</div><div style=\"position:absolute;left:540px;top:231px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">6{{u}}</div><div style=\"position:absolute;left:0px;top:446px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">7{{u}}</div><div style=\"position:absolute;left:270px;top:446px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">8{{u}}</div><div style=\"position:absolute;left:540px;top:446px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">9{{u}}</div><div style=\"position:absolute;left:0px;top:661px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">10{{u}}</div><div style=\"position:absolute;left:270px;top:661px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">11{{u}}</div><div style=\"position:absolute;left:540px;top:661px;width:240px;text-align:center;font:600 32px 'Noto Sans SC';color:#d5e6ec;opacity:.65\">12{{u}}</div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5,
+   "props": {
+    "label": "第1个亮格",
+    "x": 150,
+    "y": 470,
+    "w": 790,
+    "h": 860,
+    "html": "<div style=\"position:absolute;left:calc(mod({{k1}} - 1, 3)*270px);top:calc(round(down, ({{k1}} - 1)/3, 1)*215px);width:240px;height:190px;border-radius:26px;background:linear-gradient(180deg,#2f8df5,#6fb8fa);box-shadow:0 0 34px rgba(120,200,255,.75),inset 0 0 0 2px rgba(255,255,255,.55)\"><div style=\"position:absolute;left:0;right:0;top:10px;text-align:center;font:700 32px 'Noto Sans SC';color:#fff\">{{k1}}{{u}}</div><div style=\"position:absolute;left:66px;top:46px\"><svg width=\"120\" height=\"100\" viewBox=\"0 0 120 100\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"60\" cy=\"50\" r=\"30\" fill=\"#ffd21f\"/><path d=\"M60 50\" /><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(0 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(45 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(90 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(135 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(180 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(225 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(270 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(315 60 50)\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:4px;text-align:center;font:800 36px 'Noto Sans SC';color:#fff\">{{v1}}{{vu}}</div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 1.85,
+   "t1": 5,
+   "props": {
+    "label": "第2个亮格",
+    "x": 150,
+    "y": 470,
+    "w": 790,
+    "h": 860,
+    "html": "<div style=\"position:absolute;left:calc(mod({{k2}} - 1, 3)*270px);top:calc(round(down, ({{k2}} - 1)/3, 1)*215px);width:240px;height:190px;border-radius:26px;background:linear-gradient(180deg,#2f8df5,#6fb8fa);box-shadow:0 0 34px rgba(120,200,255,.75),inset 0 0 0 2px rgba(255,255,255,.55)\"><div style=\"position:absolute;left:0;right:0;top:10px;text-align:center;font:700 32px 'Noto Sans SC';color:#fff\">{{k2}}{{u}}</div><div style=\"position:absolute;left:66px;top:46px\"><svg width=\"120\" height=\"100\" viewBox=\"0 0 120 100\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"60\" cy=\"50\" r=\"30\" fill=\"#ffd21f\"/><path d=\"M60 50\" /><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(0 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(45 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(90 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(135 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(180 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(225 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(270 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(315 60 50)\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:4px;text-align:center;font:800 36px 'Noto Sans SC';color:#fff\">{{v2}}{{vu}}</div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 5,
+   "props": {
+    "label": "第3个亮格",
+    "x": 150,
+    "y": 470,
+    "w": 790,
+    "h": 860,
+    "html": "<div style=\"position:absolute;left:calc(mod({{k3}} - 1, 3)*270px);top:calc(round(down, ({{k3}} - 1)/3, 1)*215px);width:240px;height:190px;border-radius:26px;background:linear-gradient(180deg,#2f8df5,#6fb8fa);box-shadow:0 0 34px rgba(120,200,255,.75),inset 0 0 0 2px rgba(255,255,255,.55)\"><div style=\"position:absolute;left:0;right:0;top:10px;text-align:center;font:700 32px 'Noto Sans SC';color:#fff\">{{k3}}{{u}}</div><div style=\"position:absolute;left:66px;top:46px\"><svg width=\"120\" height=\"100\" viewBox=\"0 0 120 100\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><circle cx=\"60\" cy=\"50\" r=\"30\" fill=\"#ffd21f\"/><path d=\"M60 50\" /><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(0 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(45 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(90 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(135 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(180 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(225 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(270 60 50)\"/><rect x=\"57\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" fill=\"#ffd21f\" transform=\"rotate(315 60 50)\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:4px;text-align:center;font:800 36px 'Noto Sans SC';color:#fff\">{{v3}}{{vu}}</div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T03:12:05.225Z",
+ "no": 316,
+ "updatedAt": "2026-12-29T03:12:05.239Z"
+}

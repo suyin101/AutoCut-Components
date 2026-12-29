@@ -1,0 +1,118 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-竖排毛笔四字点题",
+ "name": "竖排毛笔四字点题",
+ "styled": false,
+ "duration": 3.6,
+ "when": "把前面讲的现象收成一个四字说法（这已经是一种「生活方式」了）",
+ "avoid": "只能四个字；人脸偏左的画面不用；一条片子一两次",
+ "note": "四个字一起由小弹大，压在画面左侧，右边留给人或素材。原片同一手法在两条片子里都用过",
+ "palette": {
+  "main": "#d6e36a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "一段有氛围的画面（可选，也可以直接压在真人上）"
+  ],
+  "cues": [
+   {
+    "key": "word",
+    "at": 0.1,
+    "trigger": "念到这四个字"
+   }
+  ],
+  "requiredSlots": [
+   "word"
+  ],
+  "minHold": 1.4,
+  "handoff": "下一句开始前淡出，或跟着素材一起切走"
+ },
+ "slots": [
+  {
+   "key": "word",
+   "label": "四个字",
+   "value": "生活方式",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "s",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.6,
+   "props": {
+    "label": "暗影",
+    "x": 62,
+    "y": 226,
+    "w": 300,
+    "h": 1130,
+    "text": "{{word}}",
+    "size": 214,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "vertical": true,
+    "color": "rgba(20,22,8,.55)",
+    "ls": 44,
+    "stroke": {
+     "color": "rgba(20,22,8,.4)",
+     "width": 16
+    }
+   }
+  },
+  {
+   "id": "word",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 3.6,
+   "props": {
+    "label": "竖排毛笔大字",
+    "x": 56,
+    "y": 218,
+    "w": 300,
+    "h": 1130,
+    "text": "{{word}}",
+    "size": 214,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.32,
+    "vertical": true,
+    "grad": [
+     "#fdffdc",
+     "#eaf39a",
+     "#d6e36a"
+    ],
+    "ls": 44,
+    "stroke": {
+     "color": "#eef6a6",
+     "width": 3
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:17:25.188Z",
+ "no": 233,
+ "updatedAt": "2026-12-29T02:17:25.194Z"
+}

@@ -1,0 +1,338 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-航拍点分现有和拟建后合总",
+ "name": "航拍点分现有和拟建后合总",
+ "duration": 7.6,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "同一园区或项目图上，先找已经运行的位置，再说明计划范围，最后才报整体规模。",
+ "avoid": "拟建不能当成现有。青红两组的数量和对应点位必须与实际项目一致。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "note": "调用时按成片实际口播标锚点。existing（念现有规模或点位时先出青色点）；planned（说计划扩展、还有哪些地块时红点分排补齐）；total（念清楚规划总量时地块继续保留，顶部出总数）。读完规划口径再切下段。",
+ "call": {
+  "materials": [
+   "同一张俯视图或航拍、已存在点和计划点位置及规模口径；模板使用示意点位可重新定位",
+   "固定航拍图（overhead）从 组件开始 到 组件结束，覆盖轨 fit:pip rect{ x:90,y:664,w:900,h:600 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "existing",
+    "at": 0.6,
+    "trigger": "念现有规模或点位时先出青色点"
+   },
+   {
+    "key": "planned",
+    "at": 2.42,
+    "trigger": "说计划扩展、还有哪些地块时红点分排补齐"
+   },
+   {
+    "key": "total",
+    "at": 5.05,
+    "trigger": "念清楚规划总量时地块继续保留，顶部出总数"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "读完规划口径再切下段。",
+  "requiredSlots": [
+   "currentText",
+   "plannedText",
+   "total",
+   "scope"
+  ]
+ },
+ "slots": [
+  {
+   "key": "currentText",
+   "label": "现有点位",
+   "value": "现有点位",
+   "max": 5
+  },
+  {
+   "key": "plannedText",
+   "label": "拟建点位",
+   "value": "拟建点位",
+   "max": 6
+  },
+  {
+   "key": "total",
+   "label": "3 GW",
+   "value": "3 GW",
+   "max": 5
+  },
+  {
+   "key": "scope",
+   "label": "规划合计 · 示例",
+   "value": "规划合计 · 示例",
+   "max": 15
+  }
+ ],
+ "parts": [
+  {
+   "id": "surround",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.6,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "surround",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#181c27\" fill-rule=\"evenodd\" d=\"M0 0H1080V1920H0Z M90 664h900v600h-900Z\"/></svg>"
+   }
+  },
+  {
+   "id": "overhead",
+   "type": "el",
+   "t0": 0,
+   "t1": 7.6,
+   "props": {
+    "x": 90,
+    "y": 664,
+    "w": 900,
+    "h": 600,
+    "label": "素材位置 · 固定航拍图",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff5;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "current",
+   "type": "el",
+   "t0": 0.6,
+   "t1": 7.6,
+   "props": {
+    "x": 813,
+    "y": 839,
+    "w": 78,
+    "h": 78,
+    "label": "current",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#71e5d855\" stroke=\"#71e5d8\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#71e5d8\"/></svg>"
+   }
+  },
+  {
+   "id": "currentText",
+   "type": "tx",
+   "t0": 0.6,
+   "t1": 7.6,
+   "props": {
+    "x": 125,
+    "y": 1280,
+    "w": 300,
+    "h": 86,
+    "label": "currentText",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{currentText}}",
+    "size": 54,
+    "color": "#8ae6dd",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "plan0",
+   "type": "el",
+   "t0": 2.42,
+   "t1": 7.6,
+   "props": {
+    "x": 413,
+    "y": 745,
+    "w": 78,
+    "h": 78,
+    "label": "plan0",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plan1",
+   "type": "el",
+   "t0": 2.57,
+   "t1": 7.6,
+   "props": {
+    "x": 518,
+    "y": 788,
+    "w": 78,
+    "h": 78,
+    "label": "plan1",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plan2",
+   "type": "el",
+   "t0": 2.7199999999999998,
+   "t1": 7.6,
+   "props": {
+    "x": 482,
+    "y": 928,
+    "w": 78,
+    "h": 78,
+    "label": "plan2",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plan3",
+   "type": "el",
+   "t0": 2.87,
+   "t1": 7.6,
+   "props": {
+    "x": 612,
+    "y": 952,
+    "w": 78,
+    "h": 78,
+    "label": "plan3",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plan4",
+   "type": "el",
+   "t0": 3.02,
+   "t1": 7.6,
+   "props": {
+    "x": 380,
+    "y": 1044,
+    "w": 78,
+    "h": 78,
+    "label": "plan4",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plan5",
+   "type": "el",
+   "t0": 3.17,
+   "t1": 7.6,
+   "props": {
+    "x": 519,
+    "y": 1070,
+    "w": 78,
+    "h": 78,
+    "label": "plan5",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 78 78\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"39\" cy=\"39\" r=\"33\" fill=\"#f79ca655\" stroke=\"#f79ca6\" stroke-width=\"5\"/><circle cx=\"39\" cy=\"39\" r=\"12\" fill=\"#f79ca6\"/></svg>"
+   }
+  },
+  {
+   "id": "plannedText",
+   "type": "tx",
+   "t0": 2.42,
+   "t1": 7.6,
+   "props": {
+    "x": 619,
+    "y": 1280,
+    "w": 333,
+    "h": 86,
+    "label": "plannedText",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{plannedText}}",
+    "size": 54,
+    "color": "#ffacb5",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "total",
+   "type": "tx",
+   "t0": 5.05,
+   "t1": 7.6,
+   "props": {
+    "x": 171,
+    "y": 445,
+    "w": 738,
+    "h": 181,
+    "label": "total",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{total}}",
+    "size": 132,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "scope",
+   "type": "tx",
+   "t0": 5.2,
+   "t1": 7.6,
+   "props": {
+    "x": 281,
+    "y": 611,
+    "w": 519,
+    "h": 47,
+    "label": "scope",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{scope}}",
+    "size": 34,
+    "color": "#cbd6eb",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.766Z",
+ "no": 216,
+ "updatedAt": "2026-12-28T07:22:01.779Z"
+}

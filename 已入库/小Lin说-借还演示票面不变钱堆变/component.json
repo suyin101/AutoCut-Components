@@ -1,0 +1,443 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-借还演示票面不变钱堆变",
+ "name": "借还演示票面不变钱堆变",
+ "duration": 8.7,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "用同一张票面演示名义金额和实际购买力的差异，适合利息与价格变化。",
+ "avoid": "演示数值需标假设，钱堆表示购买同样数量所需成本，别与票面混成一个字段。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "note": "调用时按成片实际口播标锚点。loan（说交付本金，同一票面停在两方中间）；assumption（明确给假设时先上橙字，之后增加所需钱堆）；fixed（问实际拿回多少时，把同样票面推到前景强调名义不变）。读完票面再解释购买力而非追加新数字。",
+ "call": {
+  "materials": [
+   "出借方、借入方、票面数字、假设变化量；内置无货币标志的演示纸条与堆叠"
+  ],
+  "cues": [
+   {
+    "key": "loan",
+    "at": 0.7,
+    "trigger": "说交付本金，同一票面停在两方中间"
+   },
+   {
+    "key": "assumption",
+    "at": 2.73,
+    "trigger": "明确给假设时先上橙字，之后增加所需钱堆"
+   },
+   {
+    "key": "fixed",
+    "at": 5.6,
+    "trigger": "问实际拿回多少时，把同样票面推到前景强调名义不变"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "读完票面再解释购买力而非追加新数字。",
+  "requiredSlots": [
+   "role1",
+   "role2",
+   "bill",
+   "assume",
+   "note"
+  ]
+ },
+ "slots": [
+  {
+   "key": "role1",
+   "label": "借入方",
+   "value": "借入方",
+   "max": 5
+  },
+  {
+   "key": "role2",
+   "label": "出借方",
+   "value": "出借方",
+   "max": 5
+  },
+  {
+   "key": "bill",
+   "label": "100",
+   "value": "100",
+   "max": 3
+  },
+  {
+   "key": "assume",
+   "label": "假设价格翻倍",
+   "value": "假设价格翻倍",
+   "max": 9
+  },
+  {
+   "key": "note",
+   "label": "票面金额未变",
+   "value": "票面金额未变",
+   "max": 14
+  }
+ ],
+ "parts": [
+  {
+   "id": "background",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.7,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "background",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;background:linear-gradient(#f9eed8,#d9c7a3);\"></div>"
+   }
+  },
+  {
+   "id": "borrower",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.7,
+   "props": {
+    "x": 124,
+    "y": 696,
+    "w": 224,
+    "h": 318,
+    "label": "borrower",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 224 318\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"112\" cy=\"67\" r=\"51\" fill=\"#d8aa84\"/><path d=\"M31 306q0-142 78-169 78 28 78 169Z\" fill=\"#665894\"/><path d=\"M77 167l-48 99m107-99 48 90\" stroke=\"#a391c6\" stroke-width=\"38\" stroke-linecap=\"round\"/></svg>"
+   }
+  },
+  {
+   "id": "lender",
+   "type": "el",
+   "t0": 0,
+   "t1": 8.7,
+   "props": {
+    "x": 761,
+    "y": 696,
+    "w": 224,
+    "h": 318,
+    "label": "lender",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 224 318\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"112\" cy=\"67\" r=\"51\" fill=\"#d8aa84\"/><path d=\"M31 306q0-142 78-169 78 28 78 169Z\" fill=\"#a27555\"/><path d=\"M77 167l-48 99m107-99 48 90\" stroke=\"#c59870\" stroke-width=\"38\" stroke-linecap=\"round\"/></svg>"
+   }
+  },
+  {
+   "id": "role1",
+   "type": "tx",
+   "t0": 0.18,
+   "t1": 8.7,
+   "props": {
+    "x": 112,
+    "y": 1030,
+    "w": 247,
+    "h": 86,
+    "label": "role1",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{role1}}",
+    "size": 48,
+    "color": "#563851",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "role2",
+   "type": "tx",
+   "t0": 0.18,
+   "t1": 8.7,
+   "props": {
+    "x": 741,
+    "y": 1030,
+    "w": 247,
+    "h": 86,
+    "label": "role2",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{role2}}",
+    "size": 48,
+    "color": "#563851",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "billbase",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 5.6,
+   "props": {
+    "x": 379,
+    "y": 832,
+    "w": 322,
+    "h": 127,
+    "label": "billbase",
+    "fx": "right",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#b5c877;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "bill",
+   "type": "tx",
+   "t0": 0.7,
+   "t1": 5.6,
+   "props": {
+    "x": 391,
+    "y": 832,
+    "w": 298,
+    "h": 127,
+    "label": "bill",
+    "fx": "right",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{bill}}",
+    "size": 86,
+    "color": "#41552e",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "assume",
+   "type": "tx",
+   "t0": 2.73,
+   "t1": 8.7,
+   "props": {
+    "x": 182,
+    "y": 441,
+    "w": 716,
+    "h": 116,
+    "label": "assume",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{assume}}",
+    "size": 74,
+    "color": "#bd593c",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "stack0",
+   "type": "el",
+   "t0": 2.73,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 1106,
+    "w": 335,
+    "h": 22,
+    "label": "stack0",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack1",
+   "type": "el",
+   "t0": 2.9,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 1082,
+    "w": 335,
+    "h": 22,
+    "label": "stack1",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack2",
+   "type": "el",
+   "t0": 3.07,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 1058,
+    "w": 335,
+    "h": 22,
+    "label": "stack2",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack3",
+   "type": "el",
+   "t0": 3.24,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 1034,
+    "w": 335,
+    "h": 22,
+    "label": "stack3",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack4",
+   "type": "el",
+   "t0": 3.41,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 1010,
+    "w": 335,
+    "h": 22,
+    "label": "stack4",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack5",
+   "type": "el",
+   "t0": 3.58,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 986,
+    "w": 335,
+    "h": 22,
+    "label": "stack5",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "stack6",
+   "type": "el",
+   "t0": 3.75,
+   "t1": 8.7,
+   "props": {
+    "x": 373,
+    "y": 962,
+    "w": 335,
+    "h": 22,
+    "label": "stack6",
+    "fx": "up",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #536c37;background:#91ad5a;border-radius:4px;\"></div>"
+   }
+  },
+  {
+   "id": "billFinalbase",
+   "type": "el",
+   "t0": 5.6,
+   "t1": 8.7,
+   "props": {
+    "x": 337,
+    "y": 767,
+    "w": 406,
+    "h": 148,
+    "label": "billFinalbase",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:2px solid #ffffff45;border-radius:13px;background:#c5d486;box-shadow:0 12px 33px #11172d44;\"></div>"
+   }
+  },
+  {
+   "id": "billFinal",
+   "type": "tx",
+   "t0": 5.6,
+   "t1": 8.7,
+   "props": {
+    "x": 349,
+    "y": 767,
+    "w": 382,
+    "h": 148,
+    "label": "billFinal",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{bill}}",
+    "size": 106,
+    "color": "#3f522c",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  },
+  {
+   "id": "note",
+   "type": "tx",
+   "t0": 5.6,
+   "t1": 8.7,
+   "props": {
+    "x": 148,
+    "y": 1312,
+    "w": 784,
+    "h": 88,
+    "label": "note",
+    "fx": "fade",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{note}}",
+    "size": 53,
+    "color": "#674f40",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": false
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:00.822Z",
+ "no": 206,
+ "updatedAt": "2026-12-28T07:22:00.834Z"
+}

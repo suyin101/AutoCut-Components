@@ -1,0 +1,192 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-实物斜尺换远景找小人",
+ "name": "实物斜尺换远景找小人",
+ "duration": 6.8,
+ "styled": false,
+ "palette": {
+  "main": "#f6f6f2",
+  "ink": "#19213a",
+  "accent": "#ffde78",
+  "blue": "#8bd3ed"
+ },
+ "when": "口播给尺寸后马上让观众用人作比例尺。特别适合楼、设备和长结构。",
+ "avoid": "两镜必须是同一对象。标线和人所在位置要按实拍重新拖动，数字要有实际出处。",
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "note": "调用时按成片实际口播标锚点。measure（手指到实际结构并念测量值时，画白色斜尺）；wide（口播说站在旁边有多小，切远景并用黄箭头标人）；clear（观众找到人后撤箭头，留远景或接真人）。下一句再讲容量或用途，保持尺度定义不变。",
+ "call": {
+  "materials": [
+   "同一设备的近景、能看见人在设备旁的远景、尺寸与单位；斜尺和黄箭头位置独立可拖",
+   "同一实物近景（near）从 组件开始 到 wide，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音",
+   "同一实物远景（wideShot）从 wide 到 组件结束，覆盖轨 fit:pip rect{ x:0,y:0,w:1080,h:1920 }，原声默认静音"
+  ],
+  "cues": [
+   {
+    "key": "measure",
+    "at": 0.72,
+    "trigger": "手指到实际结构并念测量值时，画白色斜尺"
+   },
+   {
+    "key": "wide",
+    "at": 2.86,
+    "trigger": "口播说站在旁边有多小，切远景并用黄箭头标人"
+   },
+   {
+    "key": "clear",
+    "at": 5.52,
+    "trigger": "观众找到人后撤箭头，留远景或接真人"
+   }
+  ],
+  "minHold": 0.85,
+  "handoff": "下一句再讲容量或用途，保持尺度定义不变。",
+  "requiredSlots": [
+   "length",
+   "personMarker"
+  ]
+ },
+ "slots": [
+  {
+   "key": "length",
+   "label": "约 100 m",
+   "value": "约 100 m",
+   "max": 7
+  },
+  {
+   "key": "personMarker",
+   "label": "人在这里",
+   "value": "人在这里",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "near",
+   "type": "el",
+   "t0": 0,
+   "t1": 2.86,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 同一实物近景",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "wideShot",
+   "type": "el",
+   "t0": 2.86,
+   "t1": 6.8,
+   "props": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "label": "素材位置 · 同一实物远景",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<div style=\"position:absolute;inset:0;box-sizing:border-box;border:3px solid #fff1;border-radius:14px;background:#8d9bbd12;\"></div>"
+   }
+  },
+  {
+   "id": "ruler",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 2.86,
+   "props": {
+    "x": 392,
+    "y": 407,
+    "w": 510,
+    "h": 690,
+    "label": "ruler",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 510 690\" xmlns=\"http://www.w3.org/2000/svg\"><path data-draw=\"0\" data-dur=\"0.45\" d=\"M7 6L502 661M4 76L61 6M444 679L505 602\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\" /></svg>"
+   }
+  },
+  {
+   "id": "length",
+   "type": "tx",
+   "t0": 0.72,
+   "t1": 2.86,
+   "props": {
+    "x": 638,
+    "y": 791,
+    "w": 340,
+    "h": 83,
+    "label": "length",
+    "fx": "none",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{length}}",
+    "size": 56,
+    "color": "#f6f6f2",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  },
+  {
+   "id": "pointer",
+   "type": "el",
+   "t0": 2.86,
+   "t1": 5.52,
+   "props": {
+    "x": 275,
+    "y": 1066,
+    "w": 203,
+    "h": 205,
+    "label": "pointer",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "html": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 203 205\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 29l34-25 109 110 26-24 15 107-103-19 25-21Z\" fill=\"#ffe258\" stroke=\"#8c6e34\" stroke-width=\"4\"/></svg>"
+   }
+  },
+  {
+   "id": "personMarker",
+   "type": "tx",
+   "t0": 2.86,
+   "t1": 5.52,
+   "props": {
+    "x": 155,
+    "y": 969,
+    "w": 374,
+    "h": 126,
+    "label": "personMarker",
+    "fx": "pop",
+    "fxd": 0.28,
+    "outro": 0.05,
+    "text": "{{personMarker}}",
+    "size": 68,
+    "color": "#ffe258",
+    "font": "sans",
+    "align": "center",
+    "valign": "middle",
+    "weight": 800,
+    "shadow": true
+   }
+  }
+ ],
+ "createdAt": "2026-12-28T07:22:01.669Z",
+ "no": 215,
+ "updatedAt": "2026-12-28T07:22:01.682Z"
+}

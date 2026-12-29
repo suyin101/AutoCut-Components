@@ -1,0 +1,632 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-一正一反两条路",
+ "name": "一正一反两条路",
+ "styled": false,
+ "duration": 7.4,
+ "when": "你以为这样做会变好，其实绕一圈反而更糟；反过来做，看着不好最后却变好",
+ "avoid": "因果要真的有两条路、结果相反；每张卡最多 4 个字",
+ "note": "中间留了窗口露出主播，不用另外做小窗。先讲第一种：上面箭头是「看起来」，下面是「实际上」；说「反过来」时整张图颜色对调",
+ "palette": {
+  "main": "#7fa85a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a1",
+    "at": 0.2,
+    "trigger": "说到第一种做法"
+   },
+   {
+    "key": "u1",
+    "at": 0.9,
+    "trigger": "说表面上会怎样"
+   },
+   {
+    "key": "c1",
+    "at": 1.7,
+    "trigger": "说实际上先影响什么"
+   },
+   {
+    "key": "d",
+    "at": 2.2,
+    "trigger": "说接着影响什么"
+   },
+   {
+    "key": "a2",
+    "at": 3.6,
+    "trigger": "说「反过来」"
+   },
+   {
+    "key": "c2",
+    "at": 4.1,
+    "trigger": "说另一种做法的影响"
+   },
+   {
+    "key": "u2",
+    "at": 6.1,
+    "trigger": "说表面上的担心"
+   }
+  ],
+  "requiredSlots": [
+   "a1",
+   "b",
+   "good",
+   "bad",
+   "c1",
+   "d",
+   "a2",
+   "c2"
+  ],
+  "minHold": 1.2,
+  "handoff": "第二种讲完收回真人全屏"
+ },
+ "slots": [
+  {
+   "key": "a1",
+   "label": "左卡（第一种做法）",
+   "value": "节衣缩食",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "右卡（最后的结果）",
+   "value": "政府财政",
+   "max": 4
+  },
+  {
+   "key": "good",
+   "label": "变好的说法",
+   "value": "改善",
+   "max": 3
+  },
+  {
+   "key": "bad",
+   "label": "变差的说法",
+   "value": "恶化",
+   "max": 3
+  },
+  {
+   "key": "c1",
+   "label": "中间第一张（第一种）",
+   "value": "抑制经济",
+   "max": 4
+  },
+  {
+   "key": "d",
+   "label": "中间第二张",
+   "value": "政府税收",
+   "max": 4
+  },
+  {
+   "key": "a2",
+   "label": "左卡（第二种做法）",
+   "value": "扩大刺激",
+   "max": 4
+  },
+  {
+   "key": "c2",
+   "label": "中间第一张（第二种）",
+   "value": "刺激经济",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg1",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.8000000000000003,
+   "props": {
+    "label": "上绿下红底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM312 640H768V1070H312Z')\"><div style=\"position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(180deg,#d9e6a0,#b8cf86)\"></div><div style=\"position:absolute;left:0;right:0;top:860px;bottom:0;background:linear-gradient(180deg,#6b2024,#1d0a0b);-webkit-mask:linear-gradient(180deg,transparent,#000 90px)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(0 0) scale(1 -1)\" fill=\"rgba(120,150,80,.4)\"><rect x=\"-10\" y=\"-134\" width=\"52\" height=\"134\"/><rect x=\"52\" y=\"-107\" width=\"65\" height=\"107\"/><rect x=\"114\" y=\"-119\" width=\"64\" height=\"119\"/><rect x=\"176\" y=\"-97\" width=\"65\" height=\"97\"/><rect x=\"238\" y=\"-224\" width=\"51\" height=\"224\"/><rect x=\"300\" y=\"-107\" width=\"67\" height=\"107\"/><rect x=\"362\" y=\"-78\" width=\"48\" height=\"78\"/><rect x=\"424\" y=\"-114\" width=\"61\" height=\"114\"/><rect x=\"486\" y=\"-135\" width=\"67\" height=\"135\"/><rect x=\"548\" y=\"-170\" width=\"44\" height=\"170\"/><rect x=\"610\" y=\"-215\" width=\"48\" height=\"215\"/><rect x=\"672\" y=\"-130\" width=\"44\" height=\"130\"/><rect x=\"734\" y=\"-97\" width=\"70\" height=\"97\"/><rect x=\"796\" y=\"-127\" width=\"46\" height=\"127\"/><rect x=\"858\" y=\"-175\" width=\"70\" height=\"175\"/><rect x=\"920\" y=\"-171\" width=\"67\" height=\"171\"/><rect x=\"982\" y=\"-125\" width=\"48\" height=\"125\"/><rect x=\"1044\" y=\"-119\" width=\"55\" height=\"119\"/></g><g transform=\"translate(0 1920) scale(1 2.2)\" fill=\"rgba(20,6,8,.55)\"><rect x=\"-10\" y=\"-134\" width=\"52\" height=\"134\"/><rect x=\"52\" y=\"-107\" width=\"65\" height=\"107\"/><rect x=\"114\" y=\"-119\" width=\"64\" height=\"119\"/><rect x=\"176\" y=\"-97\" width=\"65\" height=\"97\"/><rect x=\"238\" y=\"-224\" width=\"51\" height=\"224\"/><rect x=\"300\" y=\"-107\" width=\"67\" height=\"107\"/><rect x=\"362\" y=\"-78\" width=\"48\" height=\"78\"/><rect x=\"424\" y=\"-114\" width=\"61\" height=\"114\"/><rect x=\"486\" y=\"-135\" width=\"67\" height=\"135\"/><rect x=\"548\" y=\"-170\" width=\"44\" height=\"170\"/><rect x=\"610\" y=\"-215\" width=\"48\" height=\"215\"/><rect x=\"672\" y=\"-130\" width=\"44\" height=\"130\"/><rect x=\"734\" y=\"-97\" width=\"70\" height=\"97\"/><rect x=\"796\" y=\"-127\" width=\"46\" height=\"127\"/><rect x=\"858\" y=\"-175\" width=\"70\" height=\"175\"/><rect x=\"920\" y=\"-171\" width=\"67\" height=\"171\"/><rect x=\"982\" y=\"-125\" width=\"48\" height=\"125\"/><rect x=\"1044\" y=\"-119\" width=\"55\" height=\"119\"/></g></svg></div><div style=\"position:absolute;left:308px;top:636px;width:456px;height:430px;border:4px solid #f4f3e4;box-shadow:0 14px 40px rgba(0,0,0,.35)\"></div>",
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "bg2",
+   "type": "el",
+   "t0": 3.6,
+   "t1": 7.4,
+   "props": {
+    "label": "上红下绿底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM312 640H768V1070H312Z')\"><div style=\"position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(180deg,#3a1114,#5e1b20)\"></div><div style=\"position:absolute;left:0;right:0;top:860px;bottom:0;background:linear-gradient(180deg,#c4d88e,#9dbb78);-webkit-mask:linear-gradient(180deg,transparent,#000 90px)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(0 0) scale(1 -1)\" fill=\"rgba(18,5,7,.5)\"><rect x=\"-10\" y=\"-134\" width=\"52\" height=\"134\"/><rect x=\"52\" y=\"-107\" width=\"65\" height=\"107\"/><rect x=\"114\" y=\"-119\" width=\"64\" height=\"119\"/><rect x=\"176\" y=\"-97\" width=\"65\" height=\"97\"/><rect x=\"238\" y=\"-224\" width=\"51\" height=\"224\"/><rect x=\"300\" y=\"-107\" width=\"67\" height=\"107\"/><rect x=\"362\" y=\"-78\" width=\"48\" height=\"78\"/><rect x=\"424\" y=\"-114\" width=\"61\" height=\"114\"/><rect x=\"486\" y=\"-135\" width=\"67\" height=\"135\"/><rect x=\"548\" y=\"-170\" width=\"44\" height=\"170\"/><rect x=\"610\" y=\"-215\" width=\"48\" height=\"215\"/><rect x=\"672\" y=\"-130\" width=\"44\" height=\"130\"/><rect x=\"734\" y=\"-97\" width=\"70\" height=\"97\"/><rect x=\"796\" y=\"-127\" width=\"46\" height=\"127\"/><rect x=\"858\" y=\"-175\" width=\"70\" height=\"175\"/><rect x=\"920\" y=\"-171\" width=\"67\" height=\"171\"/><rect x=\"982\" y=\"-125\" width=\"48\" height=\"125\"/><rect x=\"1044\" y=\"-119\" width=\"55\" height=\"119\"/></g><g transform=\"translate(0 1920) scale(1 2.2)\" fill=\"rgba(120,150,84,.55)\"><rect x=\"-10\" y=\"-134\" width=\"52\" height=\"134\"/><rect x=\"52\" y=\"-107\" width=\"65\" height=\"107\"/><rect x=\"114\" y=\"-119\" width=\"64\" height=\"119\"/><rect x=\"176\" y=\"-97\" width=\"65\" height=\"97\"/><rect x=\"238\" y=\"-224\" width=\"51\" height=\"224\"/><rect x=\"300\" y=\"-107\" width=\"67\" height=\"107\"/><rect x=\"362\" y=\"-78\" width=\"48\" height=\"78\"/><rect x=\"424\" y=\"-114\" width=\"61\" height=\"114\"/><rect x=\"486\" y=\"-135\" width=\"67\" height=\"135\"/><rect x=\"548\" y=\"-170\" width=\"44\" height=\"170\"/><rect x=\"610\" y=\"-215\" width=\"48\" height=\"215\"/><rect x=\"672\" y=\"-130\" width=\"44\" height=\"130\"/><rect x=\"734\" y=\"-97\" width=\"70\" height=\"97\"/><rect x=\"796\" y=\"-127\" width=\"46\" height=\"127\"/><rect x=\"858\" y=\"-175\" width=\"70\" height=\"175\"/><rect x=\"920\" y=\"-171\" width=\"67\" height=\"171\"/><rect x=\"982\" y=\"-125\" width=\"48\" height=\"125\"/><rect x=\"1044\" y=\"-119\" width=\"55\" height=\"119\"/></g></svg></div><div style=\"position:absolute;left:308px;top:636px;width:456px;height:430px;border:4px solid #f4f3e4;box-shadow:0 14px 40px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "A1",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 3.6,
+   "props": {
+    "label": "左卡（第一种）",
+    "x": 56,
+    "y": 650,
+    "w": 230,
+    "h": 410,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#6c2230,#3b1019);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:9px;top:170px\"><svg width=\"212\" height=\"190\" viewBox=\"0 0 212 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M40 176V96l66-50 66 50v80zM80 176v-46h52v46\" stroke=\"#e8dcb4\" stroke-width=\"6\" fill=\"rgba(232,220,180,.18)\"/></svg></div>",
+    "outro": 0.1,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a1",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 3.6,
+   "props": {
+    "label": "左卡字（第一种）",
+    "x": 56,
+    "y": 690,
+    "w": 230,
+    "h": 90,
+    "text": "{{a1}}",
+    "size": 50,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "A1"
+   }
+  },
+  {
+   "id": "A2",
+   "type": "el",
+   "t0": 3.6,
+   "t1": 7.4,
+   "props": {
+    "label": "左卡（第二种）",
+    "x": 56,
+    "y": 650,
+    "w": 230,
+    "h": 410,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#2f6a35,#15391c);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:9px;top:170px\"><svg width=\"212\" height=\"190\" viewBox=\"0 0 212 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M40 176V96l66-50 66 50v80zM80 176v-46h52v46\" stroke=\"#e8dcb4\" stroke-width=\"6\" fill=\"rgba(232,220,180,.18)\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "a2",
+   "type": "tx",
+   "t0": 3.6,
+   "t1": 7.4,
+   "props": {
+    "label": "左卡字（第二种）",
+    "x": 56,
+    "y": 690,
+    "w": 230,
+    "h": 90,
+    "text": "{{a2}}",
+    "size": 50,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.3,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "A2"
+   }
+  },
+  {
+   "id": "B",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 7.4,
+   "props": {
+    "label": "右卡",
+    "x": 794,
+    "y": 650,
+    "w": 230,
+    "h": 410,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#2c4170,#141f3c);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:9px;top:170px\"><svg width=\"212\" height=\"190\" viewBox=\"0 0 212 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M30 176h152M44 176V104M76 176V104M108 176V104M140 176V104M170 176V104M30 100L106 48l76 52z\" stroke=\"#e8dcb4\" stroke-width=\"7\" fill=\"rgba(232,220,180,.18)\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 7.4,
+   "props": {
+    "label": "右卡字",
+    "x": 794,
+    "y": 690,
+    "w": 230,
+    "h": 90,
+    "text": "{{b}}",
+    "size": 50,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "B"
+   }
+  },
+  {
+   "id": "r1",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 3.6,
+   "props": {
+    "label": "上面绿色大箭头",
+    "x": 0,
+    "y": 370,
+    "w": 1080,
+    "h": 300,
+    "html": "<svg width=\"1080\" height=\"300\" viewBox=\"0 0 1080 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M150 236Q540 -70 896 178\" stroke=\"#7fa85a\" stroke-width=\"54\" fill=\"none\"/><path d=\"M846 214L962 246 934 116Z\" fill=\"#7fa85a\"/></svg>",
+    "outro": 0.1,
+    "fx": "wipe",
+    "fxd": 0.5
+   }
+  },
+  {
+   "id": "u1",
+   "type": "tx",
+   "t0": 0.9,
+   "t1": 3.6,
+   "props": {
+    "label": "上面的字（第一种）",
+    "x": 440,
+    "y": 286,
+    "w": 200,
+    "h": 70,
+    "text": "{{good}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#4d7230"
+   }
+  },
+  {
+   "id": "r2",
+   "type": "el",
+   "t0": 6,
+   "t1": 7.4,
+   "props": {
+    "label": "上面红色大箭头",
+    "x": 0,
+    "y": 370,
+    "w": 1080,
+    "h": 300,
+    "html": "<svg width=\"1080\" height=\"300\" viewBox=\"0 0 1080 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M150 236Q540 -70 896 178\" stroke=\"#a5353e\" stroke-width=\"54\" fill=\"none\"/><path d=\"M846 214L962 246 934 116Z\" fill=\"#a5353e\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.5
+   }
+  },
+  {
+   "id": "u2",
+   "type": "tx",
+   "t0": 6.1,
+   "t1": 7.4,
+   "props": {
+    "label": "上面的字（第二种）",
+    "x": 440,
+    "y": 286,
+    "w": 200,
+    "h": 70,
+    "text": "{{bad}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ee8b8b"
+   }
+  },
+  {
+   "id": "s1",
+   "type": "el",
+   "t0": 1.7,
+   "t1": 3.6,
+   "props": {
+    "label": "下面红色小箭头",
+    "x": 0,
+    "y": 1060,
+    "w": 1080,
+    "h": 300,
+    "html": "<svg width=\"1080\" height=\"300\" viewBox=\"0 0 1080 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#c2434b\"><path d=\"M170 30l62 62-20 20 84 10-10-84-20 20-62-62z\" transform=\"translate(-8 0)\"/><path d=\"M500 146h54v-24l56 48-56 48v-24h-54z\"/><path d=\"M850 150l62-62 20 20 10-84-84 10 20 20-62 62z\" transform=\"translate(16 0)\"/></g></svg>",
+    "outro": 0.1,
+    "fx": "wipe",
+    "fxd": 0.7
+   }
+  },
+  {
+   "id": "s2",
+   "type": "el",
+   "t0": 4.1,
+   "t1": 7.4,
+   "props": {
+    "label": "下面绿色小箭头",
+    "x": 0,
+    "y": 1060,
+    "w": 1080,
+    "h": 300,
+    "html": "<svg width=\"1080\" height=\"300\" viewBox=\"0 0 1080 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#5b9a48\"><path d=\"M170 30l62 62-20 20 84 10-10-84-20 20-62-62z\" transform=\"translate(-8 0)\"/><path d=\"M500 146h54v-24l56 48-56 48v-24h-54z\"/><path d=\"M850 150l62-62 20 20 10-84-84 10 20 20-62 62z\" transform=\"translate(16 0)\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.7
+   }
+  },
+  {
+   "id": "v1",
+   "type": "tx",
+   "t0": 2.1,
+   "t1": 3.6,
+   "props": {
+    "label": "下面的字（第一种）",
+    "x": 455,
+    "y": 1300,
+    "w": 150,
+    "h": 56,
+    "text": "{{bad}}",
+    "size": 36,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ffb0ae"
+   }
+  },
+  {
+   "id": "v2",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 7.4,
+   "props": {
+    "label": "下面的字（第二种）",
+    "x": 455,
+    "y": 1300,
+    "w": 150,
+    "h": 56,
+    "text": "{{good}}",
+    "size": 36,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#2f6323"
+   }
+  },
+  {
+   "id": "C1",
+   "type": "el",
+   "t0": 1.7,
+   "t1": 3.6,
+   "props": {
+    "label": "中间第一张（第一种）",
+    "x": 236,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#4a2c6e,#2c1945);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.1,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "C1t",
+   "type": "tx",
+   "t0": 1.7,
+   "t1": 3.6,
+   "props": {
+    "label": "中间第一张（第一种）字",
+    "x": 236,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "text": "{{c1}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "C1"
+   }
+  },
+  {
+   "id": "D1",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 3.6,
+   "props": {
+    "label": "中间第二张（第一种）",
+    "x": 616,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#6a2340,#3d1224);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.1,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "D1t",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 3.6,
+   "props": {
+    "label": "中间第二张（第一种）字",
+    "x": 616,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "text": "{{d}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "D1"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "el",
+   "t0": 4.1,
+   "t1": 7.4,
+   "props": {
+    "label": "中间第一张（第二种）",
+    "x": 236,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#2f8a45,#17552a);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "C2t",
+   "type": "tx",
+   "t0": 4.1,
+   "t1": 7.4,
+   "props": {
+    "label": "中间第一张（第二种）字",
+    "x": 236,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "text": "{{c2}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "C2"
+   }
+  },
+  {
+   "id": "D2",
+   "type": "el",
+   "t0": 4.5,
+   "t1": 7.4,
+   "props": {
+    "label": "中间第二张（第二种）",
+    "x": 616,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(170deg,#1f7a78,#0f4a49);box-shadow:inset 0 0 0 2px rgba(235,235,190,.4),0 14px 30px rgba(0,0,0,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "D2t",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 7.4,
+   "props": {
+    "label": "中间第二张（第二种）字",
+    "x": 616,
+    "y": 1156,
+    "w": 250,
+    "h": 136,
+    "text": "{{d}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fbf3d2",
+    "ls": 1,
+    "attach": "D2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T02:40:11.633Z",
+ "no": 279,
+ "updatedAt": "2026-12-29T02:40:11.643Z"
+}
