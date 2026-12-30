@@ -1,0 +1,201 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材框",
+ "css": "",
+ "id": "小Lin说-金边竖框连翻照片",
+ "name": "金边竖框连翻照片",
+ "styled": false,
+ "duration": 4.8,
+ "when": "一口气给几张活动现场的照片：「那天来了好多人」",
+ "avoid": "每 1.2 秒换一张，正好四张竖图；四张图要是同一场合拍的",
+ "note": "中间是空的，露出底下的画面，把四张竖图按 1.2 秒一张放在覆盖轨，翻页的光正好盖住切换。窗口大约 820×1240",
+ "palette": {
+  "main": "#e3d08c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260930-我去法国公爵家主持了一场发布会 #vlog#真财"
+ },
+ "call": {
+  "materials": [
+   "必配：四张竖图（放覆盖轨）"
+  ],
+  "cues": [
+   {
+    "key": "fr",
+    "at": 0,
+    "trigger": "说到那天"
+   },
+   {
+    "key": "w1",
+    "at": 1.16,
+    "trigger": "换第二张"
+   },
+   {
+    "key": "w2",
+    "at": 2.36,
+    "trigger": "换第三张"
+   },
+   {
+    "key": "w3",
+    "at": 3.56,
+    "trigger": "换第四张"
+   }
+  ],
+  "requiredSlots": [],
+  "minHold": 1.2,
+  "handoff": "硬切回真人"
+ },
+ "slots": [],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "框外暗底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM156 190H924Q950 190 950 216V1404Q950 1430 924 1430H156Q130 1430 130 1404V216Q130 190 156 190Z')\"><div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div><div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 44%,rgba(214,190,120,.12),transparent)\"></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "fr",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "金色细边",
+    "x": 124,
+    "y": 184,
+    "w": 832,
+    "h": 1252,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:32px;box-shadow:inset 0 0 0 5px #e3d08c,0 0 34px rgba(240,214,130,.4),inset 0 0 26px rgba(240,214,130,.28)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "lt",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "沿边走的光",
+    "x": 90,
+    "y": 144,
+    "w": 300,
+    "h": 90,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 50% 14% at 50% 50%,#fffbe0,rgba(255,236,160,.5) 40%,transparent)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0
+    },
+    {
+     "t": 4.8,
+     "x": 600,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "lb",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "下边走的光",
+    "x": 690,
+    "y": 1386,
+    "w": 300,
+    "h": 90,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 50% 14% at 50% 50%,#fffbe0,rgba(255,236,160,.5) 40%,transparent)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0
+    },
+    {
+     "t": 4.8,
+     "x": -600,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "el",
+   "t0": 1.16,
+   "t1": 1.5,
+   "props": {
+    "label": "第1次翻页的光",
+    "x": 130,
+    "y": 190,
+    "w": 820,
+    "h": 1240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:26px;background:linear-gradient(115deg,rgba(255,250,225,.2),rgba(255,246,205,.85) 50%,rgba(255,250,225,.2))\"></div>",
+    "outro": 0.24,
+    "fx": "fade",
+    "fxd": 0.05
+   }
+  },
+  {
+   "id": "w2",
+   "type": "el",
+   "t0": 2.36,
+   "t1": 2.7,
+   "props": {
+    "label": "第2次翻页的光",
+    "x": 130,
+    "y": 190,
+    "w": 820,
+    "h": 1240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:26px;background:linear-gradient(115deg,rgba(255,250,225,.2),rgba(255,246,205,.85) 50%,rgba(255,250,225,.2))\"></div>",
+    "outro": 0.24,
+    "fx": "fade",
+    "fxd": 0.05
+   }
+  },
+  {
+   "id": "w3",
+   "type": "el",
+   "t0": 3.56,
+   "t1": 3.9,
+   "props": {
+    "label": "第3次翻页的光",
+    "x": 130,
+    "y": 190,
+    "w": 820,
+    "h": 1240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:26px;background:linear-gradient(115deg,rgba(255,250,225,.2),rgba(255,246,205,.85) 50%,rgba(255,250,225,.2))\"></div>",
+    "outro": 0.24,
+    "fx": "fade",
+    "fxd": 0.05
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:14:50.575Z",
+ "no": 409,
+ "updatedAt": "2026-12-30T03:14:50.598Z"
+}

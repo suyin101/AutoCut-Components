@@ -1,0 +1,317 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "开场钩子",
+ "css": "",
+ "id": "小Lin说-旗子升起来的暗场片名",
+ "name": "旗子升起来的暗场片名",
+ "styled": false,
+ "duration": 4.4,
+ "when": "带大家去一个地方、进入一个主题时报片名：「小学六年，必争之地」",
+ "avoid": "每行正好 4 个字最好看；底下的实景要自己配，别用纯人脸近景",
+ "note": "实景压暗，旗子从下面升起来飘着，两行金字和暗英文。旗子是纯色加书本图案，不是任何国家的旗",
+ "palette": {
+  "main": "#f3d7a6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261116-我闯进了东南亚一个神秘的园区... #燃起来了大"
+ },
+ "call": {
+  "materials": [
+   "必配：一段实景空镜"
+  ],
+  "cues": [
+   {
+    "key": "fl",
+    "at": 0.05,
+    "trigger": "镜头切到实景"
+   },
+   {
+    "key": "a",
+    "at": 0.25,
+    "trigger": "念片名"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b"
+  ],
+  "minHold": 2,
+  "handoff": "硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "片名第一行",
+   "value": "小学六年",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "片名第二行",
+   "value": "必争之地",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "英文第一行",
+   "value": "A BATTLEGROUND FOR",
+   "max": 20
+  },
+  {
+   "key": "e2",
+   "label": "英文第二行",
+   "value": "EVERY FAMILY",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "dk",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "压暗实景",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(rgba(14,15,17,.72),rgba(14,15,17,.6) 60%,rgba(10,10,12,.82))\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 4.4,
+   "props": {
+    "label": "英文第一行",
+    "x": 60,
+    "y": 745,
+    "w": 960,
+    "h": 100,
+    "text": "{{e1}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#8b8d90",
+    "opacity": 0.55
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 4.4,
+   "props": {
+    "label": "英文第二行",
+    "x": 60,
+    "y": 845,
+    "w": 960,
+    "h": 100,
+    "text": "{{e2}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#8b8d90",
+    "opacity": 0.55
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 4.4,
+   "props": {
+    "label": "片名第一行",
+    "x": 60,
+    "y": 290,
+    "w": 960,
+    "h": 210,
+    "text": "{{a}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.35,
+    "ls": 14,
+    "grad": [
+     "#fff0d2",
+     "#b98a52",
+     "#f3d7a6",
+     "#8d6234"
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0.38,
+   "t1": 4.4,
+   "props": {
+    "label": "片名第二行",
+    "x": 60,
+    "y": 500,
+    "w": 960,
+    "h": 210,
+    "text": "{{b}}",
+    "size": 176,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.35,
+    "ls": 14,
+    "grad": [
+     "#fff0d2",
+     "#b98a52",
+     "#f3d7a6",
+     "#8d6234"
+    ]
+   }
+  },
+  {
+   "id": "fl",
+   "type": "el",
+   "t0": 0.05,
+   "t1": 4.4,
+   "props": {
+    "label": "飘着的旗子",
+    "x": 462,
+    "y": 1010,
+    "w": 560,
+    "h": 360,
+    "html": "<div style=\"position:absolute;inset:0;filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))\"><svg width=\"560\" height=\"360\" viewBox=\"0 0 560 360\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"fg_b1413_fl\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#b9502a\"/><stop offset=\"0.14\" stop-color=\"#e8894a\"/><stop offset=\"0.3\" stop-color=\"#a84420\"/><stop offset=\"0.46\" stop-color=\"#f0a05c\"/><stop offset=\"0.62\" stop-color=\"#a03e1c\"/><stop offset=\"0.8\" stop-color=\"#e27f42\"/><stop offset=\"1\" stop-color=\"#8f3416\"/></linearGradient></defs><path d=\"M0 20C90-20 150 60 250 26S410-14 556 40C540 120 566 200 548 316C420 270 340 340 240 312S90 270 0 316Z\" fill=\"url(#fg_b1413_fl)\"/><path d=\"M0 20C90-20 150 60 250 26S410-14 556 40l-2 26C410 14 350 78 250 52S90 6 0 46z\" fill=\"#fff\" fill-opacity=\".12\"/><g transform=\"translate(276 168) skewY(4)\"><path d=\"M0-34C-30-62-74-60-100-46V50c30-12 70-10 100 14 30-24 70-26 100-14V-46C74-60 30-62 0-34z\" fill=\"#fff1d8\"/><path d=\"M0-34V64\" stroke=\"#b9502a\" stroke-width=\"6\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "y": 620
+    },
+    {
+     "t": 0.45,
+     "y": 0,
+     "e": "power3.out"
+    },
+    {
+     "t": 0.95,
+     "y": 0,
+     "ry": -10,
+     "r": -1.2,
+     "s": 0.98,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.45,
+     "y": 0,
+     "ry": 16,
+     "r": 1.6,
+     "s": 1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.95,
+     "y": 0,
+     "ry": -10,
+     "r": -1.2,
+     "s": 0.98,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.45,
+     "y": 0,
+     "ry": 16,
+     "r": 1.6,
+     "s": 1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.95,
+     "y": 0,
+     "ry": -10,
+     "r": -1.2,
+     "s": 0.98,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.45,
+     "y": 0,
+     "ry": 16,
+     "r": 1.6,
+     "s": 1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.95,
+     "y": 0,
+     "ry": -10,
+     "r": -1.2,
+     "s": 0.98,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "po",
+   "type": "el",
+   "t0": 0.05,
+   "t1": 4.4,
+   "props": {
+    "label": "旗杆",
+    "x": 440,
+    "y": 980,
+    "w": 26,
+    "h": 940,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:13px 13px 0 0;background:linear-gradient(90deg,#8f9296,#f2f3f4 40%,#6f7276)\"></div><div style=\"position:absolute;left:-7px;top:-22px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#a88a50)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "y": 940
+    },
+    {
+     "t": 0.45,
+     "y": 0,
+     "e": "power3.out"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:17.676Z",
+ "no": 392,
+ "updatedAt": "2026-12-30T03:13:17.699Z"
+}

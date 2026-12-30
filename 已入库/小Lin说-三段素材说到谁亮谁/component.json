@@ -1,0 +1,258 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-三段素材说到谁亮谁",
+ "name": "三段素材说到谁亮谁",
+ "styled": false,
+ "duration": 4.6,
+ "when": "一句话里连着举三个例子，每个都有画面：写作业、吃饭、睡觉，说到哪个亮哪个",
+ "avoid": "每格的词最多 5 个字；三段素材要一眼看得出不一样",
+ "note": "三段素材从头就在播，只是没说到的压暗；说到时暗层撤掉、彩色词弹出来。把画的示意图换成自己的视频",
+ "palette": {
+  "main": "#f6efa0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20260908-真正干活的机器人，到底都在干嘛？ #机器人 #A"
+ },
+ "call": {
+  "materials": [
+   "三段横的视频"
+  ],
+  "cues": [
+   {
+    "key": "w1",
+    "at": 0.1,
+    "trigger": "念第一个例子"
+   },
+   {
+    "key": "w2",
+    "at": 1,
+    "trigger": "念第二个"
+   },
+   {
+    "key": "w3",
+    "at": 1.9,
+    "trigger": "念第三个"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "minHold": 1.2,
+  "handoff": "三格全亮后停一下，硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "第1个词",
+   "value": "跑步",
+   "max": 5
+  },
+  {
+   "key": "w2",
+   "label": "第2个词",
+   "value": "跳舞",
+   "max": 5
+  },
+  {
+   "key": "w3",
+   "label": "第3个词",
+   "value": "卖萌",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "m1",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "素材位1",
+    "x": 140,
+    "y": 250,
+    "w": 800,
+    "h": 376,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;overflow:hidden\"><svg width=\"800\" height=\"376\" viewBox=\"0 0 800 376\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g3_b103_m1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#6da5b8\"/><stop offset=\"1\" stop-color=\"#d6ecec\"/></linearGradient></defs><rect width=\"800\" height=\"376\" fill=\"url(#g3_b103_m1)\"/><path d=\"M0 376L336.0 169.20000000000002H463.99999999999994L800 376Z\" fill=\"#2f5f58\"/><path d=\"M400.0 188.0V376\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"4\" stroke-dasharray=\"12 10\"/></svg></div><div style=\"position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.6,
+   "props": {
+    "label": "第1个词",
+    "x": 164,
+    "y": 264,
+    "w": 560,
+    "h": 110,
+    "text": "{{w1}}",
+    "size": 84,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2,
+    "color": "#b7cdf6",
+    "ls": 10,
+    "solid": "#33508f"
+   }
+  },
+  {
+   "id": "m2",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "素材位2",
+    "x": 140,
+    "y": 650,
+    "w": 800,
+    "h": 376,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;overflow:hidden\"><svg width=\"800\" height=\"376\" viewBox=\"0 0 800 376\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g2_b103_m2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#c9b79a\"/><stop offset=\"1\" stop-color=\"#efe6d6\"/></linearGradient></defs><rect width=\"800\" height=\"376\" fill=\"url(#g2_b103_m2)\"/><rect y=\"255.68\" width=\"800\" height=\"120.32000000000001\" fill=\"#7b5c3e\"/><rect x=\"96.0\" y=\"150.4\" width=\"208.0\" height=\"112.8\" rx=\"6\" fill=\"#fff\" fill-opacity=\".55\"/><circle cx=\"544.0\" cy=\"210.56000000000003\" r=\"48.88\" fill=\"#7b5c3e\" fill-opacity=\".8\"/></svg></div><div style=\"position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "k2",
+   "type": "el",
+   "t0": 0,
+   "t1": 1,
+   "props": {
+    "label": "第2格压暗",
+    "x": 138,
+    "y": 648,
+    "w": 804,
+    "h": 380,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:11px;background:rgba(9,13,17,.76);box-shadow:inset 0 0 0 2px rgba(120,150,170,.35)\"></div>",
+    "outro": 0.12,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1,
+   "t1": 4.6,
+   "props": {
+    "label": "第2个词",
+    "x": 164,
+    "y": 664,
+    "w": 560,
+    "h": 110,
+    "text": "{{w2}}",
+    "size": 84,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2,
+    "color": "#a5e79c",
+    "ls": 10,
+    "solid": "#2c6b3a"
+   }
+  },
+  {
+   "id": "m3",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "素材位3",
+    "x": 140,
+    "y": 1050,
+    "w": 800,
+    "h": 376,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;overflow:hidden\"><svg width=\"800\" height=\"376\" viewBox=\"0 0 800 376\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g4_b103_m3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#d99a6c\"/><stop offset=\"1\" stop-color=\"#f5dcae\"/></linearGradient></defs><rect width=\"800\" height=\"376\" fill=\"url(#g4_b103_m3)\"/><path d=\"M0 188.0Q200.0 150.4 400.0 188.0T800 188.0V376H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.35\"/><path d=\"M0 240.64000000000001Q200.0 203.04000000000002 400.0 240.64000000000001T800 240.64000000000001V376H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.55\"/><path d=\"M0 293.28000000000003Q200.0 255.68 400.0 293.28000000000003T800 293.28000000000003V376H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.75\"/></svg></div><div style=\"position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "k3",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.9,
+   "props": {
+    "label": "第3格压暗",
+    "x": 138,
+    "y": 1048,
+    "w": 804,
+    "h": 380,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:11px;background:rgba(9,13,17,.76);box-shadow:inset 0 0 0 2px rgba(120,150,170,.35)\"></div>",
+    "outro": 0.12,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.6,
+   "props": {
+    "label": "第3个词",
+    "x": 164,
+    "y": 1064,
+    "w": 560,
+    "h": 110,
+    "text": "{{w3}}",
+    "size": 84,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2,
+    "color": "#f6efa0",
+    "ls": 10,
+    "solid": "#8a7420"
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:56.325Z",
+ "no": 346,
+ "updatedAt": "2026-12-29T09:25:56.342Z"
+}

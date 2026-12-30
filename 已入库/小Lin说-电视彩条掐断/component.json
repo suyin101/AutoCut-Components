@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-电视彩条掐断",
+ "name": "电视彩条掐断",
+ "styled": false,
+ "duration": 1.2,
+ "when": "话说到一半突然打住：不能再说了、说漏嘴了、跑题了赶紧收回来",
+ "avoid": "一条视频最多用一两次；严肃的段落别用",
+ "note": "整屏彩条硬切进来、硬切出去，配一声「哔」，不要淡入淡出",
+ "palette": {
+  "main": "#f5e200"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "b",
+    "at": 0,
+    "trigger": "那句话说到一半"
+   }
+  ],
+  "requiredSlots": [],
+  "minHold": 0.6,
+  "handoff": "硬切回真人，换个语气接着说"
+ },
+ "slots": [],
+ "parts": [
+  {
+   "id": "b",
+   "type": "el",
+   "t0": 0,
+   "t1": 1.2,
+   "props": {
+    "label": "电视彩条",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;left:0.00px;top:0;width:155.29px;height:1700px;background:#ffffff\"></div><div style=\"position:absolute;left:154.29px;top:0;width:155.29px;height:1700px;background:#f5e200\"></div><div style=\"position:absolute;left:308.57px;top:0;width:155.29px;height:1700px;background:#00f5d8\"></div><div style=\"position:absolute;left:462.86px;top:0;width:155.29px;height:1700px;background:#1fd900\"></div><div style=\"position:absolute;left:617.14px;top:0;width:155.29px;height:1700px;background:#f700f0\"></div><div style=\"position:absolute;left:771.43px;top:0;width:155.29px;height:1700px;background:#dc0012\"></div><div style=\"position:absolute;left:925.71px;top:0;width:155.29px;height:1700px;background:#0a2ab8\"></div><div style=\"position:absolute;left:0.00px;top:1700px;width:155.29px;height:220px;background:#0a2ab8\"></div><div style=\"position:absolute;left:154.29px;top:1700px;width:155.29px;height:220px;background:#2a2a2a\"></div><div style=\"position:absolute;left:308.57px;top:1700px;width:155.29px;height:220px;background:#f700f0\"></div><div style=\"position:absolute;left:462.86px;top:1700px;width:155.29px;height:220px;background:#3a3a3a\"></div><div style=\"position:absolute;left:617.14px;top:1700px;width:155.29px;height:220px;background:#00f5d8\"></div><div style=\"position:absolute;left:771.43px;top:1700px;width:155.29px;height:220px;background:#2a2a2a\"></div><div style=\"position:absolute;left:925.71px;top:1700px;width:155.29px;height:220px;background:#ffffff\"></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:57.327Z",
+ "no": 354,
+ "updatedAt": "2026-12-29T09:25:57.344Z"
+}

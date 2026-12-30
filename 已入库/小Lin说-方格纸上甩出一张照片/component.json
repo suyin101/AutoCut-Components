@@ -1,0 +1,124 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "图片展示",
+ "css": "",
+ "id": "小Lin说-方格纸上甩出一张照片",
+ "name": "方格纸上甩出一张照片",
+ "styled": false,
+ "duration": 4.4,
+ "when": "举一个真实例子、一条新闻、一张聊天截图：先铺方格纸，照片从右边转着甩进来",
+ "avoid": "照片用横的；一次只放一张",
+ "note": "方格纸中间留了一个空窗，人物用小窗布局放进去：x 365、y 960、宽 350、高 380，圆角 30。照片换成自己的",
+ "palette": {
+  "main": "#e9e8e4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "一张横的照片；人物用小窗布局"
+  ],
+  "cues": [
+   {
+    "key": "bg",
+    "at": 0,
+    "trigger": "说「之前就有」"
+   },
+   {
+    "key": "ph",
+    "at": 0.35,
+    "trigger": "说到那件事"
+   }
+  ],
+  "requiredSlots": [],
+  "minHold": 1.6,
+  "handoff": "照片停稳后硬切回真人"
+ },
+ "slots": [],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "方格纸底（留了人物小窗）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM395 960H685Q715 960 715 990V1310Q715 1340 685 1340H395Q365 1340 365 1310V990Q365 960 395 960Z')\"><div style=\"position:absolute;inset:0;background:#e9e8e4\"></div><div style=\"position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(90,95,105,.2) 0 2px,transparent 2px 46px),repeating-linear-gradient(90deg,rgba(90,95,105,.2) 0 2px,transparent 2px 46px)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(150 -40) rotate(36)\"><rect width=\"34\" height=\"420\" rx=\"17\" fill=\"#26272b\"/><rect x=\"6\" y=\"20\" width=\"7\" height=\"370\" rx=\"3\" fill=\"#6d6f76\"/><path d=\"M4 410h26l-13 46z\" fill=\"#111\"/></g><g transform=\"translate(790 -40) rotate(6)\"><path d=\"M0 0H360V170L250 182L120 164L0 176Z\" fill=\"#d6ceb9\"/><path d=\"M0 0H360V150L0 156Z\" fill=\"#c4b99c\" fill-opacity=\".5\"/></g><g transform=\"translate(-60 1640) rotate(-12)\"><rect width=\"250\" height=\"190\" fill=\"#c2a57c\"/><path d=\"M40 70L330 50L340 330L50 330Z\" fill=\"#ddd8cc\"/><circle cx=\"66\" cy=\"88\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"100\" cy=\"86\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"134\" cy=\"84\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"168\" cy=\"82\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"202\" cy=\"80\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"236\" cy=\"78\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"270\" cy=\"76\" r=\"9\" fill=\"#a89f8c\"/><circle cx=\"304\" cy=\"74\" r=\"9\" fill=\"#a89f8c\"/></g></svg><div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 45% 35%,rgba(255,255,255,.35),rgba(60,60,70,.22) 95%)\"></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   }
+  },
+  {
+   "id": "rim",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "小窗描边",
+    "x": 362,
+    "y": 957,
+    "w": 356,
+    "h": 386,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:33px;box-shadow:inset 0 0 0 4px #f4f4ef,0 0 22px rgba(0,0,0,.28)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   }
+  },
+  {
+   "id": "ph",
+   "type": "el",
+   "t0": 0.35,
+   "t1": 4.4,
+   "props": {
+    "label": "甩进来的照片",
+    "x": 60,
+    "y": 280,
+    "w": 960,
+    "h": 640,
+    "html": "<div style=\"position:absolute;inset:0;background:#fbfbf9;box-shadow:0 18px 34px rgba(40,40,50,.4)\"></div><div style=\"position:absolute;left:26px;top:26px;width:908px;height:588px;overflow:hidden\"><svg width=\"908\" height=\"588\" viewBox=\"0 0 908 588\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g2_b108_ph\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#c9b79a\"/><stop offset=\"1\" stop-color=\"#efe6d6\"/></linearGradient></defs><rect width=\"908\" height=\"588\" fill=\"url(#g2_b108_ph)\"/><rect y=\"399.84000000000003\" width=\"908\" height=\"188.16\" fill=\"#7b5c3e\"/><rect x=\"108.96\" y=\"235.20000000000002\" width=\"236.08\" height=\"176.4\" rx=\"6\" fill=\"#fff\" fill-opacity=\".55\"/><circle cx=\"617.44\" cy=\"329.28000000000003\" r=\"76.44\" fill=\"#7b5c3e\" fill-opacity=\".8\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.06
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 600,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.5,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 32,
+     "s": 1,
+     "x": 900,
+     "y": -60
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -0.8,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:57.027Z",
+ "no": 351,
+ "updatedAt": "2026-12-29T09:25:57.045Z"
+}

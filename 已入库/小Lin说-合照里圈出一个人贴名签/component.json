@@ -1,0 +1,183 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-合照里圈出一个人贴名签",
+ "name": "合照里圈出一个人贴名签",
+ "styled": false,
+ "duration": 4.6,
+ "when": "一群人里单独说一个：「我们家这位，刚上初一」",
+ "avoid": "名签最多 6 个字；照片贴在胸前，主播要拍到腰；大脸近景别用",
+ "note": "先放合照，说到谁就把其他人压暗，圆圈放大这个人，再贴上歪一点的名签。画是示意，换成自己的合照时圆圈里的位置要重新对",
+ "palette": {
+  "main": "#e24a5e"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "必配：一张合照"
+  ],
+  "cues": [
+   {
+    "key": "ph",
+    "at": 0,
+    "trigger": "说这群人"
+   },
+   {
+    "key": "cr",
+    "at": 1.6,
+    "trigger": "说到这个人"
+   }
+  ],
+  "requiredSlots": [
+   "n"
+  ],
+  "minHold": 1.4,
+  "handoff": "一起淡出"
+ },
+ "slots": [
+  {
+   "key": "n",
+   "label": "名签",
+   "value": "刚上初一的她",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "ph",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "合照（示意）",
+    "x": 70,
+    "y": 900,
+    "w": 940,
+    "h": 480,
+    "html": "<div style=\"position:absolute;inset:0;border:9px solid #fff;box-sizing:border-box;box-shadow:0 22px 48px rgba(0,0,0,.45);overflow:hidden\"><svg width=\"940\" height=\"480\" viewBox=\"0 20 940 480\"><rect width=\"940\" height=\"520\" fill=\"#d9e0e2\"/><rect x=\"40\" y=\"0\" width=\"330\" height=\"250\" fill=\"#f2f7f8\"/><path d=\"M200 0v250M40 120h330\" stroke=\"#c3ccd0\" stroke-width=\"8\"/><rect x=\"560\" y=\"24\" width=\"330\" height=\"190\" rx=\"8\" fill=\"#fff\" stroke=\"#b9c2c6\" stroke-width=\"6\"/><path d=\"M590 70h180M590 104h240M590 138h130\" stroke=\"#8fa8b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M0 380h940v140H0z\" fill=\"#bcae9e\"/><g transform=\"translate(490 150) scale(0.72)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#7a8c6c\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f3d0b8\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f3d0b8\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#2a2526\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><g transform=\"translate(230 212) scale(0.98)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#e8d3b8\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f7d9c4\"/><circle cx=\"0\" cy=\"-62\" r=\"22\" fill=\"#33211c\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f7d9c4\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#33211c\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><g transform=\"translate(730 200) scale(0.98)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#6f93b8\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f5d4be\"/><circle cx=\"0\" cy=\"-62\" r=\"22\" fill=\"#3d2a24\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f5d4be\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#3d2a24\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><ellipse cx=\"480\" cy=\"432\" rx=\"330\" ry=\"74\" fill=\"#f6f2ea\"/><ellipse cx=\"480\" cy=\"440\" rx=\"330\" ry=\"74\" fill=\"none\" stroke=\"#d2c8b8\" stroke-width=\"8\"/><path d=\"M300 372l110-6 14 56-120 8z\" fill=\"#9aa6b0\"/><path d=\"M548 368l110 8-6 56-120-10z\" fill=\"#9aa6b0\"/><path d=\"M452 392h44v44h-44z\" fill=\"#e6574c\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "dm",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 4.6,
+   "props": {
+    "label": "其他人压暗",
+    "x": 70,
+    "y": 900,
+    "w": 940,
+    "h": 480,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(24,26,28,.66)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "cr",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 4.6,
+   "props": {
+    "label": "圈出来的人",
+    "x": 90,
+    "y": 870,
+    "w": 400,
+    "h": 400,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden;border:7px solid #fff;box-sizing:border-box;box-shadow:0 18px 40px rgba(0,0,0,.5)\"><svg width=\"400\" height=\"400\" viewBox=\"105 95 260 260\"><rect width=\"940\" height=\"520\" fill=\"#d9e0e2\"/><rect x=\"40\" y=\"0\" width=\"330\" height=\"250\" fill=\"#f2f7f8\"/><path d=\"M200 0v250M40 120h330\" stroke=\"#c3ccd0\" stroke-width=\"8\"/><rect x=\"560\" y=\"24\" width=\"330\" height=\"190\" rx=\"8\" fill=\"#fff\" stroke=\"#b9c2c6\" stroke-width=\"6\"/><path d=\"M590 70h180M590 104h240M590 138h130\" stroke=\"#8fa8b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M0 380h940v140H0z\" fill=\"#bcae9e\"/><g transform=\"translate(490 150) scale(0.72)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#7a8c6c\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f3d0b8\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f3d0b8\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#2a2526\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><g transform=\"translate(230 212) scale(0.98)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#e8d3b8\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f7d9c4\"/><circle cx=\"0\" cy=\"-62\" r=\"22\" fill=\"#33211c\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f7d9c4\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#33211c\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><g transform=\"translate(730 200) scale(0.98)\"><path d=\"M-84 190c0-70 30-104 84-104s84 34 84 104z\" fill=\"#6f93b8\"/><path d=\"M-16 60h32v36q-16 14-32 0z\" fill=\"#f5d4be\"/><circle cx=\"0\" cy=\"-62\" r=\"22\" fill=\"#3d2a24\"/><ellipse cx=\"0\" cy=\"20\" rx=\"42\" ry=\"48\" fill=\"#f5d4be\"/><path d=\"M-46 0c-6-62 98-62 92 0 0 14-2 22-6 30-8-26-20-34-40-36-20 2-32 10-40 36-4-8-6-16-6-30z\" fill=\"#3d2a24\"/><circle cx=\"-16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><circle cx=\"16\" cy=\"24\" r=\"4.5\" fill=\"#3a2a26\"/><path d=\"M-26 11q9-7 18-2M8 9q9-5 18 2\" stroke=\"#3a2a26\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-12 44q12 11 24 0\" stroke=\"#b0483c\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/><ellipse cx=\"27\" cy=\"38\" rx=\"8\" ry=\"5\" fill=\"#f09a88\" fill-opacity=\".6\"/></g><ellipse cx=\"480\" cy=\"432\" rx=\"330\" ry=\"74\" fill=\"#f6f2ea\"/><ellipse cx=\"480\" cy=\"440\" rx=\"330\" ry=\"74\" fill=\"none\" stroke=\"#d2c8b8\" stroke-width=\"8\"/><path d=\"M300 372l110-6 14 56-120 8z\" fill=\"#9aa6b0\"/><path d=\"M548 368l110 8-6 56-120-10z\" fill=\"#9aa6b0\"/><path d=\"M452 392h44v44h-44z\" fill=\"#e6574c\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.08
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "s": 0.55,
+     "x": 0,
+     "y": 30
+    },
+    {
+     "t": 0.35,
+     "s": 1,
+     "x": 0,
+     "y": 0,
+     "e": "back.out(1.4)"
+    },
+    {
+     "t": 3,
+     "s": 1.03,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "tg",
+   "type": "el",
+   "t0": 1.85,
+   "t1": 4.6,
+   "props": {
+    "label": "名签底",
+    "x": 70,
+    "y": 800,
+    "w": 400,
+    "h": 104,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(100deg,#e24a5e,#c22c44);box-shadow:0 12px 24px rgba(0,0,0,.35),inset 0 0 0 3px #ffb3bd\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -6
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "type": "tx",
+   "t0": 1.85,
+   "t1": 4.6,
+   "props": {
+    "label": "名签的字",
+    "x": 76,
+    "y": 804,
+    "w": 388,
+    "h": 96,
+    "text": "{{n}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff2a8"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -6
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:17.928Z",
+ "no": 394,
+ "updatedAt": "2026-12-30T03:13:17.950Z"
+}

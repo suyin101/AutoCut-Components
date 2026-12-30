@@ -1,0 +1,296 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-一块名牌变出一堆仿的",
+ "name": "一块名牌变出一堆仿的",
+ "styled": false,
+ "duration": 5.2,
+ "when": "说一样东西很容易被抄：你办一个，别人也办一个，我也能办一个",
+ "avoid": "三个名字要长得像，只差一两个字，每个最多 4 个字",
+ "note": "胸前先放原版，右边冒出一块仿的，最后中间蹦出最大的一块，两边那两块往里侧着让位",
+ "palette": {
+  "main": "#ffffff"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.3,
+    "trigger": "念原版"
+   },
+   {
+    "key": "b",
+    "at": 1.5,
+    "trigger": "念「别人也能办」"
+   },
+   {
+    "key": "c",
+    "at": 2.9,
+    "trigger": "念第三个，带点得意"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b",
+   "c"
+  ],
+  "minHold": 1.2,
+  "handoff": "三块牌留到这句说完一起消失"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "原版名字",
+   "value": "名师班",
+   "max": 4
+  },
+  {
+   "key": "b",
+   "label": "第一个仿的",
+   "value": "名思班",
+   "max": 4
+  },
+  {
+   "key": "c",
+   "label": "中间最大的",
+   "value": "明师班",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "a",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5.2,
+   "props": {
+    "label": "原版",
+    "x": 70,
+    "y": 1030,
+    "w": 304,
+    "h": 220,
+    "html": "<div style=\"position:absolute;inset:0;background:#050505;box-shadow:0 16px 34px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 222,
+    "cy": 1140,
+    "p": 900,
+    "at": 2.6,
+    "dur": 0.3,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 32,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.93,
+     "x": 16,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ta",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 5.2,
+   "props": {
+    "label": "原版的名字",
+    "x": 76,
+    "y": 1030,
+    "w": 292,
+    "h": 220,
+    "text": "{{a}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2,
+    "color": "#ffffff",
+    "ls": 6
+   },
+   "cam": {
+    "cx": 222,
+    "cy": 1140,
+    "p": 900,
+    "at": 2.6,
+    "dur": 0.3,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 32,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.93,
+     "x": 16,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "b",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 5.2,
+   "props": {
+    "label": "第一个仿的",
+    "x": 706,
+    "y": 1030,
+    "w": 304,
+    "h": 220,
+    "html": "<div style=\"position:absolute;inset:0;background:#050505;box-shadow:0 16px 34px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 858,
+    "cy": 1140,
+    "p": 900,
+    "at": 1.4,
+    "dur": 0.3,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -32,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.93,
+     "x": -16,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "tb",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 5.2,
+   "props": {
+    "label": "第一个仿的的名字",
+    "x": 712,
+    "y": 1030,
+    "w": 292,
+    "h": 220,
+    "text": "{{b}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.2,
+    "color": "#ffffff",
+    "ls": 6
+   },
+   "cam": {
+    "cx": 858,
+    "cy": 1140,
+    "p": 900,
+    "at": 1.4,
+    "dur": 0.3,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -32,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.93,
+     "x": -16,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "c",
+   "type": "el",
+   "t0": 2.9,
+   "t1": 5.2,
+   "props": {
+    "label": "中间最大那块",
+    "x": 340,
+    "y": 990,
+    "w": 400,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;background:#050505;box-shadow:0 16px 34px rgba(0,0,0,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.24
+   }
+  },
+  {
+   "id": "tc",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5.2,
+   "props": {
+    "label": "中间的名字",
+    "x": 346,
+    "y": 990,
+    "w": 388,
+    "h": 300,
+    "text": "{{c}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.24,
+    "color": "#ffffff",
+    "ls": 8
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:57.605Z",
+ "no": 357,
+ "updatedAt": "2026-12-29T09:25:57.624Z"
+}

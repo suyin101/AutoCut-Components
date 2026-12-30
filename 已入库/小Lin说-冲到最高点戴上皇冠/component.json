@@ -1,0 +1,493 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-冲到最高点戴上皇冠",
+ "name": "冲到最高点戴上皇冠",
+ "styled": false,
+ "duration": 5,
+ "when": "一条线一路冲到顶，说出「一度成了第一」",
+ "avoid": "只夸涨到最高的；数据要真实，线的形状要照实际数据改；名字最多 6 个字",
+ "note": "先画两条线，再推近最高点，头像弹出来，最后皇冠落下。头像是示意剪影，换成真人照片更好；和 「一路冲到多年最高」不同，这条强调的是「谁当了第一」",
+ "palette": {
+  "main": "#a8174f"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "可选：一张头像"
+  ],
+  "cues": [
+   {
+    "key": "l1",
+    "at": 0.2,
+    "trigger": "开始讲走势"
+   },
+   {
+    "key": "av",
+    "at": 1.9,
+    "trigger": "说到谁"
+   },
+   {
+    "key": "cw",
+    "at": 2.65,
+    "trigger": "说「第一」"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "nm"
+  ],
+  "minHold": 1.6,
+  "handoff": "硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "每天读书分钟数",
+   "max": 11
+  },
+  {
+   "key": "nm",
+   "label": "名字",
+   "value": "全班第一",
+   "max": 6
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "pn",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "白底图表",
+    "x": 60,
+    "y": 380,
+    "w": 960,
+    "h": 900,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 0 0 3px #f1f3da\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.9,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.45,
+     "x": -227.2,
+     "y": 211.8,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 5,
+     "x": -235.2,
+     "y": 218.2,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "标题",
+    "x": 120,
+    "y": 420,
+    "w": 840,
+    "h": 76,
+    "text": "{{title}}",
+    "size": 56,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#c22a5e",
+     "#6a2f9a"
+    ]
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.8,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.35,
+     "x": -227.2,
+     "y": 55.5,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.9,
+     "x": -235.2,
+     "y": 43.3,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "gd",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "刻度线",
+    "x": 120,
+    "y": 540,
+    "w": 860,
+    "h": 660,
+    "html": "<div style=\"position:absolute;left:10px;right:78px;top:20px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:4px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">100</div><div style=\"position:absolute;left:10px;right:78px;top:108px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:92px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">88</div><div style=\"position:absolute;left:10px;right:78px;top:196px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:180px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">76</div><div style=\"position:absolute;left:10px;right:78px;top:284px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:268px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">64</div><div style=\"position:absolute;left:10px;right:78px;top:372px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:356px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">52</div><div style=\"position:absolute;left:10px;right:78px;top:460px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:444px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">40</div><div style=\"position:absolute;left:10px;right:78px;top:548px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:532px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">28</div><div style=\"position:absolute;left:10px;right:78px;top:636px;height:2px;background:#eef0f3\"></div><div style=\"position:absolute;right:0;top:620px;width:66px;text-align:right;font:500 24px 'Noto Sans SC';color:#8b8f98\">16</div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.8,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.35,
+     "x": -223,
+     "y": 228.6,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.9,
+     "x": -230.5,
+     "y": 237,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "label": "陪衬的线",
+    "x": 130,
+    "y": 560,
+    "w": 760,
+    "h": 620,
+    "html": "<svg width=\"760\" height=\"620\" viewBox=\"0 0 760 620\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0.0 568.6L16.5 562.0L33.0 556.5L49.6 550.1L66.1 549.3L82.6 543.5L99.1 554.5L115.7 546.6L132.2 539.0L148.7 543.8L165.2 541.5L181.7 555.4L198.3 553.2L214.8 560.2L231.3 560.0L247.8 564.2L264.3 577.4L280.9 579.2L297.4 582.9L313.9 577.7L330.4 583.7L347.0 595.9L363.5 588.7L380.0 600.0L396.5 593.4L413.0 600.4L429.6 600.9L446.1 585.7L462.6 592.6L479.1 588.8L495.7 573.2L512.2 570.2L528.7 574.1L545.2 559.3L561.7 560.9L578.3 554.5L594.8 557.7L611.3 541.7L627.8 533.6L644.3 518.5L660.9 509.6L677.4 509.3L693.9 500.2L710.4 495.9L727.0 489.7L743.5 485.1L760.0 476.3\" fill=\"none\" stroke=\"#4a90d9\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"1.5\"/></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.7,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.25,
+     "x": -239.8,
+     "y": 228.6,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.8,
+     "x": -249.3,
+     "y": 237,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5,
+   "props": {
+    "label": "主角的线",
+    "x": 130,
+    "y": 560,
+    "w": 760,
+    "h": 620,
+    "html": "<svg width=\"760\" height=\"620\" viewBox=\"0 0 760 620\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0.0 498.9L16.5 475.2L33.0 467.5L49.6 463.0L66.1 462.1L82.6 439.1L99.1 432.3L115.7 435.2L132.2 431.5L148.7 436.3L165.2 441.4L181.7 431.6L198.3 427.5L214.8 444.6L231.3 429.2L247.8 450.2L264.3 456.8L280.9 469.6L297.4 451.9L313.9 467.9L330.4 473.5L347.0 490.0L363.5 515.2L380.0 516.2L396.5 520.2L413.0 538.4L429.6 543.7L446.1 551.4L462.6 547.8L479.1 519.0L495.7 525.8L512.2 490.5L528.7 488.5L545.2 469.5L561.7 457.5L578.3 434.6L594.8 422.6L611.3 405.5L627.8 360.8L644.3 355.3L660.9 143.6L677.4 135.7L693.9 91.4L710.4 70.0L727.0 50.7L743.5 28.1L760.0 12.0\" fill=\"none\" stroke=\"#a8174f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" data-draw=\"0\" data-dur=\"1.5\"/></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.7,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.25,
+     "x": -239.8,
+     "y": 228.6,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.8,
+     "x": -249.3,
+     "y": 237,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "pt",
+   "type": "el",
+   "t0": 2,
+   "t1": 5,
+   "props": {
+    "label": "最高点",
+    "x": 866,
+    "y": 548,
+    "w": 48,
+    "h": 48,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:#7a1c4e;box-shadow:0 0 0 10px rgba(168,23,79,.22)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.45,
+     "x": -80.2,
+     "y": 103.4,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3,
+     "x": -70.7,
+     "y": 96.9,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "av",
+   "type": "el",
+   "t0": 2.1,
+   "t1": 5,
+   "props": {
+    "label": "头像",
+    "x": 560,
+    "y": 622,
+    "w": 220,
+    "h": 220,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#7b2766,#2c0f33 78%);box-shadow:inset 0 0 0 4px rgba(255,220,250,.35),inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid rgba(255,220,250,.35);opacity:.5\"></div><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:15px;top:35px;width:220px;height:220px\"><svg width=\"189\" height=\"215\" viewBox=\"0 0 189 215\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.4725 0.4479166666666667)\"><defs><linearGradient id=\"su_b140_av\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#3a3550\"/><stop offset=\"1\" stop-color=\"#15131f\"/></linearGradient><linearGradient id=\"he_b140_av\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#d9d2d6\"/><stop offset=\".55\" stop-color=\"#d9d2d6\"/><stop offset=\"1\" stop-color=\"#a59aa2\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#a59aa2\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b140_av)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b140_av)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#5a3a8a\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#15131f\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.35,
+     "x": -172.6,
+     "y": 170.6,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.9,
+     "x": -174.1,
+     "y": 172.1,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "cw",
+   "type": "el",
+   "t0": 2.65,
+   "t1": 5,
+   "props": {
+    "label": "皇冠",
+    "x": 598,
+    "y": 544,
+    "w": 144,
+    "h": 104,
+    "html": "<svg width=\"144\" height=\"104\" viewBox=\"0 0 144 104\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M14 88L4 26l34 26L72 6l34 46 34-26-10 62z\" fill=\"#ffc928\" stroke=\"#b97a08\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M14 88h116l-3 14H17z\" fill=\"#f0a514\"/><path d=\"M72 46l12 16-12 16-12-16z\" fill=\"#d6283c\"/><circle cx=\"4\" cy=\"24\" r=\"7\" fill=\"#ffe27a\"/><circle cx=\"72\" cy=\"7\" r=\"8\" fill=\"#ffe27a\"/><circle cx=\"140\" cy=\"24\" r=\"7\" fill=\"#ffe27a\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.25
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": -172.6,
+     "y": 113.5,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.35,
+     "x": -174.1,
+     "y": 108.2,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "nm",
+   "type": "tx",
+   "t0": 2.35,
+   "t1": 5,
+   "props": {
+    "label": "名字",
+    "x": 520,
+    "y": 848,
+    "w": 300,
+    "h": 66,
+    "text": "{{nm}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#5a1c48"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.1,
+     "x": -172.6,
+     "y": 233.2,
+     "s": 1.42,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.65,
+     "x": -174.1,
+     "y": 242.1,
+     "s": 1.47,
+     "e": "none"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:15.757Z",
+ "no": 379,
+ "updatedAt": "2026-12-30T03:13:15.783Z"
+}

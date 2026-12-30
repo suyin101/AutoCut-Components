@@ -1,0 +1,236 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "名词解释",
+ "css": "",
+ "id": "小Lin说-短代号配全称的铭牌",
+ "name": "短代号配全称的铭牌",
+ "styled": false,
+ "duration": 3.8,
+ "when": "冒出一个字母缩写，马上告诉大家全称：「她考的这个叫 KET，就是剑桥初级英语」",
+ "avoid": "代号最多 4 个字母，全称最多 6 个字；缩写和全称要查准；大脸近景会挡住嘴，别用",
+ "note": "东西先斜着拿上来，压暗背景后铭牌压在它一角。证书是示意，换成实物照片。和 「缩写拆解卡」不同，这条只报全称、不拆字母",
+ "palette": {
+  "main": "#e6eba0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "可选：实物照片"
+  ],
+  "cues": [
+   {
+    "key": "ob",
+    "at": 0,
+    "trigger": "拿出这样东西"
+   },
+   {
+    "key": "pl",
+    "at": 1,
+    "trigger": "念出代号"
+   }
+  ],
+  "requiredSlots": [
+   "c",
+   "n"
+  ],
+  "minHold": 1.4,
+  "handoff": "硬切"
+ },
+ "slots": [
+  {
+   "key": "c",
+   "label": "短代号",
+   "value": "KET",
+   "max": 4
+  },
+  {
+   "key": "n",
+   "label": "全称",
+   "value": "剑桥初级英语",
+   "max": 6
+  },
+  {
+   "key": "e",
+   "label": "英文全称",
+   "value": "A2 Key for Schools",
+   "max": 26
+  }
+ ],
+ "parts": [
+  {
+   "id": "dk",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 3.8,
+   "props": {
+    "label": "压暗画面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(12,12,12,.74)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "ob",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.8,
+   "props": {
+    "label": "手里那样东西（示意）",
+    "x": 160,
+    "y": 850,
+    "w": 760,
+    "h": 520,
+    "html": "<div style=\"position:absolute;inset:0;filter:drop-shadow(0 26px 40px rgba(0,0,0,.6))\"><svg width=\"760\" height=\"520\" viewBox=\"0 0 760 520\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"ct_b1424_ob\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#fffdf6\"/><stop offset=\"1\" stop-color=\"#e3dcc6\"/></linearGradient></defs><rect width=\"760\" height=\"520\" rx=\"10\" fill=\"url(#ct_b1424_ob)\"/><rect x=\"22\" y=\"22\" width=\"716\" height=\"476\" fill=\"none\" stroke=\"#b8935a\" stroke-width=\"6\"/><rect x=\"34\" y=\"34\" width=\"692\" height=\"452\" fill=\"none\" stroke=\"#b8935a\" stroke-width=\"2\"/><rect x=\"230\" y=\"78\" width=\"300\" height=\"26\" rx=\"6\" fill=\"#5a4a34\"/><rect x=\"290\" y=\"122\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#a8987c\"/><path d=\"M130 210h500M130 262h500M130 314h330\" stroke=\"#a8987c\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-opacity=\".7\"/><path d=\"M120 420h200\" stroke=\"#5a4a34\" stroke-width=\"4\"/><path d=\"M140 408c20-40 36 10 54-14s26 20 44-6 22 12 40 4\" fill=\"none\" stroke=\"#33408f\" stroke-width=\"5\"/><g transform=\"translate(600 400)\"><path d=\"M-22 30l-16 74 38-20 38 20-16-74z\" fill=\"#a8323a\"/><circle r=\"50\" fill=\"#c9414a\"/><circle r=\"36\" fill=\"none\" stroke=\"#ffd9c8\" stroke-width=\"4\"/><path d=\"M0-24l7 16 17 2-13 12 4 17-15-9-15 9 4-17-13-12 17-2z\" fill=\"#ffe7c0\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "y": 160,
+     "x": 60,
+     "r": 3
+    },
+    {
+     "t": 0.5,
+     "y": 0,
+     "x": 0,
+     "r": -9,
+     "e": "power3.out"
+    },
+    {
+     "t": 3.8,
+     "r": -7,
+     "s": 1.03,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "pl",
+   "type": "el",
+   "t0": 1,
+   "t1": 3.8,
+   "props": {
+    "label": "铭牌底",
+    "x": 90,
+    "y": 670,
+    "w": 700,
+    "h": 210,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;background:rgba(9,10,9,.94);box-shadow:0 24px 50px rgba(0,0,0,.6),inset 0 0 0 4px #a9ad92\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "yb",
+   "type": "el",
+   "t0": 1,
+   "t1": 3.8,
+   "props": {
+    "label": "代号的黄底",
+    "x": 112,
+    "y": 692,
+    "w": 220,
+    "h": 166,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "c",
+   "type": "tx",
+   "t0": 1,
+   "t1": 3.8,
+   "props": {
+    "label": "短代号",
+    "x": 116,
+    "y": 692,
+    "w": 212,
+    "h": 166,
+    "text": "{{c}}",
+    "size": 112,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#6f6a2c"
+   }
+  },
+  {
+   "id": "n",
+   "type": "tx",
+   "t0": 1.15,
+   "t1": 3.8,
+   "props": {
+    "label": "全称",
+    "x": 350,
+    "y": 702,
+    "w": 426,
+    "h": 100,
+    "text": "{{n}}",
+    "size": 68,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#e6eba0"
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "type": "tx",
+   "t0": 1.15,
+   "t1": 3.8,
+   "props": {
+    "label": "英文全称",
+    "x": 350,
+    "y": 798,
+    "w": 426,
+    "h": 44,
+    "text": "{{e}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#c4c7b0"
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:19.198Z",
+ "no": 403,
+ "updatedAt": "2026-12-30T03:13:19.222Z"
+}

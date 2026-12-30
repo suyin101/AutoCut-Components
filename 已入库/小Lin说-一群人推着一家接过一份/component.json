@@ -1,0 +1,701 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-一群人推着一家接过一份",
+ "name": "一群人推着一家接过一份",
+ "styled": false,
+ "duration": 6.6,
+ "when": "一方把一份东西交给另一方，那一方背后还站着一大群人：「学校把一半的主意，交给家委会」",
+ "avoid": "甲方乙方最多 3 个字；份额要真实；底下的人像靠近字幕，字幕要在 1400 左右",
+ "note": "上面先出，底下一群人把乙方顶上来，箭头划过去，份额牌弹出，再推近补一句。人像是无脸示意；和 「称号从他手里交给他」不同，这条多了背后那群人",
+ "palette": {
+  "main": "#3f78c4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "ad",
+    "at": 0,
+    "trigger": "说甲方"
+   },
+   {
+    "key": "bk",
+    "at": 1.5,
+    "trigger": "说乙方"
+   },
+   {
+    "key": "pp",
+    "at": 2.85,
+    "trigger": "报份额"
+   },
+   {
+    "key": "v",
+    "at": 4.5,
+    "trigger": "补一句"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b",
+   "n",
+   "u"
+  ],
+  "minHold": 1.6,
+  "handoff": "一起淡出"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "甲方",
+   "value": "学校",
+   "max": 3
+  },
+  {
+   "key": "b",
+   "label": "乙方",
+   "value": "家委会",
+   "max": 3
+  },
+  {
+   "key": "n",
+   "label": "份额数字",
+   "value": "50%",
+   "max": 4
+  },
+  {
+   "key": "u",
+   "label": "份额是什么",
+   "value": "主意",
+   "max": 2
+  },
+  {
+   "key": "v",
+   "label": "补充",
+   "value": "一学期开四次会",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "ad",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "甲方圆牌",
+    "x": 440,
+    "y": 230,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#c23a5e,#5e1226 78%);box-shadow:inset 0 0 0 4px rgba(255,190,205,.55),inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid rgba(255,190,205,.55);opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.1,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.7,
+     "x": 16,
+     "y": 102,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 6.6,
+     "x": 16.9,
+     "y": 91.8,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "甲方",
+    "x": 450,
+    "y": 300,
+    "w": 220,
+    "h": 100,
+    "text": "{{a}}",
+    "size": 66,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#ffe9ee"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.1,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4.7,
+     "x": 16,
+     "y": 102,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 6.6,
+     "x": 16.9,
+     "y": 91.8,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "cr",
+   "type": "el",
+   "t0": 0.9,
+   "t1": 6.6,
+   "props": {
+    "label": "下面那群人",
+    "x": 0,
+    "y": 940,
+    "w": 1080,
+    "h": 420,
+    "html": "<div style=\"position:absolute;left:221px;top:7px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:8px;top:19px;width:120px;height:120px\"><svg width=\"103\" height=\"117\" viewBox=\"0 0 103 117\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2575 0.24375)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:393px;top:8px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:8px;top:19px;width:120px;height:120px\"><svg width=\"103\" height=\"117\" viewBox=\"0 0 103 117\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2575 0.24375)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:552px;top:13px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:8px;top:19px;width:120px;height:120px\"><svg width=\"103\" height=\"117\" viewBox=\"0 0 103 117\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2575 0.24375)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:744px;top:21px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:8px;top:19px;width:120px;height:120px\"><svg width=\"103\" height=\"117\" viewBox=\"0 0 103 117\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2575 0.24375)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:62px;top:119px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:224px;top:121px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:382px;top:117px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:551px;top:134px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:736px;top:131px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:903px;top:119px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:20px;width:130px;height:130px\"><svg width=\"111\" height=\"127\" viewBox=\"0 0 111 127\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.2775 0.26458333333333334)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:130px;top:249px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:22px;width:138px;height:138px\"><svg width=\"118\" height=\"135\" viewBox=\"0 0 118 135\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.295 0.28125)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:309px;top:253px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:22px;width:138px;height:138px\"><svg width=\"118\" height=\"135\" viewBox=\"0 0 118 135\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.295 0.28125)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:482px;top:238px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:22px;width:138px;height:138px\"><svg width=\"118\" height=\"135\" viewBox=\"0 0 118 135\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.295 0.28125)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:642px;top:249px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:22px;width:138px;height:138px\"><svg width=\"118\" height=\"135\" viewBox=\"0 0 118 135\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.295 0.28125)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div><div style=\"position:absolute;left:807px;top:240px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#6a6c6f,#2b2d2f)\"><div style=\"position:absolute;inset:0;border-radius:50%;overflow:hidden\"><div style=\"position:absolute;left:9px;top:22px;width:138px;height:138px\"><svg width=\"118\" height=\"135\" viewBox=\"0 0 118 135\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(0.295 0.28125)\"><defs><linearGradient id=\"su_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#4b4d50\"/><stop offset=\"1\" stop-color=\"#26282a\"/></linearGradient><linearGradient id=\"he_b1411_cr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#a9abad\"/><stop offset=\".55\" stop-color=\"#a9abad\"/><stop offset=\"1\" stop-color=\"#5e6062\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#5e6062\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b1411_cr)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b1411_cr)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#3a3c3e\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#26282a\" stroke-width=\"7\" fill=\"none\"/></g></svg></div></div></div>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.4
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.2,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.8,
+     "x": 12,
+     "y": 262,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 5.7,
+     "x": 12.3,
+     "y": 275.8,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "ua",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 6.6,
+   "props": {
+    "label": "往上托的箭头",
+    "x": 430,
+    "y": 850,
+    "w": 260,
+    "h": 150,
+    "html": "<svg width=\"260\" height=\"150\" viewBox=\"0 0 260 150\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"ua_b1411_ua\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#3f78c4\"/><stop offset=\"1\" stop-color=\"#163a6e\" stop-opacity=\".1\"/></linearGradient></defs><path d=\"M130 0l90 74h-46c4 30 22 54 60 76H26c38-22 56-46 60-76H40z\" fill=\"url(#ua_b1411_ua)\"/></svg>",
+    "outro": 0.2,
+    "fx": "up",
+    "fxd": 0.3
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.6,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.2,
+     "x": 16,
+     "y": 217,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 5.1,
+     "x": 16.9,
+     "y": 224,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "bk",
+   "type": "el",
+   "t0": 1.5,
+   "t1": 6.6,
+   "props": {
+    "label": "乙方圆牌",
+    "x": 440,
+    "y": 610,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 42% 24%,#3f78c4,#14346a 78%);box-shadow:inset 0 0 0 4px rgba(190,220,255,.55),inset 0 0 50px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;inset:14px;border-radius:50%;border:1.5px solid rgba(190,220,255,.55);opacity:.5\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.6,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.2,
+     "x": 16,
+     "y": 178,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 5.1,
+     "x": 16.9,
+     "y": 179.2,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 1.5,
+   "t1": 6.6,
+   "props": {
+    "label": "乙方",
+    "x": 450,
+    "y": 680,
+    "w": 220,
+    "h": 100,
+    "text": "{{b}}",
+    "size": 58,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#eaf3ff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.6,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.2,
+     "x": 16,
+     "y": 178,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 5.1,
+     "x": 16.9,
+     "y": 179.2,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "ar",
+   "type": "el",
+   "t0": 2.6,
+   "t1": 6.6,
+   "props": {
+    "label": "交过去的箭头",
+    "x": 470,
+    "y": 470,
+    "w": 120,
+    "h": 150,
+    "html": "<svg width=\"120\" height=\"150\" viewBox=\"0 0 120 150\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M84 4C44 34 40 74 48 112\" fill=\"none\" stroke=\"#a02a48\" stroke-width=\"20\" data-draw=\"0\" data-dur=\"0.4\"/><path data-at=\"0.3\" d=\"M16 92l36 50 26-58-28 16z\" fill=\"#a02a48\"/></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.5,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.1,
+     "x": 10,
+     "y": 141,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 4,
+     "x": 10,
+     "y": 136.6,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "pp",
+   "type": "el",
+   "t0": 2.85,
+   "t1": 6.6,
+   "props": {
+    "label": "份额牌",
+    "x": 150,
+    "y": 470,
+    "w": 290,
+    "h": 150,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(135deg,#8a1f3a,#4a0f1e);box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 0 0 2.5px #d98aa0\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.25,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.85,
+     "x": -37,
+     "y": 141,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.75,
+     "x": -44.1,
+     "y": 136.6,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "type": "tx",
+   "t0": 2.85,
+   "t1": 6.6,
+   "props": {
+    "label": "份额数字",
+    "x": 160,
+    "y": 480,
+    "w": 150,
+    "h": 130,
+    "text": "{{n}}",
+    "size": 84,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#fff3f5",
+     "#f0a9b8"
+    ]
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.25,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.85,
+     "x": -49,
+     "y": 141,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.75,
+     "x": -57.9,
+     "y": 136.6,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "u",
+   "type": "tx",
+   "t0": 2.85,
+   "t1": 6.6,
+   "props": {
+    "label": "份额是什么",
+    "x": 306,
+    "y": 496,
+    "w": 130,
+    "h": 110,
+    "text": "{{u}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#ffdfe6"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.25,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 1.85,
+     "x": -21.8,
+     "y": 142.2,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 3.75,
+     "x": -26.6,
+     "y": 138,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "type": "tx",
+   "t0": 4.5,
+   "t1": 6.6,
+   "props": {
+    "label": "牌子下的补充",
+    "x": 150,
+    "y": 636,
+    "w": 290,
+    "h": 60,
+    "text": "{{v}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.2,
+     "x": -37,
+     "y": 165.2,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.1,
+     "x": -44.1,
+     "y": 164.5,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "vl",
+   "type": "el",
+   "t0": 4.5,
+   "t1": 6.6,
+   "props": {
+    "label": "补充下的线",
+    "x": 170,
+    "y": 700,
+    "w": 250,
+    "h": 12,
+    "html": "<svg width=\"250\" height=\"12\" viewBox=\"0 0 250 12\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M6 6H244\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"2\" data-draw=\"0\" data-dur=\"0.4\"/><circle cx=\"4\" cy=\"6\" r=\"4\" fill=\"#fff\"/><circle cx=\"246\" cy=\"6\" r=\"4\" fill=\"#fff\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.2,
+     "x": -37,
+     "y": 173.2,
+     "s": 1.2,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 2.1,
+     "x": -44.1,
+     "y": 173.7,
+     "s": 1.23,
+     "e": "none"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:17.313Z",
+ "no": 390,
+ "updatedAt": "2026-12-30T03:13:17.339Z"
+}

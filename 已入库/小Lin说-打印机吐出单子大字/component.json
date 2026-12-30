@@ -1,0 +1,200 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "章节标题",
+ "css": "",
+ "id": "小Lin说-打印机吐出单子大字",
+ "name": "打印机吐出单子大字",
+ "styled": false,
+ "duration": 4.6,
+ "when": "开始讲一个跟单子、账、表有关的话题：成绩单、收费单、免的到底是什么",
+ "avoid": "大字只放 2 个字；单子上的小横线是装饰，不用改",
+ "note": "俯拍桌面，纸从打印机里慢慢往下吐，大字跟着纸一起露出来",
+ "palette": {
+  "main": "#ffffff"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "doc",
+    "at": 0,
+    "trigger": "上一段讲完，硬切进来"
+   },
+   {
+    "key": "big",
+    "at": 0.6,
+    "trigger": "念到这个词"
+   }
+  ],
+  "requiredSlots": [
+   "big"
+  ],
+  "minHold": 1.6,
+  "handoff": "纸吐完停一下，切素材"
+ },
+ "slots": [
+  {
+   "key": "big",
+   "label": "单子上的大字",
+   "value": "成绩",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "tb",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "木桌面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 4px,transparent 4px 214px),repeating-linear-gradient(91deg,rgba(255,220,180,.035) 0 3px,transparent 3px 11px),repeating-linear-gradient(89deg,rgba(0,0,0,.12) 0 2px,transparent 2px 17px),linear-gradient(160deg,#5a3d2c,#3c281c 60%,#2c1c13)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(-30 1580)\"><rect width=\"340\" height=\"420\" rx=\"22\" fill=\"#e6e4dc\" stroke=\"#b9b6ab\" stroke-width=\"4\"/><rect x=\"26\" y=\"50\" width=\"288\" height=\"86\" rx=\"8\" fill=\"#97a58a\"/><path d=\"M190 72v42M220 72h26v42h-26zM264 72h26v42h-26z\" stroke=\"#222b1d\" stroke-width=\"6\" fill=\"none\"/><rect x=\"28\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#c43c3c\"/><rect x=\"102\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/></g><g transform=\"translate(720 1560) rotate(-14)\"><rect width=\"460\" height=\"420\" rx=\"10\" fill=\"#c49a67\"/><path d=\"M0 0L230 130L460 0\" fill=\"#b88d5b\" stroke=\"#9c7547\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"126\" r=\"20\" fill=\"#e4cfa9\" stroke=\"#8d6a3f\" stroke-width=\"4\"/></g><g transform=\"translate(860 -60) rotate(34)\"><rect width=\"420\" height=\"210\" rx=\"16\" fill=\"#dfe2e6\"/><rect x=\"16\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/></g><g><rect x=\"-30\" y=\"60\" width=\"230\" height=\"100\" rx=\"14\" fill=\"#1b1c20\"/><circle cx=\"86\" cy=\"40\" r=\"66\" fill=\"#d8262b\"/><circle cx=\"70\" cy=\"22\" r=\"22\" fill=\"#ff7d78\" fill-opacity=\".7\"/></g><path d=\"M540 300C540 200 560 120 620 -20\" stroke=\"#141414\" stroke-width=\"13\" fill=\"none\"/></svg><div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 40%,rgba(0,0,0,.45))\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   }
+  },
+  {
+   "id": "pr",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "打印机",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;left:110px;top:290px;width:860px;height:700px;border-radius:74px;background:linear-gradient(160deg,#ffffff,#dcdcd8);box-shadow:0 26px 50px rgba(0,0,0,.55),inset 0 0 0 4px #f8f8f6,inset 0 -14px 24px rgba(0,0,0,.12)\"></div><div style=\"position:absolute;left:222px;top:376px;width:636px;height:270px;border-radius:26px;background:linear-gradient(#0b0b0c,#2a2a2c 30%,#d8d8d4 34%,#efefec)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   }
+  },
+  {
+   "id": "doc",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "吐出来的单子",
+    "x": 240,
+    "y": 410,
+    "w": 600,
+    "h": 900,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#cfcfcf,#fbfbfa 9%,#f4f4f2);box-shadow:0 16px 30px rgba(0,0,0,.4)\"></div><svg width=\"600\" height=\"900\" viewBox=\"0 0 600 900\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#9a9a9a\"><rect x=\"40\" y=\"60\" width=\"120\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"78\" width=\"170\" height=\"7\" rx=\"3\"/><rect x=\"420\" y=\"60\" width=\"140\" height=\"7\" rx=\"3\"/><rect x=\"450\" y=\"78\" width=\"110\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"420\" width=\"110\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"440\" width=\"150\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"460\" width=\"96\" height=\"7\" rx=\"3\"/><rect x=\"250\" y=\"420\" width=\"90\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"540\" width=\"130\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"540\" width=\"90\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"596\" width=\"100\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"596\" width=\"60\" height=\"7\" rx=\"3\"/><rect x=\"480\" y=\"596\" width=\"70\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"640\" width=\"150\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"640\" width=\"60\" height=\"7\" rx=\"3\"/><rect x=\"480\" y=\"640\" width=\"70\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"712\" width=\"90\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"738\" width=\"70\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"766\" width=\"60\" height=\"7\" rx=\"3\"/><rect x=\"40\" y=\"836\" width=\"150\" height=\"7\" rx=\"3\"/><rect x=\"330\" y=\"836\" width=\"190\" height=\"7\" rx=\"3\"/></g><path d=\"M40 580H560M40 620H560M320 694H560M320 752H560\" stroke=\"#555\" stroke-width=\"2.5\"/><rect x=\"450\" y=\"414\" width=\"110\" height=\"18\" rx=\"4\" fill=\"#333\"/><rect x=\"470\" y=\"762\" width=\"90\" height=\"14\" rx=\"4\" fill=\"#333\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.2,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": -560
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "big",
+   "type": "tx",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "单子上的大字",
+    "x": 250,
+    "y": 560,
+    "w": 580,
+    "h": 240,
+    "text": "{{big}}",
+    "size": 236,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1,
+    "grad": [
+     "#8b8b8b",
+     "#1d1d1d"
+    ]
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.2,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": -560
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "cov",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "出纸口上沿",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 412,
+    "html": "<div style=\"position:absolute;inset:0;overflow:hidden\"><div style=\"position:absolute;left:0;top:0;width:1080px;height:1920px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 4px,transparent 4px 214px),repeating-linear-gradient(91deg,rgba(255,220,180,.035) 0 3px,transparent 3px 11px),repeating-linear-gradient(89deg,rgba(0,0,0,.12) 0 2px,transparent 2px 17px),linear-gradient(160deg,#5a3d2c,#3c281c 60%,#2c1c13)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(-30 1580)\"><rect width=\"340\" height=\"420\" rx=\"22\" fill=\"#e6e4dc\" stroke=\"#b9b6ab\" stroke-width=\"4\"/><rect x=\"26\" y=\"50\" width=\"288\" height=\"86\" rx=\"8\" fill=\"#97a58a\"/><path d=\"M190 72v42M220 72h26v42h-26zM264 72h26v42h-26z\" stroke=\"#222b1d\" stroke-width=\"6\" fill=\"none\"/><rect x=\"28\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#c43c3c\"/><rect x=\"102\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"168\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"234\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"300\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"28\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"102\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"176\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/><rect x=\"250\" y=\"366\" width=\"60\" height=\"50\" rx=\"8\" fill=\"#55575c\"/></g><g transform=\"translate(720 1560) rotate(-14)\"><rect width=\"460\" height=\"420\" rx=\"10\" fill=\"#c49a67\"/><path d=\"M0 0L230 130L460 0\" fill=\"#b88d5b\" stroke=\"#9c7547\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"126\" r=\"20\" fill=\"#e4cfa9\" stroke=\"#8d6a3f\" stroke-width=\"4\"/></g><g transform=\"translate(860 -60) rotate(34)\"><rect width=\"420\" height=\"210\" rx=\"16\" fill=\"#dfe2e6\"/><rect x=\"16\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"16\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"64\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"112\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"16\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"66\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"116\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"166\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"216\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"266\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"316\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/><rect x=\"366\" y=\"160\" width=\"42\" height=\"40\" rx=\"7\" fill=\"#fff\"/></g><g><rect x=\"-30\" y=\"60\" width=\"230\" height=\"100\" rx=\"14\" fill=\"#1b1c20\"/><circle cx=\"86\" cy=\"40\" r=\"66\" fill=\"#d8262b\"/><circle cx=\"70\" cy=\"22\" r=\"22\" fill=\"#ff7d78\" fill-opacity=\".7\"/></g><path d=\"M540 300C540 200 560 120 620 -20\" stroke=\"#141414\" stroke-width=\"13\" fill=\"none\"/></svg><div style=\"position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 42%,transparent 40%,rgba(0,0,0,.45))\"></div><div style=\"position:absolute;left:110px;top:290px;width:860px;height:700px;border-radius:74px;background:linear-gradient(160deg,#ffffff,#dcdcd8);box-shadow:inset 0 0 0 4px #f8f8f6\"></div><div style=\"position:absolute;left:222px;top:376px;width:636px;height:36px;border-radius:26px 26px 0 0;background:linear-gradient(#0b0b0c,#1f1f21)\"></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:56.718Z",
+ "no": 350,
+ "updatedAt": "2026-12-29T09:25:56.737Z"
+}

@@ -1,0 +1,1033 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-几个人排着队走钢丝",
+ "name": "几个人排着队走钢丝",
+ "styled": false,
+ "duration": 5,
+ "when": "好几样东西都悬着，哪个都不能掉：「作业、补课、兴趣、睡觉，样样都在走钢丝」",
+ "avoid": "正好四块牌，每块 2 个字；轻松的话题别用，气氛很紧",
+ "note": "四个剪影在斜着的钢丝上摇摇晃晃，举的牌子一块块亮出来。原片举的是国旗，这里换成写字的牌子",
+ "palette": {
+  "main": "#c9544a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "rp",
+    "at": 0,
+    "trigger": "镜头切过来"
+   },
+   {
+    "key": "f1",
+    "at": 0.3,
+    "trigger": "从左往右念"
+   }
+  ],
+  "requiredSlots": [
+   "t1",
+   "t2",
+   "t3",
+   "t4"
+  ],
+  "minHold": 1.6,
+  "handoff": "硬切"
+ },
+ "slots": [
+  {
+   "key": "t1",
+   "label": "第1块牌",
+   "value": "作业",
+   "max": 2
+  },
+  {
+   "key": "t2",
+   "label": "第2块牌",
+   "value": "补课",
+   "max": 2
+  },
+  {
+   "key": "t3",
+   "label": "第3块牌",
+   "value": "兴趣",
+   "max": 2
+  },
+  {
+   "key": "t4",
+   "label": "第4块牌",
+   "value": "睡觉",
+   "max": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "暗红聚光",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 60% 44% at 52% 44%,#5a0d14,#1c0508 60%,#070304)\"></div><div style=\"position:absolute;left:300px;top:-60px;width:520px;height:1100px;clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);background:linear-gradient(rgba(255,70,60,.55),rgba(255,50,50,.02));filter:blur(16px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "rp",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "钢丝",
+    "x": -110,
+    "y": 730,
+    "w": 1300,
+    "h": 700,
+    "html": "<div style=\"position:absolute;inset:0;filter:drop-shadow(0 14px 20px rgba(0,0,0,.6))\"><svg width=\"1300\" height=\"700\" viewBox=\"0 0 1300 700\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"rp_b1425_rp\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffab8c\"/><stop offset=\".35\" stop-color=\"#b3423a\"/><stop offset=\"1\" stop-color=\"#2c0a0c\"/></linearGradient></defs><g transform=\"translate(0 575) rotate(-19.8)\"><rect width=\"1400\" height=\"52\" rx=\"8\" fill=\"url(#rp_b1425_rp)\"/><path d=\"M0 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M46 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M92 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M138 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M184 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M230 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M276 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M322 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M368 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M414 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M460 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M506 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M552 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M598 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M644 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M690 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M736 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M782 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M828 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M874 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M920 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M966 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1012 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1058 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1104 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1150 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1196 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1242 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1288 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1334 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/><path d=\"M1380 0q30 24 22 52\" stroke=\"#3a0d10\" stroke-opacity=\".75\" stroke-width=\"7\" fill=\"none\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 5,
+     "s": 1.06,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "第4个人影",
+    "x": 734,
+    "y": 721,
+    "w": 268,
+    "h": 358,
+    "html": "<div style=\"position:absolute;inset:0;filter:blur(2px)\"><svg width=\"268\" height=\"358\" viewBox=\"0 0 420 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g><path d=\"M176 60c0-34 68-34 68 0l4 12H172z\" fill=\"#0d0809\"/><ellipse cx=\"210\" cy=\"74\" rx=\"58\" ry=\"10\" fill=\"#0d0809\"/><path d=\"M180 78h60v22c0 26-14 40-30 40s-30-14-30-40z\" fill=\"#4a2420\"/><path d=\"M160 156c14-14 86-14 100 0l16 160H144z\" fill=\"#2a1a1e\"/><path d=\"M196 146l14 20 14-20 4 60-18 20-18-20z\" fill=\"#d8b8ae\" fill-opacity=\".8\"/><path d=\"M205 160h10l5 46-10 12-10-12z\" fill=\"#7a1a20\"/><path d=\"M164 160L70 214l10 20 92-34zM256 160l92 60-12 20-86-44z\" fill=\"#1c1113\"/><path d=\"M160 310h46l-6 210h-40zM214 310h48l14 206h-40z\" fill=\"#22161a\"/><path d=\"M152 512h54v18h-62zM234 508h56l6 18h-62z\" fill=\"#080506\"/><path d=\"M262 160c10 50 14 100 12 154\" stroke=\"#ff6a5a\" stroke-opacity=\".9\" stroke-width=\"5\" fill=\"none\"/><path d=\"M10 196L410 262\" stroke=\"#8a5a44\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": 0,
+     "y": 0,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 2,
+     "y": -0.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 4,
+     "y": -1.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 6,
+     "y": -2.0999999999999996,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 8,
+     "y": -2.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 10,
+     "y": -3.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 12,
+     "y": -4.199999999999999,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "type": "el",
+   "t0": 0.96,
+   "t1": 5,
+   "props": {
+    "label": "第4面牌子",
+    "x": 938,
+    "y": 882,
+    "w": 147,
+    "h": 89,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(110deg,#c9544a,#7a1f1c);box-shadow:0 10px 20px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3,
+     "x": 1.2,
+     "y": -7.5
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": -1.8,
+     "y": 8.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 3.3,
+     "y": -9.3,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 2.2,
+     "y": 7.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 7.3,
+     "y": -10.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 6.2,
+     "y": 5.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 11.3,
+     "y": -12.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 10.2,
+     "y": 4.3,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "tx",
+   "t0": 0.96,
+   "t1": 5,
+   "props": {
+    "label": "第4面牌子的字",
+    "x": 938,
+    "y": 882,
+    "w": 147,
+    "h": 89,
+    "text": "{{t4}}",
+    "size": 52,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3,
+     "x": 1.2,
+     "y": -7.5
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": -1.8,
+     "y": 8.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 3.3,
+     "y": -9.3,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 2.2,
+     "y": 7.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 7.3,
+     "y": -10.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 6.2,
+     "y": 5.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 11.3,
+     "y": -12.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 10.2,
+     "y": 4.3,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "第3个人影",
+    "x": 486,
+    "y": 737,
+    "w": 319,
+    "h": 425,
+    "html": "<div style=\"position:absolute;inset:0;\"><svg width=\"319\" height=\"425\" viewBox=\"0 0 420 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g><path d=\"M176 60c0-34 68-34 68 0l4 12H172z\" fill=\"#0d0809\"/><ellipse cx=\"210\" cy=\"74\" rx=\"58\" ry=\"10\" fill=\"#0d0809\"/><path d=\"M180 78h60v22c0 26-14 40-30 40s-30-14-30-40z\" fill=\"#4a2420\"/><path d=\"M160 156c14-14 86-14 100 0l16 160H144z\" fill=\"#2a1a1e\"/><path d=\"M196 146l14 20 14-20 4 60-18 20-18-20z\" fill=\"#d8b8ae\" fill-opacity=\".8\"/><path d=\"M205 160h10l5 46-10 12-10-12z\" fill=\"#7a1a20\"/><path d=\"M164 160L70 214l10 20 92-34zM256 160l92 60-12 20-86-44z\" fill=\"#1c1113\"/><path d=\"M160 310h46l-6 210h-40zM214 310h48l14 206h-40z\" fill=\"#22161a\"/><path d=\"M152 512h54v18h-62zM234 508h56l6 18h-62z\" fill=\"#080506\"/><path d=\"M262 160c10 50 14 100 12 154\" stroke=\"#ff6a5a\" stroke-opacity=\".9\" stroke-width=\"5\" fill=\"none\"/><path d=\"M10 196L410 262\" stroke=\"#8a5a44\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 0,
+     "y": 0,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": 2,
+     "y": -0.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 4,
+     "y": -1.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 6,
+     "y": -2.0999999999999996,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 8,
+     "y": -2.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 10,
+     "y": -3.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 12,
+     "y": -4.199999999999999,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "el",
+   "t0": 0.74,
+   "t1": 5,
+   "props": {
+    "label": "第3面牌子",
+    "x": 729,
+    "y": 928,
+    "w": 174,
+    "h": 106,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(110deg,#e0a24a,#8a5516);box-shadow:0 10px 20px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3,
+     "x": -1.9,
+     "y": 8.9
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 1.6,
+     "y": -10.2,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": -0.2,
+     "y": 9.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 5.6,
+     "y": -11.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 3.8,
+     "y": 8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 9.6,
+     "y": -13,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 7.8,
+     "y": 6.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 13.6,
+     "y": -14.4,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "tx",
+   "t0": 0.74,
+   "t1": 5,
+   "props": {
+    "label": "第3面牌子的字",
+    "x": 729,
+    "y": 928,
+    "w": 174,
+    "h": 106,
+    "text": "{{t3}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3,
+     "x": -1.9,
+     "y": 8.9
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 1.6,
+     "y": -10.2,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": -0.2,
+     "y": 9.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 5.6,
+     "y": -11.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 3.8,
+     "y": 8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 9.6,
+     "y": -13,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 7.8,
+     "y": 6.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 13.6,
+     "y": -14.4,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "第2个人影",
+    "x": 211,
+    "y": 752,
+    "w": 378,
+    "h": 504,
+    "html": "<div style=\"position:absolute;inset:0;\"><svg width=\"378\" height=\"504\" viewBox=\"0 0 420 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g><path d=\"M176 60c0-34 68-34 68 0l4 12H172z\" fill=\"#0d0809\"/><ellipse cx=\"210\" cy=\"74\" rx=\"58\" ry=\"10\" fill=\"#0d0809\"/><path d=\"M180 78h60v22c0 26-14 40-30 40s-30-14-30-40z\" fill=\"#4a2420\"/><path d=\"M160 156c14-14 86-14 100 0l16 160H144z\" fill=\"#2a1a1e\"/><path d=\"M196 146l14 20 14-20 4 60-18 20-18-20z\" fill=\"#d8b8ae\" fill-opacity=\".8\"/><path d=\"M205 160h10l5 46-10 12-10-12z\" fill=\"#7a1a20\"/><path d=\"M164 160L70 214l10 20 92-34zM256 160l92 60-12 20-86-44z\" fill=\"#1c1113\"/><path d=\"M160 310h46l-6 210h-40zM214 310h48l14 206h-40z\" fill=\"#22161a\"/><path d=\"M152 512h54v18h-62zM234 508h56l6 18h-62z\" fill=\"#080506\"/><path d=\"M262 160c10 50 14 100 12 154\" stroke=\"#ff6a5a\" stroke-opacity=\".9\" stroke-width=\"5\" fill=\"none\"/><path d=\"M10 196L410 262\" stroke=\"#8a5a44\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": 0,
+     "y": 0,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 2,
+     "y": -0.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 4,
+     "y": -1.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 6,
+     "y": -2.0999999999999996,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 8,
+     "y": -2.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 10,
+     "y": -3.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 12,
+     "y": -4.199999999999999,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "el",
+   "t0": 0.52,
+   "t1": 5,
+   "props": {
+    "label": "第2面牌子",
+    "x": 499,
+    "y": 978,
+    "w": 207,
+    "h": 126,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(110deg,#4f9a8c,#1c4d46);box-shadow:0 10px 20px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3,
+     "x": 1.7,
+     "y": -10.6
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": -2.6,
+     "y": 11.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 3.8,
+     "y": -12.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 1.4,
+     "y": 10.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 7.8,
+     "y": -14.2,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 5.4,
+     "y": 9.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 11.8,
+     "y": -15.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 9.4,
+     "y": 7.7,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "tx",
+   "t0": 0.52,
+   "t1": 5,
+   "props": {
+    "label": "第2面牌子的字",
+    "x": 499,
+    "y": 978,
+    "w": 207,
+    "h": 126,
+    "text": "{{t2}}",
+    "size": 73,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -3,
+     "x": 1.7,
+     "y": -10.6
+    },
+    {
+     "t": 0.7,
+     "r": 3.4,
+     "x": -2.6,
+     "y": 11.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": -3.4,
+     "x": 3.8,
+     "y": -12.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": 3.4,
+     "x": 1.4,
+     "y": 10.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": -3.4,
+     "x": 7.8,
+     "y": -14.2,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": 3.4,
+     "x": 5.4,
+     "y": 9.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": -3.4,
+     "x": 11.8,
+     "y": -15.6,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": 3.4,
+     "x": 9.4,
+     "y": 7.7,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "第1个人影",
+    "x": -102,
+    "y": 768,
+    "w": 445,
+    "h": 593,
+    "html": "<div style=\"position:absolute;inset:0;\"><svg width=\"445\" height=\"593\" viewBox=\"0 0 420 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g><path d=\"M176 60c0-34 68-34 68 0l4 12H172z\" fill=\"#0d0809\"/><ellipse cx=\"210\" cy=\"74\" rx=\"58\" ry=\"10\" fill=\"#0d0809\"/><path d=\"M180 78h60v22c0 26-14 40-30 40s-30-14-30-40z\" fill=\"#4a2420\"/><path d=\"M160 156c14-14 86-14 100 0l16 160H144z\" fill=\"#2a1a1e\"/><path d=\"M196 146l14 20 14-20 4 60-18 20-18-20z\" fill=\"#d8b8ae\" fill-opacity=\".8\"/><path d=\"M205 160h10l5 46-10 12-10-12z\" fill=\"#7a1a20\"/><path d=\"M164 160L70 214l10 20 92-34zM256 160l92 60-12 20-86-44z\" fill=\"#1c1113\"/><path d=\"M160 310h46l-6 210h-40zM214 310h48l14 206h-40z\" fill=\"#22161a\"/><path d=\"M152 512h54v18h-62zM234 508h56l6 18h-62z\" fill=\"#080506\"/><path d=\"M262 160c10 50 14 100 12 154\" stroke=\"#ff6a5a\" stroke-opacity=\".9\" stroke-width=\"5\" fill=\"none\"/><path d=\"M10 196L410 262\" stroke=\"#8a5a44\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 0,
+     "y": 0,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": 2,
+     "y": -0.7,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 4,
+     "y": -1.4,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 6,
+     "y": -2.0999999999999996,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 8,
+     "y": -2.8,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 10,
+     "y": -3.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 12,
+     "y": -4.199999999999999,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "el",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "label": "第1面牌子",
+    "x": 236,
+    "y": 1035,
+    "w": 243,
+    "h": 148,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;background:linear-gradient(110deg,#5a78c0,#22366e);box-shadow:0 10px 20px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.25)\"></div>",
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3,
+     "x": -2.7,
+     "y": 12.3
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 2.2,
+     "y": -14.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": -1.1,
+     "y": 13.3,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 6.2,
+     "y": -15.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 2.9,
+     "y": 11.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 10.2,
+     "y": -16.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 6.9,
+     "y": 10.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 14.2,
+     "y": -18.3,
+     "e": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "tx",
+   "t0": 0.3,
+   "t1": 5,
+   "props": {
+    "label": "第1面牌子的字",
+    "x": 236,
+    "y": 1035,
+    "w": 243,
+    "h": 148,
+    "text": "{{t1}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "pop",
+    "fxd": 0.28,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 3,
+     "x": -2.7,
+     "y": 12.3
+    },
+    {
+     "t": 0.7,
+     "r": -3.4,
+     "x": 2.2,
+     "y": -14.1,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 1.4,
+     "r": 3.4,
+     "x": -1.1,
+     "y": 13.3,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.1,
+     "r": -3.4,
+     "x": 6.2,
+     "y": -15.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 2.8,
+     "r": 3.4,
+     "x": 2.9,
+     "y": 11.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 3.5,
+     "r": -3.4,
+     "x": 10.2,
+     "y": -16.9,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.2,
+     "r": 3.4,
+     "x": 6.9,
+     "y": 10.5,
+     "e": "sine.inOut"
+    },
+    {
+     "t": 4.9,
+     "r": -3.4,
+     "x": 14.2,
+     "y": -18.3,
+     "e": "sine.inOut"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:19.332Z",
+ "no": 404,
+ "updatedAt": "2026-12-30T03:13:19.357Z"
+}

@@ -1,0 +1,377 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "素材标注",
+ "css": "",
+ "id": "小Lin说-两篇报道一左一右甩进来",
+ "name": "两篇报道一左一右甩进来",
+ "styled": false,
+ "duration": 5,
+ "when": "连着两件事都有据可查：「先是减了作业，后来又取消了排名」",
+ "avoid": "正好两篇，标题最多 11 个字；标题要和真实报道对得上",
+ "note": "第一篇从左边甩进来，第二篇从右边甩进来压住它一角；纸里的图是示意，换成真实报道截图；和 「报道按日期往下滚」不同，这两篇同时留在画面上",
+ "palette": {
+  "main": "#6a3fb0"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "可选：两篇真实报道截图"
+  ],
+  "cues": [
+   {
+    "key": "p1",
+    "at": 0.1,
+    "trigger": "说第一件事"
+   },
+   {
+    "key": "p2",
+    "at": 1.3,
+    "trigger": "说第二件事"
+   }
+  ],
+  "requiredSlots": [
+   "h1",
+   "h2"
+  ],
+  "minHold": 2,
+  "handoff": "两篇一起淡出"
+ },
+ "slots": [
+  {
+   "key": "h1",
+   "label": "第一条标题",
+   "value": "多地发文要求作业减量",
+   "max": 11
+  },
+  {
+   "key": "h2",
+   "label": "第二条标题",
+   "value": "考试排名不再对外公布",
+   "max": 11
+  }
+ ],
+ "parts": [
+  {
+   "id": "dm",
+   "type": "el",
+   "t0": 0,
+   "t1": 5,
+   "props": {
+    "label": "压暗画面",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(14,16,20,.72)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 0.4,
+   "props": {
+    "label": "第1次甩的拖影",
+    "x": 0,
+    "y": 360,
+    "w": 1080,
+    "h": 600,
+    "html": "<div style=\"position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.6) 0 34px,rgba(120,126,140,.35) 34px 58px,rgba(255,255,255,.35) 58px 92px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);filter:blur(12px)\"></div>",
+    "outro": 0.12,
+    "fx": "fade",
+    "fxd": 0.04
+   }
+  },
+  {
+   "id": "p1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "第1篇报道",
+    "x": 30,
+    "y": 300,
+    "w": 860,
+    "h": 720,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(175deg,#ffffff,#eef0f2);box-shadow:0 26px 60px rgba(0,0,0,.55),0 3px 8px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:46px;top:52px;width:706px;height:15px;border-radius:4px;background:#202226\"></div><div style=\"position:absolute;left:46px;top:82px;width:430px;height:15px;border-radius:4px;background:#202226\"></div><div style=\"position:absolute;left:46px;top:232px\"><svg width=\"768\" height=\"360\" viewBox=\"0 0 768 360\"><defs><linearGradient id=\"g52_b131_p1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#c9b79a\"/><stop offset=\"1\" stop-color=\"#efe6d6\"/></linearGradient></defs><rect width=\"768\" height=\"360\" fill=\"url(#g52_b131_p1)\"/><rect y=\"244.8\" width=\"768\" height=\"115.2\" fill=\"#7b5c3e\"/><rect x=\"92.16\" y=\"144.0\" width=\"199.68\" height=\"108.0\" rx=\"6\" fill=\"#fff\" fill-opacity=\".55\"/><circle cx=\"522.24\" cy=\"201.60000000000002\" r=\"46.800000000000004\" fill=\"#7b5c3e\" fill-opacity=\".8\"/></svg></div><div style=\"position:absolute;left:46px;top:620px;width:752px;height:9px;border-radius:3px;background:#a3a6ac\"></div><div style=\"position:absolute;left:46px;top:646px;width:721px;height:9px;border-radius:3px;background:#a3a6ac\"></div><div style=\"position:absolute;left:46px;top:672px;width:460px;height:9px;border-radius:3px;background:#a3a6ac\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 460,
+    "cy": 660,
+    "p": 4000,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 6,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 6,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": -1150,
+     "y": 0,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.34,
+     "x": 0,
+     "y": 0,
+     "e": "expo.out"
+    },
+    {
+     "t": 4.9,
+     "x": -14,
+     "y": 0,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5,
+   "props": {
+    "label": "第1条标题",
+    "x": 70,
+    "y": 412,
+    "w": 780,
+    "h": 96,
+    "text": "{{h1}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "grad": [
+     "#2f86c9",
+     "#6a3fb0"
+    ]
+   },
+   "cam": {
+    "cx": 460,
+    "cy": 660,
+    "p": 4000,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 6,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 6,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": -1150,
+     "y": 0,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.34,
+     "x": 0,
+     "y": 0,
+     "e": "expo.out"
+    },
+    {
+     "t": 4.9,
+     "x": -14,
+     "y": 0,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 1.6,
+   "props": {
+    "label": "第2次甩的拖影",
+    "x": 0,
+    "y": 700,
+    "w": 1080,
+    "h": 580,
+    "html": "<div style=\"position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.6) 0 34px,rgba(120,126,140,.35) 34px 58px,rgba(255,255,255,.35) 58px 92px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);filter:blur(12px)\"></div>",
+    "outro": 0.12,
+    "fx": "fade",
+    "fxd": 0.04
+   }
+  },
+  {
+   "id": "p2",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 5,
+   "props": {
+    "label": "第2篇报道",
+    "x": 200,
+    "y": 640,
+    "w": 840,
+    "h": 700,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(175deg,#ffffff,#eef0f2);box-shadow:0 26px 60px rgba(0,0,0,.55),0 3px 8px rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:46px;top:52px;width:688px;height:15px;border-radius:4px;background:#202226\"></div><div style=\"position:absolute;left:46px;top:82px;width:418px;height:15px;border-radius:4px;background:#202226\"></div><div style=\"position:absolute;left:46px;top:232px\"><svg width=\"748\" height=\"340\" viewBox=\"0 0 748 340\"><defs><linearGradient id=\"g53_b131_p2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#6da5b8\"/><stop offset=\"1\" stop-color=\"#d6ecec\"/></linearGradient></defs><rect width=\"748\" height=\"340\" fill=\"url(#g53_b131_p2)\"/><path d=\"M0 340L314.15999999999997 153.0H433.84L748 340Z\" fill=\"#2f5f58\"/><path d=\"M374.0 170.0V340\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"4\" stroke-dasharray=\"12 10\"/></svg></div><div style=\"position:absolute;left:46px;top:600px;width:733px;height:9px;border-radius:3px;background:#a3a6ac\"></div><div style=\"position:absolute;left:46px;top:626px;width:703px;height:9px;border-radius:3px;background:#a3a6ac\"></div><div style=\"position:absolute;left:46px;top:652px;width:448px;height:9px;border-radius:3px;background:#a3a6ac\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 620,
+    "cy": 990,
+    "p": 4000,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -4,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -4,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 0,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.34,
+     "x": 0,
+     "y": 0,
+     "e": "expo.out"
+    },
+    {
+     "t": 3.7,
+     "x": 14,
+     "y": 0,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 5,
+   "props": {
+    "label": "第2条标题",
+    "x": 240,
+    "y": 752,
+    "w": 760,
+    "h": 96,
+    "text": "{{h2}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "grad": [
+     "#2f86c9",
+     "#6a3fb0"
+    ]
+   },
+   "cam": {
+    "cx": 620,
+    "cy": 990,
+    "p": 4000,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -4,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": -4,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 0,
+     "e": "power2.inOut"
+    },
+    {
+     "t": 0.34,
+     "x": 0,
+     "y": 0,
+     "e": "expo.out"
+    },
+    {
+     "t": 3.7,
+     "x": 14,
+     "y": 0,
+     "e": "none"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T01:35:45.689Z",
+ "no": 375,
+ "updatedAt": "2026-12-30T01:35:45.711Z"
+}

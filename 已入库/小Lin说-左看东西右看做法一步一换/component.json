@@ -1,0 +1,614 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "步骤清单",
+ "css": "",
+ "id": "小Lin说-左看东西右看做法一步一换",
+ "name": "左看东西右看做法一步一换",
+ "styled": false,
+ "duration": 6,
+ "when": "三个动作按顺序做一遍：「先洗漱，再读二十分钟书，九点关灯」",
+ "avoid": "正好三步，名字最多 3 个字，标签最多 7 个字",
+ "note": "左窗放东西，右窗放怎么做，底下的牌子写这一步叫什么，说到下一步三样一起换。画的是示意，最好换成自己拍的",
+ "palette": {
+  "main": "#143a58"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "可选：每一步两段竖拍素材"
+  ],
+  "cues": [
+   {
+    "key": "l1",
+    "at": 0,
+    "trigger": "说第一步"
+   },
+   {
+    "key": "l2",
+    "at": 2,
+    "trigger": "说第二步"
+   },
+   {
+    "key": "l3",
+    "at": 4,
+    "trigger": "说第三步"
+   }
+  ],
+  "requiredSlots": [
+   "n1",
+   "n2",
+   "n3"
+  ],
+  "minHold": 1.6,
+  "handoff": "最后一步停一秒，硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "n1",
+   "label": "第1步名字",
+   "value": "洗漱",
+   "max": 3
+  },
+  {
+   "key": "e1",
+   "label": "第1步英文",
+   "value": "Wash up",
+   "max": 14
+  },
+  {
+   "key": "q1",
+   "label": "第1步标签",
+   "value": "八点半准时开始",
+   "max": 7
+  },
+  {
+   "key": "n2",
+   "label": "第2步名字",
+   "value": "读书",
+   "max": 3
+  },
+  {
+   "key": "e2",
+   "label": "第2步英文",
+   "value": "Reading",
+   "max": 14
+  },
+  {
+   "key": "q2",
+   "label": "第2步标签",
+   "value": "只读二十分钟",
+   "max": 7
+  },
+  {
+   "key": "n3",
+   "label": "第3步名字",
+   "value": "关灯",
+   "max": 3
+  },
+  {
+   "key": "e3",
+   "label": "第3步英文",
+   "value": "Lights off",
+   "max": 14
+  },
+  {
+   "key": "q3",
+   "label": "第3步标签",
+   "value": "九点房间全黑",
+   "max": 7
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0,
+   "t1": 2,
+   "props": {
+    "label": "第1步左窗",
+    "x": 50,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_l1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#cfd6da\"/><stop offset=\"1\" stop-color=\"#8e9aa2\"/></linearGradient><linearGradient id=\"oc_b134_l1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_l1)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"712\" rx=\"130\" ry=\"20\" fill=\"#000\" fill-opacity=\".25\"/><g transform=\"rotate(-13 220 500)\"><rect x=\"206\" y=\"270\" width=\"24\" height=\"330\" rx=\"12\" fill=\"#f2f5f7\"/><rect x=\"198\" y=\"250\" width=\"40\" height=\"86\" rx=\"12\" fill=\"#fff\"/><path d=\"M196 262h-26v62h26z\" fill=\"#4fb0c9\"/></g><g transform=\"rotate(12 270 500)\"><path d=\"M252 330h52l-6 250h-40z\" fill=\"#e6574c\"/><path d=\"M252 330h52l-3 60h-46z\" fill=\"#fff\"/><rect x=\"262\" y=\"300\" width=\"32\" height=\"34\" rx=\"5\" fill=\"#dfe5e8\"/></g><path d=\"M140 470h200l-14 224a22 22 0 0 1-22 20H176a22 22 0 0 1-22-20z\" fill=\"url(#oc_b134_l1)\"/><ellipse cx=\"240\" cy=\"470\" rx=\"100\" ry=\"17\" fill=\"#36546e\"/><path d=\"M340 510c70-6 70 116-8 116\" fill=\"none\" stroke=\"#6f97b4\" stroke-width=\"20\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "r1",
+   "type": "el",
+   "t0": 0,
+   "t1": 2,
+   "props": {
+    "label": "第1步右窗",
+    "x": 550,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"cw_b134_r1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#e9dcc6\"/><stop offset=\"1\" stop-color=\"#b89f7c\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#cw_b134_r1)\"/><path d=\"M0 660h480v14H0z\" fill=\"#000\" fill-opacity=\".14\"/><circle cx=\"252\" cy=\"448\" r=\"176\" fill=\"#000\" fill-opacity=\".22\"/><circle cx=\"240\" cy=\"430\" r=\"176\" fill=\"#7a5330\"/><circle cx=\"240\" cy=\"430\" r=\"154\" fill=\"#fffaf0\"/><path d=\"M346 430L378 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M342 489L360 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M299 532L309 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 536L240 568\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M181 532L171 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M138 489L120 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M134 430L102 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M138 371L120 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M181 328L171 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 324L240 292\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M299 328L309 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M342 371L360 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 430L170 449\" stroke=\"#2a211a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M240 430L240 544\" stroke=\"#2a211a\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"430\" r=\"11\" fill=\"#c8453a\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 2,
+   "props": {
+    "label": "第1步标签底",
+    "x": 92,
+    "y": 306,
+    "w": 396,
+    "h": 74,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 8px 20px rgba(0,0,0,.3)\"></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "q1",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 2,
+   "props": {
+    "label": "第1步标签",
+    "x": 98,
+    "y": 306,
+    "w": 384,
+    "h": 74,
+    "text": "{{q1}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.18,
+    "color": "#23301f"
+   }
+  },
+  {
+   "id": "b1",
+   "type": "el",
+   "t0": 0,
+   "t1": 2,
+   "props": {
+    "label": "第1步名牌",
+    "x": 300,
+    "y": 1156,
+    "w": 480,
+    "h": 186,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(115deg,#0f2f4c,#143a58 46%,#0a1826);box-shadow:0 18px 40px rgba(0,0,0,.6),inset 0 0 0 3px #5f8fa4\"></div><div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(105deg,transparent 60%,rgba(160,215,235,.22) 66%,transparent 78%)\"></div>",
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.1
+   }
+  },
+  {
+   "id": "m1",
+   "type": "el",
+   "t0": 0.08,
+   "t1": 2,
+   "props": {
+    "label": "第1步小图",
+    "x": 304,
+    "y": 1112,
+    "w": 130,
+    "h": 220,
+    "html": "<div style=\"position:absolute;left:0;top:18px;width:130px;height:196px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 3px #8fb9cb,0 12px 24px rgba(0,0,0,.45);background-position:center\"><div style=\"transform:scale(.34);transform-origin:0 0;width:480px;height:860px\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_m1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#cfd6da\"/><stop offset=\"1\" stop-color=\"#8e9aa2\"/></linearGradient><linearGradient id=\"oc_b134_m1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_m1)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"712\" rx=\"130\" ry=\"20\" fill=\"#000\" fill-opacity=\".25\"/><g transform=\"rotate(-13 220 500)\"><rect x=\"206\" y=\"270\" width=\"24\" height=\"330\" rx=\"12\" fill=\"#f2f5f7\"/><rect x=\"198\" y=\"250\" width=\"40\" height=\"86\" rx=\"12\" fill=\"#fff\"/><path d=\"M196 262h-26v62h26z\" fill=\"#4fb0c9\"/></g><g transform=\"rotate(12 270 500)\"><path d=\"M252 330h52l-6 250h-40z\" fill=\"#e6574c\"/><path d=\"M252 330h52l-3 60h-46z\" fill=\"#fff\"/><rect x=\"262\" y=\"300\" width=\"32\" height=\"34\" rx=\"5\" fill=\"#dfe5e8\"/></g><path d=\"M140 470h200l-14 224a22 22 0 0 1-22 20H176a22 22 0 0 1-22-20z\" fill=\"url(#oc_b134_m1)\"/><ellipse cx=\"240\" cy=\"470\" rx=\"100\" ry=\"17\" fill=\"#36546e\"/><path d=\"M340 510c70-6 70 116-8 116\" fill=\"none\" stroke=\"#6f97b4\" stroke-width=\"20\"/></svg></div></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.08,
+   "t1": 2,
+   "props": {
+    "label": "第1步名字",
+    "x": 446,
+    "y": 1172,
+    "w": 322,
+    "h": 100,
+    "text": "{{n1}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2,
+    "ls": 8,
+    "grad": [
+     "#fdffd2",
+     "#c9d88a"
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.08,
+   "t1": 2,
+   "props": {
+    "label": "第1步英文",
+    "x": 446,
+    "y": 1276,
+    "w": 322,
+    "h": 40,
+    "text": "{{e1}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2,
+    "color": "#9fbccb"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 2,
+   "t1": 4,
+   "props": {
+    "label": "第2步左窗",
+    "x": 50,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_l2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#d8cdbd\"/><stop offset=\"1\" stop-color=\"#9a8a74\"/></linearGradient><linearGradient id=\"oc_b134_l2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_l2)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"716\" rx=\"180\" ry=\"20\" fill=\"#000\" fill-opacity=\".25\"/><g transform=\"translate(88 650)\"><rect width=\"304\" height=\"58\" rx=\"7\" fill=\"#a8443a\"/><rect x=\"278\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><g transform=\"translate(110 592)\"><rect width=\"280\" height=\"58\" rx=\"7\" fill=\"#2f6f73\"/><rect x=\"254\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><g transform=\"translate(80 534)\"><rect width=\"300\" height=\"58\" rx=\"7\" fill=\"#d69a3a\"/><rect x=\"274\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><path d=\"M240 520C190 470 110 470 52 492V320c58-22 138-22 188 28 50-50 130-50 188-28v172c-58-22-138-22-188 28z\" fill=\"#fbf6e9\"/><path d=\"M240 348v172\" stroke=\"#c9bfa6\" stroke-width=\"5\"/><path d=\"M84 360q70-10 124 16M396 360q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 386q70-10 124 16M396 386q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 412q70-10 124 16M396 412q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 438q70-10 124 16M396 438q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "r2",
+   "type": "el",
+   "t0": 2,
+   "t1": 4,
+   "props": {
+    "label": "第2步右窗",
+    "x": 550,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"cw_b134_r2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#d9c2a0\"/><stop offset=\"1\" stop-color=\"#8f7450\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#cw_b134_r2)\"/><path d=\"M0 660h480v14H0z\" fill=\"#000\" fill-opacity=\".14\"/><circle cx=\"252\" cy=\"448\" r=\"176\" fill=\"#000\" fill-opacity=\".22\"/><circle cx=\"240\" cy=\"430\" r=\"176\" fill=\"#7a5330\"/><circle cx=\"240\" cy=\"430\" r=\"154\" fill=\"#fffaf0\"/><path d=\"M346 430L378 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M342 489L360 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M299 532L309 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 536L240 568\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M181 532L171 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M138 489L120 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M134 430L102 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M138 371L120 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M181 328L171 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 324L240 292\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M299 328L309 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M342 371L360 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 430L169 439\" stroke=\"#2a211a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M240 430L126 430\" stroke=\"#2a211a\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"430\" r=\"11\" fill=\"#c8453a\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 2.25,
+   "t1": 4,
+   "props": {
+    "label": "第2步标签底",
+    "x": 92,
+    "y": 306,
+    "w": 396,
+    "h": 74,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 8px 20px rgba(0,0,0,.3)\"></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "q2",
+   "type": "tx",
+   "t0": 2.25,
+   "t1": 4,
+   "props": {
+    "label": "第2步标签",
+    "x": 98,
+    "y": 306,
+    "w": 384,
+    "h": 74,
+    "text": "{{q2}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.18,
+    "color": "#23301f"
+   }
+  },
+  {
+   "id": "b2",
+   "type": "el",
+   "t0": 2,
+   "t1": 4,
+   "props": {
+    "label": "第2步名牌",
+    "x": 300,
+    "y": 1156,
+    "w": 480,
+    "h": 186,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(115deg,#0f2f4c,#143a58 46%,#0a1826);box-shadow:0 18px 40px rgba(0,0,0,.6),inset 0 0 0 3px #5f8fa4\"></div><div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(105deg,transparent 60%,rgba(160,215,235,.22) 66%,transparent 78%)\"></div>",
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.1
+   }
+  },
+  {
+   "id": "m2",
+   "type": "el",
+   "t0": 2.08,
+   "t1": 4,
+   "props": {
+    "label": "第2步小图",
+    "x": 304,
+    "y": 1112,
+    "w": 130,
+    "h": 220,
+    "html": "<div style=\"position:absolute;left:0;top:18px;width:130px;height:196px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 3px #8fb9cb,0 12px 24px rgba(0,0,0,.45);background-position:center\"><div style=\"transform:scale(.34);transform-origin:0 0;width:480px;height:860px\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_m2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#d8cdbd\"/><stop offset=\"1\" stop-color=\"#9a8a74\"/></linearGradient><linearGradient id=\"oc_b134_m2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_m2)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"716\" rx=\"180\" ry=\"20\" fill=\"#000\" fill-opacity=\".25\"/><g transform=\"translate(88 650)\"><rect width=\"304\" height=\"58\" rx=\"7\" fill=\"#a8443a\"/><rect x=\"278\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><g transform=\"translate(110 592)\"><rect width=\"280\" height=\"58\" rx=\"7\" fill=\"#2f6f73\"/><rect x=\"254\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><g transform=\"translate(80 534)\"><rect width=\"300\" height=\"58\" rx=\"7\" fill=\"#d69a3a\"/><rect x=\"274\" y=\"7\" width=\"26\" height=\"44\" fill=\"#f7f1e2\"/><path d=\"M26 0v58\" stroke=\"#fff\" stroke-opacity=\".5\" stroke-width=\"6\"/></g><path d=\"M240 520C190 470 110 470 52 492V320c58-22 138-22 188 28 50-50 130-50 188-28v172c-58-22-138-22-188 28z\" fill=\"#fbf6e9\"/><path d=\"M240 348v172\" stroke=\"#c9bfa6\" stroke-width=\"5\"/><path d=\"M84 360q70-10 124 16M396 360q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 386q70-10 124 16M396 386q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 412q70-10 124 16M396 412q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/><path d=\"M84 438q70-10 124 16M396 438q-70-10-124 16\" stroke=\"#a79c84\" stroke-width=\"5\" fill=\"none\"/></svg></div></div>",
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 2.08,
+   "t1": 4,
+   "props": {
+    "label": "第2步名字",
+    "x": 446,
+    "y": 1172,
+    "w": 322,
+    "h": 100,
+    "text": "{{n2}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2,
+    "ls": 8,
+    "grad": [
+     "#fdffd2",
+     "#c9d88a"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 2.08,
+   "t1": 4,
+   "props": {
+    "label": "第2步英文",
+    "x": 446,
+    "y": 1276,
+    "w": 322,
+    "h": 40,
+    "text": "{{e2}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0,
+    "fx": "soft",
+    "fxd": 0.2,
+    "color": "#9fbccb"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 4,
+   "t1": 6,
+   "props": {
+    "label": "第3步左窗",
+    "x": 50,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_l3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#4a4658\"/><stop offset=\"1\" stop-color=\"#1f1d2b\"/></linearGradient><linearGradient id=\"oc_b134_l3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_l3)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"716\" rx=\"120\" ry=\"18\" fill=\"#000\" fill-opacity=\".3\"/><rect x=\"230\" y=\"420\" width=\"20\" height=\"270\" fill=\"#5d5670\"/><path d=\"M150 712c0-34 180-34 180 0z\" fill=\"#4d475f\"/><path d=\"M178 270h124l54 160H124z\" fill=\"#6d6880\"/><path d=\"M178 270h124l54 160H124z\" fill=\"none\" stroke=\"#8d88a0\" stroke-width=\"5\"/><path d=\"M286 430v80\" stroke=\"#e9d6a8\" stroke-width=\"4\"/><circle cx=\"286\" cy=\"516\" r=\"9\" fill=\"#e9d6a8\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "r3",
+   "type": "el",
+   "t0": 4,
+   "t1": 6,
+   "props": {
+    "label": "第3步右窗",
+    "x": 550,
+    "y": 270,
+    "w": 480,
+    "h": 860,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:30px;overflow:hidden\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"cw_b134_r3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#3c3a50\"/><stop offset=\"1\" stop-color=\"#191826\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#cw_b134_r3)\"/><path d=\"M0 660h480v14H0z\" fill=\"#000\" fill-opacity=\".14\"/><circle cx=\"252\" cy=\"448\" r=\"176\" fill=\"#000\" fill-opacity=\".22\"/><circle cx=\"240\" cy=\"430\" r=\"176\" fill=\"#7a5330\"/><circle cx=\"240\" cy=\"430\" r=\"154\" fill=\"#cfd0dc\"/><path d=\"M346 430L378 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M342 489L360 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M299 532L309 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 536L240 568\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M181 532L171 550\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M138 489L120 499\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M134 430L102 430\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M138 371L120 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M181 328L171 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 324L240 292\" stroke=\"#4a3a2a\" stroke-width=\"9\"/><path d=\"M299 328L309 310\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M342 371L360 361\" stroke=\"#4a3a2a\" stroke-width=\"4\"/><path d=\"M240 430L168 430\" stroke=\"#2a211a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M240 430L240 316\" stroke=\"#2a211a\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"430\" r=\"11\" fill=\"#c8453a\"/></svg><div style=\"position:absolute;inset:0;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -120px 120px rgba(0,0,0,.18);border-radius:30px\"></div></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "g3",
+   "type": "el",
+   "t0": 4.25,
+   "t1": 6,
+   "props": {
+    "label": "第3步标签底",
+    "x": 92,
+    "y": 306,
+    "w": 396,
+    "h": 74,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 8px 20px rgba(0,0,0,.3)\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.18
+   }
+  },
+  {
+   "id": "q3",
+   "type": "tx",
+   "t0": 4.25,
+   "t1": 6,
+   "props": {
+    "label": "第3步标签",
+    "x": 98,
+    "y": 306,
+    "w": 384,
+    "h": 74,
+    "text": "{{q3}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.18,
+    "color": "#23301f"
+   }
+  },
+  {
+   "id": "b3",
+   "type": "el",
+   "t0": 4,
+   "t1": 6,
+   "props": {
+    "label": "第3步名牌",
+    "x": 300,
+    "y": 1156,
+    "w": 480,
+    "h": 186,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(115deg,#0f2f4c,#143a58 46%,#0a1826);box-shadow:0 18px 40px rgba(0,0,0,.6),inset 0 0 0 3px #5f8fa4\"></div><div style=\"position:absolute;inset:0;border-radius:24px;background:linear-gradient(105deg,transparent 60%,rgba(160,215,235,.22) 66%,transparent 78%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.1
+   }
+  },
+  {
+   "id": "m3",
+   "type": "el",
+   "t0": 4.08,
+   "t1": 6,
+   "props": {
+    "label": "第3步小图",
+    "x": 304,
+    "y": 1112,
+    "w": 130,
+    "h": 220,
+    "html": "<div style=\"position:absolute;left:0;top:18px;width:130px;height:196px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 3px #8fb9cb,0 12px 24px rgba(0,0,0,.45);background-position:center\"><div style=\"transform:scale(.34);transform-origin:0 0;width:480px;height:860px\"><svg width=\"480\" height=\"860\" viewBox=\"0 0 480 860\" style=\"position:absolute;left:0;top:0\"><defs><linearGradient id=\"ob_b134_m3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#4a4658\"/><stop offset=\"1\" stop-color=\"#1f1d2b\"/></linearGradient><linearGradient id=\"oc_b134_m3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#5b7f9e\"/><stop offset=\".4\" stop-color=\"#a9c8dc\"/><stop offset=\"1\" stop-color=\"#3d5c78\"/></linearGradient></defs><rect width=\"480\" height=\"860\" fill=\"url(#ob_b134_m3)\"/><rect y=\"700\" width=\"480\" height=\"160\" fill=\"#000\" fill-opacity=\".16\"/><ellipse cx=\"240\" cy=\"716\" rx=\"120\" ry=\"18\" fill=\"#000\" fill-opacity=\".3\"/><rect x=\"230\" y=\"420\" width=\"20\" height=\"270\" fill=\"#5d5670\"/><path d=\"M150 712c0-34 180-34 180 0z\" fill=\"#4d475f\"/><path d=\"M178 270h124l54 160H124z\" fill=\"#6d6880\"/><path d=\"M178 270h124l54 160H124z\" fill=\"none\" stroke=\"#8d88a0\" stroke-width=\"5\"/><path d=\"M286 430v80\" stroke=\"#e9d6a8\" stroke-width=\"4\"/><circle cx=\"286\" cy=\"516\" r=\"9\" fill=\"#e9d6a8\"/></svg></div></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "n3",
+   "type": "tx",
+   "t0": 4.08,
+   "t1": 6,
+   "props": {
+    "label": "第3步名字",
+    "x": 446,
+    "y": 1172,
+    "w": 322,
+    "h": 100,
+    "text": "{{n3}}",
+    "size": 86,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.2,
+    "ls": 8,
+    "grad": [
+     "#fdffd2",
+     "#c9d88a"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 4.08,
+   "t1": 6,
+   "props": {
+    "label": "第3步英文",
+    "x": 446,
+    "y": 1276,
+    "w": 322,
+    "h": 40,
+    "text": "{{e3}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.2,
+    "color": "#9fbccb"
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T01:35:46.049Z",
+ "no": 378,
+ "updatedAt": "2026-12-30T01:35:46.070Z"
+}

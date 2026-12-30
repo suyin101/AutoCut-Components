@@ -1,0 +1,187 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "底板背景",
+ "css": "",
+ "id": "小Lin说-浅蓝小符号底板",
+ "name": "浅蓝小符号底板",
+ "styled": false,
+ "duration": 4.6,
+ "when": "给一段操作画面配个清爽的底：讲做题、讲工具、讲方法时把素材框在里面",
+ "avoid": "标题最多 7 个字；悲伤、严肃的话题别用这个颜色",
+ "note": "四周是浅蓝加小符号，中间窗口是空的，会露出底下的画面，把素材放在覆盖轨就行；窗口大约 940×960",
+ "palette": {
+  "main": "#3f93b4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "必配：一段操作画面（放覆盖轨）"
+  ],
+  "cues": [
+   {
+    "key": "bg",
+    "at": 0,
+    "trigger": "素材开始"
+   },
+   {
+    "key": "tp",
+    "at": 0.12,
+    "trigger": "说名字"
+   }
+  ],
+  "requiredSlots": [
+   "t"
+  ],
+  "minHold": 1.5,
+  "handoff": "和素材一起硬切"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "标题",
+   "value": "三步口算法",
+   "max": 7
+  },
+  {
+   "key": "e",
+   "label": "英文",
+   "value": "Three Steps To Count",
+   "max": 30
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "浅蓝底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM84 350H996Q1010 350 1010 364V1296Q1010 1310 996 1310H84Q70 1310 70 1296V364Q70 350 84 350Z')\"><div style=\"position:absolute;inset:0;background:linear-gradient(#c5dceb,#b7d2e4)\"></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "sy",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "飘着的小符号",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM84 350H996Q1010 350 1010 364V1296Q1010 1310 996 1310H84Q70 1310 70 1296V364Q70 350 84 350Z')\"><div style=\"position:absolute;left:0;top:0;width:1080px;height:2060px\"><svg width=\"1080\" height=\"2060\" viewBox=\"0 0 1080 2060\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path transform=\"translate(70 60) rotate(-15) scale(0.89)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 60) rotate(23) scale(0.87)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 60) rotate(-24) scale(0.70)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 60) rotate(-13) scale(0.78)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 60) rotate(-2) scale(0.99)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 60) rotate(-6) scale(1.00)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 60) rotate(8) scale(1.00)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 182) rotate(-6) scale(0.71)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 182) rotate(-19) scale(1.04)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 182) rotate(-11) scale(0.71)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 182) rotate(-2) scale(0.95)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 182) rotate(12) scale(1.02)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 182) rotate(13) scale(0.90)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 182) rotate(21) scale(0.73)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 304) rotate(-0) scale(0.79)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 304) rotate(-4) scale(0.92)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 304) rotate(-4) scale(0.99)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 304) rotate(-8) scale(0.90)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 304) rotate(-15) scale(0.82)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 304) rotate(20) scale(1.05)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 304) rotate(11) scale(0.94)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 426) rotate(26) scale(1.02)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 426) rotate(-22) scale(0.93)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 426) rotate(19) scale(0.90)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 426) rotate(-21) scale(0.87)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 426) rotate(27) scale(0.73)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 426) rotate(-5) scale(0.75)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 426) rotate(-4) scale(0.85)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 548) rotate(-26) scale(0.92)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 548) rotate(-7) scale(0.91)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 548) rotate(21) scale(1.04)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 548) rotate(-15) scale(0.71)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 548) rotate(-24) scale(0.91)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 548) rotate(25) scale(1.04)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 548) rotate(6) scale(0.75)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 670) rotate(27) scale(0.82)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 670) rotate(26) scale(1.01)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 670) rotate(-7) scale(1.00)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 670) rotate(8) scale(0.91)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 670) rotate(-22) scale(1.04)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 670) rotate(-13) scale(0.92)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 670) rotate(-15) scale(0.81)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 792) rotate(1) scale(0.89)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 792) rotate(16) scale(1.05)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 792) rotate(-27) scale(0.92)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 792) rotate(-21) scale(0.92)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 792) rotate(-2) scale(0.94)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 792) rotate(6) scale(0.80)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 792) rotate(-27) scale(0.72)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 914) rotate(-27) scale(0.83)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 914) rotate(-2) scale(0.91)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 914) rotate(-18) scale(0.76)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 914) rotate(19) scale(0.79)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 914) rotate(-22) scale(0.98)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 914) rotate(10) scale(0.75)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 914) rotate(-16) scale(0.98)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 1036) rotate(-10) scale(0.94)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 1036) rotate(11) scale(0.74)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 1036) rotate(25) scale(0.94)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 1036) rotate(-3) scale(1.00)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 1036) rotate(-24) scale(0.96)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 1036) rotate(22) scale(0.86)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 1036) rotate(16) scale(0.71)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 1158) rotate(-10) scale(0.99)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 1158) rotate(-18) scale(0.80)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 1158) rotate(-23) scale(0.92)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 1158) rotate(-21) scale(0.80)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 1158) rotate(-2) scale(0.92)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 1158) rotate(-4) scale(0.84)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 1158) rotate(-19) scale(0.70)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 1280) rotate(27) scale(0.85)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 1280) rotate(-16) scale(0.96)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 1280) rotate(14) scale(1.04)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 1280) rotate(-9) scale(0.78)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 1280) rotate(20) scale(1.04)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 1280) rotate(17) scale(0.72)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 1280) rotate(1) scale(0.77)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 1402) rotate(4) scale(0.70)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 1402) rotate(-21) scale(0.88)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 1402) rotate(9) scale(0.88)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 1402) rotate(-25) scale(1.02)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 1402) rotate(-9) scale(0.79)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 1402) rotate(-1) scale(0.97)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 1402) rotate(-16) scale(0.74)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 1524) rotate(-18) scale(0.98)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 1524) rotate(18) scale(0.70)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 1524) rotate(4) scale(0.84)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 1524) rotate(-14) scale(0.92)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 1524) rotate(-4) scale(0.87)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 1524) rotate(20) scale(0.97)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 1524) rotate(-21) scale(0.72)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 1646) rotate(20) scale(0.73)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 1646) rotate(-1) scale(0.75)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 1646) rotate(-8) scale(0.93)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 1646) rotate(-11) scale(0.79)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 1646) rotate(-4) scale(0.74)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 1646) rotate(12) scale(0.83)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 1646) rotate(4) scale(0.72)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 1768) rotate(6) scale(0.97)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 1768) rotate(8) scale(0.72)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 1768) rotate(-25) scale(0.92)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 1768) rotate(-10) scale(1.03)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 1768) rotate(-2) scale(0.79)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 1768) rotate(-13) scale(0.91)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 1768) rotate(-15) scale(0.75)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(148 1890) rotate(24) scale(0.83)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(305 1890) rotate(16) scale(0.79)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(462 1890) rotate(11) scale(1.03)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(619 1890) rotate(9) scale(1.01)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(776 1890) rotate(9) scale(0.96)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(933 1890) rotate(2) scale(0.98)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1090 1890) rotate(-28) scale(0.75)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#74a3a0\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(70 2012) rotate(-26) scale(0.73)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(227 2012) rotate(9) scale(0.83)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(384 2012) rotate(-9) scale(1.00)\" d=\"M-34-16l-22 16 22 16M34-16l22 16-22 16M10-26L-10 26\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(541 2012) rotate(19) scale(0.94)\" d=\"M-20-20l40 40M20-20l-40 40\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(698 2012) rotate(25) scale(0.90)\" d=\"M0-28v56M-24-14l48 28M24-14l-48 28\" fill=\"none\" stroke=\"#5f93ad\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(855 2012) rotate(-26) scale(0.97)\" d=\"M-22 0h44M0-22v44\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(1012 2012) rotate(2) scale(0.78)\" d=\"M-24-10h48M-24 10h48\" fill=\"none\" stroke=\"#5b86b4\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "窗口边框",
+    "x": 66,
+    "y": 346,
+    "w": 948,
+    "h": 968,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 6px #fff,0 0 0 2px #7f97a8,0 24px 46px rgba(40,80,110,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "tp",
+   "type": "el",
+   "t0": 0.12,
+   "t1": 4.6,
+   "props": {
+    "label": "标题牌",
+    "x": 280,
+    "y": 222,
+    "w": 520,
+    "h": 150,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:12px;background:linear-gradient(150deg,#3f93b4,#2a6f90);box-shadow:0 14px 28px rgba(30,70,100,.4),inset 0 0 0 3px rgba(255,255,255,.28)\"></div>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.12,
+   "t1": 4.6,
+   "props": {
+    "label": "标题",
+    "x": 290,
+    "y": 232,
+    "w": 500,
+    "h": 92,
+    "text": "{{t}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "e",
+   "type": "tx",
+   "t0": 0.12,
+   "t1": 4.6,
+   "props": {
+    "label": "英文",
+    "x": 290,
+    "y": 318,
+    "w": 500,
+    "h": 40,
+    "text": "{{e}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.3,
+    "color": "#cfe6f2"
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:18.035Z",
+ "no": 395,
+ "updatedAt": "2026-12-30T03:13:18.057Z"
+}

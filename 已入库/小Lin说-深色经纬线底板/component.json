@@ -1,0 +1,233 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "底板背景",
+ "css": "",
+ "id": "小Lin说-深色经纬线底板",
+ "name": "深色经纬线底板",
+ "styled": false,
+ "duration": 4.6,
+ "when": "讲世界、讲远处、讲科技的一段，给横版素材当底，上面挂个小标题",
+ "avoid": "标题最多 5 个字；中间只能放横版素材",
+ "note": "四周是深色地球线条，中间一条是空的，会露出底下的画面，把横版素材放在覆盖轨，铺满 1080×760；和 「浅蓝小符号底板」一深一浅换着用",
+ "palette": {
+  "main": "#6fb6d2"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "必配：一段横版素材（放覆盖轨）"
+  ],
+  "cues": [
+   {
+    "key": "bg",
+    "at": 0,
+    "trigger": "素材开始"
+   },
+   {
+    "key": "t",
+    "at": 0.35,
+    "trigger": "说到这个词"
+   }
+  ],
+  "requiredSlots": [
+   "t"
+  ],
+  "minHold": 1.5,
+  "handoff": "和素材一起硬切"
+ },
+ "slots": [
+  {
+   "key": "t",
+   "label": "标题",
+   "value": "太空旅行",
+   "max": 5
+  },
+  {
+   "key": "e",
+   "label": "英文",
+   "value": "Space Travel",
+   "max": 20
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "深色底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM1 520H1079Q1080 520 1080 521V1279Q1080 1280 1079 1280H1Q0 1280 0 1279V521Q0 520 1 520Z')\"><div style=\"position:absolute;inset:0;background:#04070a\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><radialGradient id=\"gb_b1423_bg\" cx=\".3\" cy=\".5\" r=\".72\"><stop stop-color=\"#0a1016\"/><stop offset=\".8\" stop-color=\"#08111a\"/><stop offset=\"1\" stop-color=\"#0d2230\"/></radialGradient><clipPath id=\"gc_b1423_bg\"><circle cx=\"160\" cy=\"960\" r=\"900\"/></clipPath></defs><circle cx=\"160\" cy=\"960\" r=\"900\" fill=\"url(#gb_b1423_bg)\"/><g clip-path=\"url(#gc_b1423_bg)\" fill=\"none\" stroke=\"#4f8fae\"><g stroke-opacity=\".32\" stroke-width=\"3\"><path d=\"M433 240L490 269L447 306L431 355L364 320L353 365L300 330L257 391L229 393L151 305L195 310L93 272L159 240L182 211L158 172L199 161L229 125L262 151L300 99L348 137L410 93L393 155L467 162L507 207Z\"/><path d=\"M780 330L718 346L754 381L726 384L698 412L670 395L640 412L608 444L570 408L565 382L571 360L536 350L538 330L532 306L560 300L570 283L585 228L609 263L640 224L672 221L704 239L711 247L762 296L762 304Z\"/><path d=\"M920 1500L929 1542L937 1554L855 1632L841 1608L824 1644L760 1650L707 1612L657 1665L624 1625L579 1553L548 1542L593 1500L536 1461L574 1404L608 1362L671 1341L712 1310L760 1390L798 1381L882 1374L905 1407L925 1430L927 1458Z\"/><path d=\"M426 1560L436 1584L396 1616L433 1662L387 1644L340 1658L300 1648L268 1710L210 1686L175 1627L185 1625L135 1599L116 1560L146 1525L170 1513L196 1499L205 1430L260 1460L300 1434L348 1417L375 1462L412 1479L404 1508L472 1539Z\"/><path d=\"M884 560L888 576L879 591L850 593L858 606L839 594L820 600L804 609L799 594L783 604L760 578L752 569L756 560L779 544L777 541L765 517L794 505L804 508L820 498L837 499L857 524L859 534L861 543L871 547Z\"/><path d=\"M214 1420L197 1434L169 1456L176 1473L157 1486L138 1495L120 1480L99 1489L87 1477L53 1458L38 1456L27 1435L60 1420L29 1404L68 1395L59 1381L69 1361L103 1352L120 1337L146 1358L163 1357L187 1360L170 1391L202 1406Z\"/></g><g stroke-opacity=\".12\" stroke-width=\"2\"><ellipse cx=\"160\" cy=\"960\" rx=\"180\" ry=\"900\"/><ellipse cx=\"160\" cy=\"960\" rx=\"380\" ry=\"900\"/><ellipse cx=\"160\" cy=\"960\" rx=\"570\" ry=\"900\"/><ellipse cx=\"160\" cy=\"960\" rx=\"730\" ry=\"900\"/><ellipse cx=\"160\" cy=\"960\" rx=\"850\" ry=\"900\"/><path d=\"M-740 120H1060\"/><path d=\"M-740 300H1060\"/><path d=\"M-740 480H1060\"/><path d=\"M-740 660H1060\"/><path d=\"M-740 840H1060\"/><path d=\"M-740 1020H1060\"/><path d=\"M-740 1200H1060\"/><path d=\"M-740 1380H1060\"/><path d=\"M-740 1560H1060\"/><path d=\"M-740 1740H1060\"/></g></g><g fill=\"none\"><circle cx=\"160\" cy=\"960\" r=\"900\" stroke=\"#6fb6d2\" stroke-opacity=\".6\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"960\" r=\"940\" stroke=\"#8fb8c8\" stroke-opacity=\".35\" stroke-width=\"3\" stroke-dasharray=\"3 12\"/><circle cx=\"160\" cy=\"960\" r=\"975\" stroke=\"#8fb8c8\" stroke-opacity=\".25\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"960\" r=\"1010\" stroke=\"#8fb8c8\" stroke-opacity=\".3\" stroke-width=\"5\" stroke-dasharray=\"2 22\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "e1",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.6,
+   "props": {
+    "label": "素材条上下的细边",
+    "x": 0,
+    "y": 517,
+    "w": 1080,
+    "h": 766,
+    "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:3px;background:rgba(150,190,205,.5)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(150,190,205,.5)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "or",
+   "type": "el",
+   "t0": 0.35,
+   "t1": 4.6,
+   "props": {
+    "label": "标题上的花纹",
+    "x": 400,
+    "y": 270,
+    "w": 280,
+    "h": 44,
+    "html": "<svg style=\"position:absolute;left:0;top:0;overflow:visible\" width=\"280\" height=\"40\" fill=\"none\" stroke=\"#9fb3bd\" stroke-opacity=\"0.8\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M0 34H114.0M166.0 34H280M80.0 34c10 0 10-8 18-8M200.0 34c-10 0-10-8-18-8M140.0 6v28M140.0 34c-14 0-20-8-20-16 10 0 18 6 20 16 2-10 10-16 20-16 0 8-6 16-20 16M131.0 14l9-10 9 10\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "t",
+   "type": "tx",
+   "t0": 0.35,
+   "t1": 4.6,
+   "props": {
+    "label": "银色标题",
+    "x": 90,
+    "y": 310,
+    "w": 900,
+    "h": 130,
+    "text": "{{t}}",
+    "size": 104,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.35,
+    "ls": 10,
+    "grad": [
+     "#ffffff",
+     "#8d99a2"
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "type": "tx",
+   "t0": 0.45,
+   "t1": 4.6,
+   "props": {
+    "label": "英文",
+    "x": 90,
+    "y": 434,
+    "w": 900,
+    "h": 44,
+    "text": "{{e}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "color": "#8a979f",
+    "ls": 6
+   }
+  },
+  {
+   "id": "f1",
+   "type": "el",
+   "t0": 0.5,
+   "t1": 1.4,
+   "props": {
+    "label": "划过的小光1",
+    "x": 930,
+    "y": 250,
+    "w": 70,
+    "h": 5,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:3px;background:linear-gradient(90deg,transparent,#e8fbff)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": 52,
+     "x": -50,
+     "y": -60
+    },
+    {
+     "t": 0.9,
+     "r": 52,
+     "x": 40,
+     "y": 70,
+     "e": "none"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "el",
+   "t0": 1.8,
+   "t1": 2.7,
+   "props": {
+    "label": "划过的小光2",
+    "x": 1010,
+    "y": 1400,
+    "w": 60,
+    "h": 5,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:3px;background:linear-gradient(90deg,transparent,#e8fbff)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "r": -62,
+     "x": 30,
+     "y": -60
+    },
+    {
+     "t": 0.9,
+     "r": -62,
+     "x": -20,
+     "y": 70,
+     "e": "none"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:18.949Z",
+ "no": 402,
+ "updatedAt": "2026-12-30T03:13:18.978Z"
+}

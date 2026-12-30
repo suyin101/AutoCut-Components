@@ -1,0 +1,861 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "强调标记",
+ "css": "",
+ "id": "小Lin说-一墙海报围过来都归一个人",
+ "name": "一墙海报围过来都归一个人",
+ "styled": false,
+ "duration": 4.4,
+ "when": "先说「这些、这些、还有这些」，再说「全都归一个人管」：语文数学英语打卡，最后全是妈妈一个人",
+ "avoid": "海报字最多 3 个字；人影没有脸，可以换成自己的抠图照片",
+ "note": "两排海报一左一右慢慢错开走；说到「一个人」时，真人暗下去，换成背光的人影",
+ "palette": {
+  "main": "#ffffff"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261009-史上最大现金收购案 富二代如何正确拼爹 #真财实"
+ },
+ "call": {
+  "materials": [
+   "可选：自己的海报、封面、人物抠图"
+  ],
+  "cues": [
+   {
+    "key": "up",
+    "at": 0,
+    "trigger": "说「这些」"
+   },
+   {
+    "key": "boss",
+    "at": 1.9,
+    "trigger": "说「都归一个人」"
+   }
+  ],
+  "requiredSlots": [
+   "n2",
+   "n3",
+   "n4",
+   "n5"
+  ],
+  "minHold": 1.3,
+  "handoff": "人影停一秒，硬切"
+ },
+ "slots": [
+  {
+   "key": "n1",
+   "label": "海报字1",
+   "value": "语文",
+   "max": 3
+  },
+  {
+   "key": "n2",
+   "label": "海报字2",
+   "value": "数学",
+   "max": 3
+  },
+  {
+   "key": "n3",
+   "label": "海报字3",
+   "value": "英语",
+   "max": 3
+  },
+  {
+   "key": "n4",
+   "label": "海报字4",
+   "value": "作业",
+   "max": 3
+  },
+  {
+   "key": "n5",
+   "label": "海报字5",
+   "value": "打卡",
+   "max": 3
+  },
+  {
+   "key": "n6",
+   "label": "海报字6",
+   "value": "考试",
+   "max": 3
+  },
+  {
+   "key": "n7",
+   "label": "海报字7",
+   "value": "兴趣班",
+   "max": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "dk",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "四周压暗",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 46% 34% at 50% 40%,transparent 55%,rgba(8,9,11,.82) 100%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "dk2",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 4.4,
+   "props": {
+    "label": "换成暗场",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 36%,#4a4d52,#17181b 46%,#08090a 80%)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.35
+   }
+  },
+  {
+   "id": "up",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "上排海报",
+    "x": -420,
+    "y": 96,
+    "w": 1920,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;filter:brightness(.62)\"><div style=\"position:absolute;left:0px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg0_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#5b86d8\"/><stop offset=\"1\" stop-color=\"#1c2f72\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg0_b100_up)\"/><path d=\"M106.0 48.0L178.07999999999998 180.0H33.92Z\" fill=\"#fff\" fill-opacity=\".82\"/><path d=\"M106.0 90.0L144.16 180.0H67.84Z\" fill=\"#1c2f72\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:238px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg1_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#79b35a\"/><stop offset=\"1\" stop-color=\"#2b5b2a\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg1_b100_up)\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"21.200000000000003\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"42.400000000000006\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"63.599999999999994\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.6000000000000001\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"84.80000000000001\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.5\" stroke-width=\"7\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:476px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg2_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f0b45e\"/><stop offset=\"1\" stop-color=\"#a34d1c\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg2_b100_up)\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"63.599999999999994\" fill=\"#fff\" fill-opacity=\".85\"/><path d=\"M0 222.0Q63.599999999999994 156.0 127.19999999999999 210.0T212 186.0V300H0Z\" fill=\"#a34d1c\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:714px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg3_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#8f77d6\"/><stop offset=\"1\" stop-color=\"#3a2272\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg3_b100_up)\"/><path d=\"M106.0 126.0L403 126L397 185Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L380 240L352 292Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L316 336L270 373Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L220 400L163 417Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L106 423L47 417Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-8 400L-60 372Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-104 336L-141 290Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-168 240L-185 183Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-191 126L-185 67Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-168 12L-140 -40Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-104 -84L-58 -121Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L-8 -148L49 -165Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L106 -171L165 -165Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L220 -148L272 -120Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L316 -84L353 -38Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M106.0 126.0L380 12L397 69Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M50.879999999999995 90.0l55.120000000000005 -15.0 55.120000000000005 15.0v72.0l-55.120000000000005 -15.0 -55.120000000000005 15.0Z\" fill=\"#fff\" fill-opacity=\".9\"/><path d=\"M106.0 75.0v72.0\" stroke=\"#3a2272\" stroke-width=\"5\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:952px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg4_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#6fc7c1\"/><stop offset=\"1\" stop-color=\"#1f6f78\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg4_b100_up)\"/><rect x=\"30\" y=\"156\" width=\"30\" height=\"42\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.45\"/><rect x=\"70\" y=\"129\" width=\"30\" height=\"69\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.5900000000000001\"/><rect x=\"110\" y=\"102\" width=\"30\" height=\"96\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.73\"/><rect x=\"151\" y=\"75\" width=\"30\" height=\"123\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.8700000000000001\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1190px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg5_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#c9343a\"/><stop offset=\"1\" stop-color=\"#5e0d16\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg5_b100_up)\"/><path d=\"M106.0 48.0L178.07999999999998 180.0H33.92Z\" fill=\"#fff\" fill-opacity=\".82\"/><path d=\"M106.0 90.0L144.16 180.0H67.84Z\" fill=\"#5e0d16\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1428px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg6_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f39ab8\"/><stop offset=\"1\" stop-color=\"#c2386d\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg6_b100_up)\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"21.200000000000003\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"42.400000000000006\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"63.599999999999994\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.6000000000000001\" stroke-width=\"7\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"84.80000000000001\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.5\" stroke-width=\"7\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1666px;top:0;width:212px;height:300px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"212\" height=\"300\" viewBox=\"0 0 212 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg7_b100_up\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#5b86d8\"/><stop offset=\"1\" stop-color=\"#1c2f72\"/></linearGradient></defs><rect width=\"212\" height=\"300\" fill=\"url(#pg7_b100_up)\"/><circle cx=\"106.0\" cy=\"120.0\" r=\"63.599999999999994\" fill=\"#fff\" fill-opacity=\".85\"/><path d=\"M0 222.0Q63.599999999999994 156.0 127.19999999999999 210.0T212 186.0V300H0Z\" fill=\"#1c2f72\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -170,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 190,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "up2",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 4.4,
+   "props": {
+    "label": "第二排海报",
+    "x": -420,
+    "y": 420,
+    "w": 1920,
+    "h": 190,
+    "html": "<div style=\"position:absolute;inset:0;filter:brightness(.4) blur(2px)\"><div style=\"position:absolute;left:0px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg0_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#c9343a\"/><stop offset=\"1\" stop-color=\"#5e0d16\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg0_b100_up2)\"/><path d=\"M95.0 79.8L361 80L356 133Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L341 182L316 228Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L283 268L242 302Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L197 326L146 341Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L95 346L42 340Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-7 326L-54 300Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-93 268L-127 227Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-151 182L-166 131Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-171 80L-166 27Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-151 -22L-126 -69Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-93 -108L-52 -142Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-7 -166L44 -181Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L95 -186L148 -181Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L197 -166L244 -141Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L283 -108L317 -67Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L341 -22L356 29Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M45.6 57.0l49.4 -9.5 49.4 9.5v45.6l-49.4 -9.5 -49.4 9.5Z\" fill=\"#fff\" fill-opacity=\".9\"/><path d=\"M95.0 47.5v45.6\" stroke=\"#5e0d16\" stroke-width=\"5\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:216px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg1_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f39ab8\"/><stop offset=\"1\" stop-color=\"#c2386d\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg1_b100_up2)\"/><rect x=\"27\" y=\"99\" width=\"27\" height=\"27\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.45\"/><rect x=\"63\" y=\"82\" width=\"27\" height=\"44\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.5900000000000001\"/><rect x=\"99\" y=\"65\" width=\"27\" height=\"61\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.73\"/><rect x=\"135\" y=\"48\" width=\"27\" height=\"78\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.8700000000000001\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:432px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg2_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#5b86d8\"/><stop offset=\"1\" stop-color=\"#1c2f72\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg2_b100_up2)\"/><path d=\"M95.0 30.400000000000002L159.6 114.0H30.400000000000002Z\" fill=\"#fff\" fill-opacity=\".82\"/><path d=\"M95.0 57.0L129.20000000000002 114.0H60.800000000000004Z\" fill=\"#1c2f72\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:648px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg3_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#79b35a\"/><stop offset=\"1\" stop-color=\"#2b5b2a\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg3_b100_up2)\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"19.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"38.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"57.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.6000000000000001\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"76.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.5\" stroke-width=\"7\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:864px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg4_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f0b45e\"/><stop offset=\"1\" stop-color=\"#a34d1c\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg4_b100_up2)\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"57.0\" fill=\"#fff\" fill-opacity=\".85\"/><path d=\"M0 140.6Q57.0 98.8 114.0 133.0T190 117.8V190H0Z\" fill=\"#a34d1c\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1080px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg5_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#8f77d6\"/><stop offset=\"1\" stop-color=\"#3a2272\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg5_b100_up2)\"/><path d=\"M95.0 79.8L361 80L356 133Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L341 182L316 228Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L283 268L242 302Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L197 326L146 341Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L95 346L42 340Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-7 326L-54 300Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-93 268L-127 227Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-151 182L-166 131Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-171 80L-166 27Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-151 -22L-126 -69Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-93 -108L-52 -142Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L-7 -166L44 -181Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L95 -186L148 -181Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L197 -166L244 -141Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L283 -108L317 -67Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M95.0 79.8L341 -22L356 29Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M45.6 57.0l49.4 -9.5 49.4 9.5v45.6l-49.4 -9.5 -49.4 9.5Z\" fill=\"#fff\" fill-opacity=\".9\"/><path d=\"M95.0 47.5v45.6\" stroke=\"#3a2272\" stroke-width=\"5\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1296px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg6_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#6fc7c1\"/><stop offset=\"1\" stop-color=\"#1f6f78\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg6_b100_up2)\"/><rect x=\"27\" y=\"99\" width=\"27\" height=\"27\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.45\"/><rect x=\"63\" y=\"82\" width=\"27\" height=\"44\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.5900000000000001\"/><rect x=\"99\" y=\"65\" width=\"27\" height=\"61\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.73\"/><rect x=\"135\" y=\"48\" width=\"27\" height=\"78\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.8700000000000001\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1512px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg7_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#c9343a\"/><stop offset=\"1\" stop-color=\"#5e0d16\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg7_b100_up2)\"/><path d=\"M95.0 30.400000000000002L159.6 114.0H30.400000000000002Z\" fill=\"#fff\" fill-opacity=\".82\"/><path d=\"M95.0 57.0L129.20000000000002 114.0H60.800000000000004Z\" fill=\"#5e0d16\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div><div style=\"position:absolute;left:1728px;top:0;width:190px;height:190px\"><div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 190 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg8_b100_up2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f39ab8\"/><stop offset=\"1\" stop-color=\"#c2386d\"/></linearGradient></defs><rect width=\"190\" height=\"190\" fill=\"url(#pg8_b100_up2)\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"19.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"38.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"57.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.6000000000000001\" stroke-width=\"7\"/><circle cx=\"95.0\" cy=\"76.0\" r=\"76.0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.5\" stroke-width=\"7\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:68px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div></div></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 140,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "boss",
+   "type": "el",
+   "t0": 1.9,
+   "t1": 4.4,
+   "props": {
+    "label": "背光人影",
+    "x": 240,
+    "y": 470,
+    "w": 600,
+    "h": 740,
+    "html": "<div style=\"position:absolute;inset:0;filter:drop-shadow(0 0 26px rgba(235,240,250,.55))\"><svg width=\"600\" height=\"740\" viewBox=\"0 0 600 740\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(1.5 1.5416666666666667)\"><defs><linearGradient id=\"su_b100_boss\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#17181b\"/><stop offset=\"1\" stop-color=\"#050506\"/></linearGradient><linearGradient id=\"he_b100_boss\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#1c1d20\"/><stop offset=\".55\" stop-color=\"#1c1d20\"/><stop offset=\"1\" stop-color=\"#050506\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#050506\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b100_boss)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b100_boss)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#0c0d0f\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#050506\" stroke-width=\"7\" fill=\"none\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.35
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 0.96,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.03,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p1",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报1",
+    "x": -190,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p1\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f39ab8\"/><stop offset=\"1\" stop-color=\"#c2386d\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p1)\"/><path d=\"M118.0 126.0L448 126L442 192Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L423 252L392 311Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L352 360L301 401Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L244 431L181 450Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L118 456L52 450Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-8 431L-67 400Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-116 360L-157 309Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-187 252L-206 189Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-212 126L-206 60Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-187 -0L-156 -59Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-116 -108L-65 -149Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L-8 -179L55 -198Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L118 -204L184 -198Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L244 -179L303 -148Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L352 -108L393 -57Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M118.0 126.0L423 -0L442 63Z\" fill=\"#fff\" fill-opacity=\".16\"/><path d=\"M56.64 90.0l61.36 -15.0 61.36 15.0v72.0l-61.36 -15.0 -61.36 15.0Z\" fill=\"#fff\" fill-opacity=\".9\"/><path d=\"M118.0 75.0v72.0\" stroke=\"#c2386d\" stroke-width=\"5\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字1",
+    "x": -184,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n1}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p2",
+   "type": "el",
+   "t0": 0.16,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报2",
+    "x": 72,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p2\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#6fc7c1\"/><stop offset=\"1\" stop-color=\"#1f6f78\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p2)\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"70.8\" fill=\"#fff\" fill-opacity=\".85\"/><path d=\"M0 222.0Q70.8 156.0 141.6 210.0T236 186.0V300H0Z\" fill=\"#1f6f78\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.06,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 0.16,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字2",
+    "x": 78,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n2}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.06,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p3",
+   "type": "el",
+   "t0": 0.22,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报3",
+    "x": 334,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p3\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#f0b45e\"/><stop offset=\"1\" stop-color=\"#a34d1c\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p3)\"/><path d=\"M118.0 48.0L198.23999999999998 180.0H37.76Z\" fill=\"#fff\" fill-opacity=\".82\"/><path d=\"M118.0 90.0L160.48000000000002 180.0H75.52Z\" fill=\"#a34d1c\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.12,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "type": "tx",
+   "t0": 0.22,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字3",
+    "x": 340,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n3}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.12,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p4",
+   "type": "el",
+   "t0": 0.28,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报4",
+    "x": 596,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p4\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#5b86d8\"/><stop offset=\"1\" stop-color=\"#1c2f72\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p4)\"/><rect x=\"33\" y=\"156\" width=\"33\" height=\"42\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.45\"/><rect x=\"78\" y=\"129\" width=\"33\" height=\"69\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.5900000000000001\"/><rect x=\"123\" y=\"102\" width=\"33\" height=\"96\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.73\"/><rect x=\"168\" y=\"75\" width=\"33\" height=\"123\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.8700000000000001\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.18,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "type": "tx",
+   "t0": 0.28,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字4",
+    "x": 602,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n4}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.18,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p5",
+   "type": "el",
+   "t0": 0.34,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报5",
+    "x": 858,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p5\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#c9343a\"/><stop offset=\"1\" stop-color=\"#5e0d16\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p5)\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"70.8\" fill=\"#fff\" fill-opacity=\".85\"/><path d=\"M0 222.0Q70.8 156.0 141.6 210.0T236 186.0V300H0Z\" fill=\"#5e0d16\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.24,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "type": "tx",
+   "t0": 0.34,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字5",
+    "x": 864,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n5}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.24,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p6",
+   "type": "el",
+   "t0": 0.4,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报6",
+    "x": 1120,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p6\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#8f77d6\"/><stop offset=\"1\" stop-color=\"#3a2272\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p6)\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"23.6\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"7\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"47.2\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"7\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"70.8\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.6000000000000001\" stroke-width=\"7\"/><circle cx=\"118.0\" cy=\"120.0\" r=\"94.4\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.5\" stroke-width=\"7\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.3,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "type": "tx",
+   "t0": 0.4,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字6",
+    "x": 1126,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n6}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.3,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p7",
+   "type": "el",
+   "t0": 0.46,
+   "t1": 4.4,
+   "props": {
+    "label": "下排海报7",
+    "x": 1382,
+    "y": 1062,
+    "w": 236,
+    "h": 300,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:6px;overflow:hidden\"><svg width=\"236\" height=\"300\" viewBox=\"0 0 236 300\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"pg_b100_p7\" x1=\"0\" y1=\"0\" x2=\".3\" y2=\"1\"><stop stop-color=\"#79b35a\"/><stop offset=\"1\" stop-color=\"#2b5b2a\"/></linearGradient></defs><rect width=\"236\" height=\"300\" fill=\"url(#pg_b100_p7)\"/><rect x=\"33\" y=\"156\" width=\"33\" height=\"42\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.45\"/><rect x=\"78\" y=\"129\" width=\"33\" height=\"69\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.5900000000000001\"/><rect x=\"123\" y=\"102\" width=\"33\" height=\"96\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.73\"/><rect x=\"168\" y=\"75\" width=\"33\" height=\"123\" rx=\"4\" fill=\"#fff\" fill-opacity=\"0.8700000000000001\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:108px;background:linear-gradient(transparent,rgba(0,0,0,.72))\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.22)\"></div><div style=\"position:absolute;inset:0;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.36,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "type": "tx",
+   "t0": 0.46,
+   "t1": 4.4,
+   "props": {
+    "label": "海报字7",
+    "x": 1388,
+    "y": 1262,
+    "w": 224,
+    "h": 90,
+    "text": "{{n7}}",
+    "size": 64,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": -0.36,
+    "dur": 4.300000000000001,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 330,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -60,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:38:50.036Z",
+ "no": 363,
+ "updatedAt": "2026-12-29T09:38:50.061Z"
+}

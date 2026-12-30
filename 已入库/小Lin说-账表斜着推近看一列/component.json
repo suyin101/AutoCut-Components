@@ -1,0 +1,1849 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-账表斜着推近看一列",
+ "name": "账表斜着推近看一列",
+ "styled": false,
+ "duration": 6.6,
+ "when": "拿一张账表，挑出一列来算账：「你看三月，补习两千四，兴趣班一千六，加起来四千五」",
+ "avoid": "正好五行四列，数字最多 5 位；挑中的固定是第三列；数字要能加得对",
+ "note": "先看整张表，再斜着推近，那一列变深、说到哪格亮哪格，最后亮「一共」。其他列的数字是示意，要在图层里一起改。",
+ "palette": {
+  "main": "#474b74"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "pn",
+    "at": 0,
+    "trigger": "说「算笔账」"
+   },
+   {
+    "key": "cl",
+    "at": 1.3,
+    "trigger": "说到哪个月"
+   },
+   {
+    "key": "y1",
+    "at": 2.2,
+    "trigger": "念第一个数"
+   },
+   {
+    "key": "y2",
+    "at": 3.4,
+    "trigger": "念第二个数"
+   },
+   {
+    "key": "y3",
+    "at": 4.7,
+    "trigger": "念总数"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "h3",
+   "r1",
+   "r2",
+   "r3",
+   "r4",
+   "r5",
+   "v1",
+   "v2",
+   "v5"
+  ],
+  "minHold": 1.5,
+  "handoff": "硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "孩子一月花多少",
+   "max": 8
+  },
+  {
+   "key": "h1",
+   "label": "第1列表头",
+   "value": "1月",
+   "max": 4
+  },
+  {
+   "key": "h2",
+   "label": "第2列表头",
+   "value": "2月",
+   "max": 4
+  },
+  {
+   "key": "h3",
+   "label": "第3列表头",
+   "value": "3月",
+   "max": 4
+  },
+  {
+   "key": "h4",
+   "label": "第4列表头",
+   "value": "4月",
+   "max": 4
+  },
+  {
+   "key": "r1",
+   "label": "第1行名字",
+   "value": "补习班",
+   "max": 4
+  },
+  {
+   "key": "v1",
+   "label": "第1行的数",
+   "value": "2400",
+   "max": 5
+  },
+  {
+   "key": "r2",
+   "label": "第2行名字",
+   "value": "兴趣班",
+   "max": 4
+  },
+  {
+   "key": "v2",
+   "label": "第2行的数",
+   "value": "1600",
+   "max": 5
+  },
+  {
+   "key": "r3",
+   "label": "第3行名字",
+   "value": "零花钱",
+   "max": 4
+  },
+  {
+   "key": "v3",
+   "label": "第3行的数",
+   "value": "240",
+   "max": 5
+  },
+  {
+   "key": "r4",
+   "label": "第4行名字",
+   "value": "买文具",
+   "max": 4
+  },
+  {
+   "key": "v4",
+   "label": "第4行的数",
+   "value": "310",
+   "max": 5
+  },
+  {
+   "key": "r5",
+   "label": "第5行名字",
+   "value": "一共",
+   "max": 4
+  },
+  {
+   "key": "v5",
+   "label": "第5行的数",
+   "value": "4550",
+   "max": 5
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "hp",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "标题牌",
+    "x": 330,
+    "y": 300,
+    "w": 420,
+    "h": 96,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:14px;background:linear-gradient(135deg,#2e2340,#120d1c);box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 0 0 2.5px #6d5a94\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.3,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "标题",
+    "x": 340,
+    "y": 304,
+    "w": 400,
+    "h": 88,
+    "text": "{{title}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ece2fb",
+     "#b39fdb"
+    ]
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.3,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "pn",
+   "type": "el",
+   "t0": 0,
+   "t1": 6.6,
+   "props": {
+    "label": "白底账表",
+    "x": 60,
+    "y": 430,
+    "w": 960,
+    "h": 830,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:26px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5)\"></div><div style=\"position:absolute;left:34px;right:34px;top:142px;height:2px;background:#eceaf2\"></div><div style=\"position:absolute;left:34px;right:34px;top:270px;height:2px;background:#eceaf2\"></div><div style=\"position:absolute;left:34px;right:34px;top:398px;height:2px;background:#eceaf2\"></div><div style=\"position:absolute;left:34px;right:34px;top:526px;height:2px;background:#eceaf2\"></div><div style=\"position:absolute;left:34px;right:34px;top:654px;height:2px;background:#eceaf2\"></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.3,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "nb",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "其他几列数字",
+    "x": 330,
+    "y": 560,
+    "w": 640,
+    "h": 700,
+    "html": "<div style=\"position:absolute;left:0px;top:52px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">1200</div><div style=\"position:absolute;left:160px;top:52px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">1200</div><div style=\"position:absolute;left:480px;top:52px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">2400</div><div style=\"position:absolute;left:0px;top:180px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">800</div><div style=\"position:absolute;left:160px;top:180px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">800</div><div style=\"position:absolute;left:480px;top:180px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">800</div><div style=\"position:absolute;left:0px;top:308px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">200</div><div style=\"position:absolute;left:160px;top:308px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">260</div><div style=\"position:absolute;left:480px;top:308px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">300</div><div style=\"position:absolute;left:0px;top:436px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">90</div><div style=\"position:absolute;left:160px;top:436px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">40</div><div style=\"position:absolute;left:480px;top:436px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">60</div><div style=\"position:absolute;left:0px;top:564px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">2290</div><div style=\"position:absolute;left:160px;top:564px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">2300</div><div style=\"position:absolute;left:480px;top:564px;width:150px;text-align:center;font:400 38px 'Smiley Sans';color:#8f8c9c\">3560</div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "cl",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 6.6,
+   "props": {
+    "label": "被挑中的那一列",
+    "x": 644,
+    "y": 410,
+    "w": 164,
+    "h": 870,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:16px;background:linear-gradient(#6a6796,#474b74);box-shadow:0 16px 34px rgba(40,40,80,.45)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "h1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第1列表头",
+    "x": 320,
+    "y": 470,
+    "w": 170,
+    "h": 70,
+    "text": "{{h1}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6b6880"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "h2",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第2列表头",
+    "x": 480,
+    "y": 470,
+    "w": 170,
+    "h": 70,
+    "text": "{{h2}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6b6880"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "h3",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第3列表头",
+    "x": 640,
+    "y": 470,
+    "w": 170,
+    "h": 70,
+    "text": "{{h3}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.1,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6b6880"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "h4",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第4列表头",
+    "x": 800,
+    "y": 470,
+    "w": 170,
+    "h": 70,
+    "text": "{{h4}}",
+    "size": 40,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6b6880"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "hy",
+   "type": "el",
+   "t0": 1.3,
+   "t1": 6.6,
+   "props": {
+    "label": "表头变亮",
+    "x": 644,
+    "y": 460,
+    "w": 164,
+    "h": 84,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "h3b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 6.6,
+   "props": {
+    "label": "亮起的表头",
+    "x": 640,
+    "y": 468,
+    "w": 170,
+    "h": 70,
+    "text": "{{h3}}",
+    "size": 44,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.3,
+    "color": "#4c4a16"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "y1",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 4.7,
+   "props": {
+    "label": "第1次点亮",
+    "x": 92,
+    "y": 596,
+    "w": 214,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "z1",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 4.7,
+   "props": {
+    "label": "第1次点亮数字",
+    "x": 652,
+    "y": 596,
+    "w": 148,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "y2",
+   "type": "el",
+   "t0": 3.4,
+   "t1": 4.7,
+   "props": {
+    "label": "第2次点亮",
+    "x": 92,
+    "y": 724,
+    "w": 214,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "z2",
+   "type": "el",
+   "t0": 3.4,
+   "t1": 4.7,
+   "props": {
+    "label": "第2次点亮数字",
+    "x": 652,
+    "y": 724,
+    "w": 148,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "y3",
+   "type": "el",
+   "t0": 4.7,
+   "t1": 6.6,
+   "props": {
+    "label": "第3次点亮",
+    "x": 92,
+    "y": 1108,
+    "w": 214,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "z3",
+   "type": "el",
+   "t0": 4.7,
+   "t1": 6.6,
+   "props": {
+    "label": "第3次点亮数字",
+    "x": 652,
+    "y": 1108,
+    "w": 148,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:8px;background:linear-gradient(155deg,#f8fdb0,#dfea74);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 26px rgba(232,242,140,.35)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.15
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "r1",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第1行名字",
+    "x": 100,
+    "y": 590,
+    "w": 200,
+    "h": 98,
+    "text": "{{r1}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#4c3a72"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v1a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第1行的数",
+    "x": 644,
+    "y": 590,
+    "w": 164,
+    "h": 98,
+    "text": "{{v1}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8f8c9c"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v1b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 2.2,
+   "props": {
+    "label": "第1行的数（第2种颜色）",
+    "x": 644,
+    "y": 590,
+    "w": 164,
+    "h": 98,
+    "text": "{{v1}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v1c",
+   "type": "tx",
+   "t0": 2.2,
+   "t1": 4.7,
+   "props": {
+    "label": "第1行的数（第3种颜色）",
+    "x": 644,
+    "y": 590,
+    "w": 164,
+    "h": 98,
+    "text": "{{v1}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#4c4a16"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v1d",
+   "type": "tx",
+   "t0": 4.7,
+   "t1": 6.6,
+   "props": {
+    "label": "第1行的数（第4种颜色）",
+    "x": 644,
+    "y": 590,
+    "w": 164,
+    "h": 98,
+    "text": "{{v1}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "r2",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第2行名字",
+    "x": 100,
+    "y": 718,
+    "w": 200,
+    "h": 98,
+    "text": "{{r2}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#4c3a72"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v2a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第2行的数",
+    "x": 644,
+    "y": 718,
+    "w": 164,
+    "h": 98,
+    "text": "{{v2}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8f8c9c"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v2b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 3.4,
+   "props": {
+    "label": "第2行的数（第2种颜色）",
+    "x": 644,
+    "y": 718,
+    "w": 164,
+    "h": 98,
+    "text": "{{v2}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v2c",
+   "type": "tx",
+   "t0": 3.4,
+   "t1": 4.7,
+   "props": {
+    "label": "第2行的数（第3种颜色）",
+    "x": 644,
+    "y": 718,
+    "w": 164,
+    "h": 98,
+    "text": "{{v2}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#4c4a16"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v2d",
+   "type": "tx",
+   "t0": 4.7,
+   "t1": 6.6,
+   "props": {
+    "label": "第2行的数（第4种颜色）",
+    "x": 644,
+    "y": 718,
+    "w": 164,
+    "h": 98,
+    "text": "{{v2}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "r3",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第3行名字",
+    "x": 100,
+    "y": 846,
+    "w": 200,
+    "h": 98,
+    "text": "{{r3}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#4c3a72"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v3a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第3行的数",
+    "x": 644,
+    "y": 846,
+    "w": 164,
+    "h": 98,
+    "text": "{{v3}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8f8c9c"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v3b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 6.6,
+   "props": {
+    "label": "第3行的数（第2种颜色）",
+    "x": 644,
+    "y": 846,
+    "w": 164,
+    "h": 98,
+    "text": "{{v3}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "r4",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第4行名字",
+    "x": 100,
+    "y": 974,
+    "w": 200,
+    "h": 98,
+    "text": "{{r4}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#4c3a72"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v4a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第4行的数",
+    "x": 644,
+    "y": 974,
+    "w": 164,
+    "h": 98,
+    "text": "{{v4}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8f8c9c"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v4b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 6.6,
+   "props": {
+    "label": "第4行的数（第2种颜色）",
+    "x": 644,
+    "y": 974,
+    "w": 164,
+    "h": 98,
+    "text": "{{v4}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "r5",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 6.6,
+   "props": {
+    "label": "第5行名字",
+    "x": 100,
+    "y": 1102,
+    "w": 200,
+    "h": 98,
+    "text": "{{r5}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#6a1e48"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v5a",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 1.3,
+   "props": {
+    "label": "第5行的数",
+    "x": 644,
+    "y": 1102,
+    "w": 164,
+    "h": 98,
+    "text": "{{v5}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8f8c9c"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 1.2,
+    "dur": 0.6,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v5b",
+   "type": "tx",
+   "t0": 1.3,
+   "t1": 4.7,
+   "props": {
+    "label": "第5行的数（第2种颜色）",
+    "x": 644,
+    "y": 1102,
+    "w": 164,
+    "h": 98,
+    "text": "{{v5}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#e6e6f4"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "v5c",
+   "type": "tx",
+   "t0": 4.7,
+   "t1": 6.6,
+   "props": {
+    "label": "第5行的数（第3种颜色）",
+    "x": 644,
+    "y": 1102,
+    "w": 164,
+    "h": 98,
+    "text": "{{v5}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#4c4a16"
+   },
+   "cam": {
+    "cx": 790,
+    "cy": 800,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.01,
+    "from": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    },
+    "to": {
+     "ry": -19,
+     "rx": 4,
+     "rz": 0,
+     "s": 1.25,
+     "x": 110,
+     "y": 40
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:16.486Z",
+ "no": 384,
+ "updatedAt": "2026-12-30T03:13:16.518Z"
+}

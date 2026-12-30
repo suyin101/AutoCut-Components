@@ -1,0 +1,313 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "人物介绍",
+ "css": "",
+ "id": "小Lin说-一束追光照出墙上的名字",
+ "name": "一束追光照出墙上的名字",
+ "styled": false,
+ "duration": 4.4,
+ "when": "大家第一反应想到的那个人：「很多人第一反应是怪老师」，灯一打，就是他",
+ "avoid": "名字正好 2 个字，一张纸一个字；人影没有脸，最好换成自己的抠图",
+ "note": "先是关着灯的，追光从左边扫过来停住，墙上贴的两个大字和人才看清；和 #130 的区别是带名字、光会扫过来",
+ "palette": {
+  "main": "#2f6fc4"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261105-最亏钱的车，为什么活了30年...？ #真财实学"
+ },
+ "call": {
+  "materials": [
+   "可选：那个人的抠图照片"
+  ],
+  "cues": [
+   {
+    "key": "wl",
+    "at": 0,
+    "trigger": "说「第一反应是」"
+   },
+   {
+    "key": "sp",
+    "at": 0.5,
+    "trigger": "念出名字"
+   }
+  ],
+  "requiredSlots": [
+   "a",
+   "b"
+  ],
+  "minHold": 1.5,
+  "handoff": "停一秒，硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "a",
+   "label": "左边毛笔字",
+   "value": "老",
+   "max": 1
+  },
+  {
+   "key": "b",
+   "label": "右边毛笔字",
+   "value": "师",
+   "max": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "wl",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "白墙",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 50% 52%,#efece4,#c9c5bb 60%,#96928a)\"></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M912 0L913 158L852 255L833 404L828 533L776 692L784 823L707 980L707 1077L704 1273L669 1404L602 1527L623 1660L562 1751L537 1920\" stroke=\"#fff\" stroke-opacity=\".1\" stroke-width=\"9\" fill=\"none\"/><path d=\"M145 0L124 165L183 255L170 407L191 572L155 648L222 817L225 920L208 1115L199 1270L261 1334L200 1512L281 1636L232 1777L263 1920\" stroke=\"#fff\" stroke-opacity=\".1\" stroke-width=\"9\" fill=\"none\"/><path d=\"M1033 0L1071 173L1000 241L1065 430L1053 533L1050 694L1049 796L1039 951L1064 1137L1084 1238L1045 1353L1014 1471L1050 1631L1045 1814L1057 1920\" stroke=\"#fff\" stroke-opacity=\".1\" stroke-width=\"9\" fill=\"none\"/><path d=\"M257 0L265 141L305 283L355 377L335 576L384 664L472 820L489 958L502 1069L531 1264L551 1391L592 1474L629 1653L621 1745L667 1920\" stroke=\"#fff\" stroke-opacity=\".1\" stroke-width=\"9\" fill=\"none\"/><path d=\"M255 0L286 105L351 247L377 404L497 573L538 663L571 805L595 928L650 1131L752 1259L802 1347L815 1519L901 1674L965 1750L987 1920\" stroke=\"#fff\" stroke-opacity=\".1\" stroke-width=\"9\" fill=\"none\"/></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p1",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "左边的纸",
+    "x": 110,
+    "y": 250,
+    "w": 390,
+    "h": 400,
+    "html": "<svg width=\"390\" height=\"400\" viewBox=\"0 0 390 400\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"rotate(-5 195.0 200.0)\"><path d=\"M7 14L33 13L59 16L85 13L111 13L137 16L163 20L189 19L215 19L241 14L267 17L293 14L319 14L345 13L371 14L397 20L390 38L390 64L390 90L395 116L394 142L391 168L390 194L389 220L389 246L396 272L392 298L391 324L392 350L395 376L393 402L397 411L371 404L345 404L319 407L293 409L267 404L241 407L215 404L189 404L163 407L137 408L111 407L85 408L59 411L33 409L7 405L7 386L7 360L13 334L10 308L12 282L11 256L10 230L16 204L9 178L11 152L9 126L13 100L9 74L10 48L14 22Z\" fill=\"#000\" fill-opacity=\".28\"/><path d=\"M0 2L26 1L52 4L78 1L104 1L130 4L156 8L182 7L208 7L234 2L260 5L286 2L312 2L338 1L364 2L390 8L383 26L383 52L383 78L388 104L387 130L384 156L383 182L382 208L382 234L389 260L385 286L384 312L385 338L388 364L386 390L390 399L364 392L338 392L312 395L286 397L260 392L234 395L208 392L182 392L156 395L130 396L104 395L78 396L52 399L26 397L0 393L0 374L0 348L6 322L3 296L5 270L4 244L3 218L9 192L2 166L4 140L2 114L6 88L2 62L3 36L7 10Z\" fill=\"#e6e0d2\"/><path d=\"M40 60L150 380M250 20L330 300M20 250L370 200\" stroke=\"#bfb8a6\" stroke-opacity=\".5\" stroke-width=\"3\"/><g transform=\"translate(40 16) rotate(-24)\"><rect x=\"-62\" y=\"-22\" width=\"124\" height=\"44\" fill=\"#2f6fc4\" fill-opacity=\".92\"/><path d=\"M-62 -22l6 11-6 11 6 11-6 11M62 -22l-6 11 6 11-6 11 6 11\" stroke=\"#5b95de\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(352 384) rotate(-38)\"><rect x=\"-62\" y=\"-22\" width=\"124\" height=\"44\" fill=\"#2f6fc4\" fill-opacity=\".92\"/><path d=\"M-62 -22l6 11-6 11 6 11-6 11M62 -22l-6 11 6 11-6 11 6 11\" stroke=\"#5b95de\" stroke-width=\"3\" fill=\"none\"/></g></g></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "p2",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "右边的纸",
+    "x": 585,
+    "y": 235,
+    "w": 390,
+    "h": 400,
+    "html": "<svg width=\"390\" height=\"400\" viewBox=\"0 0 390 400\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"rotate(4 195.0 200.0)\"><path d=\"M7 14L33 21L59 13L85 18L111 13L137 14L163 21L189 14L215 18L241 16L267 16L293 16L319 14L345 19L371 13L397 14L397 38L395 64L393 90L389 116L394 142L396 168L395 194L388 220L396 246L391 272L394 298L391 324L394 350L391 376L393 402L397 406L371 404L345 407L319 411L293 411L267 403L241 408L215 410L189 403L163 407L137 405L111 404L85 409L59 409L33 404L7 411L14 386L8 360L13 334L13 308L16 282L15 256L12 230L9 204L8 178L12 152L12 126L8 100L15 74L12 48L13 22Z\" fill=\"#000\" fill-opacity=\".28\"/><path d=\"M0 2L26 9L52 1L78 6L104 1L130 2L156 9L182 2L208 6L234 4L260 4L286 4L312 2L338 7L364 1L390 2L390 26L388 52L386 78L382 104L387 130L389 156L388 182L381 208L389 234L384 260L387 286L384 312L387 338L384 364L386 390L390 394L364 392L338 395L312 399L286 399L260 391L234 396L208 398L182 391L156 395L130 393L104 392L78 397L52 397L26 392L0 399L7 374L1 348L6 322L6 296L9 270L8 244L5 218L2 192L1 166L5 140L5 114L1 88L8 62L5 36L6 10Z\" fill=\"#e6e0d2\"/><path d=\"M40 60L150 380M250 20L330 300M20 250L370 200\" stroke=\"#bfb8a6\" stroke-opacity=\".5\" stroke-width=\"3\"/><g transform=\"translate(40 16) rotate(-24)\"><rect x=\"-62\" y=\"-22\" width=\"124\" height=\"44\" fill=\"#2f6fc4\" fill-opacity=\".92\"/><path d=\"M-62 -22l6 11-6 11 6 11-6 11M62 -22l-6 11 6 11-6 11 6 11\" stroke=\"#5b95de\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(352 384) rotate(-38)\"><rect x=\"-62\" y=\"-22\" width=\"124\" height=\"44\" fill=\"#2f6fc4\" fill-opacity=\".92\"/><path d=\"M-62 -22l6 11-6 11 6 11-6 11M62 -22l-6 11 6 11-6 11 6 11\" stroke=\"#5b95de\" stroke-width=\"3\" fill=\"none\"/></g></g></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "左边毛笔字",
+    "x": 120,
+    "y": 250,
+    "w": 370,
+    "h": 400,
+    "text": "{{a}}",
+    "size": 330,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#17223c"
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "右边毛笔字",
+    "x": 595,
+    "y": 235,
+    "w": 370,
+    "h": 400,
+    "text": "{{b}}",
+    "size": 330,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "brush",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#17223c"
+   }
+  },
+  {
+   "id": "sd",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "墙上的影子",
+    "x": 300,
+    "y": 660,
+    "w": 640,
+    "h": 770,
+    "html": "<div style=\"position:absolute;inset:0;opacity:.42;filter:blur(9px)\"><svg width=\"640\" height=\"770\" viewBox=\"0 0 640 770\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(1.6 1.6041666666666667)\"><defs><linearGradient id=\"su_b121_sd\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#000\"/><stop offset=\"1\" stop-color=\"#000\"/></linearGradient><linearGradient id=\"he_b121_sd\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#000\"/><stop offset=\".55\" stop-color=\"#000\"/><stop offset=\"1\" stop-color=\"#000\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#000\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b121_sd)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b121_sd)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#000\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#000\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#000\" stroke-width=\"7\" fill=\"none\"/></g></svg></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "mn",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "站着的人",
+    "x": 220,
+    "y": 640,
+    "w": 640,
+    "h": 770,
+    "html": "<svg width=\"640\" height=\"770\" viewBox=\"0 0 640 770\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"scale(1.6 1.6041666666666667)\"><defs><linearGradient id=\"su_b121_mn\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#20396f\"/><stop offset=\"1\" stop-color=\"#0e1b3c\"/></linearGradient><linearGradient id=\"he_b121_mn\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#c9a98c\"/><stop offset=\".55\" stop-color=\"#c9a98c\"/><stop offset=\"1\" stop-color=\"#9c7b60\"/></linearGradient></defs><path d=\"M160 170h80v80h-80z\" fill=\"#9c7b60\"/><path d=\"M200 14c54 0 76 38 72 92-3 48-34 92-72 92s-69-44-72-92c-4-54 18-92 72-92z\" fill=\"url(#he_b121_mn)\"/><path d=\"M10 480c4-130 30-196 86-216l66-28 38 60 38-60 66 28c56 20 82 86 86 216z\" fill=\"url(#su_b121_mn)\"/><path d=\"M162 236l38 60 38-60 14 12-52 130-52-130z\" fill=\"#e8e8ea\"/><path d=\"M186 290h28l-6 26 14 90-22 26-22-26 14-90z\" fill=\"#101d3d\"/><path d=\"M148 246l-34 60 40 10 46 164M252 246l34 60-40 10-46 164\" stroke=\"#0e1b3c\" stroke-width=\"7\" fill=\"none\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 1.35,
+    "dur": 0.25,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": -12
+    }
+   }
+  },
+  {
+   "id": "bt",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "脚下压暗",
+    "x": 0,
+    "y": 1120,
+    "w": 1080,
+    "h": 800,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(transparent,#0b0c10 36%)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "bk",
+   "type": "el",
+   "t0": 0,
+   "t1": 0.7,
+   "props": {
+    "label": "关灯时的黑",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(9,10,14,.62)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "sp",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "追光圈外的暗",
+    "x": -760,
+    "y": 0,
+    "w": 3000,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle 560px at 1300px 930px,transparent 88%,rgba(9,10,14,.72) 97%,rgba(9,10,14,.8) 100%)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 900,
+    "p": 1500,
+    "at": 0.5,
+    "dur": 0.42,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": -820,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "bm",
+   "type": "el",
+   "t0": 0.8,
+   "t1": 4.4,
+   "props": {
+    "label": "顶上的光柱",
+    "x": 290,
+    "y": -20,
+    "w": 500,
+    "h": 440,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);background:linear-gradient(rgba(255,252,238,.5),rgba(255,252,238,.05))\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T01:26:29.345Z",
+ "no": 370,
+ "updatedAt": "2026-12-30T01:26:29.367Z"
+}

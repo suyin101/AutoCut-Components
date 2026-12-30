@@ -1,0 +1,295 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "底板背景",
+ "css": "",
+ "id": "小Lin说-斜切撞色底板",
+ "name": "斜切撞色底板",
+ "styled": false,
+ "duration": 4.4,
+ "when": "边说边给人看一样具体的东西：左边是你，右边是它的页面",
+ "avoid": "左边窗口是空的，要把主播画面往左移到窗口里；别做成硬推销；价格要真实",
+ "note": "上下两块玫红斜着切进来，左边露人、右边放手机截图。左窗大约 440×880，商品是示意，换成真实截图",
+ "palette": {
+  "main": "#b81654"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261029-我们常说的免税，到底免的什么税？ #免税  "
+ },
+ "call": {
+  "materials": [
+   "必配：主播画面移到左窗；可选：一张页面截图"
+  ],
+  "cues": [
+   {
+    "key": "ph",
+    "at": 0.1,
+    "trigger": "说到这样东西"
+   }
+  ],
+  "requiredSlots": [
+   "n"
+  ],
+  "minHold": 1.6,
+  "handoff": "硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "p",
+   "label": "价格",
+   "value": "¥199",
+   "max": 6
+  },
+  {
+   "key": "n",
+   "label": "商品名",
+   "value": "折叠护眼台灯",
+   "max": 8
+  },
+  {
+   "key": "d",
+   "label": "一句说明",
+   "value": "三档亮度可以调",
+   "max": 12
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "暗格底（左边留空）",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:path(evenodd,'M0 0H1080V1920H0ZM104 370H456Q500 370 500 414V1206Q500 1250 456 1250H104Q60 1250 60 1206V414Q60 370 104 370Z')\"><div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "w1",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "上面的斜切色块",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 560,
+    "html": "<div style=\"position:absolute;inset:0\"><div style=\"position:absolute;inset:0;clip-path:polygon(0 0,88% 0,0 62%);background:linear-gradient(120deg,#b81654,#8f0f41)\"></div></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": -420,
+     "y": -300
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "y": 0,
+     "e": "power3.out"
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "下面的斜切色块",
+    "x": 0,
+    "y": 1290,
+    "w": 1080,
+    "h": 630,
+    "html": "<div style=\"position:absolute;inset:0;clip-path:polygon(100% 6%,100% 100%,0 100%,0 66%);background:linear-gradient(120deg,#b81654,#8f0f41)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 420,
+     "y": 300
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "y": 0,
+     "e": "power3.out"
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.4,
+   "props": {
+    "label": "人像窗的边",
+    "x": 60,
+    "y": 370,
+    "w": 440,
+    "h": 880,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:44px;box-shadow:inset 0 0 0 4px rgba(255,255,255,.35)\"></div>",
+    "outro": 0.2,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "ph",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "手机和商品图（示意）",
+    "x": 570,
+    "y": 370,
+    "w": 440,
+    "h": 880,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:64px;background:#0c0c0e;box-shadow:0 0 0 5px #d9dce0,0 28px 60px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;left:14px;top:14px;width:412px;height:852px;border-radius:52px;overflow:hidden\"><svg width=\"412\" height=\"852\" viewBox=\"0 0 412 852\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><rect width=\"412\" height=\"852\" fill=\"#fff\"/><rect width=\"412\" height=\"430\" fill=\"#eaeef0\"/><path d=\"M118 360h176l14 26H104z\" fill=\"#b8a48c\"/><path d=\"M200 362L170 236l110-92\" fill=\"none\" stroke=\"#39424c\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"236\" r=\"14\" fill=\"#f0a23c\"/><path d=\"M256 120l62 48-70 62c-26-22-28-76 8-110z\" fill=\"#f0a23c\"/><path d=\"M250 226l66-56 60 170H190z\" fill=\"#ffe9a8\" fill-opacity=\".6\"/><rect y=\"430\" width=\"412\" height=\"70\" fill=\"#d5304a\"/><rect x=\"28\" y=\"640\" width=\"150\" height=\"40\" rx=\"20\" fill=\"#fde4e8\"/><rect x=\"194\" y=\"640\" width=\"120\" height=\"40\" rx=\"20\" fill=\"#fde4e8\"/><path d=\"M28 716h356M28 744h260\" stroke=\"#c9ccd0\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"778\" width=\"356\" height=\"50\" rx=\"25\" fill=\"#d5304a\"/></svg></div><div style=\"position:absolute;left:150px;top:30px;width:140px;height:34px;border-radius:17px;background:#0c0c0e\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 160,
+     "s": 0.94
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "s": 1,
+     "e": "power3.out"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "价格",
+    "x": 592,
+    "y": 814,
+    "w": 396,
+    "h": 70,
+    "text": "{{p}}",
+    "size": 46,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#fff"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 160
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "e": "power3.out"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "商品名",
+    "x": 592,
+    "y": 894,
+    "w": 396,
+    "h": 56,
+    "text": "{{n}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#22252a"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 160
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "e": "power3.out"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 4.4,
+   "props": {
+    "label": "一句说明",
+    "x": 592,
+    "y": 960,
+    "w": 396,
+    "h": 44,
+    "text": "{{d}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#8a8d94"
+   },
+   "motionKeys": [
+    {
+     "t": 0,
+     "x": 160
+    },
+    {
+     "t": 0.4,
+     "x": 0,
+     "e": "power3.out"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:18.713Z",
+ "no": 400,
+ "updatedAt": "2026-12-30T03:13:18.736Z"
+}

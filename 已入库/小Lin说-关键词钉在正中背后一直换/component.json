@@ -1,0 +1,833 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "开场钩子",
+ "css": "",
+ "id": "小Lin说-关键词钉在正中背后一直换",
+ "name": "关键词钉在正中背后一直换",
+ "styled": false,
+ "duration": 3.6,
+ "when": "引出一个到处都能看到的词：「内耗」这个词，你肯定经常听",
+ "avoid": "关键词最多 6 个字，后半句最多 9 个字",
+ "note": "关键词一直钉在同一个位置，后面的标题、封面、评论三分之一秒换一个，最后一处停住；背后是示意，换成真实截图更好",
+ "palette": {
+  "main": "#ffffff"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_VibeCoding_20261117"
+ },
+ "call": {
+  "materials": [
+   "可选：五张带这个词的截图"
+  ],
+  "cues": [
+   {
+    "key": "k1",
+    "at": 0,
+    "trigger": "念出这个词"
+   },
+   {
+    "key": "k5",
+    "at": 1.44,
+    "trigger": "说「经常听到」"
+   }
+  ],
+  "requiredSlots": [
+   "kw"
+  ],
+  "minHold": 1,
+  "handoff": "最后一处停一秒，接名词解释"
+ },
+ "slots": [
+  {
+   "key": "kw",
+   "label": "关键词",
+   "value": "情绪稳定",
+   "max": 6
+  },
+  {
+   "key": "f1",
+   "label": "第1处后半句",
+   "value": "到底是什么",
+   "max": 9
+  },
+  {
+   "key": "f2",
+   "label": "第2处后半句",
+   "value": "零基础教程",
+   "max": 9
+  },
+  {
+   "key": "f3",
+   "label": "第3处后半句",
+   "value": "我真的后悔了",
+   "max": 9
+  },
+  {
+   "key": "f4",
+   "label": "第4处后半句",
+   "value": "五个方法",
+   "max": 9
+  },
+  {
+   "key": "f5",
+   "label": "第5处后半句",
+   "value": "这个词人人都在说",
+   "max": 9
+  }
+ ],
+ "parts": [
+  {
+   "id": "bk",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.6,
+   "props": {
+    "label": "黑底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:#0c0d0e\"></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "s1",
+   "type": "el",
+   "t0": 0,
+   "t1": 0.36,
+   "props": {
+    "label": "第1处来源",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:-30px;filter:blur(13px)\"><div style=\"position:absolute;inset:0;background:#f4f5f6\"></div><div style=\"position:absolute;left:120px;top:420px;width:700px;height:26px;border-radius:13px;background:#c3c6cb\"></div><div style=\"position:absolute;left:120px;top:480px;width:520px;height:26px;border-radius:13px;background:#c3c6cb\"></div><div style=\"position:absolute;left:120px;top:1110px;width:760px;height:26px;border-radius:13px;background:#c3c6cb\"></div><div style=\"position:absolute;left:120px;top:1170px;width:640px;height:26px;border-radius:13px;background:#c3c6cb\"></div><div style=\"position:absolute;left:120px;top:1230px;width:420px;height:26px;border-radius:13px;background:#c3c6cb\"></div><div style=\"position:absolute;left:120px;top:560px;width:90px;height:90px;border-radius:50%;background:#7aa0d8\"></div><div style=\"position:absolute;left:760px;top:900px;width:260px;height:180px;background:#8fae6a\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "k1",
+   "type": "tx",
+   "t0": 0,
+   "t1": 0.36,
+   "props": {
+    "label": "第1次关键词",
+    "x": 90,
+    "y": 780,
+    "w": 900,
+    "h": 120,
+    "text": "{{kw}}",
+    "size": 108,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#1b1c1f"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "f1",
+   "type": "tx",
+   "t0": 0,
+   "t1": 0.36,
+   "props": {
+    "label": "第1处后半句",
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 84,
+    "text": "{{f1}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#1b1c1f"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "type": "el",
+   "t0": 0.36,
+   "t1": 0.72,
+   "props": {
+    "label": "第2处来源",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:-30px;filter:blur(13px)\"><div style=\"position:absolute;inset:0;background:#e9e9ec\"></div><div style=\"position:absolute;left:60px;top:220px;width:960px;height:560px;overflow:hidden\"><svg width=\"960\" height=\"560\" viewBox=\"0 0 960 560\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g16_b104_s2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#1d2740\"/><stop offset=\"1\" stop-color=\"#4d3f63\"/></linearGradient></defs><rect width=\"960\" height=\"560\" fill=\"url(#g16_b104_s2)\"/><rect x=\"0\" y=\"211\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"120\" y=\"234\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"240\" y=\"222\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"360\" y=\"228\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"480\" y=\"220\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"600\" y=\"269\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"720\" y=\"191\" width=\"107\" height=\"560\" fill=\"#12151f\"/><rect x=\"840\" y=\"264\" width=\"107\" height=\"560\" fill=\"#12151f\"/><path d=\"M403.2 560L480.0 403.2L556.8 560Z\" fill=\"#fff\" fill-opacity=\".25\"/></svg></div><div style=\"position:absolute;left:110px;top:1090px;width:560px;height:26px;border-radius:13px;background:#b9bcc2\"></div><div style=\"position:absolute;left:60px;top:1180px;width:960px;height:700px;background:#1a1b20\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "k2",
+   "type": "tx",
+   "t0": 0.36,
+   "t1": 0.72,
+   "props": {
+    "label": "第2次关键词",
+    "x": 90,
+    "y": 780,
+    "w": 900,
+    "h": 120,
+    "text": "{{kw}}",
+    "size": 108,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#2a2b30"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "f2",
+   "type": "tx",
+   "t0": 0.36,
+   "t1": 0.72,
+   "props": {
+    "label": "第2处后半句",
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 84,
+    "text": "{{f2}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#2a2b30"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "type": "el",
+   "t0": 0.72,
+   "t1": 1.08,
+   "props": {
+    "label": "第3处来源",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:-30px;filter:blur(13px)\"><div style=\"position:absolute;inset:0\"><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g12_b104_s3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#c9b79a\"/><stop offset=\"1\" stop-color=\"#efe6d6\"/></linearGradient></defs><rect width=\"1080\" height=\"1920\" fill=\"url(#g12_b104_s3)\"/><rect y=\"1305.6000000000001\" width=\"1080\" height=\"614.4\" fill=\"#7b5c3e\"/><rect x=\"129.6\" y=\"768.0\" width=\"280.8\" height=\"576.0\" rx=\"6\" fill=\"#fff\" fill-opacity=\".55\"/><circle cx=\"734.4000000000001\" cy=\"1075.2\" r=\"249.60000000000002\" fill=\"#7b5c3e\" fill-opacity=\".8\"/></svg></div><div style=\"position:absolute;left:150px;top:600px;width:780px;height:470px;background:#f1f1ee\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "k3",
+   "type": "tx",
+   "t0": 0.72,
+   "t1": 1.08,
+   "props": {
+    "label": "第3次关键词",
+    "x": 90,
+    "y": 780,
+    "w": 900,
+    "h": 120,
+    "text": "{{kw}}",
+    "size": 108,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#3c4a12"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "f3",
+   "type": "tx",
+   "t0": 0.72,
+   "t1": 1.08,
+   "props": {
+    "label": "第3处后半句",
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 84,
+    "text": "{{f3}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 900,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#3c4a12"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "type": "el",
+   "t0": 1.08,
+   "t1": 1.44,
+   "props": {
+    "label": "第4处来源",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:-30px;filter:blur(13px)\"><div style=\"position:absolute;inset:0;filter:brightness(.55)\"><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g14_b104_s4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#d99a6c\"/><stop offset=\"1\" stop-color=\"#f5dcae\"/></linearGradient></defs><rect width=\"1080\" height=\"1920\" fill=\"url(#g14_b104_s4)\"/><path d=\"M0 960.0Q270.0 768.0 540.0 960.0T1080 960.0V1920H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.35\"/><path d=\"M0 1228.8Q270.0 1036.8000000000002 540.0 1228.8T1080 1228.8V1920H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.55\"/><path d=\"M0 1497.6000000000001Q270.0 1305.6000000000001 540.0 1497.6000000000001T1080 1497.6000000000001V1920H0Z\" fill=\"#7a3d35\" fill-opacity=\"0.75\"/></svg></div><div style=\"position:absolute;left:0;top:1160px;width:1080px;height:420px;background:#e7e8ea\"></div><div style=\"position:absolute;left:90px;top:1230px;width:700px;height:26px;border-radius:13px;background:#a9adb4\"></div><div style=\"position:absolute;left:90px;top:1300px;width:480px;height:26px;border-radius:13px;background:#a9adb4\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "st",
+   "type": "el",
+   "t0": 1.08,
+   "t1": 1.44,
+   "props": {
+    "label": "紫色色带",
+    "x": 150,
+    "y": 900,
+    "w": 780,
+    "h": 86,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,transparent,#a43be0 15%,#a43be0 85%,transparent)\"></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "k4",
+   "type": "tx",
+   "t0": 1.08,
+   "t1": 1.44,
+   "props": {
+    "label": "第4次关键词",
+    "x": 90,
+    "y": 780,
+    "w": 900,
+    "h": 120,
+    "text": "{{kw}}",
+    "size": 108,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "f4",
+   "type": "tx",
+   "t0": 1.08,
+   "t1": 1.44,
+   "props": {
+    "label": "第4处后半句",
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 84,
+    "text": "{{f4}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#ffffff"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 0.36,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "type": "el",
+   "t0": 1.44,
+   "t1": 3.6,
+   "props": {
+    "label": "第5处来源",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:-30px;filter:blur(13px)\"><div style=\"position:absolute;inset:0;filter:brightness(.45)\"><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"g11_b104_s5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#7d797a\"/><stop offset=\"1\" stop-color=\"#989495\"/></linearGradient></defs><rect width=\"1080\" height=\"1920\" fill=\"url(#g11_b104_s5)\"/><rect x=\"0\" y=\"784\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"135\" y=\"856\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"270\" y=\"1101\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"405\" y=\"793\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"540\" y=\"821\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"675\" y=\"875\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"810\" y=\"604\" width=\"120\" height=\"1920\" fill=\"#454246\"/><rect x=\"945\" y=\"824\" width=\"120\" height=\"1920\" fill=\"#454246\"/><path d=\"M453.59999999999997 1920L540.0 1382.3999999999999L626.4 1920Z\" fill=\"#fff\" fill-opacity=\".25\"/></svg></div><div style=\"position:absolute;left:-60px;top:640px;width:1200px;height:520px;background:#f3f4f5\"></div><div style=\"position:absolute;left:80px;top:1040px;width:90px;height:90px;border-radius:45px;background:#6d7078\"></div><div style=\"position:absolute;left:200px;top:1070px;width:460px;height:26px;border-radius:13px;background:#b4b7bd\"></div></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.16,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.06,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "k5",
+   "type": "tx",
+   "t0": 1.44,
+   "t1": 3.6,
+   "props": {
+    "label": "第5次关键词",
+    "x": 90,
+    "y": 780,
+    "w": 900,
+    "h": 120,
+    "text": "{{kw}}",
+    "size": 108,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#1b1c1f"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.16,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.06,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "f5",
+   "type": "tx",
+   "t0": 1.44,
+   "t1": 3.6,
+   "props": {
+    "label": "第5处后半句",
+    "x": 90,
+    "y": 900,
+    "w": 900,
+    "h": 84,
+    "text": "{{f5}}",
+    "size": 60,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 700,
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28,
+    "color": "#1b1c1f"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 880,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.16,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1.06,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "vg",
+   "type": "el",
+   "t0": 0,
+   "t1": 3.6,
+   "props": {
+    "label": "四周暗角",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 72% 46% at 50% 46%,transparent 40%,rgba(8,9,10,.9) 100%)\"></div>",
+    "outro": 0,
+    "fx": "none",
+    "fxd": 0.28
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:38:50.587Z",
+ "no": 367,
+ "updatedAt": "2026-12-29T09:38:50.609Z"
+}

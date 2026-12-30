@@ -1,0 +1,537 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "关系流程",
+ "css": "",
+ "id": "小Lin说-现场实景挂牌连成一条线",
+ "name": "现场实景挂牌连成一条线",
+ "styled": false,
+ "duration": 5,
+ "when": "人在现场，或者有一段实拍全景，讲东西怎么一站一站走：从学校到托管班再到家",
+ "avoid": "每块牌最多 4 个字；牌子要压在画面里对应的东西上",
+ "note": "牌子直接浮在实拍画面上，念一站挂一块，中间用发光虚线连起来。挂上去后把牌子拖到对应的位置",
+ "palette": {
+  "main": "#f4f3a6"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_算力县城_20261123"
+ },
+ "call": {
+  "materials": [
+   "一段现场实拍"
+  ],
+  "cues": [
+   {
+    "key": "c1",
+    "at": 0.25,
+    "trigger": "念第一站"
+   },
+   {
+    "key": "c2",
+    "at": 1.6,
+    "trigger": "念第二站"
+   },
+   {
+    "key": "c3",
+    "at": 2.9,
+    "trigger": "念第三站"
+   }
+  ],
+  "requiredSlots": [
+   "w1",
+   "w2"
+  ],
+  "minHold": 1.2,
+  "handoff": "线连完停一下切走"
+ },
+ "slots": [
+  {
+   "key": "w1",
+   "label": "词1",
+   "value": "学校",
+   "max": 4
+  },
+  {
+   "key": "e1",
+   "label": "英文1",
+   "value": "School",
+   "max": 18
+  },
+  {
+   "key": "w2",
+   "label": "词2",
+   "value": "托管班",
+   "max": 4
+  },
+  {
+   "key": "e2",
+   "label": "英文2",
+   "value": "After-school",
+   "max": 18
+  },
+  {
+   "key": "w3",
+   "label": "词3",
+   "value": "家里",
+   "max": 4
+  },
+  {
+   "key": "e3",
+   "label": "英文3",
+   "value": "Home",
+   "max": 18
+  }
+ ],
+ "parts": [
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 1.2000000000000002,
+   "t1": 5,
+   "props": {
+    "label": "连线1",
+    "x": 290,
+    "y": 470,
+    "w": 470,
+    "h": 180,
+    "html": "<svg width=\"470\" height=\"180\" viewBox=\"0 0 470 180\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M40 40L430 140\" stroke=\"#37f0d2\" stroke-opacity=\".28\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M40 40L430 140\" stroke=\"#7dffe6\" stroke-width=\"7\" stroke-dasharray=\"26 15\" stroke-linecap=\"butt\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 2.5,
+   "t1": 5,
+   "props": {
+    "label": "连线2",
+    "x": 360,
+    "y": 730,
+    "w": 400,
+    "h": 190,
+    "html": "<svg width=\"400\" height=\"190\" viewBox=\"0 0 400 190\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M360 40L40 150\" stroke=\"#37f0d2\" stroke-opacity=\".28\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M360 40L40 150\" stroke=\"#7dffe6\" stroke-width=\"7\" stroke-dasharray=\"26 15\" stroke-linecap=\"butt\"/></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.4
+   }
+  },
+  {
+   "id": "c1",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 5,
+   "props": {
+    "label": "第1块牌",
+    "x": 140,
+    "y": 340,
+    "w": 380,
+    "h": 180,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,#157a5c,#1d5f79 55%,#28388c);box-shadow:0 14px 30px rgba(0,20,30,.45),inset 0 0 0 3px rgba(110,230,200,.55)\"></div><svg style=\"position:absolute;inset:0\" width=\"380\" height=\"180\" fill=\"none\" stroke=\"#8ff0d8\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M344 10H370V36M10 144V170H36M344 170H370V144\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   },
+   "cam": {
+    "cx": 330,
+    "cy": 430,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "w1",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 5,
+   "props": {
+    "label": "第1个词",
+    "x": 150,
+    "y": 360,
+    "w": 360,
+    "h": 96,
+    "text": "{{w1}}",
+    "size": 74,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#f4f3a6",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 330,
+    "cy": 430,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "e1",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 5,
+   "props": {
+    "label": "第1个英文",
+    "x": 150,
+    "y": 458,
+    "w": 360,
+    "h": 36,
+    "text": "{{e1}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#cfeee6",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 330,
+    "cy": 430,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "type": "el",
+   "t0": 1.6,
+   "t1": 5,
+   "props": {
+    "label": "第2块牌",
+    "x": 530,
+    "y": 600,
+    "w": 380,
+    "h": 180,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,#157a5c,#1d5f79 55%,#28388c);box-shadow:0 14px 30px rgba(0,20,30,.45),inset 0 0 0 3px rgba(110,230,200,.55)\"></div><svg style=\"position:absolute;inset:0\" width=\"380\" height=\"180\" fill=\"none\" stroke=\"#8ff0d8\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M344 10H370V36M10 144V170H36M344 170H370V144\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   },
+   "cam": {
+    "cx": 720,
+    "cy": 690,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "w2",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 5,
+   "props": {
+    "label": "第2个词",
+    "x": 540,
+    "y": 620,
+    "w": 360,
+    "h": 96,
+    "text": "{{w2}}",
+    "size": 74,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#f4f3a6",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 720,
+    "cy": 690,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "e2",
+   "type": "tx",
+   "t0": 1.6,
+   "t1": 5,
+   "props": {
+    "label": "第2个英文",
+    "x": 540,
+    "y": 718,
+    "w": 360,
+    "h": 36,
+    "text": "{{e2}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#cfeee6",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 720,
+    "cy": 690,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "type": "el",
+   "t0": 2.9,
+   "t1": 5,
+   "props": {
+    "label": "第3块牌",
+    "x": 210,
+    "y": 870,
+    "w": 380,
+    "h": 180,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,#157a5c,#1d5f79 55%,#28388c);box-shadow:0 14px 30px rgba(0,20,30,.45),inset 0 0 0 3px rgba(110,230,200,.55)\"></div><svg style=\"position:absolute;inset:0\" width=\"380\" height=\"180\" fill=\"none\" stroke=\"#8ff0d8\" stroke-width=\"1.6\"><path d=\"M10 36V10H36M344 10H370V36M10 144V170H36M344 170H370V144\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18
+   },
+   "cam": {
+    "cx": 400,
+    "cy": 960,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "w3",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5,
+   "props": {
+    "label": "第3个词",
+    "x": 220,
+    "y": 890,
+    "w": 360,
+    "h": 96,
+    "text": "{{w3}}",
+    "size": 74,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#f4f3a6",
+    "ls": 4
+   },
+   "cam": {
+    "cx": 400,
+    "cy": 960,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "e3",
+   "type": "tx",
+   "t0": 2.9,
+   "t1": 5,
+   "props": {
+    "label": "第3个英文",
+    "x": 220,
+    "y": 988,
+    "w": 360,
+    "h": 36,
+    "text": "{{e3}}",
+    "size": 24,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.18,
+    "color": "#cfeee6",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 400,
+    "cy": 960,
+    "p": 1100,
+    "at": 0,
+    "dur": 0.3,
+    "from": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 0.9,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": -14,
+     "rx": 4,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:57.130Z",
+ "no": 352,
+ "updatedAt": "2026-12-29T09:25:57.147Z"
+}

@@ -1,0 +1,235 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "章节标题",
+ "css": "",
+ "id": "小Lin说-踩着梯子把曲线刷上去",
+ "name": "踩着梯子把曲线刷上去",
+ "styled": false,
+ "duration": 4.8,
+ "when": "讲一条靠硬往上拉的路：刷分、赶进度、使劲往上爬；也能当「第几条路」的章节页",
+ "avoid": "大字最多 4 个字",
+ "note": "曲线从左下一路刷到右上，颜料往下淌，人影站在梯子顶上拿着刷子，最后标题亮出来",
+ "palette": {
+  "main": "#cfe65c"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "小Lin说_国债危机_20261214"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "cv",
+    "at": 0.1,
+    "trigger": "说「第二条路」"
+   },
+   {
+    "key": "b",
+    "at": 2,
+    "trigger": "念出名字"
+   }
+  ],
+  "requiredSlots": [
+   "s",
+   "b"
+  ],
+  "minHold": 1.6,
+  "handoff": "标题停一下，切到下一段"
+ },
+ "slots": [
+  {
+   "key": "s",
+   "label": "上面小字",
+   "value": "第二条路",
+   "max": 6
+  },
+  {
+   "key": "b",
+   "label": "金属大字",
+   "value": "拼命刷题",
+   "max": 4
+  },
+  {
+   "key": "e",
+   "label": "英文小字",
+   "value": "Study Harder",
+   "max": 22
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "墨绿底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 76% 26%,#4d6d5c,#1c3936 30%,#0c1c1d 62%,#060c0d)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "ld",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "梯子和垫脚的书",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g stroke=\"#5b4634\" stroke-width=\"13\" stroke-linecap=\"round\"><path d=\"M792 640L838 1310M902 636L968 1306\"/></g><path d=\"M794 672L905 668\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M798 734L911 730\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M803 796L917 792\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M807 858L924 854\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M811 920L930 916\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M816 982L936 978\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M820 1044L942 1040\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M824 1106L948 1102\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M828 1168L955 1164\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M833 1230L961 1226\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M837 1292L967 1288\" stroke=\"#6e5641\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"790\" y=\"1308\" width=\"220\" height=\"32\" rx=\"5\" fill=\"#23302f\" stroke=\"#0a0f0f\" stroke-width=\"3\"/><rect x=\"774\" y=\"1342\" width=\"250\" height=\"32\" rx=\"5\" fill=\"#2f3a33\" stroke=\"#0a0f0f\" stroke-width=\"3\"/><rect x=\"796\" y=\"1376\" width=\"214\" height=\"32\" rx=\"5\" fill=\"#1b2726\" stroke=\"#0a0f0f\" stroke-width=\"3\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "cv",
+   "type": "el",
+   "t0": 0.1,
+   "t1": 4.8,
+   "props": {
+    "label": "刷出来的曲线",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;filter:blur(16px);opacity:.55\"><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M-20.0 1330.0L90.0 1240.0L150.0 1262.0L250.0 1120.0L310.0 1150.0L400.0 985.0L455.0 1020.0L535.0 850.0L585.0 888.0L655.0 690.0L695.0 726.0L752.0 498.0\" fill=\"none\" stroke=\"#cfe65c\" stroke-width=\"26\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-opacity=\".9\"/></svg></div><svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M-20.0 1330.0L90.0 1240.0L150.0 1262.0L250.0 1120.0L310.0 1150.0L400.0 985.0L455.0 1020.0L535.0 850.0L585.0 888.0L655.0 690.0L695.0 726.0L752.0 498.0\" fill=\"none\" stroke=\"#aec63e\" stroke-width=\"24\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M-23.0 1325.0L87.0 1235.0L147.0 1257.0L247.0 1115.0L307.0 1145.0L397.0 980.0L452.0 1015.0L532.0 845.0L582.0 883.0L652.0 685.0L692.0 721.0L749.0 493.0\" fill=\"none\" stroke=\"#eef79a\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 1.5
+   }
+  },
+  {
+   "id": "dp",
+   "type": "el",
+   "t0": 1.4,
+   "t1": 4.8,
+   "props": {
+    "label": "往下淌的颜料",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M287 1139v141\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"287\" cy=\"1280\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M395 994v185\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"395\" cy=\"1179\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M446 1014v113\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"446\" cy=\"1127\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M459 1011v90\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"459\" cy=\"1101\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M554 864v113\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"554\" cy=\"977\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M623 780v196\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"623\" cy=\"976\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M656 690v105\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"656\" cy=\"795\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M711 662v149\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"711\" cy=\"811\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M296 1143v68\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"296\" cy=\"1211\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M366 1048v163\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"366\" cy=\"1211\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M407 990v51\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"407\" cy=\"1041\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M517 888v92\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"517\" cy=\"980\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M549 861v100\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"549\" cy=\"961\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M646 715v210\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"646\" cy=\"925\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M662 697v100\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"662\" cy=\"797\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/><path d=\"M712 658v142\" stroke=\"#bcd64a\" stroke-opacity=\".75\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"712\" cy=\"800\" r=\"6\" fill=\"#c9e058\" fill-opacity=\".85\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.8
+   }
+  },
+  {
+   "id": "mn",
+   "type": "el",
+   "t0": 0,
+   "t1": 4.8,
+   "props": {
+    "label": "梯子上的人影",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g fill=\"#080b0b\"><path d=\"M806 356h64l-4-44q-28-12-56 0z\"/><rect x=\"792\" y=\"352\" width=\"92\" height=\"11\" rx=\"5\"/><circle cx=\"838\" cy=\"384\" r=\"29\"/><path d=\"M812 412Q838 402 872 416Q902 440 900 520L896 566L880 690H852L850 590L838 690H808L812 566Q800 480 812 412Z\"/><path d=\"M822 430L770 480L782 498L848 462Z\"/></g><path d=\"M884 420Q902 460 899 540L894 600\" stroke=\"#dfeec0\" stroke-opacity=\".28\" stroke-width=\"4\" fill=\"none\"/><g><rect x=\"736\" y=\"470\" width=\"42\" height=\"24\" rx=\"5\" transform=\"rotate(-28 757 482)\" fill=\"#dcf06a\"/><path d=\"M762 490l22 6\" stroke=\"#3a2c1c\" stroke-width=\"9\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "s",
+   "type": "tx",
+   "t0": 1.9,
+   "t1": 4.8,
+   "props": {
+    "label": "上面小字",
+    "x": 80,
+    "y": 300,
+    "w": 560,
+    "h": 60,
+    "text": "{{s}}",
+    "size": 46,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#d3ddd6",
+    "ls": 6
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2,
+   "t1": 4.8,
+   "props": {
+    "label": "金属大字",
+    "x": 76,
+    "y": 364,
+    "w": 680,
+    "h": 150,
+    "text": "{{b}}",
+    "size": 132,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#a9b4ae"
+    ],
+    "ls": 6
+   }
+  },
+  {
+   "id": "e",
+   "type": "tx",
+   "t0": 2.1,
+   "t1": 4.8,
+   "props": {
+    "label": "英文小字",
+    "x": 82,
+    "y": 520,
+    "w": 560,
+    "h": 40,
+    "text": "{{e}}",
+    "size": 28,
+    "align": "left",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#9fb0a8",
+    "ls": 4
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T09:25:57.825Z",
+ "no": 358,
+ "updatedAt": "2026-12-29T09:25:57.843Z"
+}

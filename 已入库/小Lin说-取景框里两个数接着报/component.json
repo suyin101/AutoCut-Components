@@ -1,0 +1,298 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-取景框里两个数接着报",
+ "name": "取景框里两个数接着报",
+ "styled": false,
+ "duration": 5.4,
+ "when": "同一年里连着报两个数：「一年上了 48 节课，花了一万二」",
+ "avoid": "第一个数最多 3 位，第二个数最多 8 个字符；数字要真实",
+ "note": "画面压成灰调，四角有取景框；第一个白色大数滚上来，消失后换第二个黄色的。底下最好放跟内容有关的实拍。和 「压暗滚动大数字」不同，这条是两个数接着报",
+ "palette": {
+  "main": "#dbe57a"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261020-从夯到拉，Hyrox背后的资本游戏... #"
+ },
+ "call": {
+  "materials": [
+   "可选：几段实拍（放覆盖轨）"
+  ],
+  "cues": [
+   {
+    "key": "a",
+    "at": 0.2,
+    "trigger": "报第一个数"
+   },
+   {
+    "key": "b",
+    "at": 2.7,
+    "trigger": "报第二个数"
+   }
+  ],
+  "requiredSlots": [
+   "at",
+   "a",
+   "bt",
+   "b"
+  ],
+  "minHold": 1.4,
+  "handoff": "硬切"
+ },
+ "slots": [
+  {
+   "key": "at",
+   "label": "第一个标题",
+   "value": "去年上课次数",
+   "max": 9
+  },
+  {
+   "key": "ae",
+   "label": "第一个英文",
+   "value": "Lessons Last Year",
+   "max": 30
+  },
+  {
+   "key": "a",
+   "label": "第一个数",
+   "value": "48",
+   "max": 3
+  },
+  {
+   "key": "bt",
+   "label": "第二个标题",
+   "value": "去年一共花了",
+   "max": 9
+  },
+  {
+   "key": "be",
+   "label": "第二个英文",
+   "value": "Total Cost",
+   "max": 30
+  },
+  {
+   "key": "b",
+   "label": "第二个数",
+   "value": "¥12,000",
+   "max": 8
+  }
+ ],
+ "parts": [
+  {
+   "id": "dm",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "压成灰调",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:rgba(18,19,21,.62);backdrop-filter:grayscale(1)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.15
+   }
+  },
+  {
+   "id": "cf",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "四角取景框",
+    "x": 60,
+    "y": 80,
+    "w": 960,
+    "h": 1760,
+    "html": "<svg width=\"960\" height=\"1760\" viewBox=\"0 0 960 1760\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><g transform=\"translate(0 0) scale(1 1)\" fill=\"none\" stroke=\"#e9e9e4\" stroke-opacity=\".75\" stroke-width=\"3\"><path d=\"M0 170V20Q20 20 20 0H190M10 120V34Q34 34 34 10H130\"/></g><g transform=\"translate(960 0) scale(-1 1)\" fill=\"none\" stroke=\"#e9e9e4\" stroke-opacity=\".75\" stroke-width=\"3\"><path d=\"M0 170V20Q20 20 20 0H190M10 120V34Q34 34 34 10H130\"/></g><g transform=\"translate(0 1760) scale(1 -1)\" fill=\"none\" stroke=\"#e9e9e4\" stroke-opacity=\".75\" stroke-width=\"3\"><path d=\"M0 170V20Q20 20 20 0H190M10 120V34Q34 34 34 10H130\"/></g><g transform=\"translate(960 1760) scale(-1 -1)\" fill=\"none\" stroke=\"#e9e9e4\" stroke-opacity=\".75\" stroke-width=\"3\"><path d=\"M0 170V20Q20 20 20 0H190M10 120V34Q34 34 34 10H130\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "br",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "标题条底",
+    "x": 70,
+    "y": 455,
+    "w": 940,
+    "h": 170,
+    "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.55),rgba(10,10,12,.86) 30%,rgba(10,10,12,.86) 70%,rgba(10,10,12,.55))\"></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "at",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.5,
+   "props": {
+    "label": "第一个标题",
+    "x": 90,
+    "y": 468,
+    "w": 900,
+    "h": 90,
+    "text": "{{at}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.12,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#fff",
+    "ls": 3
+   }
+  },
+  {
+   "id": "ae",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 2.5,
+   "props": {
+    "label": "第一个英文",
+    "x": 90,
+    "y": 552,
+    "w": 900,
+    "h": 44,
+    "text": "{{ae}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.12,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#b9bbc0",
+    "ls": 2
+   }
+  },
+  {
+   "id": "bt",
+   "type": "tx",
+   "t0": 2.6,
+   "t1": 5.4,
+   "props": {
+    "label": "第二个标题",
+    "x": 90,
+    "y": 468,
+    "w": 900,
+    "h": 90,
+    "text": "{{bt}}",
+    "size": 62,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#fff",
+    "ls": 3
+   }
+  },
+  {
+   "id": "be",
+   "type": "tx",
+   "t0": 2.6,
+   "t1": 5.4,
+   "props": {
+    "label": "第二个英文",
+    "x": 90,
+    "y": 552,
+    "w": 900,
+    "h": 44,
+    "text": "{{be}}",
+    "size": 28,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#b9bbc0",
+    "ls": 2
+   }
+  },
+  {
+   "id": "a",
+   "type": "tx",
+   "t0": 0.2,
+   "t1": 2.5,
+   "props": {
+    "label": "第一个数",
+    "x": 90,
+    "y": 690,
+    "w": 900,
+    "h": 460,
+    "text": "{{a}}",
+    "size": 420,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.25,
+    "fx": "fade",
+    "fxd": 0.12,
+    "color": "#f1f1ee",
+    "count": {
+     "at": 0.05,
+     "dur": 1.1
+    }
+   }
+  },
+  {
+   "id": "b",
+   "type": "tx",
+   "t0": 2.7,
+   "t1": 5.4,
+   "props": {
+    "label": "第二个数",
+    "x": 60,
+    "y": 760,
+    "w": 960,
+    "h": 260,
+    "text": "{{b}}",
+    "size": 196,
+    "align": "center",
+    "valign": "middle",
+    "shadow": true,
+    "font": "num",
+    "weight": 700,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.3,
+    "grad": [
+     "#fdffd2",
+     "#dbe57a"
+    ]
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:14:50.451Z",
+ "no": 408,
+ "updatedAt": "2026-12-30T03:14:50.474Z"
+}

@@ -1,0 +1,596 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "数据数字",
+ "css": "",
+ "id": "小Lin说-一路涨得像尺子画的",
+ "name": "一路涨得像尺子画的",
+ "styled": false,
+ "duration": 5.4,
+ "when": "一直往一个方向走、稳得不像真的：一路上涨、每天多一点，说「跟尺子画的似的」",
+ "avoid": "标题最多 10 个字，起点说明最多 7 个字；走势是示意，不标具体数值",
+ "note": "先出灰色的前半段和起点竖线，粉线一路涨上去；说到「尺子」时填色退掉，一把金尺子贴着线放上来，光从左扫到右",
+ "palette": {
+  "main": "#ff2f87"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261227-一口气了解2026全球经济 #2026我的年度精"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "p",
+    "at": 0.2,
+    "trigger": "说从什么时候开始"
+   },
+   {
+    "key": "ln",
+    "at": 1.2,
+    "trigger": "说「一路上涨」"
+   },
+   {
+    "key": "ru",
+    "at": 3,
+    "trigger": "说「跟尺子画的似的」"
+   }
+  ],
+  "requiredSlots": [
+   "title",
+   "mark"
+  ],
+  "minHold": 1.4,
+  "handoff": "停一下，硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "title",
+   "label": "标题",
+   "value": "孩子的手机时间",
+   "max": 10
+  },
+  {
+   "key": "en",
+   "label": "英文标题",
+   "value": "Screen Time",
+   "max": 30
+  },
+  {
+   "key": "mark",
+   "label": "起点说明",
+   "value": "放暑假",
+   "max": 7
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "g",
+   "type": "el",
+   "t0": 0,
+   "t1": 5.4,
+   "props": {
+    "label": "横虚线",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M60 500H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/><path d=\"M60 630H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/><path d=\"M60 760H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/><path d=\"M60 890H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/><path d=\"M60 1020H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/><path d=\"M60 1150H980\" stroke=\"#fff\" stroke-opacity=\".16\" stroke-width=\"2\" stroke-dasharray=\"3 7\"/></svg>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 5.4,
+    "from": {
+     "ry": 0,
+     "rx": 0,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "title",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "标题",
+    "x": 90,
+    "y": 280,
+    "w": 900,
+    "h": 96,
+    "text": "{{title}}",
+    "size": 70,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#f1f1f1",
+    "ls": 2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 5.3,
+    "from": {
+     "ry": 0.13,
+     "rx": 0.056,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "en",
+   "type": "tx",
+   "t0": 0.1,
+   "t1": 5.4,
+   "props": {
+    "label": "英文标题",
+    "x": 90,
+    "y": 372,
+    "w": 900,
+    "h": 40,
+    "text": "{{en}}",
+    "size": 26,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "sans",
+    "weight": 500,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#a5a5a8"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 5.3,
+    "from": {
+     "ry": 0.13,
+     "rx": 0.056,
+     "rz": 0,
+     "s": 1,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "p",
+   "type": "el",
+   "t0": 0.2,
+   "t1": 5.4,
+   "props": {
+    "label": "前面灰线",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M60.0 982.5L65.0 985.9L70.0 1001.7L75.0 977.0L80.0 976.9L85.0 978.4L90.0 958.3L95.0 970.6L100.0 973.4L105.0 977.7L110.0 947.9L115.0 954.2L120.0 944.6L125.0 968.2L130.0 961.8L135.0 938.2L140.0 966.0L145.0 962.8L150.0 951.2L155.0 947.8L160.0 933.6L165.0 928.4L170.0 938.9L175.0 926.4L180.0 927.6L185.0 926.8L190.0 921.2L195.0 927.0L200.0 924.6L205.0 928.3L210.0 921.5L215.0 920.8L220.0 917.0L225.0 916.4L230.0 912.4L235.0 909.2L240.0 911.1L245.0 908.3L250.0 905.1L255.0 902.4L260.0 900.0\" fill=\"none\" stroke=\"#a9abb0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.6
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 5.2,
+    "from": {
+     "ry": 0.259,
+     "rx": 0.111,
+     "rz": 0,
+     "s": 1.001,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "mk",
+   "type": "el",
+   "t0": 0.7,
+   "t1": 5.4,
+   "props": {
+    "label": "起点竖线",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<svg width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M260 500V1150\" stroke=\"#ff2f87\" stroke-width=\"3\" stroke-dasharray=\"4 7\"/></svg>",
+    "outro": 0.2,
+    "fx": "down",
+    "fxd": 0.28
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.7,
+    "from": {
+     "ry": 0.907,
+     "rx": 0.389,
+     "rz": 0,
+     "s": 1.003,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "mark",
+   "type": "tx",
+   "t0": 0.75,
+   "t1": 5.4,
+   "props": {
+    "label": "起点说明",
+    "x": 70,
+    "y": 436,
+    "w": 380,
+    "h": 60,
+    "text": "{{mark}}",
+    "size": 42,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.28,
+    "color": "#ff4f98"
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.65,
+    "from": {
+     "ry": 0.972,
+     "rx": 0.417,
+     "rz": 0,
+     "s": 1.003,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ar",
+   "type": "el",
+   "t0": 1.2,
+   "t1": 3.2,
+   "props": {
+    "label": "线下填色",
+    "x": 260,
+    "y": 480,
+    "w": 690,
+    "h": 670,
+    "html": "<svg width=\"690\" height=\"670\" viewBox=\"0 0 690 670\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"fa_b80_ar\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#e01b72\" stop-opacity=\".62\"/><stop offset=\"1\" stop-color=\"#5a1a5c\" stop-opacity=\".18\"/></linearGradient></defs><path d=\"M0.0 420.0L7.7 420.9L15.3 418.4L23.0 417.6L30.7 410.5L38.3 410.3L46.0 390.7L53.7 395.1L61.3 400.1L69.0 391.2L76.7 392.2L84.3 374.3L92.0 377.0L99.7 369.3L107.3 370.8L115.0 367.6L122.7 353.6L130.3 353.3L138.0 350.4L145.7 357.9L153.3 351.0L161.0 336.0L168.7 343.2L176.3 327.1L184.0 331.4L191.7 318.2L199.3 311.5L207.0 322.6L214.7 306.1L222.3 301.6L230.0 310.7L237.7 304.0L245.3 288.8L253.0 296.1L260.7 283.6L268.3 281.2L276.0 267.7L283.7 276.0L291.3 266.5L299.0 266.4L306.7 260.1L314.3 244.3L322.0 240.3L329.7 231.7L337.3 226.2L345.0 219.7L352.7 218.8L360.3 219.1L368.0 203.2L375.7 210.3L383.3 199.1L391.0 193.5L398.7 197.7L406.3 186.6L414.0 178.6L421.7 176.7L429.3 175.8L437.0 159.3L444.7 171.0L452.3 149.1L460.0 157.4L467.7 154.5L475.3 135.0L483.0 144.3L490.7 132.2L498.3 131.5L506.0 116.9L513.7 113.2L521.3 111.4L529.0 121.1L536.7 103.3L544.3 109.2L552.0 108.3L559.7 104.6L567.3 89.9L575.0 86.2L582.7 85.4L590.3 86.1L598.0 70.4L605.7 78.2L613.3 75.4L621.0 72.9L628.7 54.5L636.3 67.3L644.0 48.4L651.7 49.4L659.3 50.8L667.0 52.9L674.7 39.0L682.3 46.1L690.0 35.8L690.0 670L0.0 670Z\" fill=\"url(#fa_b80_ar)\"/></svg>",
+    "outro": 0.35,
+    "fx": "wipe",
+    "fxd": 1.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.2,
+    "from": {
+     "ry": 1.556,
+     "rx": 0.667,
+     "rz": 0,
+     "s": 1.004,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ln",
+   "type": "el",
+   "t0": 1.2,
+   "t1": 5.4,
+   "props": {
+    "label": "上涨的线",
+    "x": 240,
+    "y": 480,
+    "w": 730,
+    "h": 670,
+    "html": "<svg width=\"730\" height=\"670\" viewBox=\"0 0 730 670\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><defs><linearGradient id=\"fl_b80_ln\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" y1=\"0\" x2=\"730\" y2=\"0\"><stop stop-color=\"#d02fd0\"/><stop offset=\".45\" stop-color=\"#ff2f87\"/><stop offset=\"1\" stop-color=\"#ff2f87\"/></linearGradient></defs><path d=\"M20.0 420.0L27.7 420.9L35.3 418.4L43.0 417.6L50.7 410.5L58.3 410.3L66.0 390.7L73.7 395.1L81.3 400.1L89.0 391.2L96.7 392.2L104.3 374.3L112.0 377.0L119.7 369.3L127.3 370.8L135.0 367.6L142.7 353.6L150.3 353.3L158.0 350.4L165.7 357.9L173.3 351.0L181.0 336.0L188.7 343.2L196.3 327.1L204.0 331.4L211.7 318.2L219.3 311.5L227.0 322.6L234.7 306.1L242.3 301.6L250.0 310.7L257.7 304.0L265.3 288.8L273.0 296.1L280.7 283.6L288.3 281.2L296.0 267.7L303.7 276.0L311.3 266.5L319.0 266.4L326.7 260.1L334.3 244.3L342.0 240.3L349.7 231.7L357.3 226.2L365.0 219.7L372.7 218.8L380.3 219.1L388.0 203.2L395.7 210.3L403.3 199.1L411.0 193.5L418.7 197.7L426.3 186.6L434.0 178.6L441.7 176.7L449.3 175.8L457.0 159.3L464.7 171.0L472.3 149.1L480.0 157.4L487.7 154.5L495.3 135.0L503.0 144.3L510.7 132.2L518.3 131.5L526.0 116.9L533.7 113.2L541.3 111.4L549.0 121.1L556.7 103.3L564.3 109.2L572.0 108.3L579.7 104.6L587.3 89.9L595.0 86.2L602.7 85.4L610.3 86.1L618.0 70.4L625.7 78.2L633.3 75.4L641.0 72.9L648.7 54.5L656.3 67.3L664.0 48.4L671.7 49.4L679.3 50.8L687.0 52.9L694.7 39.0L702.3 46.1L710.0 35.8\" fill=\"none\" stroke=\"url(#fl_b80_ln)\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 1.2
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 4.2,
+    "from": {
+     "ry": 1.556,
+     "rx": 0.667,
+     "rz": 0,
+     "s": 1.004,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "ru",
+   "type": "el",
+   "t0": 3,
+   "t1": 5.4,
+   "props": {
+    "label": "金色尺子",
+    "x": 60,
+    "y": 500,
+    "w": 960,
+    "h": 700,
+    "html": "<div style=\"position:absolute;left:190px;top:484px;width:838px;height:66px;transform-origin:0 100%;transform:rotate(-29.2deg)\"><div style=\"position:absolute;inset:0;border-radius:4px;background:linear-gradient(180deg,#f3e3a6,#cdb565 55%,#a88d42);box-shadow:0 16px 26px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.6)\"></div><svg width=\"838\" height=\"66\" viewBox=\"0 0 838 66\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M20 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M28 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M36 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M44 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M52 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M60 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M68 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M76 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M84 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M92 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M100 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M108 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M116 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M124 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M132 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M140 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M148 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M156 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M164 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M172 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M180 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M188 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M196 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M204 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M212 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M220 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M228 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M236 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M244 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M252 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M260 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M268 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M276 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M284 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M292 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M300 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M308 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M316 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M324 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M332 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M340 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M348 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M356 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M364 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M372 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M380 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M388 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M396 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M404 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M412 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M420 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M428 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M436 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M444 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M452 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M460 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M468 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M476 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M484 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M492 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M500 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M508 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M516 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M524 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M532 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M540 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M548 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M556 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M564 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M572 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M580 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M588 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M596 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M604 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M612 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M620 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M628 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M636 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M644 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M652 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M660 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M668 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M676 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M684 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M692 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M700 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M708 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M716 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M724 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M732 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M740 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M748 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M756 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M764 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M772 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M780 0v21\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M788 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M796 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M804 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M812 0v13\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><path d=\"M820 0v30\" stroke=\"#4a3d1a\" stroke-width=\"2\"/><text x=\"24\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">0</text><text x=\"64\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">1</text><text x=\"104\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">2</text><text x=\"144\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">3</text><text x=\"184\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">4</text><text x=\"224\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">5</text><text x=\"264\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">6</text><text x=\"304\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">7</text><text x=\"344\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">8</text><text x=\"384\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">9</text><text x=\"424\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">10</text><text x=\"464\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">11</text><text x=\"504\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">12</text><text x=\"544\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">13</text><text x=\"584\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">14</text><text x=\"624\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">15</text><text x=\"664\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">16</text><text x=\"704\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">17</text><text x=\"744\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">18</text><text x=\"784\" y=\"54\" font-family=\"Oswald\" font-size=\"19\" fill=\"#4a3d1a\">19</text></svg></div>",
+    "outro": 0.2,
+    "fx": "wipe",
+    "fxd": 0.45
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 2.4,
+    "from": {
+     "ry": 3.889,
+     "rx": 1.667,
+     "rz": 0,
+     "s": 1.011,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "g0",
+   "type": "el",
+   "t0": 3.4,
+   "t1": 3.72,
+   "props": {
+    "label": "尺子反光1",
+    "x": 262,
+    "y": 820,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fffbe0 0,rgba(255,226,130,.75) 12%,rgba(255,206,90,.25) 38%,transparent 68%)\"></div>",
+    "outro": 0.14,
+    "fx": "fade",
+    "fxd": 0.1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 2,
+    "from": {
+     "ry": 4.407,
+     "rx": 1.889,
+     "rz": 0,
+     "s": 1.013,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "g1",
+   "type": "el",
+   "t0": 3.7,
+   "t1": 4.02,
+   "props": {
+    "label": "尺子反光2",
+    "x": 482,
+    "y": 698,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fffbe0 0,rgba(255,226,130,.75) 12%,rgba(255,206,90,.25) 38%,transparent 68%)\"></div>",
+    "outro": 0.14,
+    "fx": "fade",
+    "fxd": 0.1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.7,
+    "from": {
+     "ry": 4.796,
+     "rx": 2.056,
+     "rz": 0,
+     "s": 1.014,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "type": "el",
+   "t0": 4,
+   "t1": 4.32,
+   "props": {
+    "label": "尺子反光3",
+    "x": 701,
+    "y": 575,
+    "w": 240,
+    "h": 240,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fffbe0 0,rgba(255,226,130,.75) 12%,rgba(255,206,90,.25) 38%,transparent 68%)\"></div>",
+    "outro": 0.14,
+    "fx": "fade",
+    "fxd": 0.1
+   },
+   "cam": {
+    "cx": 540,
+    "cy": 820,
+    "p": 1500,
+    "at": 0,
+    "dur": 1.4,
+    "from": {
+     "ry": 5.185,
+     "rx": 2.222,
+     "rz": 0,
+     "s": 1.015,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "ry": 7,
+     "rx": 3,
+     "rz": 0,
+     "s": 1.02,
+     "x": 0,
+     "y": 0
+    }
+   }
+  }
+ ],
+ "createdAt": "2026-12-29T04:05:56.364Z",
+ "no": 342,
+ "updatedAt": "2026-12-29T04:05:56.407Z"
+}

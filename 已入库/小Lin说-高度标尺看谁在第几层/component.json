@@ -1,0 +1,399 @@
+{
+ "format": 1,
+ "kind": "scene",
+ "canvas": {
+  "w": 1080,
+  "h": 1920
+ },
+ "category": "对比",
+ "css": "",
+ "id": "小Lin说-高度标尺看谁在第几层",
+ "name": "高度标尺看谁在第几层",
+ "styled": false,
+ "duration": 6,
+ "when": "同一件事分几层，一个到这层、另一个到那层：「大多数孩子停在会做，真学会的能讲出来」",
+ "avoid": "正好五层；固定先亮中间那层、再亮上面一层",
+ "note": "从低到高一层层长出来，然后全场压暗只亮说到的那一层",
+ "palette": {
+  "main": "#4f7fae"
+ },
+ "source": {
+  "type": "参考复刻",
+  "ref": "20261107-510万就玩几分钟，大佬们疯狂砸钱到底图啥？ #"
+ },
+ "call": {
+  "materials": [
+   "不需要素材"
+  ],
+  "cues": [
+   {
+    "key": "mp",
+    "at": 0,
+    "trigger": "说「分几层」"
+   },
+   {
+    "key": "sa",
+    "at": 2.2,
+    "trigger": "说第一个人在哪层"
+   },
+   {
+    "key": "sb",
+    "at": 4,
+    "trigger": "说第二个人在哪层"
+   }
+  ],
+  "requiredSlots": [
+   "ti",
+   "n1",
+   "n2",
+   "n3",
+   "n4",
+   "n5"
+  ],
+  "minHold": 1.6,
+  "handoff": "停一秒，硬切回真人"
+ },
+ "slots": [
+  {
+   "key": "ti",
+   "label": "标题",
+   "value": "一道题学到第几层",
+   "max": 10
+  },
+  {
+   "key": "n1",
+   "label": "第5层",
+   "value": "会用",
+   "max": 4
+  },
+  {
+   "key": "n2",
+   "label": "第4层",
+   "value": "会讲",
+   "max": 4
+  },
+  {
+   "key": "n3",
+   "label": "第3层",
+   "value": "会做",
+   "max": 4
+  },
+  {
+   "key": "n4",
+   "label": "第2层",
+   "value": "听懂",
+   "max": 4
+  },
+  {
+   "key": "n5",
+   "label": "第1层",
+   "value": "抄过",
+   "max": 4
+  }
+ ],
+ "parts": [
+  {
+   "id": "bg",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "暗格底",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1920,
+    "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#1d1e1f,#0c0d0d 75%)\"></div><div style=\"position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.2
+   }
+  },
+  {
+   "id": "mp",
+   "type": "el",
+   "t0": 0,
+   "t1": 6,
+   "props": {
+    "label": "天空剖面",
+    "x": 50,
+    "y": 480,
+    "w": 980,
+    "h": 820,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:22px;overflow:hidden;background:linear-gradient(#071a2b,#1b3a63 24%,#4f7fae 46%,#4c9aa6 78%,#2c6a70)\"></div><div style=\"position:absolute;inset:0;border-radius:22px;overflow:hidden\"><svg width=\"980\" height=\"820\" viewBox=\"0 0 980 820\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M0 760l70-34 60 22 90-50 84 40 70-26 96 44 100-58 90 46 84-30 96 40 80-36 60 28V820H0z\" fill=\"#0b2a33\"/><circle cx=\"455\" cy=\"77\" r=\"1.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"835\" cy=\"11\" r=\"1.8\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"864\" cy=\"25\" r=\"1.9\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"600\" cy=\"17\" r=\"1.6\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"681\" cy=\"91\" r=\"2.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"168\" cy=\"53\" r=\"1.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"496\" cy=\"176\" r=\"1.9\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"748\" cy=\"79\" r=\"2.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"116\" cy=\"62\" r=\"2.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"702\" cy=\"86\" r=\"1.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"271\" cy=\"48\" r=\"1.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"781\" cy=\"46\" r=\"2.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"847\" cy=\"20\" r=\"1.6\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"482\" cy=\"14\" r=\"1.7\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"872\" cy=\"30\" r=\"2.0\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"134\" cy=\"114\" r=\"2.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"211\" cy=\"11\" r=\"1.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"527\" cy=\"13\" r=\"1.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"487\" cy=\"176\" r=\"1.7\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"394\" cy=\"125\" r=\"1.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"565\" cy=\"41\" r=\"2.0\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"921\" cy=\"20\" r=\"1.9\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"590\" cy=\"37\" r=\"1.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"955\" cy=\"190\" r=\"1.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"683\" cy=\"181\" r=\"1.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"594\" cy=\"18\" r=\"1.6\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"654\" cy=\"116\" r=\"2.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"102\" cy=\"72\" r=\"2.4\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"569\" cy=\"91\" r=\"1.6\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"947\" cy=\"113\" r=\"1.0\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"771\" cy=\"69\" r=\"1.7\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"221\" cy=\"90\" r=\"1.5\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"103\" cy=\"123\" r=\"1.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"757\" cy=\"15\" r=\"2.2\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"779\" cy=\"100\" r=\"2.1\" fill=\"#fff\" fill-opacity=\".6\"/><circle cx=\"253\" cy=\"143\" r=\"1.7\" fill=\"#fff\" fill-opacity=\".6\"/></svg></div>",
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28
+   }
+  },
+  {
+   "id": "ti",
+   "type": "tx",
+   "t0": 0.05,
+   "t1": 6,
+   "props": {
+    "label": "标题",
+    "x": 60,
+    "y": 350,
+    "w": 960,
+    "h": 100,
+    "text": "{{ti}}",
+    "size": 72,
+    "align": "center",
+    "valign": "middle",
+    "shadow": false,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "soft",
+    "fxd": 0.28,
+    "grad": [
+     "#ffffff",
+     "#a9c4d8"
+    ]
+   }
+  },
+  {
+   "id": "l1",
+   "type": "el",
+   "t0": 0.81,
+   "t1": 6,
+   "props": {
+    "label": "第5层的线和图标",
+    "x": 80,
+    "y": 550,
+    "w": 920,
+    "h": 110,
+    "html": "<div style=\"position:absolute;left:10px;top:22px;width:60px;font:700 50px 'Noto Sans SC';color:#fff\">5</div><svg width=\"920\" height=\"110\" viewBox=\"0 0 920 110\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M90 102H900\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"2.5\" stroke-dasharray=\"3 9\"/><g transform=\"translate(560 2) scale(1.9)\"><path d=\"M24 6a16 16 0 0 1 9 29v7H15v-7A16 16 0 0 1 24 6zM16 46h16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "n1",
+   "type": "tx",
+   "t0": 0.81,
+   "t1": 6,
+   "props": {
+    "label": "第5层名字",
+    "x": 760,
+    "y": 560,
+    "w": 260,
+    "h": 84,
+    "text": "{{n1}}",
+    "size": 58,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "l2",
+   "type": "el",
+   "t0": 0.67,
+   "t1": 6,
+   "props": {
+    "label": "第4层的线和图标",
+    "x": 80,
+    "y": 682,
+    "w": 920,
+    "h": 110,
+    "html": "<div style=\"position:absolute;left:10px;top:22px;width:60px;font:700 50px 'Noto Sans SC';color:#fff\">4</div><svg width=\"920\" height=\"110\" viewBox=\"0 0 920 110\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M90 102H900\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"2.5\" stroke-dasharray=\"3 9\"/><g transform=\"translate(465 2) scale(1.9)\"><path d=\"M6 8h36v24H24l-10 10V32H6z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "n2",
+   "type": "tx",
+   "t0": 0.67,
+   "t1": 6,
+   "props": {
+    "label": "第4层名字",
+    "x": 665,
+    "y": 692,
+    "w": 260,
+    "h": 84,
+    "text": "{{n2}}",
+    "size": 58,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "l3",
+   "type": "el",
+   "t0": 0.53,
+   "t1": 6,
+   "props": {
+    "label": "第3层的线和图标",
+    "x": 80,
+    "y": 814,
+    "w": 920,
+    "h": 110,
+    "html": "<div style=\"position:absolute;left:10px;top:22px;width:60px;font:700 50px 'Noto Sans SC';color:#fff\">3</div><svg width=\"920\" height=\"110\" viewBox=\"0 0 920 110\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M90 102H900\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"2.5\" stroke-dasharray=\"3 9\"/><g transform=\"translate(370 2) scale(1.9)\"><path d=\"M8 26l11 11L41 12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "n3",
+   "type": "tx",
+   "t0": 0.53,
+   "t1": 6,
+   "props": {
+    "label": "第3层名字",
+    "x": 570,
+    "y": 824,
+    "w": 260,
+    "h": 84,
+    "text": "{{n3}}",
+    "size": 58,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "l4",
+   "type": "el",
+   "t0": 0.39,
+   "t1": 6,
+   "props": {
+    "label": "第2层的线和图标",
+    "x": 80,
+    "y": 946,
+    "w": 920,
+    "h": 110,
+    "html": "<div style=\"position:absolute;left:10px;top:22px;width:60px;font:700 50px 'Noto Sans SC';color:#fff\">2</div><svg width=\"920\" height=\"110\" viewBox=\"0 0 920 110\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M90 102H900\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"2.5\" stroke-dasharray=\"3 9\"/><g transform=\"translate(275 2) scale(1.9)\"><path d=\"M14 20a11 11 0 1 1 21 5c-4 6-6 7-7 13a7 7 0 0 1-13 2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "n4",
+   "type": "tx",
+   "t0": 0.39,
+   "t1": 6,
+   "props": {
+    "label": "第2层名字",
+    "x": 475,
+    "y": 956,
+    "w": 260,
+    "h": 84,
+    "text": "{{n4}}",
+    "size": 58,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "l5",
+   "type": "el",
+   "t0": 0.25,
+   "t1": 6,
+   "props": {
+    "label": "第1层的线和图标",
+    "x": 80,
+    "y": 1078,
+    "w": 920,
+    "h": 110,
+    "html": "<div style=\"position:absolute;left:10px;top:22px;width:60px;font:700 50px 'Noto Sans SC';color:#fff\">1</div><svg width=\"920\" height=\"110\" viewBox=\"0 0 920 110\" style=\"position:absolute;left:0;top:0;overflow:visible\" ><path d=\"M90 102H900\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"2.5\" stroke-dasharray=\"3 9\"/><g transform=\"translate(180 2) scale(1.9)\"><path d=\"M8 40l4-12L34 6l8 8-22 22z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3
+   }
+  },
+  {
+   "id": "n5",
+   "type": "tx",
+   "t0": 0.25,
+   "t1": 6,
+   "props": {
+    "label": "第1层名字",
+    "x": 380,
+    "y": 1088,
+    "w": 260,
+    "h": 84,
+    "text": "{{n5}}",
+    "size": 58,
+    "align": "left",
+    "valign": "middle",
+    "shadow": true,
+    "font": "deyi",
+    "weight": 400,
+    "outro": 0.2,
+    "fx": "left",
+    "fxd": 0.3,
+    "color": "#fff"
+   }
+  },
+  {
+   "id": "sa",
+   "type": "el",
+   "t0": 2.2,
+   "t1": 4,
+   "props": {
+    "label": "只亮第一处",
+    "x": 50,
+    "y": 480,
+    "w": 980,
+    "h": 820,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:22px;background:linear-gradient(rgba(6,12,18,.76),rgba(6,12,18,.76)) 0 0/100% 330px no-repeat,linear-gradient(rgba(6,12,18,.76),rgba(6,12,18,.76)) 0 100%/100% 366px no-repeat\"></div><div style=\"position:absolute;left:0;right:0;top:330px;height:124px;box-shadow:inset 0 0 0 3px rgba(190,220,255,.55),0 0 40px rgba(130,170,255,.45);background:rgba(130,160,255,.16)\"></div>",
+    "outro": 0.15,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  },
+  {
+   "id": "sb",
+   "type": "el",
+   "t0": 4,
+   "t1": 6,
+   "props": {
+    "label": "只亮第二处",
+    "x": 50,
+    "y": 480,
+    "w": 980,
+    "h": 820,
+    "html": "<div style=\"position:absolute;inset:0;border-radius:22px;background:linear-gradient(rgba(6,12,18,.76),rgba(6,12,18,.76)) 0 0/100% 198px no-repeat,linear-gradient(rgba(6,12,18,.76),rgba(6,12,18,.76)) 0 100%/100% 498px no-repeat\"></div><div style=\"position:absolute;left:0;right:0;top:198px;height:124px;box-shadow:inset 0 0 0 3px rgba(190,220,255,.55),0 0 40px rgba(130,170,255,.45);background:rgba(130,160,255,.16)\"></div>",
+    "outro": 0.2,
+    "fx": "fade",
+    "fxd": 0.25
+   }
+  }
+ ],
+ "createdAt": "2026-12-30T03:13:16.829Z",
+ "no": 386,
+ "updatedAt": "2026-12-30T03:13:16.857Z"
+}
